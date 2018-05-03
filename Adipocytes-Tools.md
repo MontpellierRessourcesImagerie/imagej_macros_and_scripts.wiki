@@ -2,7 +2,7 @@ The **Adipocytes Tools** help to analyze fat cells in images from histological s
 
 # Getting started
 
-To install the tools, drag the link [MRI Adipocyte Tools.txt](http://dev.mri.cnrs.fr/attachments/download/1693/MRI_Adipocyte_Tools.txt) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation and restart ImageJ. In order to use the greyscale-watershed method (the **w**-button) you must have the [Watershed Algorithm](http://rsbweb.nih.gov/ij/plugins/watershed.html) installed. 
+To install the tools, drag the link [MRI Adipocyte Tools.txt](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/adipocyte_tools/Adipocyte_Tools.ijm) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation and restart ImageJ. In order to use the greyscale-watershed method (the **w**-button) you must have the [Watershed Algorithm](http://rsbweb.nih.gov/ij/plugins/watershed.html) installed. 
 
 Select the "MRI Adipocytes Tools" toolset from the >> button of the ImageJ launcher.
 
