@@ -59,7 +59,7 @@ A greyscale watershed algorithm is used to separate touching cells. Before the a
 In this case the whole image should be filled with adipocytes. The background intensity across the image risks to be not homogene (i.e. higher in the middle and lower at the borders). Therefore the *Fit Polynomial* plugin is used to homogenize it. After thresholding the image is eroded to connect the cell membranes. Fill holes is used to get rid of the spots created in this process.
 
 # Results
-> !result.png!
+![result](http://dev.mri.cnrs.fr/attachments/download/195/result.png)
 
 # Publications using this tool
 
