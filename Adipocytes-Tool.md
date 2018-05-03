@@ -66,22 +66,22 @@ In this case the whole image should be filled with adipocytes. The background in
 1. Colitti, M., Pošćić, N., and Stefanon, B. (2017). [Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.](http://www.sciencedirect.com/science/article/pii/S0040816616302087), Tissue and Cell 49, 72–77.
 
 1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=#!). Molecular Nutrition & Food Research 61, 1600717.
--
-# Ceddia, R. P. et al.  "The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.":http://www.ncbi.nlm.nih.gov/pubmed/26485614 
+
+1. Ceddia, R. P. et al.  [The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.](http://www.ncbi.nlm.nih.gov/pubmed/26485614) 
 Endocrinology 157, 220–232 (2016)
--
-# Dalgaard, K., Landgraf, K., Heyne, S., Lempradl, A., Longinotto, J., Gossens, K., Ruf, M., Orthofer, M., Strogantsev, R., Selvaraj, M., et al. (2016). "Trim28 Haploinsufficiency Triggers Bi-stable Epigenetic Obesity":http://www.cell.com/cell/pdfExtended/S0092-8674(15)01689-X. Cell 164, 353–364.
--
-# Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). "Glutathione Decrement Drives Thermogenic Program In Adipose Cells":https://www.nature.com/articles/srep13091. Scientific Reports 5.
--
-# Li, J.J., Ferry, R.J., Diao, S., Xue, B., Bahouth, S.W., and Liao, F.-F. (2015). "Nedd4 Haploinsufficient Mice Display Moderate Insulin Resistance, Enhanced Lipolysis, and Protection Against High-Fat Diet-Induced Obesity":http://press.endocrine.org/doi/10.1210/en.2014-1909. Endocrinology 156, 1283–1291.
--
-# Li, Jingjing , "Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors":http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations (2014). Theses and Dissertations (ETD). Paper 141.
 
-h2. Referenced at
+1. Dalgaard, K., Landgraf, K., Heyne, S., Lempradl, A., Longinotto, J., Gossens, K., Ruf, M., Orthofer, M., Strogantsev, R., Selvaraj, M., et al. (2016). [Trim28 Haploinsufficiency Triggers Bi-stable Epigenetic Obesity](http://www.cell.com/cell/pdfExtended/S0092-8674(15)01689-X). Cell 164, 353–364.
 
-# "The Bridges Lab protocol site":http://bridgeslab.sph.umich.edu/protocols/index.php/Adipocyte_Cell_Counting_with_ImageJ
+1 Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). [Glutathione Decrement Drives Thermogenic Program In Adipose Cells](https://www.nature.com/articles/srep13091). Scientific Reports 5.
 
-h2. Other solutions (third party) for the problem
+1. Li, J.J., Ferry, R.J., Diao, S., Xue, B., Bahouth, S.W., and Liao, F.-F. (2015). [Nedd4 Haploinsufficient Mice Display Moderate Insulin Resistance, Enhanced Lipolysis, and Protection Against High-Fat Diet-Induced Obesity](http://press.endocrine.org/doi/10.1210/en.2014-1909). Endocrinology 156, 1283–1291.
 
-# "Adiposoft":http://imagej.net/Adiposoft
+1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations), (2014). Theses and Dissertations (ETD). Paper 141.
+
+# Referenced at
+
+1. [The Bridges Lab protocol site](http://bridgeslab.sph.umich.edu/protocols/index.php/Adipocyte_Cell_Counting_with_ImageJ)
+
+# Other solutions (third party) for the problem
+
+1. [Adiposoft](http://imagej.net/Adiposoft)
