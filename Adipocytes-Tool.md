@@ -14,54 +14,54 @@ Select the "MRI Adipocytes Tools" toolset from the >> button of the ImageJ launc
 * the w button runs a greyscale-watershed segmentation on the current image
 * the l button runs a segmentation for large-magnification images on the current image
 
-h2. Preprocessing
+# Preprocessing
 
-Open an image and press the *p* button. After a moment of calculation the background should become black. This preprocessing is used in the two segmentation methods when "watershed" is used. Without it the watershed-algorithm would split the background into objects as well. A right click on the *p* button opens the parameter dialog.
+Open an image and press the **p** button. After a moment of calculation the background should become black. This preprocessing is used in the two segmentation methods when "watershed" is used. Without it the watershed-algorithm would split the background into objects as well. A right click on the **p** button opens the parameter dialog.
 
-!preprocessing-options.jpeg!
+![options](http://dev.mri.cnrs.fr/attachments/download/193/preprocessing-options.jpeg)
 
-* *min. size* is the minimum size a cell must have to be taken into account
-* *max. size* is the maximum size a cell can have to be taken into account
-* *nr. of dilations* : to determine the background first the objects are detected. Since the objects are not connected dilate is called the given number of times to connect them
-* *thresholding method* the thresholding method used to segment the objects. 
+* **min. size** is the minimum size a cell must have to be taken into account
+* **max. size** is the maximum size a cell can have to be taken into account
+* **nr. of dilations** : to determine the background first the objects are detected. Since the objects are not connected dilate is called the given number of times to connect them
+* **thresholding method** the thresholding method used to segment the objects. 
 
-h2. Simple segmentation
+# Simple segmentation
 
-h3. Method
+## Method
 
 You can run this method by pressing the *s* button.
 The simple segmentation will basically run "find edges" and invert the contrast so that cells and the background become clear and membranes dark. Then an automatic threshold is applied and the particle analyzer is used to detect the cells. Cells touching the edges of the image are excluded, since they would falsify the mean area measurements. You will find that often multiple cells appear connected and are counted as one. You can decide to use a binary watershed with this method to get better results. In this case the background is first cleared as in the preprocessing above.
 
-h3. Options
+## Options
 
 A right click on the *s* button opens the options dialog. In addition to the options of the preprocessing a "use binary watershed" checkbox can be selected or deselected.
 
-h3. Hints for usage
+## Hints for usage
 
-#  The image you use must be saved on the disk, since the macro will reload it to display the result on the original image
-#  You can exclude regions from the analysis by making a selection and calling _Edit>Clear_ from ImageJ (supposed that the background color is black).
-#  You can select a detected cell by clicking on its label in the image. This will select the cell in the roi-manager as well.
-#  To delete a cell, select it and press the _Delete_ button on the roi-manager
-#  To add a cell, select the freehand-selection tool, draw the contour of the cell and press _Add_ on the roi-manager
-#  To merge to cells, click on the label of the first cell. Search the index of the second cell in the list in the roi-manager and click on it with _Ctrl_ held down. Click on _More>OR (Combine)_. Now press _Delete_ to remove the old cells. Use the freehand selection tool while holding down _Shift_ to fill the gap between the two parts of the selection that is still on the image and press _Add_. 
-#  To split a cell into two, select it by clicking on its label in the image. Press _Delete_ on the roi manager. Use the freehand selection tool with the _Alt_ key held down to draw a separation. Click on _More>Split_ on the roi-manager.
-#  Make sure that under _Analyze>Set Measurements_ _Area_ is selected. Press the measure button on the roi-manager. Be careful running the macro a second time will delete the results table. You can copy and paste the content into a spreadsheet application.
-# Options that you set remain valid until you change the current toolset or until you close ImageJ. After that the default-options well be active.
-# If you select the toolset with _Shift_ held down, the toolset will be opened in a text-editor you can change the default values for the options and save the file.
+1.  The image you use must be saved on the disk, since the macro will reload it to display the result on the original image
+1.  You can exclude regions from the analysis by making a selection and calling _Edit>Clear_ from ImageJ (supposed that the background color is black).
+1.  You can select a detected cell by clicking on its label in the image. This will select the cell in the roi-manager as well.
+1.  To delete a cell, select it and press the _Delete_ button on the roi-manager
+1.  To add a cell, select the freehand-selection tool, draw the contour of the cell and press _Add_ on the roi-manager
+1.  To merge to cells, click on the label of the first cell. Search the index of the second cell in the list in the roi-manager and click on it with _Ctrl_ held down. Click on _More>OR (Combine)_. Now press _Delete_ to remove the old cells. Use the freehand selection tool while holding down _Shift_ to fill the gap between the two parts of the selection that is still on the image and press _Add_. 
+1.  To split a cell into two, select it by clicking on its label in the image. Press _Delete_ on the roi manager. Use the freehand selection tool with the _Alt_ key held down to draw a separation. Click on _More>Split_ on the roi-manager.
+1.  Make sure that under _Analyze>Set Measurements_ _Area_ is selected. Press the measure button on the roi-manager. Be careful running the macro a second time will delete the results table. You can copy and paste the content into a spreadsheet application.
+1. Options that you set remain valid until you change the current toolset or until you close ImageJ. After that the default-options well be active.
+1. If you select the toolset with _Shift_ held down, the toolset will be opened in a text-editor you can change the default values for the options and save the file.
 
-h2. Watershed segmentation
+# Watershed segmentation
 
 You can run this method by pressing the *w* button.
 A greyscale watershed algorithm is used to separate touching cells. Before the application of the watershed a Gaussian-blur filter is used to smooth the image and to avoid over-segmentation. In the options the additional option sigma for the size of the Gaussian-blur filter must be supplied. The hints in the last section apply for this method as well.
 
-h2. Segmentation of large magnification images
+# Segmentation of large magnification images
 
 In this case the whole image should be filled with adipocytes. The background intensity across the image risks to be not homogene (i.e. higher in the middle and lower at the borders). Therefore the *Fit Polynomial* plugin is used to homogenize it. After thresholding the image is eroded to connect the cell membranes. Fill holes is used to get rid of the spots created in this process.
 
-h2. Results
+# Results
 > !result.png!
 
-h2. Publications using this tool
+# Publications using this tool
 
 # Colitti, M., Pošćić, N., and Stefanon, B. (2017). "Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.":http://www.sciencedirect.com/science/article/pii/S0040816616302087 Tissue and Cell 49, 72–77.
 -
