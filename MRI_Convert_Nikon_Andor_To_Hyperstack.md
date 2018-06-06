@@ -8,4 +8,4 @@ To install the tool drag the files [MRI_Convert_Nikon_TI_Andor_To_Hyperstac.ijm]
 
 Select the "MRI_Convert_Nikon_TI_Andor_To_Hyperstac" toolset from the >> button of the ImageJ launcher.
 
-[toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1955/toolbar.png)
+![toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1955/toolbar.png)
