@@ -1,0 +1,31 @@
+# MRI Convert Opera To Hyperstack
+
+The tool converts images taken with the Opera into hyperstacks. The image names are in the form
+
+`r02c04f01p01-ch1sk1fk1fl1.tiff`
+
+where r is the row, c the column, f the field, p the z-position and ch the channel. The tool converts all images in the input folder. You can find an example image here: [image.zip](http://dev.mri.cnrs.fr/attachments/download/1937/image.zip). Download and unzip it and run the tool on the image folder.
+
+## Getting started
+
+To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
+restart FIJI.
+
+Select the "Convert Opera to Hyperstack" toolset from the >> button of the ImageJ launcher.
+
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1938/toolset.png)
+
+## Options
+
+Right-click the **co**-button to open the options dialog:
+
+![options.png](http://dev.mri.cnrs.fr/attachments/download/1939/options.png)
+
+* **saturated** - value used to adjust the display via the ImageJ command "Enhance Contrast".
+* **output folder** - the name of the subfolder of the input folder into which the result images will be written
+
+## Usage
+
+Click the **co**-button to run the script. A file dialog will be opened. Select the folder with the input images. The result images will be written into a subfolder of the input folder.
+
+
