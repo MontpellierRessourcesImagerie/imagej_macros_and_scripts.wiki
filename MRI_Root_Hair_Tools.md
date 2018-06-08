@@ -3,7 +3,7 @@ The tool allows to measure the diameter of the root and the density of the root 
 Use 3, 350, 1000, unselected, unselected, "IsoData", unselected as options for the first example image.
 Use 50, 350, 50000, unselected, unselected, "IsoData", unselected as options for the second example image.
 
-You can find the source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/mri_root_hair_tool/MRI_Root_Hair_Tool.ijm)
+You can find the source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/mri_root_hair_tool)
 
 ## Getting started
 
