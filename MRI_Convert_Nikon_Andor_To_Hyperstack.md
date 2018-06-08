@@ -2,6 +2,10 @@ Because of the big size of the images the microscope cuts images along the time 
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/convert_nikon_ti_andor_to_hyperstack).
 
+You can download an example data-set here:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1285784.svg)](https://doi.org/10.5281/zenodo.1285784)
+
+
 # Getting started
 
 To install the tool drag the files [MRI_Convert_Nikon_TI_Andor_To_Hyperstac.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_nikon_ti_andor_to_hyperstack/MRI_Convert_Nikon_TI_Andor_To_Hyperstac.ijm) and [MRI_Convert_Nikon_TI_Andor_To_Hyperstac.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_nikon_ti_andor_to_hyperstack/MRI_Convert_Nikon_TI_Andor_To_Hyperstac.py) to the Fiji launcher window, save them under _macros/toolsets_ in the Fiji installation and restart Fiji.
