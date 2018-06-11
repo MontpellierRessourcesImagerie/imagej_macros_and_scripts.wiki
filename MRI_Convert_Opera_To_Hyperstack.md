@@ -4,6 +4,8 @@ The tool converts images taken with the Opera into hyperstacks. The image names 
 
 where r is the row, c the column, f the field, p the z-position and ch the channel. The tool converts all images in the input folder. You can find an example image here: [image.zip](http://dev.mri.cnrs.fr/attachments/download/1937/image.zip). Download and unzip it and run the tool on the image folder.
 
+Please find the source code in github [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/convert_opera_to_hyperstack).
+
 ## Getting started
 
 To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
