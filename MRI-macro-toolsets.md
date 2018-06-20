@@ -10,7 +10,7 @@
 
 1.   [[MRI_Convert_Nikon_Andor_To_Hyperstack]]
 1.   [[MRI_Convert_Opera_To_Hyperstack]]
-1;   [[MRI_ND_To_Hyperstack]]
+1.   [[MRI_ND_To_Hyperstack]]
 
 ### Single Plugin Tools
 
