@@ -1,6 +1,6 @@
 The tools converts images in the .nd format to ImageJ hyperstacks. The user selects an .nd file. An image can consist of multiple positions, frames, z-slices and channels. Each position is converted into an ImageJ hyperstack and written into a subfolder of the folder containing the input image.
 
-Please find the source code in github [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/nd_to_hyperstack/ND_to_Hyperstack.ijm)
+Please find the source code in github [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/nd_to_hyperstack)
 
 ## Getting started
 
