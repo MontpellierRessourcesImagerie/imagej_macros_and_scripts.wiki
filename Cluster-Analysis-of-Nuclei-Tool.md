@@ -9,3 +9,4 @@ To install the tool save the three files [cluster_analysis_of_nuclei_tool.ijm](h
 
 Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the ImageJ launcher.
 
+![cluster_nuclei_toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1967/cluster_nuclei_toolbar.png)
