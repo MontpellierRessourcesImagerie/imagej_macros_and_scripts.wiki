@@ -10,3 +10,11 @@ To install the tool save the three files [cluster_analysis_of_nuclei_tool.ijm](h
 Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the ImageJ launcher.
 
 ![cluster_nuclei_toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1967/cluster_nuclei_toolbar.png)
+
+* the first button (the one with the image) opens this help page
+* the c button runs the cluster analysis on the current image
+* the n button creates a selection that shows the nearest neighbor relations between the points of a point roi
+* the sa button can be used to select all nuclei after a cluster analysis has been run using the **c**-button.
+* the su button can be used to select the unclustered nuclei after a cluster analysis has been run using the **c**-button.
+* the sc button can be used to select the clustered nuclei after a cluster analysis has been run using the **c**-button.
+* the r button runs the batch cluster analysis on a folder containing the input images.
