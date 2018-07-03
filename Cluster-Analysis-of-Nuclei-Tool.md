@@ -37,3 +37,7 @@ Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the I
 * **channel** - The name of the channel to be processed. It must be a part of the filenames of all input-images.
 * **save control images** - If checked, control images with the objects in an overlay will be saved in the output folder.
 * **save control snapshots** - If checked, RGB-control images will saved in the output folder.
+
+## Results
+
+|![2018-06-20-lines-echL7-03_w2DAPI-1.jpg](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) | ![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) |
