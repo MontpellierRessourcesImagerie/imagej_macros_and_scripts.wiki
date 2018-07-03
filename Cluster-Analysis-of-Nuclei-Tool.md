@@ -18,3 +18,22 @@ Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the I
 * the **su** button can be used to select the unclustered nuclei after a cluster analysis has been run using the **c**-button.
 * the **sc** button can be used to select the clustered nuclei after a cluster analysis has been run using the **c**-button.
 * the **r** button runs the batch cluster analysis on a folder containing the input images.
+
+# Options
+
+## Options of the cluster analysis
+
+![dialog-cluster-nuclei.png](http://dev.mri.cnrs.fr/attachments/download/1968/dialog-cluster-nuclei.png)
+
+* **sigma of gaussian filter** - Sigma of the Gaussian filter applied before the maxima are detected.
+* **noise** - Noise parameter of the "find maxima" tool.
+* **threshold** - The intensity threshold above which the maxima are taken into account.
+* **max. dist.** - The maximum radius for the DBSCAN clustering algorithm, see [DBSCANClusterer.html](https://commons.apache.org/proper/commons-math/javadocs/api-3.6/org/apache/commons/math3/ml/clustering/DBSCANClusterer.html) 
+* **min. pts.** - The number of points up to which it is not yet a cluster, i.e. clusters must minimally have min. pts. + 1 nuclei.
+
+![options_cluster_analysis_batch.png](http://dev.mri.cnrs.fr/attachments/download/1969/options_cluster_analysis_batch.png)
+
+* **output folder** - The base of the name of the output folder. It will be created in the input folder. A timestamp will be added to the name.
+* **channel** - The name of the channel to be processed. It must be a part of the filenames of all input-images.
+* **save control images** - If checked, control images with the objects in an overlay will be saved in the output folder.
+* **save control snapshots** - If checked, RGB-control images will saved in the output folder.
