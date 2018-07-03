@@ -40,4 +40,6 @@ Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the I
 
 ## Results
 
-|![2018-06-20-lines-echL7-03_w2DAPI-1.jpg](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) | ![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) |
+|![2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg](http://dev.mri.cnrs.fr/attachments/download/1970/2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg) | ![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) |
+
+![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1972/measurements.png)
