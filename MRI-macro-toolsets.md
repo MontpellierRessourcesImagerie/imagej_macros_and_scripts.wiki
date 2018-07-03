@@ -5,6 +5,7 @@
 1.   [[MRI_Root_Hair_Tools]]
 1.   [[Analyze Spheroid Cell Invasion In 3D Matrix]]
 1.   [[Analyse Spots Per Protoplast]]
+1.   [[Cluster Analysis of Nuclei Tool]]
 
 ### Workflow and Conversion Toolsets
 
