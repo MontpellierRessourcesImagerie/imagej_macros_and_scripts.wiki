@@ -25,4 +25,4 @@ Then choose the folowing options :
 * the resolution (only for fused images)
 * the option MIP (Maximum intensity projection)
 
-![2.SaveAs]()
+![2.SaveAs](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/sylvain/Macros/MuVi_SPIM_Convert_MIP_Tools/wiki_images/2.SaveAs.PNG)
