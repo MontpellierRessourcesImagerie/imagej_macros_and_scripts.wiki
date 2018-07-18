@@ -18,7 +18,7 @@ To do so, first go in Plugins->Macros->Install and choose the .ijm, then go in P
 
 Choose the camera Left and/or right or fUSED images (from the luxendo/brucker fusion software)
 
-![1.montage]()
+![1.Montage](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/sylvain/Macros/MuVi_SPIM_Convert_MIP_Tools/wiki_images/1.montage.PNG)
 
 Then choose the folowing options :
 * the output format (tiff or h5)
