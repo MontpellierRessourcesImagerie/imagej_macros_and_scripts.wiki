@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Montanari, T., and Colitti, M. (2018). [Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation](https://link.springer.com/article/10.1007/s00418-018-1663-z#citeas). Histochemistry and Cell Biology 149, 593–605.
+
 1. Sperlich, J., and Teusch, N. (2018). [Pseudopterosin Inhibits Proliferation and 3D Invasion in Triple-Negative Breast Cancer by Agonizing Glucocorticoid Receptor Alpha](https://www.preprints.org/manuscript/201807.0224/v1). Molecules 23, 1992.
 
 1. Hopkins, B.L., Nadler, M., Skoko, J.J., Bertomeu, T., Pelosi, A., Shafaei, P.M., Levine, K., Schempf, A., Pennarun, B., Yang, B., et al. (2018). [A Peroxidase Peroxiredoxin 1-Specific Redox Regulation of the Novel FOXO3 microRNA Target let-7](https://dash.harvard.edu/bitstream/handle/1/34868804/5695745.pdf?sequence=1). Antioxidants & Redox Signaling 28, 62–77.
