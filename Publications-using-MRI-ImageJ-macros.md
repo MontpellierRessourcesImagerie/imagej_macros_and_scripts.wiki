@@ -1,0 +1,156 @@
+h2. Publications using MRI-ImageJ-macros
+
+If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
+
+1. Sperlich, J., and Teusch, N. (2018). [Pseudopterosin Inhibits Proliferation and 3D Invasion in Triple-Negative Breast Cancer by Agonizing Glucocorticoid Receptor Alpha](https://www.preprints.org/manuscript/201807.0224/v1). Molecules 23, 1992.
+
+1. Hopkins, B.L., Nadler, M., Skoko, J.J., Bertomeu, T., Pelosi, A., Shafaei, P.M., Levine, K., Schempf, A., Pennarun, B., Yang, B., et al. (2018). [A Peroxidase Peroxiredoxin 1-Specific Redox Regulation of the Novel FOXO3 microRNA Target let-7](https://dash.harvard.edu/bitstream/handle/1/34868804/5695745.pdf?sequence=1). Antioxidants & Redox Signaling 28, 62–77.
+
+1. Saini, M., Verma, A., and Mathew, S.J. (2018). [SPRY2 is a novel MET interactor that regulates metastatic potential and differentiation in rhabdomyosarcoma](https://www.ncbi.nlm.nih.gov/pubmed/29445192). Cell Death & Disease 9.
+
+1. Sociale, M., Wulf, A.-L., Breiden, B., Klee, K., Thielisch, M., Eckardt, F., Sellin, J., Bülow, M.H., Löbbert, S., Weinstock, N., et al. (2018). [Ceramide Synthase Schlank Is a Transcriptional Regulator Adapting Gene Expression to Energy Requirements](http://www.cell.com/cell-reports/fulltext/S2211-1247(17)31927-7). Cell Reports 22, 967–978
+
+1. Fung, E., Richter, C., Yang, H., Schäffer, I., Fischer, R., Kessler, B.M., Bassermann, F., and D’Angiolella, V. (2018). [FBXL13 directs the proteolysis of CEP192 to regulate centrosome homeostasis and cell migration](http://embor.embopress.org/content/early/2018/01/18/embr.201744799). EMBO Reports e44799.
+
+1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
+
+1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
+
+1. Sun, X., Wang, S.C., Wei, Y., Luo, X., Jia, Y., Li, L., Gopal, P., Zhu, M., Nassour, I., Chuang, J.-C., et al. (2017). [Arid1a Has Context-Dependent Oncogenic and Tumor Suppressor Functions in Liver Cancer](http://www.cell.com/cancer-cell/abstract/S1535-6108(17)30460-9). Cancer Cell 32, 574–589.e6.
+
+1. Chulkina, M., Negmadjanov, U., Lebedeva, E., Pichugin, A., Mazurov, D., Ataullakhanov, R., and Holmuhamedov, E. (2017). [Synthetic peptide TEKKRRETVEREKE derived from ezrin induces differentiation of NIH/3T3 fibroblasts](https://www.sciencedirect.com/science/article/pii/S0014299917304417). European Journal of Pharmacology 811, 249–259.
+
+1. Sawamiphak, S., Kontarakis, Z., Filosa, A., Reischauer, S., and Stainier, D.Y.R. (2017). [Transient cardiomyocyte fusion regulates cardiac development in zebrafish](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688123/). Nature Communications 8.
+
+1. Mahendra, A., Yang, X., Abnouf, S., Park, D., Soomro, S., Adolacion, J.R.T., Roszik, J., Coarfa, C., Romain, G., Wanzeck, K., et al. (2017). [Beyond Autoantibodies: Biological Roles Of Human Autoreactive B Cells In Rheumatoid Arthritis Revealed By Whole Transcriptome Profiling](https://www.biorxiv.org/content/early/2017/06/01/144121). preprint
+
+1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/early/2017/08/28/1541-7786.MCR-17-0174). Molecular Cancer Research 15, 1598–1607.
+
+1. Lounis, M.A., Bergeron, K.-F., Burhans, M.S., Ntambi, J.M., and Mounier, C. (2017). [Oleate activates SREBP-1 signaling activity in SCD1-deficient hepatocytes](https://www.physiology.org/doi/abs/10.1152/ajpendo.00151.2017?journalCode=ajpendo). American Journal of Physiology-Endocrinology and Metabolism 313, E710–E720.
+
+1. Auer, S., Rinnerthaler, M., Bischof, J., Streubel, M.K., Breitenbach-Koller, H., Geisberger, R., Aigner, E., Cadamuro, J., Richter, K., Sopjani, M., et al. (2017). [The Human NADPH Oxidase, Nox4, Regulates Cytoskeletal Organization in Two Cancer Cell Lines](https://www.frontiersin.org/articles/10.3389/fonc.2017.00111/full), HepG2 and SH-SY5Y. Frontiers in Oncology 7.
+
+1. Breznau, E.B., Murt, M., Blasius, T.L., Verhey, K.J., and Miller, A.L. (2017). [The MgcRacGAP SxIP motif tethers Centralspindlin to microtubule plus ends in Xenopus laevis](http://jcs.biologists.org/content/130/10/1809). Journal of Cell Science 130, 1809–1821.
+
+1. Burrell, T., Fozard, S., Holroyd, G.H., French, A.P., Pound, M.P., Bigley, C.J., James Taylor, C., and Forde, B.G. (2017). [The Microphenotron: a robotic miniaturized plant phenotyping platform with diverse applications in chemical biology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333401/1.__ffn_sectitle). Plant Methods 13.
+
+1. Grbeša, I., Kalo, A., Belužić, R., Kovačević, L., Lepur, A., Rokić, F., Hochberg, H., Kanter, I., Simunović, V., Muńoz-Torres, P.M., et al. (2017). [Mutations in S-adenosylhomocysteine hydrolase (AHCY) affect its nucleocytoplasmic distribution and capability to interact with S-adenosylhomocysteine hydrolase-like 1 protein](http://www.sciencedirect.com/science/article/pii/S0171933516300371?via%3Dihub). European Journal of Cell Biology 96, 579–590.
+
+1. Kabała-Dzik, A., Rzepecka-Stojko, A., Kubina, R., Jastrzębska-Stojko, Ż., Stojko, R., Wojtyczka, R., and Stojko, J. (2017). [Migration Rate Inhibition of Breast Cancer Cells Treated by Caffeic Acid and Caffeic Acid Phenethyl Ester: An In Vitro Comparison Study](http://dev.mri.cnrs.fr/projects/imagej-macros/wiki/Publications_using_MRI-ImageJ-macros). Nutrients 9, 1144.
+
+1. Morry, J., Ngamcherdtrakul, W., Gu, S., Reda, M., Castro, D.J., Sangvanich, T., Gray, J.W., and Yantasee, W. (2017). [Targeted Treatment of Metastatic Breast Cancer by PLK1 siRNA Delivered by an Antioxidant Nanoparticle Platform](http://mct.aacrjournals.org/content/16/4/763.long). Molecular Cancer Therapeutics 16, 763–772.
+
+1. Juneja, M., Kobelt, D., Walther, W., Voss, C., Smith, J., Specker, E., Neuenschwander, M., Gohlke, B.-O., Dahlmann, M., Radetzki, S., et al. (2017). [Statin and rottlerin small-molecule inhibitors restrict colon cancer progression and metastasis via MACC1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453412/). PLOS Biology 15, e2000784.
+
+1. Purohit, M.P., Verma, N.K., Kar, A.K., Singh, A., Ghosh, D., and Patnaik, S. (2017). [Inhibition of Thioredoxin Reductase by Targeted Selenopolymeric Nanocarriers Synergizes the Therapeutic Efficacy of Doxorubicin in MCF7 Human Breast Cancer Cells](http://pubs.acs.org/doi/abs/10.1021/acsami.7b07056?journalCode=aamick). ACS Applied Materials & Interfaces 9, 36493–36512.
+
+1. Qiao, Y., Chen, J., Lim, Y.B., Finch-Edmondson, M.L., Seshachalam, V.P., Qin, L., Jiang, T., Low, B.C., Singh, H., Lim, C.T., et al. (2017). [YAP Regulates Actin Dynamics through ARHGAP29 and Promotes Metastasis](https://www.ncbi.nlm.nih.gov/pubmed/28538170). Cell Reports 19, 1495–1502.
+
+1. Sahoo, S.S., Quah, M.Y., Nielsen, S., Atkins, J., Au, G.G., Cairns, M.J., Nahar, P., Lombard, J.M., and Tanwar, P.S. (2017). [Inhibition of extracellular matrix mediated TGF-β signalling suppresses endometrial cancer metastasis](http://www.impactjournals.com/oncotarget/index.php?journal=oncotarget&page=article&op=view&path[]=18069&path[]=57899). Oncotarget.
+
+1. Buesch, S., Schaepermeier, S., D’Souza, T., Ortmann, B., Schwartz, C., and Schroeder, J. (2017). [Abstract 822: Simple and easy monitoring of tube formation and migration assays with the CytoSMART TM Live Cell Imaging System.](http://cancerres.aacrjournals.org/content/77/13_Supplement/8221.page Cancer Research 77, 822–822. See also this [poster](http://bio.lonza.com/uploads/tx_mwaxmarketingmaterial/Lonza_Posters_Simple_and_Easy_Monitoring_of_Tube_Formation_and_Migration_Assays_with_the_CytoSMART_Live_Cell_Imaging_System.pdf)
+
+1. Ottosson, M., Jakobsson, A., and Johansson, F. (2017). [Accelerated Wound Closure - Differently Organized Nanofibers Affect Cell Migration and Hence the Closure of Artificial Wounds in a Cell Based In Vitro Model.](http://dx.doi.org/10.1371/journal.pone.0169419)
+ PLOS ONE 12, e0169419.
+
+1. Colitti, M., Pošćić, N., and Stefanon, B. (2017). [Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.](http://www.sciencedirect.com/science/article/pii/S0040816616302087) Tissue and Cell 49, 72–77.
+
+1. MARY E. COLE, and SAMUEL D. STOUT, Poster: [Three-dimensional Reconstruction of Vascular Pore Networks in the Human Rib from Two-dimensional Serial Sections](http://meeting.physanth.org/program/2017/session40/cole-2017-three-dimensional-reconstruction-of-vascular-pore-networks-in-the-human-rib-from-two-dimensional-serial-sections.html), Ohio State University. 2017
+
+1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=1.!). Molecular Nutrition & Food Research 61, 1600717.
+
+1. Lucija Kovačević (2017). [NEDOSTATAK S-ADENOZILHOMOCISTEIN HIDROLAZE: MOLEKULARNI MEHANIZMI NOVOG OBOLJENJA](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). UNIVERSITIY OF RIJEKA.
+
+1. Tantale, K., Mueller, F., Kozulic-Pirher, A., Lesne, A., Victor, J.-M., Robert, M.-C., Capozi, S., Chouaib, R., *Bäcker, V.*, Mateos-Langerak, J., et al. (2016). [A single-molecule view of transcription reveals convoys of RNA polymerases and multi-scale bursting.](https://www.ncbi.nlm.nih.gov/pubmed/27461529). Nature Communications 7, 12248.
+
+1. Saleur, A., *Baecker, V.*, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
+
+1. Alvarado-Ruiz, L., Martinez-Silva, M.G., Torres-Reyes, L.A., Pina-Sanchez, P., Ortiz-Lazareno, P., Bravo-Cuellar, A., Aguilar-Lemarroy, A., and Jave-Suarez, L.F. (2016). [HOXA9 is Underexpressed in Cervical Cancer Cells and its Restoration Decreases Proliferation, Migration and Expression of Epithelial-to-Mesenchymal Transition Genes](http://journal.waocp.org/article_32194_772e33605efd521e1bc3825d0266344d.pdf). Asian Pacific Journal of Cancer Prevention 17, 1037–1047.
+
+1. Yong, L.-K., Lai, S., Liang, Z., Poteet, E., Chen, F., van Buren, G., Fisher, W., Mo, Q., Chen, C., and Yao, Q. (2016). [Overexpression of Semaphorin-3E enhances pancreatic cancer cell growth and associates with poor patient survival](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=13704&path%5B%5D=43554). Oncotarget 7.
+
+1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada. McGill University.
+
+1. Elaina B. Breznau (2016). [Regulation of epithelial cytokinesis and cell-cell junctions by MgcRacGAP](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/120908/ebreznau_1.pdf?sequence=1&isAllowed=n). University of Michigan.
+
+1. Zhang, R.-Y., Yu, Z.-H., Zeng, L., Zhang, S., Bai, Y., Miao, J., Chen, L., Xie, J., and Zhang, Z.-Y. (2016). [SHP2 phosphatase as a novel therapeutic target for melanoma treatment](https://scholarworks.iupui.edu/bitstream/handle/1805/13704/oncotarget-07-73817.pdf?sequence=1). Oncotarget.
+
+1. Walter, Thomas M. & Merish, S. (2016). [In-Vitro wound healing activity of Herbal topical formulation on H9C2 Heart cells](http://www.academia.edu/24899145/In-Vitro_wound_healing_activity_of_Herbal_topical_formulation_on_H9C2_Heart_cells). Siddha Papers 0974-2522. 2016(1). 1-11. 
+
+1. Bissonnette, L., Drissennek, L., Antoine, Y., Tiers, L., Hirtz, C., Lehmann, S., Perrochia, H., Bissonnette, F., Kadoch, I.-J., Haouzi, D., et al. (2016). [Human S100A10 plays a crucial role in the acquisition of the endometrial receptivity phenotype](http://www.tandfonline.com/doi/pdf/10.1080/19336918.2015.1128623). Cell Adhesion & Migration 10, 282–298.
+
+1. Rodriguez-Furlán, C., Miranda, G., Reggiardo, M., Hicks, G.R., and Norambuena, L. (2016). [High throughput selection of novel plant growth regulators: Assessing the translatability of small bioactive molecules from Arabidopsis to crops.](https://www.ncbi.nlm.nih.gov/pubmed/26940491) Plant Science 245, 50–60.
+
+1. Dalgaard, K., Landgraf, K., Heyne, S., Lempradl, A., Longinotto, J., Gossens, K., Ruf, M., Orthofer, M., Strogantsev, R., Selvaraj, M., et al. (2016). [Trim28 Haploinsufficiency Triggers Bi-stable Epigenetic Obesity](http://www.cell.com/cell/pdfExtended/S0092-8674(15)01689-X). Cell 164, 353–364.
+
+1. Hunter, R.L., and Agnew, A.M. (2016). [Intraskeletal variation in human cortical osteocyte lacunar density: Implications for bone quality assessment.](http://www.sciencedirect.com/science/article/pii/S2352187216300377) Bone Reports 5, 252–261.
+
+1. Goliwas, K.F., Marshall, L.E., Ransaw, E.L., Berry, J.L., and Frost, A.R. (2016). [A recapitulative three-dimensional model of breast carcinoma requires perfusion for multi-week growth.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4968110/) Journal of Tissue Engineering 7.
+
+1. Ceddia, R. P. et al. 
+"The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.](http://www.ncbi.nlm.nih.gov/pubmed/26485614) 
+Endocrinology 157, 220–232 (2016)
+
+1. Monteith, C.E., Brunner, M.E., Djagaeva, I., Bielecki, A.M., Deutsch, J.M., and Saxton, W.M. (2016). [A Mechanism for Cytoplasmic Streaming: Kinesin-Driven Alignment of Microtubules and Fast Fluid Flows](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939475/1.__ffn_sectitle). Biophysical Journal 110, 2053–2065.
+
+1. MARCIO APARECIDO PEREIRA (2016). [Tratamento com células derivadas do fígado embrionário retarda a progressão da fibrose hepática em ratos](http://www.teses.usp.br/teses/disponiveis/10/10132/tde-21032017-154002/publico/MARCIO_APARECIDO_PEREIRA_original.pdf). Universidade de São Paulo.
+
+1. Cormier, N., Yeo, A., Fiorentino, E., and Paxson, J. (2015). [Optimization of the Wound Scratch Assay to Detect Changes in Murine Mesenchymal Stromal Cell Migration After Damage by Soluble Cigarette Smoke Extract.](https://www.ncbi.nlm.nih.gov/pubmed/26709527) Journal of Visualized Experiments.
+
+1. Leach, D.A., Need, E.F., Toivanen, R., Trotta, A.P., Palenthorpe, H.M., Tamblyn, D.J., Kopsaftis, T., England, G.M., Smith, E., Drew, P.A., et al. (2015). [Stromal androgen receptor regulates the composition of the microenvironment to influence prostate cancer outcome](https://digital.library.adelaide.edu.au/dspace/bitstream/2440/91447/2/hdl_91447.pdf). Oncotarget 6, 16135–16150.
+
+1. Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). [Glutathione Decrement Drives Thermogenic Program In Adipose Cells](https://www.nature.com/articles/srep13091). Scientific Reports 5.
+
+1. Li, J.J., Ferry, R.J., Diao, S., Xue, B., Bahouth, S.W., and Liao, F.-F. (2015). [Nedd4 Haploinsufficient Mice Display Moderate Insulin Resistance, Enhanced Lipolysis, and Protection Against High-Fat Diet-Induced Obesity](http://press.endocrine.org/doi/10.1210/en.2014-1909). Endocrinology 156, 1283–1291.
+
+1. Nathalia S. Laszkiewicz, Graziela G. Romagnoli, Carolina M. Gorgulho, Ethel
+Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular invasion of human cells expressing variants of the Epstein-Barr virus LMP1 oncoprotein. In Nathália Suiti Laszkiewicz (2015). [Migração e invasão celular in vitro de células humanas expressando variantes da proteína LMP1 do vírus de Epstein-Barr (EBV)](https://repositorio.unesp.br/handle/11449/132046). Mestre em Patologia. UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO.”
+
+1. Sánchez-Bailón, M.P., Calcabrini, A., Mayoral-Varo, V., Molinari, A., Wagner, K.-U., Losada, J.P., Ciordia, S., Albar, J.P., and Martín-Pérez, J. (2015). [Cyr61 as mediator of Src signaling in triple negative breast cancer cells](https://www.ncbi.nlm.nih.gov/pubmed/25980494). Oncotarget 6, 13520–13538.
+
+1. Pfister, N.T., Fomin, V., Regunath, K., Zhou, J.Y., Zhou, W., Silwal-Pandit, L., Freed-Pastor, W.A., Laptenko, O., Neo, S.P., Bargonetti, J., et al. (2015). [Mutant p53 cooperates with the SWI/SNF chromatin remodeling complex to regulate VEGFR2 in breast cancer cells.](http://genesdev.cshlp.org/content/early/2015/06/12/gad.263202.115.full.pdf). Genes & Development 29, 1298–1315.
+
+1. Gutiérrez, S., Pirolles, E., Yvon, M., *Baecker, V.*, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
+
+1. Puškaš N, Zaletel I, Stefanović BD, Ristanović D.
+"Fractal dimension of apical dendritic arborization differs in the superficial and the deep pyramidal neurons of the rat cerebral neocortex.](http://www.ncbi.nlm.nih.gov/pubmed/23742852) 
+Neuroscience Letters. 2015 Mar;589:88–91.
+
+1. Sushobhna Batra, Richard A. Rabin
+Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http://curca.buffalo.edu/students/pdfs/2015_posters/effects-of-ethanol-on-brain-injury-role-of-microglial-migration.pdf)
+2015, University at Buffalo
+
+1. Mary Elizabeth Cole. [A Semi-Automatic Method for Intracortical Porosity Quantification With Application to Intraskeletal Variability](https://etd.ohiolink.edu/!etd.send_file?accession=osu1397722882&disposition=inline). Ohio State University. 2014
+
+1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations). (2014). Theses and Dissertations (ETD). Paper 141.
+
+1. Rode NO, Lievens EJP, Flaven E, Segard A, Jabbour-Zahab R, Sanchez MI, et al. 
+"Why join groups? Lessons from parasite-manipulated Artemia](https://www.ncbi.nlm.nih.gov/pubmed/23351125). 
+Ostfeld R, editor. Ecology Letters. 2013 Apr;16(4):493–501.
+
+1.  Osman OS, Selway JL, Kępczyńska MA, Stocker CJ, O’Dowd JF, Cawthorne MA, et al. 
+"A novel automated image analysis method for accurate adipocyte quantification.](http://www.landesbioscience.com/journals/adipocyte/article/24652/)
+ Adipocyte. 2013 Jul 1;2(3):0–1. 
+
+1. Macherel D, Abdelilah BENAMAR, Pierart A, *Baecker V*, Avelange-Macherel M-H, Rolland A, Gaudichon S, Di Gioia L. 
+"Simple system using natural mineral water for high-throughput phenotyping of Arabidopsis thaliana seedlings in liquid culture.](http://www.dovepress.com/articles.php?article_id=12330)
+International Journal of High Throughput Screening 2013 Feb;1.
+
+1. *Baecker V.* 
+"ImageJ Macro Tool Sets for Biological Image Analysis](http://dev.mri.cnrs.fr/documents/89). 
+In: ImageJ User and Developer Conference 2012. Luxembourg: 
+Centre de Recherche Public Henri Tudor; 2012; ISBN: 2-919941-18-6; DOI: 10.13140/RG.2.1.2868.9446 
+
+1. Bouteillé M, Rolland G, Balsera C, Loudet O, Muller B. 
+"Disentangling the Intertwined Genetic Bases of Root and Shoot Growth in Arabidopsis](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0032319)
+PLoS ONE 2012 Feb;7(2):e32319
+
+1. Louarn G, Andrieu B, Giauffret C. 
+"A size-mediated effect can compensate for transient chilling stress affecting maize (Zea mays) leaf extension](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03260.x/full). 
+New Phytologist 2010 Jul;187(1):106–118.
+
+h2. Links using MRI-ImageJ-macros
+
+1. [Adipocyte Cell Counting with_ImageJ](http://bridgeslab.sph.umich.edu/protocols/index.php/Adipocyte_Cell_Counting_with_ImageJ), Bridges Lab, University of Michigan, 2015
+
+1. [Protocolo de ENSAYO DE HERIDA](https://www.iib.uam.es/portal/documents/75233/75263/rev+Lucia+Ensayo+herida+final+4+formato.pdf/003270e1-8139-4a58-b77f-bd29b967cf77), IIBM, Universidad Autónoma de Madrid 
