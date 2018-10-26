@@ -65,7 +65,7 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
-1. Montanari, T., and Colitti, M. (2018). Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation. Histochemistry and Cell Biology 149, 593–605.
+1. Montanari, T., and Colitti, M. (2018). [Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation](https://link.springer.com/article/10.1007/s00418-018-1663-z#citeas). Histochemistry and Cell Biology 149, 593–605.
 
 1. Colitti, M., Pošćić, N., and Stefanon, B. (2017). [Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.](http://www.sciencedirect.com/science/article/pii/S0040816616302087), Tissue and Cell 49, 72–77.
 
