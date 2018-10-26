@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Montanari, T., and Colitti, M. (2018). Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation. Histochemistry and Cell Biology 149, 593–605.
+
 1. Colitti, M., Pošćić, N., and Stefanon, B. (2017). [Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.](http://www.sciencedirect.com/science/article/pii/S0040816616302087), Tissue and Cell 49, 72–77.
 
 1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=#!). Molecular Nutrition & Food Research 61, 1600717.
