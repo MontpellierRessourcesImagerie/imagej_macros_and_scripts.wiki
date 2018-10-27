@@ -153,7 +153,7 @@ PLoS ONE 2012 Feb;7(2):e32319
 "A size-mediated effect can compensate for transient chilling stress affecting maize (Zea mays) leaf extension](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03260.x/full). 
 New Phytologist 2010 Jul;187(1):106–118.
 
-h2. Links using MRI-ImageJ-macros
+## Links using MRI-ImageJ-macros
 
 1. [Adipocyte Cell Counting with_ImageJ](http://bridgeslab.sph.umich.edu/protocols/index.php/Adipocyte_Cell_Counting_with_ImageJ), Bridges Lab, University of Michigan, 2015
 
