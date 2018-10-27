@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Leifheit-Nestler, M., Kirchhoff, F., Nespor, J., Richter, B., Soetje, B., Klintschar, M., Heineke, J., and Haffner, D. (2018). [Fibroblast growth factor 23 is induced by an activated renin–angiotensin–aldosterone system in cardiac myocytes and promotes the pro-fibrotic crosstalk between cardiac myocytes and fibroblasts. Nephrology Dialysis Transplantation](https://academic.oup.com/ndt/article-abstract/33/10/1722/4841773), 33, 1722–1734.
+1. Leifheit-Nestler, M., Kirchhoff, F., Nespor, J., Richter, B., Soetje, B., Klintschar, M., Heineke, J., and Haffner, D. (2018). [Fibroblast growth factor 23 is induced by an activated renin–angiotensin–aldosterone system in cardiac myocytes and promotes the pro-fibrotic crosstalk between cardiac myocytes and fibroblasts](https://academic.oup.com/ndt/article-abstract/33/10/1722/4841773). Nephrology Dialysis Transplantation, 33, 1722–1734.
 
 1. Montanari, T., and Colitti, M. (2018). [Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation](https://link.springer.com/article/10.1007/s00418-018-1663-z). Histochemistry and Cell Biology 149, 593–605.
 
