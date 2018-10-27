@@ -89,3 +89,5 @@ Endocrinology 157, 220–232 (2016)
 # Other solutions (third party) for the problem
 
 1. [Adiposoft](http://imagej.net/Adiposoft)
+
+1. Zhi, X., Wang, J., Lu, P., Jia, J., Shen, H.-B., and Ning, G. (2018). [AdipoCount: A New Software for Automatic Adipocyte Counting](https://www.frontiersin.org/articles/10.3389/fphys.2018.00085/full). Frontiers in Physiology 9.
