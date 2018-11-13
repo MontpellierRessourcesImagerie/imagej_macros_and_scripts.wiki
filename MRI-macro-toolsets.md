@@ -6,6 +6,7 @@
 1.   [[Analyze Spheroid Cell Invasion In 3D Matrix]]
 1.   [[Analyse Spots Per Protoplast]]
 1.   [[Cluster Analysis of Nuclei Tool]]
+1.   [[MRI_Heights_of_Surfaces_Tools]]
 
 ### Workflow and Conversion Toolsets
 
