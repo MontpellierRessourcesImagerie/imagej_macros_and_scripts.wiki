@@ -3,6 +3,7 @@
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
 1. Romano, G., Reggi, S., Kutryb-Zajac, B., Facoetti, A., Chisci, E., Pettinato, M., Giuffrè, M.R., Vecchio, F., Leoni, S., De Giorgi, M., et al. (2018). [APOA-1Milano muteins, orally delivered via genetically modified rice, show anti-atherogenic and anti-inflammatory properties in vitro and in Apoe atherosclerotic mice](https://www.sciencedirect.com/science/article/pii/S0167527317362472). International Journal of Cardiology 271, 233–239.
+1. Rinrada Kietadisorn (2018). [Drainage versus defense: The management of vascular leakage in cardiovascular diseases](https://cris.maastrichtuniversity.nl/portal/files/26669792/c6003_embargo.pdf), Maastricht University.
 
 1. Leifheit-Nestler, M., Kirchhoff, F., Nespor, J., Richter, B., Soetje, B., Klintschar, M., Heineke, J., and Haffner, D. (2018). [Fibroblast growth factor 23 is induced by an activated renin–angiotensin–aldosterone system in cardiac myocytes and promotes the pro-fibrotic crosstalk between cardiac myocytes and fibroblasts](https://academic.oup.com/ndt/article-abstract/33/10/1722/4841773). Nephrology Dialysis Transplantation, 33, 1722–1734.
 
