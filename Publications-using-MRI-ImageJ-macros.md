@@ -18,6 +18,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Fung, E., Richter, C., Yang, H., Schäffer, I., Fischer, R., Kessler, B.M., Bassermann, F., and D’Angiolella, V. (2018). [FBXL13 directs the proteolysis of CEP192 to regulate centrosome homeostasis and cell migration](http://embor.embopress.org/content/early/2018/01/18/embr.201744799). EMBO Reports e44799.
 
+1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2018). [Programmed mutation of liver fluke granulin using CRISPR/Cas9 attenuates virulence of infection-induced hepatobiliary morbidity](https://www.biorxiv.org/content/early/2018/08/17/386219).  Preprint at bioRxiv
+
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
 1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
