@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Stamm, A., Strauß, S., Vogt, P., Scheper, T., and Pepelanova, I. (2018). [Positive in vitro wound healing effects of functional inclusion bodies of a lipoxygenase from the Mexican axolotl]:https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-018-0904-0. Microbial Cell Factories 17.
+1. Stamm, A., Strauß, S., Vogt, P., Scheper, T., and Pepelanova, I. (2018). [Positive in vitro wound healing effects of functional inclusion bodies of a lipoxygenase from the Mexican axolotl]:(https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-018-0904-0). Microbial Cell Factories 17.
 
 1. Berning, P., Schaefer, C., Clemens, D., Korsching, E., Dirksen, U., and Potratz, J. (2018). [The CXCR4 antagonist plerixafor (AMD3100) promotes proliferation of Ewing sarcoma cell lines in vitro and activates receptor tyrosine kinase signaling](https://biosignaling.biomedcentral.com/track/pdf/10.1186/s12964-018-0233-2). Cell Communication and Signaling 16.
 
