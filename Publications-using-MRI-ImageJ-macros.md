@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Berning, P., Schaefer, C., Clemens, D., Korsching, E., Dirksen, U., and Potratz, J. (2018). [The CXCR4 antagonist plerixafor (AMD3100) promotes proliferation of Ewing sarcoma cell lines in vitro and activates receptor tyrosine kinase signaling](https://biosignaling.biomedcentral.com/track/pdf/10.1186/s12964-018-0233-2). Cell Communication and Signaling 16.
+
 1. Prestigiacomo, V., and Suter-Dick, L. (2018). [Nrf2 protects stellate cells from Smad-dependent cell activation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054401/). PLOS ONE 13, e0201044.
 
 1. Romano, G., Reggi, S., Kutryb-Zajac, B., Facoetti, A., Chisci, E., Pettinato, M., Giuffrè, M.R., Vecchio, F., Leoni, S., De Giorgi, M., et al. (2018). [APOA-1Milano muteins, orally delivered via genetically modified rice, show anti-atherogenic and anti-inflammatory properties in vitro and in Apoe atherosclerotic mice](https://www.sciencedirect.com/science/article/pii/S0167527317362472). International Journal of Cardiology 271, 233–239.
