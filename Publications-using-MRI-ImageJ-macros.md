@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Accornero, P., Martignani, E., Miretti, S., and Baratta, M. (2018). [Murine and Human Mammary Cancer Cell Lines: Functional Tests](http://b-ok.cc/book/3573465/e13404). In Epithelial Cell Culture, M. Baratta, ed. (New York, NY: Springer New York), pp. 169–183.
+
 1. Daniel, B., Nagy, G., Czimmerer, Z., Horvath, A., Hammers, D.W., Cuaranta-Monroy, I., Poliska, S., Tzerpos, P., Kolostyak, Z., Hays, T.T., et al. (2018). [The Nuclear Receptor PPARγ Controls Progressive Macrophage Polarization as a Ligand-Insensitive Epigenomic Ratchet of Transcriptional Memory](https://www.mdc-berlin.de/research/publications/nuclear-receptor-pparg-controls-progressive-macrophage-polarization-ligand). Immunity 49, 615-626.e6.
 
 1. Carlton, A.L., Illendula, A., Gao, Y., Llaneza, D.C., Boulton, A., Shah, A., Rajewski, R.A., Landen, C.N., Wotton, D., and Bushweller, J.H. (2018). [Small molecule inhibition of the CBFβ/RUNX interaction decreases ovarian cancer growth and migration through alterations in genes related to epithelial-to-mesenchymal transition](https://www.gynecologiconcology-online.net/article/S0090-8258(18)30174-4/pdf). Gynecologic Oncology 149, 350–360.
