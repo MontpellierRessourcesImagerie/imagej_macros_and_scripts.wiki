@@ -32,6 +32,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
+1. Castañón, E., Soltermann, A., López, I., Román, M., Ecay, M., Collantes, M., Redrado, M., Baraibar, I., López-Picazo, J.M., Rolfo, C., et al. (2017). [The inhibitor of differentiation-1 ( Id1 ) enables lung cancer liver colonization through activation of an EMT program in tumor cells and establishment of the pre-metastatic niche](https://www.sciencedirect.com/science/article/pii/S0304383517303427). Cancer Letters 402, 43–51.
+
 1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
 
 1. Sun, X., Wang, S.C., Wei, Y., Luo, X., Jia, Y., Li, L., Gopal, P., Zhu, M., Nassour, I., Chuang, J.-C., et al. (2017). [Arid1a Has Context-Dependent Oncogenic and Tumor Suppressor Functions in Liver Cancer](http://www.cell.com/cancer-cell/abstract/S1535-6108(17)30460-9). Cancer Cell 32, 574–589.e6.
