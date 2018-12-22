@@ -87,6 +87,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Alvarado-Ruiz, L., Martinez-Silva, M.G., Torres-Reyes, L.A., Pina-Sanchez, P., Ortiz-Lazareno, P., Bravo-Cuellar, A., Aguilar-Lemarroy, A., and Jave-Suarez, L.F. (2016). [HOXA9 is Underexpressed in Cervical Cancer Cells and its Restoration Decreases Proliferation, Migration and Expression of Epithelial-to-Mesenchymal Transition Genes](http://journal.waocp.org/article_32194_772e33605efd521e1bc3825d0266344d.pdf). Asian Pacific Journal of Cancer Prevention 17, 1037–1047.
 
+1. Saenz-de-Viteri, M., Fernández-Robredo, P., Hernández, M., Bezunartea, J., Reiter, N., Recalde, S., and García-Layana, A. (2016). [Single- and repeated-dose toxicity study of bevacizumab, ranibizumab, and aflibercept in ARPE-19 cells under normal and oxidative stress conditions](https://www.sciencedirect.com/science/article/abs/pii/S0006295215007923). Biochemical Pharmacology 103, 129–139.
+
 1. Yong, L.-K., Lai, S., Liang, Z., Poteet, E., Chen, F., van Buren, G., Fisher, W., Mo, Q., Chen, C., and Yao, Q. (2016). [Overexpression of Semaphorin-3E enhances pancreatic cancer cell growth and associates with poor patient survival](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=13704&path%5B%5D=43554). Oncotarget 7.
 
 1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada. McGill University.
