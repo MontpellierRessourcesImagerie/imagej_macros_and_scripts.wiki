@@ -130,7 +130,7 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 1. Goliwas, K.F., Marshall, L.E., Ransaw, E.L., Berry, J.L., and Frost, A.R. (2016). [A recapitulative three-dimensional model of breast carcinoma requires perfusion for multi-week growth.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4968110/) Journal of Tissue Engineering 7.
 
 1. Ceddia, R. P. et al. 
-"The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.](http://www.ncbi.nlm.nih.gov/pubmed/26485614) 
+[The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.](http://www.ncbi.nlm.nih.gov/pubmed/26485614) 
 Endocrinology 157, 220–232 (2016)
 
 1. Monteith, C.E., Brunner, M.E., Djagaeva, I., Bielecki, A.M., Deutsch, J.M., and Saxton, W.M. (2016). [A Mechanism for Cytoplasmic Streaming: Kinesin-Driven Alignment of Microtubules and Fast Fluid Flows](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939475/1.__ffn_sectitle). Biophysical Journal 110, 2053–2065.
@@ -157,7 +157,7 @@ Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular inv
 1. Gutiérrez, S., Pirolles, E., Yvon, M., *Baecker, V.*, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
 
 1. Puškaš N, Zaletel I, Stefanović BD, Ristanović D.
-"Fractal dimension of apical dendritic arborization differs in the superficial and the deep pyramidal neurons of the rat cerebral neocortex.](http://www.ncbi.nlm.nih.gov/pubmed/23742852) 
+[Fractal dimension of apical dendritic arborization differs in the superficial and the deep pyramidal neurons of the rat cerebral neocortex.](http://www.ncbi.nlm.nih.gov/pubmed/23742852) 
 Neuroscience Letters. 2015 Mar;589:88–91.
 
 1. Sushobhna Batra, Richard A. Rabin
@@ -169,28 +169,28 @@ Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http:
 1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations). (2014). Theses and Dissertations (ETD). Paper 141.
 
 1. Rode NO, Lievens EJP, Flaven E, Segard A, Jabbour-Zahab R, Sanchez MI, et al. 
-"Why join groups? Lessons from parasite-manipulated Artemia](https://www.ncbi.nlm.nih.gov/pubmed/23351125). 
+[Why join groups? Lessons from parasite-manipulated Artemia](https://www.ncbi.nlm.nih.gov/pubmed/23351125). 
 Ostfeld R, editor. Ecology Letters. 2013 Apr;16(4):493–501.
 
 1.  Osman OS, Selway JL, Kępczyńska MA, Stocker CJ, O’Dowd JF, Cawthorne MA, et al. 
-"A novel automated image analysis method for accurate adipocyte quantification.](http://www.landesbioscience.com/journals/adipocyte/article/24652/)
+[A novel automated image analysis method for accurate adipocyte quantification.](http://www.landesbioscience.com/journals/adipocyte/article/24652/)
  Adipocyte. 2013 Jul 1;2(3):0–1. 
 
 1. Macherel D, Abdelilah BENAMAR, Pierart A, *Baecker V*, Avelange-Macherel M-H, Rolland A, Gaudichon S, Di Gioia L. 
-"Simple system using natural mineral water for high-throughput phenotyping of Arabidopsis thaliana seedlings in liquid culture.](http://www.dovepress.com/articles.php?article_id=12330)
+[Simple system using natural mineral water for high-throughput phenotyping of Arabidopsis thaliana seedlings in liquid culture.](http://www.dovepress.com/articles.php?article_id=12330)
 International Journal of High Throughput Screening 2013 Feb;1.
 
 1. *Baecker V.* 
-"ImageJ Macro Tool Sets for Biological Image Analysis](http://dev.mri.cnrs.fr/documents/89). 
+[ImageJ Macro Tool Sets for Biological Image Analysis](http://dev.mri.cnrs.fr/documents/89). 
 In: ImageJ User and Developer Conference 2012. Luxembourg: 
 Centre de Recherche Public Henri Tudor; 2012; ISBN: 2-919941-18-6; DOI: 10.13140/RG.2.1.2868.9446 
 
 1. Bouteillé M, Rolland G, Balsera C, Loudet O, Muller B. 
-"Disentangling the Intertwined Genetic Bases of Root and Shoot Growth in Arabidopsis](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0032319)
+[Disentangling the Intertwined Genetic Bases of Root and Shoot Growth in Arabidopsis](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0032319)
 PLoS ONE 2012 Feb;7(2):e32319
 
 1. Louarn G, Andrieu B, Giauffret C. 
-"A size-mediated effect can compensate for transient chilling stress affecting maize (Zea mays) leaf extension](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03260.x/full). 
+[A size-mediated effect can compensate for transient chilling stress affecting maize (Zea mays) leaf extension](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2010.03260.x/full). 
 New Phytologist 2010 Jul;187(1):106–118.
 
 ## Links using MRI-ImageJ-macros
