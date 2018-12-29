@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Liu, S., Yu, F., Hu, Q., Wang, T., Yu, L., Du, S., Yu, W., and Li, N. (2018). [Development of in Planta Chemical Cross-Linking-Based Quantitative Interactomics in Arabidopsis](http://sic.ust.hk/Publication/acs_jproteome_8b00320.pdf). Journal of Proteome Research 17, 3195–3213.
+
 1. Asiri, A., Toss, M.S., Raposo, T.P., Akhlaq, M., Thorpe, H., Alfahed, A., Asiri, A., and Ilyas, M. (2018). [The Cten signalling pathway stabilises Src protein to promote Epithelial-Mesenchymal Transition (EMT) in colorectal cancer](https://www.biorxiv.org/content/early/2018/10/31/458109.full.pdf). BioRxiv.
 
 1. Wan, Y., and Hopper, A.K. (2018). [From powerhouse to processing plant: conserved roles of mitochondrial outer membrane proteins in tRNA splicing](http://genesdev.cshlp.org/content/early/2018/09/18/gad.316257.118). Genes & Development 32, 1309–1314.
