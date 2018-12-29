@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Anne Lewis Carlton (2018). [The role of CBFβ in ovarian cancer](https://libraetd.lib.virginia.edu/downloads/9s161667m?filename=1_Carlton_Anne_2018_PHD.pdf). University of Virginia.
+
 1. Planchon, D., Rios Morris, E., Genest, M., Comunale, F., Vacher, S., Bièche, I., Denisov, E.V., Tashireva, L.A., Perelmuter, V.M., Linder, S., et al. (2018). [MT1-MMP targeting to endolysosomes is mediated by upregulation of flotillins](http://jcs.biologists.org/content/early/2018/08/14/jcs.218925). Journal of Cell Science 131, jcs218925.
 
 1. Walerych, D., Pruszko, M., Zyla, L., Wezyk, M., Gaweda-Walerych, K., and Zylicz, A. (2018). [Wild-type p53 oligomerizes more efficiently than p53 hot-spot mutants and overcomes mutant p53 gain-of-function via a &quot;dominant-positive&quot; mechanism](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=25944&path%5B%5D=80970). Oncotarget 9.
