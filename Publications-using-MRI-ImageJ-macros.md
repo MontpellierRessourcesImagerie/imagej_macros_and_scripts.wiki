@@ -137,6 +137,8 @@ Endocrinology 157, 220–232 (2016)
 
 1. Cormier, N., Yeo, A., Fiorentino, E., and Paxson, J. (2015). [Optimization of the Wound Scratch Assay to Detect Changes in Murine Mesenchymal Stromal Cell Migration After Damage by Soluble Cigarette Smoke Extract.](https://www.ncbi.nlm.nih.gov/pubmed/26709527) Journal of Visualized Experiments.
 
+1. René Boesten (2015). [Functional analysis of two photosynthesis related genes (ASN2 and PAH2) in the response to high light](http://edepot.wur.nl/389528). WAGENINGEN UNIVERSITY.
+
 1. Leach, D.A., Need, E.F., Toivanen, R., Trotta, A.P., Palenthorpe, H.M., Tamblyn, D.J., Kopsaftis, T., England, G.M., Smith, E., Drew, P.A., et al. (2015). [Stromal androgen receptor regulates the composition of the microenvironment to influence prostate cancer outcome](https://digital.library.adelaide.edu.au/dspace/bitstream/2440/91447/2/hdl_91447.pdf). Oncotarget 6, 16135–16150.
 
 1. Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). [Glutathione Decrement Drives Thermogenic Program In Adipose Cells](https://www.nature.com/articles/srep13091). Scientific Reports 5.
