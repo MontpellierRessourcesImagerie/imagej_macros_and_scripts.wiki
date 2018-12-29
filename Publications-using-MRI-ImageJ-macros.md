@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Wan, Y., and Hopper, A.K. (2018). [From powerhouse to processing plant: conserved roles of mitochondrial outer membrane proteins in tRNA splicing](http://genesdev.cshlp.org/content/early/2018/09/18/gad.316257.118). Genes & Development 32, 1309–1314.
+
 1. Anne Lewis Carlton (2018). [The role of CBFβ in ovarian cancer](https://libraetd.lib.virginia.edu/downloads/9s161667m?filename=1_Carlton_Anne_2018_PHD.pdf). University of Virginia.
 
 1. Planchon, D., Rios Morris, E., Genest, M., Comunale, F., Vacher, S., Bièche, I., Denisov, E.V., Tashireva, L.A., Perelmuter, V.M., Linder, S., et al. (2018). [MT1-MMP targeting to endolysosomes is mediated by upregulation of flotillins](http://jcs.biologists.org/content/early/2018/08/14/jcs.218925). Journal of Cell Science 131, jcs218925.
