@@ -1,3 +1,5 @@
+![cell_invasion.gif](http://dev.mri.cnrs.fr/attachments/download/2021/cell_invasion.gif)
+
 The tool allows to measure the area of the invading spheroïd in a 3D cell invasion assay. You can find an example time-series of image here: [lzrs1.zip](http://dev.mri.cnrs.fr/attachments/download/1793/lzrs1.zip).
 
 You can find the source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_spheroid_cell_invasion_in_3D_matrix).
@@ -12,6 +14,7 @@ Select the ``Analyze_Spheroid_Cell_Invasion_In_3D_Matrix`` toolset from the >> b
 
  * the first button opens this help page
  * the *m* button measures the area of the spheroid on the active image
+ * the *s* button measures the area of the spheroid on a stack - it can also count the number of nuclei within the spheroid
  * the *b* button runs the measurement of the spheroid in batch mode on a time-series of images
 
 ## Options
@@ -23,6 +26,22 @@ By right-clicking on the m button you can open the options dialog.
  * *radius background subtraction*: the rolling ball radius for the [subtract background](https://imagej.nih.gov/ij/docs/guide/146-29.html#toc-Subsection-29.14) command
  * *remove small objects*: if selected small objects will be removed from the result
  * *min. object size*:  the min. size of objects that will be taken into account when ``remove small objects`` is selected
+
+By right-clicking on the m button you can open the options dialog for processing a stack.
+
+![stack-options.png](http://dev.mri.cnrs.fr/attachments/download/2020/stack-options.png)
+
+* *min. nucleus size*: minimum size of objects that are considered to be nuclei
+* *subtract background radius*: the radius of the rolling ball for the subtract background operation
+* *unsharp mask radius*: the radius of the unsharp mask
+* *unsharp mask weight*: the weight of the unsharp mask
+* *median filter*: the radius of the median filter
+* *remove small objects size*: object smaller than this size are removed in the pre-processing
+* *color of the spheroid roi*: the color of the roi that represents the outline of the spheroid
+* *stroke-width of the spheroid roi*: the stroke-width of the roi, augment to get a thicker outline
+* *color of the nuclei roi*: the color of the roi that represents the outlines of the nuclei
+* *stroke-width of the nuclei roi*: the stroke-width of the roi,  augment to get a thicker outline
+
 
 ## Results
 
