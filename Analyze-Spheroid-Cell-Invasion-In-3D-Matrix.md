@@ -1,5 +1,3 @@
-# Analyze Spheroid Cell Invasion In 3D Matrix
-
 The tool allows to measure the area of the invading spheroïd in a 3D cell invasion assay. You can find an example time-series of image here: [lzrs1.zip](http://dev.mri.cnrs.fr/attachments/download/1793/lzrs1.zip).
 
 ## Getting Started
