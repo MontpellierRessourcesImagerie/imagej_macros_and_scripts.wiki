@@ -31,16 +31,16 @@ By right-clicking on the m button you can open the options dialog for processing
 
 ![stack-options.png](http://dev.mri.cnrs.fr/attachments/download/2020/stack-options.png)
 
-* *min. nucleus size*: minimum size of objects that are considered to be nuclei
-* *subtract background radius*: the radius of the rolling ball for the subtract background operation
-* *unsharp mask radius*: the radius of the unsharp mask
-* *unsharp mask weight*: the weight of the unsharp mask
-* *median filter*: the radius of the median filter
-* *remove small objects size*: object smaller than this size are removed in the pre-processing
-* *color of the spheroid roi*: the color of the roi that represents the outline of the spheroid
-* *stroke-width of the spheroid roi*: the stroke-width of the roi, augment to get a thicker outline
-* *color of the nuclei roi*: the color of the roi that represents the outlines of the nuclei
-* *stroke-width of the nuclei roi*: the stroke-width of the roi,  augment to get a thicker outline
+* **min. nucleus size**: minimum size of objects that are considered to be nuclei
+* **subtract background radius**: the radius of the rolling ball for the subtract background operation
+* **unsharp mask radius**: the radius of the unsharp mask
+* **unsharp mask weight**: the weight of the unsharp mask
+* **median filter**: the radius of the median filter
+* **remove small objects size**: object smaller than this size are removed in the pre-processing
+* **color of the spheroid roi**: the color of the roi that represents the outline of the spheroid
+* **stroke-width of the spheroid roi**: the stroke-width of the roi, augment to get a thicker outline
+* **color of the nuclei roi**: the color of the roi that represents the outlines of the nuclei
+* **stroke-width of the nuclei roi**: the stroke-width of the roi,  augment to get a thicker outline
 
 
 ## Results
@@ -48,6 +48,22 @@ By right-clicking on the m button you can open the options dialog for processing
 ![control-images.png](http://dev.mri.cnrs.fr/attachments/download/1797/control-images.png)
 
 ![results-table.png](http://dev.mri.cnrs.fr/attachments/download/1798/results-table.png)
+
+## Results with nuclei counting
+
+The *s*-button allows to analyse a film with 2 channels. The first channel must contain an image with a fluorescent staining of the nuclei and the second channel the spheroïd. 
+
+![results.png](http://dev.mri.cnrs.fr/attachments/download/2017/results.png)
+
+* **Count**: the number of detected nuclei in the frame (slice).
+* **Total Area**: the total area of the detected nuclei in the frame (slice).
+* **Average Size**: the average of the area of the nuclei in the frame (slice).
+* **spheroid area**: the area of the spheroid in the frame (slice).
+
+The image containing the rois as overlays and the results-table are saved into the results folder, the user specifies when running the tool. 
+
+![Results_count.png](http://dev.mri.cnrs.fr/attachments/download/2015/Plot%20of%20Results_count.png)
+![Results_area.png](http://dev.mri.cnrs.fr/attachments/download/2016/Plot%20of%20Results_area.png)
 
 ## Publications using this tool
 
