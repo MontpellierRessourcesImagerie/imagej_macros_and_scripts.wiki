@@ -8,7 +8,7 @@ The macro needs [MorphoLibJ](http://imagej.net/MorphoLibJ) to be installed. In F
 
 Select the ``Analyze_Spheroid_Cell_Invasion_In_3D_Matrix`` toolset from the >> button of the ImageJ launcher.
 
-![spheroid-toolset.png](http://dev.mri.cnrs.fr/attachments/download/1795/spheroid-toolset.png)
+![spheroid-toolset.png](http://dev.mri.cnrs.fr/attachments/download/2019/toolbar.png)
 
  * the first button opens this help page
  * the *m* button measures the area of the spheroid on the active image
