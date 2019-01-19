@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lasiste, J.M., Zoroquiain, P., Miyamoto, D., and Burnier, M. (2018). [Metformin activity in an in vitro model of posterior capsule opacification](http://journals.sfu.ca/paao/index.php/journal/article/view/511/pdf). Vision Pan-America, The Pan-American Journal of Ophthalmology 17, 105–112.
+
 1. Van Treuren, T., and Vishwanatha, J.K. (2018). [CRISPR deletion of MIEN1 in breast cancer cells](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204976). PLoS ONE 13, e0204976.
 
 1. Liu, S., Yu, F., Hu, Q., Wang, T., Yu, L., Du, S., Yu, W., and Li, N. (2018). [Development of in Planta Chemical Cross-Linking-Based Quantitative Interactomics in Arabidopsis](http://sic.ust.hk/Publication/acs_jproteome_8b00320.pdf). Journal of Proteome Research 17, 3195–3213.
