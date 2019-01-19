@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Colitti, M., Boschi, F., and Montanari, T. (2018). [Dynamic of lipid droplets and gene expression in response to β-aminoisobutyric acid treatment on 3T3-L1 cells](https://www.ejh.it/index.php/ejh/article/download/2984/2846). European Journal of Histochemistry 62.
+
 1. Lasiste, J.M., Zoroquiain, P., Miyamoto, D., and Burnier, M. (2018). [Metformin activity in an in vitro model of posterior capsule opacification](http://journals.sfu.ca/paao/index.php/journal/article/view/511/pdf). Vision Pan-America, The Pan-American Journal of Ophthalmology 17, 105–112.
 
 1. Van Treuren, T., and Vishwanatha, J.K. (2018). [CRISPR deletion of MIEN1 in breast cancer cells](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204976). PLoS ONE 13, e0204976.
