@@ -65,7 +65,7 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
-1. Porter, K.M. (2018). "Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology":https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1. Apollo - University of Cambridge Repository.
+1. Porter, K.M. (2018). [Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology](https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1). Apollo - University of Cambridge Repository.
 
 1. Caratti, G., Iqbal, M., Hunter, L., Kim, D., Wang, P., Vonslow, R.M., Begley, N., Tetley, A.J., Woodburn, J.L., Pariollaud, M., et al. (2018). [REVERBa couples the circadian clock to hepatic glucocorticoid action](https://www.jci.org/articles/view/96138). Journal of Clinical Investigation 128, 4454–4471.
 
