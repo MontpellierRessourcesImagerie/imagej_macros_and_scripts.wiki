@@ -60,6 +60,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
+1. Duanduan Cong (2017). [Identification of functional single nucleotide polymorphisms (SNPs) in High Risk-Human Papillomavirus (HR-HPV) related diseases](https://www.era.lib.ed.ac.uk/handle/1842/31174). The University of Edinburgh.
+ 
 1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/15/11/1598). Molecular Cancer Research 15, 1598–1607.
 
 1. Castañón, E., Soltermann, A., López, I., Román, M., Ecay, M., Collantes, M., Redrado, M., Baraibar, I., López-Picazo, J.M., Rolfo, C., et al. (2017). [The inhibitor of differentiation-1 ( Id1 ) enables lung cancer liver colonization through activation of an EMT program in tumor cells and establishment of the pre-metastatic niche](https://www.sciencedirect.com/science/article/pii/S0304383517303427). Cancer Letters 402, 43–51.
