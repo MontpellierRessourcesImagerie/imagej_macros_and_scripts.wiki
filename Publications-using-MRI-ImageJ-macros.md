@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
+
 1. Porter, K.M. (2018). [Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology](https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1). Apollo - University of Cambridge Repository.
 
 1. Colitti, M., Boschi, F., and Montanari, T. (2018). [Dynamic of lipid droplets and gene expression in response to β-aminoisobutyric acid treatment on 3T3-L1 cells](https://www.ejh.it/index.php/ejh/article/download/2984/2846). European Journal of Histochemistry 62.
