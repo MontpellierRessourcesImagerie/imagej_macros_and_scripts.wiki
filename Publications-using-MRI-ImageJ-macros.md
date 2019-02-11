@@ -2,6 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier RIO Imaging and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
 
 1. A. M. Danev, R. N. Gabrova, T. Yaneva-Marinova, and A. I. Angelov (2018). [Application possibilities of open-source software for microbiological analyses](http://www.bcc.bas.bg/BCC_Volumes/Volume_50_Special_G_2018/50G_PD_239-245.147.pdf). Bulgarian Chemical Communications V. 50, Special Issue G, 239–245
 
