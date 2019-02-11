@@ -10,6 +10,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Zhong, X., Lee, H.-N., Kim, S.H., Park, S.-A., Kim, W., Cha, Y.-N., and Surh, Y.-J. (2018). [Myc-nick promotes efferocytosis through M2 macrophage polarization during resolution of inflammation](https://www.fasebj.org/doi/full/10.1096/fj.201800223R). The FASEB Journal 32, 5312–5325.
 
+1. Omer, S., Greenberg, S.R., and Lee, W.-L. (2018). [Cortical dynein pulling mechanism is regulated by differentially targeted attachment molecule Num1](https://pdfs.semanticscholar.org/c28b/7e40ddeaad25fca6fde0ff07f6ca06f5c75b.pdf). ELife 7.
+
 1. Kok, B.P., Galmozzi, A., Littlejohn, N.K., Albert, V., Godio, C., Kim, W., Kim, S.M., Bland, J.S., Grayson, N., Fang, M., et al. (2018). [Intestinal bitter taste receptor activation alters hormone secretion and imparts metabolic benefits](https://www.sciencedirect.com/science/article/pii/S2212877818306562). Molecular Metabolism 16, 76–87.
 
 1. A. M. Danev, R. N. Gabrova, T. Yaneva-Marinova, and A. I. Angelov (2018). [Application possibilities of open-source software for microbiological analyses](http://www.bcc.bas.bg/BCC_Volumes/Volume_50_Special_G_2018/50G_PD_239-245.147.pdf). Bulgarian Chemical Communications V. 50, Special Issue G, 239–245
