@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
 
+1. Kok, B.P., Galmozzi, A., Littlejohn, N.K., Albert, V., Godio, C., Kim, W., Kim, S.M., Bland, J.S., Grayson, N., Fang, M., et al. (2018). [Intestinal bitter taste receptor activation alters hormone secretion and imparts metabolic benefits](https://www.sciencedirect.com/science/article/pii/S2212877818306562). Molecular Metabolism 16, 76–87.
+
 1. A. M. Danev, R. N. Gabrova, T. Yaneva-Marinova, and A. I. Angelov (2018). [Application possibilities of open-source software for microbiological analyses](http://www.bcc.bas.bg/BCC_Volumes/Volume_50_Special_G_2018/50G_PD_239-245.147.pdf). Bulgarian Chemical Communications V. 50, Special Issue G, 239–245
 
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
