@@ -84,6 +84,8 @@ Endocrinology 157, 220–232 (2016)
 
 1. Dalgaard, K., Landgraf, K., Heyne, S., Lempradl, A., Longinotto, J., Gossens, K., Ruf, M., Orthofer, M., Strogantsev, R., Selvaraj, M., et al. (2016). [Trim28 Haploinsufficiency Triggers Bi-stable Epigenetic Obesity](http://www.cell.com/cell/pdfExtended/S0092-8674(15)01689-X). Cell 164, 353–364.
 
+1. McGlashon, Jacob. [Serotonin neurons maintain central mechanisms regulating metabolic homeostasis and are vital to thermogenicactivation.](https://ir.uiowa.edu/cgi/viewcontent.cgi?article=6670&context=etd) PhD (Doctor of Philosophy) thesis, University of Iowa, 2016.
+
 1. Kauffman, A.S., Thackray, V.G., Ryan, G.E., Tolson, K.P., Glidewell-Kenney, C.A., Semaan, S.J., Poling, M.C., Iwata, N., Breen, K.M., Duleba, A.J., et al. (2015). [A Novel Letrozole Model Recapitulates Both the Reproductive and Metabolic Phenotypes of Polycystic Ovary Syndrome in Female Mice](https://academic.oup.com/biolreprod/article/93/3/69,%201-12/2434418). Biology of Reproduction 93.
 
 1. Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). [Glutathione Decrement Drives Thermogenic Program In Adipose Cells](https://www.nature.com/articles/srep13091). Scientific Reports 5.
