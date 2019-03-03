@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Xu, Y.X.Z., Ande, S.R., and Mishra, S. (2018). [Gonadectomy in Mito-Ob mice revealed a sex-dimorphic relationship between prohibitin and sex steroids in adipose tissue biology and glucose homeostasis](https://bsd.biomedcentral.com/articles/10.1186/s13293-018-0196-4). Biology of Sex Differences 9.
+
 1. Khadge, S., Thiele, G.M., Sharp, J.G., McGuire, T.R., Klassen, L.W., Black, P.N., DiRusso, C.C., and Talmadge, J.E. (2018). [Long-Chain Omega-3 Polyunsaturated Fatty Acids Modulate Mammary Gland Composition and Inflammation](https://link.springer.com/article/10.1007/s10911-018-9391-5). Journal of Mammary Gland Biology and Neoplasia 23, 43–58.
 
 1. Kok, B.P., Galmozzi, A., Littlejohn, N.K., Albert, V., Godio, C., Kim, W., Kim, S.M., Bland, J.S., Grayson, N., Fang, M., et al. (2018). [Intestinal bitter taste receptor activation alters hormone secretion and imparts metabolic benefits](https://www.sciencedirect.com/science/article/pii/S2212877818306562). Molecular Metabolism 16, 76–87.
