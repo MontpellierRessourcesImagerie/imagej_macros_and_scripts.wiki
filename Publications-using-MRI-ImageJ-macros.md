@@ -182,6 +182,8 @@ Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular inv
 
 1. Gutiérrez, S., Pirolles, E., Yvon, M., *Baecker, V.*, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
 
+1. Kauffman, A.S., Thackray, V.G., Ryan, G.E., Tolson, K.P., Glidewell-Kenney, C.A., Semaan, S.J., Poling, M.C., Iwata, N., Breen, K.M., Duleba, A.J., et al. (2015). [A Novel Letrozole Model Recapitulates Both the Reproductive and Metabolic Phenotypes of Polycystic Ovary Syndrome in Female Mice](https://academic.oup.com/biolreprod/article/93/3/69,%201-12/2434418). Biology of Reproduction 93.
+
 1. Puškaš N, Zaletel I, Stefanović BD, Ristanović D.
 [Fractal dimension of apical dendritic arborization differs in the superficial and the deep pyramidal neurons of the rat cerebral neocortex.](http://www.ncbi.nlm.nih.gov/pubmed/23742852) 
 Neuroscience Letters. 2015 Mar;589:88–91.
