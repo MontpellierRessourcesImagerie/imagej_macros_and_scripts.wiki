@@ -135,6 +135,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Saleur, A., *Baecker, V.*, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
 
+1. McGlashon, Jacob. [Serotonin neurons maintain central mechanisms regulating metabolic homeostasis and are vital to thermogenicactivation.](https://ir.uiowa.edu/cgi/viewcontent.cgi?article=6670&context=etd) PhD (Doctor of Philosophy) thesis, University of Iowa, 2016.
+
 1. Alvarado-Ruiz, L., Martinez-Silva, M.G., Torres-Reyes, L.A., Pina-Sanchez, P., Ortiz-Lazareno, P., Bravo-Cuellar, A., Aguilar-Lemarroy, A., and Jave-Suarez, L.F. (2016). [HOXA9 is Underexpressed in Cervical Cancer Cells and its Restoration Decreases Proliferation, Migration and Expression of Epithelial-to-Mesenchymal Transition Genes](http://journal.waocp.org/article_32194_772e33605efd521e1bc3825d0266344d.pdf). Asian Pacific Journal of Cancer Prevention 17, 1037–1047.
 
 1. Saenz-de-Viteri, M., Fernández-Robredo, P., Hernández, M., Bezunartea, J., Reiter, N., Recalde, S., and García-Layana, A. (2016). [Single- and repeated-dose toxicity study of bevacizumab, ranibizumab, and aflibercept in ARPE-19 cells under normal and oxidative stress conditions](https://www.sciencedirect.com/science/article/abs/pii/S0006295215007923). Biochemical Pharmacology 103, 129–139.
