@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
 
+1. Khadge, S., Thiele, G.M., Sharp, J.G., McGuire, T.R., Klassen, L.W., Black, P.N., DiRusso, C.C., and Talmadge, J.E. (2018). [Long-Chain Omega-3 Polyunsaturated Fatty Acids Modulate Mammary Gland Composition and Inflammation](https://link.springer.com/article/10.1007/s10911-018-9391-5). Journal of Mammary Gland Biology and Neoplasia 23, 43–58.
+
 1. Lachowicz-Scroggins, M.E., Gordon, E.D., Wesolowska-Andersen, A., Jackson, N.D., MacLeod, H.J., Sharp, L.Z., Sun, M., Seibold, M.A., and Fahy, J.V. (2018). [Cadherin-26 (CDH26) regulates airway epithelial cell cytoskeletal structure and polarity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5809386/). Cell Discovery 4.
 
 1. Zhong, X., Lee, H.-N., Kim, S.H., Park, S.-A., Kim, W., Cha, Y.-N., and Surh, Y.-J. (2018). [Myc-nick promotes efferocytosis through M2 macrophage polarization during resolution of inflammation](https://www.fasebj.org/doi/full/10.1096/fj.201800223R). The FASEB Journal 32, 5312–5325.
