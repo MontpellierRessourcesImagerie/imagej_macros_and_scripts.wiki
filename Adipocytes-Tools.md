@@ -84,6 +84,8 @@ Endocrinology 157, 220–232 (2016)
 
 1. Lettieri Barbato, D., Tatulli, G., Maria Cannata, S., Bernardini, S., Aquilano, K., and Ciriolo, M.R. (2015). [Glutathione Decrement Drives Thermogenic Program In Adipose Cells](https://www.nature.com/articles/srep13091). Scientific Reports 5.
 
+1. McGlashon, J.M., Gorecki, M.C., Kozlowski, A.E., Thirnbeck, C.K., Markan, K.R., Leslie, K.L., Kotas, M.E., Potthoff, M.J., Richerson, G.B., and Gillum, M.P. (2015). [Central Serotonergic Neurons Activate and Recruit Thermogenic Brown and Beige Fat and Regulate Glucose and Lipid Homeostasis](https://www.cell.com/cell-metabolism/fulltext/S1550-4131(15)00163-1). Cell Metabolism 21, 692–705.
+
 1. Li, J.J., Ferry, R.J., Diao, S., Xue, B., Bahouth, S.W., and Liao, F.-F. (2015). [Nedd4 Haploinsufficient Mice Display Moderate Insulin Resistance, Enhanced Lipolysis, and Protection Against High-Fat Diet-Induced Obesity](http://press.endocrine.org/doi/10.1210/en.2014-1909). Endocrinology 156, 1283–1291.
 
 1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations), (2014). Theses and Dissertations (ETD). Paper 141.
