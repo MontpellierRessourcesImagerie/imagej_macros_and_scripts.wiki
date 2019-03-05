@@ -4,7 +4,7 @@ You can find the source code [here](https://github.com/MontpellierRessourcesImag
 
 ## Getting started
 
-To install the tool, drag the two links [Analyze_Cardiomyocytes.ijm](http://dev.mri.cnrs.fr/attachments/download/1769/Analyze_Cardiomyocytes.ijm) and [directionality_batch.py](http://dev.mri.cnrs.fr/attachments/download/1768/directionality_batch.py) to the FIJI launcher window, save it under macros/toolsets in the FIJI installation and restart FIJI.
+To install the tool, drag the two links [Analyze_Cardiomyocytes.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_cardiomyocytes/Analyze_Cardiomyocytes.ijm) and [directionality_batch.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_cardiomyocytes/directionality_batch.py) to the FIJI launcher window, save it under macros/toolsets in the FIJI installation and restart FIJI.
 
 Select the "Analyze_Cardiomyocytes" toolset from the >> button of the ImageJ launcher.
 
