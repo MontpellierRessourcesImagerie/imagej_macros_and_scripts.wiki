@@ -139,6 +139,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Saleur, A., *Baecker, V.*, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
 
+1. Giorgio Caratti (2016). [Modulation of Glucocorticoid Action in vivo: Role of Lipid Rafts and Clocks](https://www.research.manchester.ac.uk/portal/files/55559394/FULL_TEXT.PDF). University of Manchester.
+
 1. McGlashon, Jacob. [Serotonin neurons maintain central mechanisms regulating metabolic homeostasis and are vital to thermogenicactivation.](https://ir.uiowa.edu/cgi/viewcontent.cgi?article=6670&context=etd) PhD (Doctor of Philosophy) thesis, University of Iowa, 2016.
 
 1. Alvarado-Ruiz, L., Martinez-Silva, M.G., Torres-Reyes, L.A., Pina-Sanchez, P., Ortiz-Lazareno, P., Bravo-Cuellar, A., Aguilar-Lemarroy, A., and Jave-Suarez, L.F. (2016). [HOXA9 is Underexpressed in Cervical Cancer Cells and its Restoration Decreases Proliferation, Migration and Expression of Epithelial-to-Mesenchymal Transition Genes](http://journal.waocp.org/article_32194_772e33605efd521e1bc3825d0266344d.pdf). Asian Pacific Journal of Cancer Prevention 17, 1037–1047.
