@@ -5,3 +5,7 @@ Activate one of the images and open the B&C-Adjuster from the menu `Image>Adjust
 ## 2. How to annotate movies with arrows in ImageJ/FIJI?
 
 Install the [Image, Stack and Timelapse Arrow Labelling toolset](https://imagej.nih.gov/ij/macros/toolsets/Image,%20Stack%20and%20Timelapse%20Arrow%20Labelling.txt). Download the toolset and copy the file into the folder `macros/toolsets` of your ImageJ/FIJI installation. Select the toolset from the `>>` button of the ImageJ-launcher window. Read the [documentation of the toolset](http://image.bio.methods.free.fr/arrows.html).
+
+## 3. How to get a stack from side to side instead of top-down?
+
+Use the command from the menu `Image›Stacks›Reslice [/]...`. Read the [documentation](https://imagej.nih.gov/ij/docs/menus/image.html#reslice) of the command. 
