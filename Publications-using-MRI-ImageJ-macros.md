@@ -84,6 +84,8 @@ If you published a work in which you used a macro written at Montpellier RIO Ima
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
+1. Hollenbach, M., Thonig, A., Pohl, S., Ripoll, C., Michel, M., and Zipprich, A. (2017). [Expression of glyoxalase-I is reduced in cirrhotic livers: A possible mechanism in the development of cirrhosis](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=68&cad=rja&uact=8&ved=2ahUKEwin9pqD_uvgAhUEhxoKHRgQCPo4PBAWMAd6BAgDEAI&url=https%3A%2F%2Fjournals.plos.org%2Fplosone%2Farticle%2Ffile%3Fid%3D10.1371%2Fjournal.pone.0171260%26type%3Dprintable&usg=AOvVaw2f-AXSSunitlfHE8h2UaMg). PLOS ONE 12, e0171260.
+
 1. Duanduan Cong (2017). [Identification of functional single nucleotide polymorphisms (SNPs) in High Risk-Human Papillomavirus (HR-HPV) related diseases](https://www.era.lib.ed.ac.uk/handle/1842/31174). The University of Edinburgh.
  
 1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/15/11/1598). Molecular Cancer Research 15, 1598–1607.
