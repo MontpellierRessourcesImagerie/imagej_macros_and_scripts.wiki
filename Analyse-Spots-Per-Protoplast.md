@@ -6,9 +6,11 @@ The tool counts the spots per protoplast. If a third channel is provided it is u
 
 An example image can be found [here](http://dev.mri.cnrs.fr/attachments/download/1719/CP%20HCPRO%20C42%20H2O2%20duo%201.lsm).
 
+You can find the source code of the tool [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_spots_per_protoplast).
+
 ## Getting started
 
-To install the tools, drag this [link](http://dev.mri.cnrs.fr/attachments/download/1720/Analyse_Spots_Per_Protoplast.ijm) to the ImageJ launcher window, save it under macros/toolsets in the ImageJ installation and restart ImageJ.
+To install the tools, drag this [link](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_spots_per_protoplast/Analyse_Spots_Per_Protoplast.ijm) to the ImageJ launcher window, save it under macros/toolsets in the ImageJ installation and restart ImageJ.
 In order to be able to detect the spots, you need to download the [gdsc plugins](http://www.sussex.ac.uk/gdsc/intranet/files/gdsc_.jar) from the website of the [University of Sussex](http://www.sussex.ac.uk/gdsc/intranet/microscopy/imagej/plugins). Put the file into the plugin folder of your ImageJ.
 
 Select the `Analyse_Spots_Per_Protoplast` toolset from the >> button of the ImageJ launcher.
