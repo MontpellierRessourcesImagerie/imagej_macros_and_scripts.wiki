@@ -198,6 +198,9 @@ Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular inv
 
 1. Gutiérrez, S., Pirolles, E., Yvon, M., *Baecker, V.*, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
 
+1. Celia Lopez Herrera. [A novel strategy for the treatment of Obesity using the small molecule ABX300,
+a modulator of the LMNA gene splicing](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=2ahUKEwjjvMqlnOzgAhWNgM4BHTiHAzEQFjADegQIBxAC&url=https%3A%2F%2Ftel.archives-ouvertes.fr%2Ftel-01549093%2Fdocument&usg=AOvVaw0ew6q2RKffqUead829fkvl). Human health and pathology. Université Montpellier, 2015.
+
 1. Kauffman, A.S., Thackray, V.G., Ryan, G.E., Tolson, K.P., Glidewell-Kenney, C.A., Semaan, S.J., Poling, M.C., Iwata, N., Breen, K.M., Duleba, A.J., et al. (2015). [A Novel Letrozole Model Recapitulates Both the Reproductive and Metabolic Phenotypes of Polycystic Ovary Syndrome in Female Mice](https://academic.oup.com/biolreprod/article/93/3/69,%201-12/2434418). Biology of Reproduction 93.
 
 1. Puškaš N, Zaletel I, Stefanović BD, Ristanović D.
