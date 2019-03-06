@@ -98,6 +98,9 @@ Endocrinology 157, 220–232 (2016)
 
 1. Li, J.J., Ferry, R.J., Diao, S., Xue, B., Bahouth, S.W., and Liao, F.-F. (2015). [Nedd4 Haploinsufficient Mice Display Moderate Insulin Resistance, Enhanced Lipolysis, and Protection Against High-Fat Diet-Induced Obesity](http://press.endocrine.org/doi/10.1210/en.2014-1909). Endocrinology 156, 1283–1291.
 
+1. Celia Lopez Herrera. [A novel strategy for the treatment of Obesity using the small molecule ABX300,
+a modulator of the LMNA gene splicing](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=2ahUKEwjjvMqlnOzgAhWNgM4BHTiHAzEQFjADegQIBxAC&url=https%3A%2F%2Ftel.archives-ouvertes.fr%2Ftel-01549093%2Fdocument&usg=AOvVaw0ew6q2RKffqUead829fkvl). Human health and pathology. Université Montpellier, 2015.
+
 1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations), (2014). Theses and Dissertations (ETD). Paper 141.
 
 # Referenced at
