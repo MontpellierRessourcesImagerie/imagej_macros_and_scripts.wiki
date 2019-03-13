@@ -4,7 +4,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Berthelot, E., Ducousso, M., Macia, J.-L., Bogaert, F., *Baecker, V.*, Thébaud, G., Gallet, R., Yvon, M., Blanc, S., Khelifa, M., et al. (2019). [Turnip mosaic virus is a second example of a virus using transmission activation for plant-to-plant propagation by aphids](https://jvi.asm.org/content/early/2019/02/08/JVI.01822-18.long). Journal of Virology.
 
-1. # Parham, K., Sohal, M., Petremann, M., Romanet, C., Broussy, A., Tran Van Ba, C., and Dyhrfjeld-Johnsen, J. (2019). [Noise-induced trauma produces a temporal pattern of change in blood levels of the outer hair cell biomarker prestin](https://www.sciencedirect.com/science/article/pii/S0378595518302879). Hearing Research 371, 98–104.
+1. Parham, K., Sohal, M., Petremann, M., Romanet, C., Broussy, A., Tran Van Ba, C., and Dyhrfjeld-Johnsen, J. (2019). [Noise-induced trauma produces a temporal pattern of change in blood levels of the outer hair cell biomarker prestin](https://www.sciencedirect.com/science/article/pii/S0378595518302879). Hearing Research 371, 98–104.
 
 1. Stafman, L.L., Waldrop, M.G., Williams, A.P., Aye, J.M., Stewart, J.E., Mroczek-Musulman, E., Yoon, K.J., Whelan, K., and Beierle, E.A. (2019). [The Presence of PIM3 Increases Hepatoblastoma Tumorigenesis and Tumor Initiating Cell Phenotype and is Associated with Decreased Patient Survival](https://www.sciencedirect.com/science/article/pii/S0022346819301708). Journal of Pediatric Surgery.
 
