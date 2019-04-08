@@ -14,6 +14,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Zhai, X., Lin, D., Zhao, Y., Li, W., and Yang, X. (2018). [Enhanced anti-obesity effects of bacterial cellulose combined with konjac glucomannan in high-fat diet-fed C57BL/6J mice](https://www.ncbi.nlm.nih.gov/pubmed/30238111). Food & Function 9, 5260–5272.
 
+1. Jessica Warrington (2018). [The Role of Receptor Activity Modifying Protein 1 in Prostate Cancer](http://etheses.whiterose.ac.uk/20913/). PhD thesis. University of Sheffield.
+
 1. Xu, Y.X.Z., Ande, S.R., and Mishra, S. (2018). [Gonadectomy in Mito-Ob mice revealed a sex-dimorphic relationship between prohibitin and sex steroids in adipose tissue biology and glucose homeostasis](https://bsd.biomedcentral.com/articles/10.1186/s13293-018-0196-4). Biology of Sex Differences 9.
 
 1. Jonathan R Wray (2018). [Hypothalamic mechanisms mediating glucocorticoid-induced metabolic effects](https://www.research.manchester.ac.uk/portal/files/83388204/FULL_TEXT.PDF). University of Manchester.
