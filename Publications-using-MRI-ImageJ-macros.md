@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Yagnik, G., Rutowski, M.J., Shah, S.S., and Aghi, M.K. (2019). [Stratifying nonfunctional pituitary adenomas into two groups distinguished by macrophage subtypes](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path[]=26775&path[]=83195). Oncotarget 10.
 
+1. Bashari, M.H., Huda, F., Tartila, T.S., Shabrina, S., Putri, T., Qomarilla, N., Atmaja, H., Subhan, B., Sudji, I.R., and Meiyanto, E. (2019). [Bioactive Compounds in the Ethanol Extract of Marine Sponge Stylissa carteri Demonstrates Potential Anti-Cancer Activity in Breast Cancer Cells](http://journal.waocp.org/article_86807_cd42585884b6645b3c32e401648270d7.pdf). Asian Pac J Cancer Prev 20, 1199–1206.
+
 1. Harman, J. (2019). [Investigating the role of histone H3 lysine 9 dimethylation in regulating disease-associated vascular smooth muscle cell gene expression (Doctoral thesis)](https://doi.org/10.17863/CAM.37204). https://doi.org/10.17863/CAM.37204
 
 1. Parham, K., Sohal, M., Petremann, M., Romanet, C., Broussy, A., Tran Van Ba, C., and Dyhrfjeld-Johnsen, J. (2019). [Noise-induced trauma produces a temporal pattern of change in blood levels of the outer hair cell biomarker prestin](https://www.sciencedirect.com/science/article/pii/S0378595518302879). Hearing Research 371, 98–104.
