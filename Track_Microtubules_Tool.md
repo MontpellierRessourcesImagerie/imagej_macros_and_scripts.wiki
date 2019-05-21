@@ -21,3 +21,6 @@ Select the "MRI_Track_Microtubules_Tool" toolset from the >> button of the Image
 * the *m*-button measures the speed and creates the kymograms and plots of the microtubules in the selection
 
 # Options
+
+## Stack registration
+Right-click on the *s*-button to open the options dialog:
