@@ -19,3 +19,5 @@ Select the "MRI_Track_Microtubules_Tool" toolset from the >> button of the Image
 * the *a*-button adds the currently selected microtubule to the selection of the microtubules to be measured
 * the *r*-button removes the currently selected microtubule from the selection of the microtubules to be measured
 * the *m*-button measures the speed and creates the kymograms and plots of the microtubules in the selection
+
+# Options
