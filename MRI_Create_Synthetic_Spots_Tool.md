@@ -6,5 +6,5 @@ The tool creates images of spots for the evaluation and benchmarking of spot det
 
 # Getting Started
 
-To install the tool save the file 
+To install the tool save the file [create_synthetic_spots_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/create_synthetic_spots_tool/create_synthetic_spots_tool.ijm) into the folder `macros/toolsets` of your FIJI installation.
 
