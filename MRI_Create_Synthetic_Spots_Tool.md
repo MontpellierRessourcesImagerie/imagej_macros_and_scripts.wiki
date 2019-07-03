@@ -58,4 +58,11 @@ This is a two-channel image. Channel 1 contains an indexed mask of the spots of 
 
 ![ground-truth-table](http://dev.mri.cnrs.fr/attachments/download/2057/ground-truth-table.png)
 
+# Limitations
+
+* The created images are 2D
+* The creation will be slow for big images
+* No PSF is used for the convolution, only a Gaussian
+* Spots are created independently and the overlap can not be controlled
+
 
