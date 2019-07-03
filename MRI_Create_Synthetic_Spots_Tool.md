@@ -38,3 +38,24 @@ Select the ''Create synthetic spots tool'' toolset from the >> button of the Ima
 * *foreground noise*: the standard deviation of the intensity of the spots.
 * *do not touch edges*: if checked the created spots will not touch the borders of the image.
 * *create image*: if checked the ground-truth image is created in addition to the spots-image.
+
+# Managing parameter-sets
+
+When the parameters are modified they are automatically saved to a file in the folder `csst` in the ImageJ-base folder. When a new parameter-set is created with the *n*-button, it is saved to a new file. This new parameter-set will initially contain the values of the current parameter-set. You can open saved parameter-sets with the *o*-button.
+
+# Results
+
+Running the tool will create three items: 
+1. The spots image
+1. The ground-truth image 
+This is a two-channel image. Channel 1 contains an indexed mask of the spots of population 1 and channel 2 an indexed mask of the spots of population 2. 
+1. A table containing the following data:
+*  *Class*: the population to which the spot belongs
+* *XC, YC*: the centre point of the spot
+* *Diameter*: the diameter of the spot
+* *Radius*: the radius of the spot
+* *Area*: the area of the spot
+
+![ground-truth-table](http://dev.mri.cnrs.fr/attachments/download/2057/ground-truth-table.png)
+
+
