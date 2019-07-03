@@ -1,0 +1,10 @@
+The tool creates images of spots for the evaluation and benchmarking of spot detection tools. Two populations of spots with different means and variations of the size can be created in the same image.
+
+![example image spot](http://dev.mri.cnrs.fr/attachments/download/2055/spots.png)
+
+![example image ground truth](http://dev.mri.cnrs.fr/attachments/download/2054/spots%20ground-truth.png)
+
+# Getting Started
+
+To install the tool save the file 
+
