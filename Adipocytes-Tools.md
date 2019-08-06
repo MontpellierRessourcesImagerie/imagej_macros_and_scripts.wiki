@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Lemecha, M., Morino, K., Imamura, T., Iwasaki, H., Ohashi, N., Ida, S., Sato, D., Sekine, O., Ugi, S., and Maegawa, H. (2018). [MiR-494-3p regulates mitochondrial biogenesis and thermogenesis through PGC1-α signalling in beige adipocytes](https://www.nature.com/articles/s41598-018-33438-3). Sci Rep 8, 15096.
+
 1. Zhai, X., Lin, D., Zhao, Y., Li, W., and Yang, X. (2018). [Enhanced anti-obesity effects of bacterial cellulose combined with konjac glucomannan in high-fat diet-fed C57BL/6J mice](https://www.ncbi.nlm.nih.gov/pubmed/30238111). Food & Function 9, 5260–5272.
 
 1. Xu, Y.X.Z., Ande, S.R., and Mishra, S. (2018). [Gonadectomy in Mito-Ob mice revealed a sex-dimorphic relationship between prohibitin and sex steroids in adipose tissue biology and glucose homeostasis](https://bsd.biomedcentral.com/articles/10.1186/s13293-018-0196-4). Biology of Sex Differences 9.
