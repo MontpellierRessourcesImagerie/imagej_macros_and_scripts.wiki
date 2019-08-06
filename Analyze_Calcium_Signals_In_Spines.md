@@ -11,7 +11,7 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2060/toolset.png)
 
 * The first button (the one with the image) opens this help page
-* The *f*-button finds the region to analyze near the stimulation point on the current image. The first roi in the roi-manager must be the one marking the stimulation point.
-* The *a*-button runs the whole analysis of the calcium signal on the current image. 
-* The *b*-button runs the analysis of the calcium signal in batch-mode on a set of images in a folder.
-* The *r*-button runs the region detection in batch-mode on a set of images in a folder.
+* The **f**-button finds the region to analyze near the stimulation point on the current image. The first roi in the roi-manager must be the one marking the stimulation point.
+* The **a**-button runs the whole analysis of the calcium signal on the current image. 
+* The **b**-button runs the analysis of the calcium signal in batch-mode on a set of images in a folder.
+* The **r**-button runs the region detection in batch-mode on a set of images in a folder.
