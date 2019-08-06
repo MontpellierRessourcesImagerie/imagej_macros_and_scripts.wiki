@@ -45,3 +45,11 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 * **display plots** - Display the plots of the measurements over time.
 
 * **file extension** - The file extension of the input images. Besides the configured image type, tif-images with the extension .tif are also allowed.
+
+# Results
+
+A results table with the measurements is written into the input folder. The first column contains the time starting at 0. The other columns contain the mean intensity in the region and in the spots for each image.
+
+[measurements.png](http://dev.mri.cnrs.fr/attachments/download/2065/measurements.png)
+
+An image indicating the measured zones is written into the subfolder ``contril-images`` of the input folder. When running the ``batch find regions`` tool, the result images containing the detected ROIs are written into the subfolder ``regions`` of the input folder.
