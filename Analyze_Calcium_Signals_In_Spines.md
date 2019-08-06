@@ -20,4 +20,25 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 
 ![options-find-region.png](http://dev.mri.cnrs.fr/attachments/download/2062/options-find-region.png)
 
+* **width of region** - The width of the region in which the signal will be measured.
+* **height of region** - The height of the region in which the signal will be measured.
+
 ![options-analyze-calcium.png](http://dev.mri.cnrs.fr/attachments/download/2061/options-analyze-calcium.png)
+
+* **first timepoint** - The timepoint (frame) of the stimulation. All measurements are divided by the mean intensity of the signal in the frame before the first timepoint.
+
+* **channel** - The channel of the image that contains the calcium signal.
+
+* **sigma Gaussian blur** - The sigma of the Gaussian blur filter, used to detect the spots in the region of interest.
+
+* **thresholding method** - The auto-thresholding method used to segment the calcium spots.
+
+* **min. spot size** - Spots with a smaller area are removed from the analysis.
+
+* **measure whole region** - Measure the mean intensity in the whole region of interest.
+
+* **measure spots** - Measure the mean intensity in the segmented spots.
+
+* **display plots** - Display the plots of the measurements over time.
+
+* **file extension** - The file extension of the input images. Besides the configured image type, tif-images with the extension .tif are also allowed.
