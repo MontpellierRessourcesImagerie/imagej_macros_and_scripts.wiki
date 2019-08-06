@@ -1,6 +1,7 @@
-|![time-series.gif](http://dev.mri.cnrs.fr/attachments/download/2063/time-series.gif)|
-
 Analyze calcium signals in dendritic spines. The images consist of time-series of calcium signals. Each image contains a selection that marks the point of stimulation. The tool finds the region to analyze close to the point of stimulation. It measures the intensity of the calcium signal in the whole region of interest and in the segmented spots.
+
+![time-series.gif](http://dev.mri.cnrs.fr/attachments/download/2063/time-series.gif)
+![plot.png](http://dev.mri.cnrs.fr/attachments/download/2064/plot.png)
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/analyze_calcium_signals_in_dendritic_spine/analyze_calcium_signals_in_dendritic_spines.ijm).
 
