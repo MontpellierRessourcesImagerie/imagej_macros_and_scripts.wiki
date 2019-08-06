@@ -8,4 +8,4 @@ To install the tool save the file [analyze_calcium_signals_in_dendritic_spines.i
 
 Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2059/toolset.png)
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2060/toolset.png)
