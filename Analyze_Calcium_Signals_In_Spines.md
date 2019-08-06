@@ -15,3 +15,9 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 * The **a**-button runs the whole analysis of the calcium signal on the current image. 
 * The **b**-button runs the analysis of the calcium signal in batch-mode on a set of images in a folder.
 * The **r**-button runs the region detection in batch-mode on a set of images in a folder.
+
+# Options
+
+![options-find-region.png](http://dev.mri.cnrs.fr/attachments/download/2062/options-find-region.png)
+
+![options-analyze-calcium.png](http://dev.mri.cnrs.fr/attachments/download/2061/options-analyze-calcium.png)
