@@ -2,3 +2,18 @@ Measure the distance of the accumulation of the molecule in the green channel to
 
 ![slicers](http://dev.mri.cnrs.fr/attachments/download/2069/slicers-small.png)
 ![result_image.png](http://dev.mri.cnrs.fr/attachments/download/2067/result_image.png)
+
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/positions_in_cell_tool/positions_in_cell_tool.ijm).
+
+# Getting started
+
+To install the tool save the file [positions_in_cell_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/positions_in_cell_tool/positions_in_cell_tool.ijm) into the folder ```macros/toolsets``` of your FIJI installation and restart FIJI.
+
+Select the "positions_in_cell_tool" toolset from the >> button of the ImageJ launcher.
+
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2070/toolset.png)
+
+* The first button (the one with the image) opens this help page
+* The **m**-button runs the measurements on the current image
+* The **b**-button runs the measurements in batch mode on all images in a folder
+
