@@ -8,6 +8,7 @@
 1.   [[Analyse Spots Per Protoplast]]
 1.   [[Cluster Analysis of Nuclei Tool]]
 1.   [[MRI_Heights_of_Surfaces_Tools]]
+1.   [[Positions_In_Cell_Tool]]
 
 ### Workflow and Conversion Toolsets
 
