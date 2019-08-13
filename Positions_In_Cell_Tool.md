@@ -17,3 +17,13 @@ Select the "positions_in_cell_tool" toolset from the >> button of the ImageJ lau
 * The **m**-button runs the measurements on the current image
 * The **b**-button runs the measurements in batch mode on all images in a folder
 
+# Options
+
+![options-measure.png](http://dev.mri.cnrs.fr/attachments/download/2072/options-measure.png)
+
+* **nuclei channel** - The number of the channel containing the image of the nuclei
+* **signal channel** - The number of the channel containing the staining of interest
+* **min. area cell** - Objects smaller than the min. area are suppressed when the cell is detected
+* **min. area nuclei** - Objects smaller than the min. area are suppressed when the nuclei are detected
+* **min. area signal** - Objects smaller than the min. area are suppressed when the accumulation of the molecule is detected
+* **title of table** - The title of the table to which the measurements will be written.
