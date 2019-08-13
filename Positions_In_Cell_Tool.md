@@ -32,3 +32,11 @@ Select the "positions_in_cell_tool" toolset from the >> button of the ImageJ lau
 
 * **file extension** - The file-extension of the input files
 * **output folder** - The name of the folder into which the control-images will be written
+
+# Results
+
+A results table with the measurements is written into the input folder. 
+
+![results_table.png](http://dev.mri.cnrs.fr/attachments/download/2073/results_table.png]
+
+The column positive contains a one if an accumulation of the molecule of interest is present in the image and a 0 otherwise. The distances are measured from the centre of the accumulation to the centre of the cell or the nuclei.
