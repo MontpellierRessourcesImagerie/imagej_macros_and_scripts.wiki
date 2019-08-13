@@ -27,3 +27,8 @@ Select the "positions_in_cell_tool" toolset from the >> button of the ImageJ lau
 * **min. area nuclei** - Objects smaller than the min. area are suppressed when the nuclei are detected
 * **min. area signal** - Objects smaller than the min. area are suppressed when the accumulation of the molecule is detected
 * **title of table** - The title of the table to which the measurements will be written.
+
+![options_batch.png](http://dev.mri.cnrs.fr/attachments/download/2071/options_batch.png)
+
+* **file extension** - The file-extension of the input files
+* **output folder** - The name of the folder into which the control-images will be written
