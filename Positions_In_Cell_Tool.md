@@ -1,0 +1,4 @@
+Measure the distance of the accumulation of the molecule in the green channel to the centre of the cell and to the centres of the nuclei. The input image is a z-stack that has the nuclei stained in one channel and the molecule of interest in another channel. The tool finds the central slice of the central cell. It assumes the central slice to be the one on which the surface of the nuclei is maximal, without considering slices at the top or button.
+
+![slicers](http://dev.mri.cnrs.fr/attachments/download/2069/slicers-small.png)
+![result_image.png](http://dev.mri.cnrs.fr/attachments/download/2067/result_image.png)
