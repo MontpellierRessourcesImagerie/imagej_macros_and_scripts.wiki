@@ -68,3 +68,25 @@ The root must not touch the borders to the right, left or at the bottom of the i
 > **min. area**
 
 >> isolated objects with a smaller area will be removed from the binary mask
+
+# Make Circles 
+
+Select the tool and click at the base-point in the image to create the circles. Parts of the root above the base-point will be ignored. The circles can either grow by a constant distance or the distance between two consecutive circles can grow with growing radius. Once you created the circles on one image you can transfer them to another image by selecting the new image and pressing F3. The parameters of the circles will be stored in the image information and will be used when you run the tool in batch-mode.
+
+## Make Circles Options
+
+![make_circles_option.png](http://dev.mri.cnrs.fr/attachments/download/2084/make_circles_option.png)
+
+> **initial radius**
+
+>> the radius of the first (the innermost) circle in pixel
+
+> **initial delta**
+
+>> the initial length by which the radius of the circles grows
+
+> **factor**
+
+>> factor by which the difference of radius between two circles grows
+
+[growing_delta.png](http://dev.mri.cnrs.fr/attachments/download/2086/growing_delta.png)
