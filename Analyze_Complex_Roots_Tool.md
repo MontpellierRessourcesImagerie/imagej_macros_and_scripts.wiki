@@ -34,3 +34,10 @@ Select the "analyze_complex_roots_tools" toolset from the >> button of the Image
 * The l-button activates the lines tool. With the tool active, click in the image at the base-height of the root.
 * Plot the selected features per distance or depth.
 * Export the selected features in batch-mode.
+
+# Usage
+
+Open the image of the root. Per default the height of the image is assumed to be 29.7 cm. You can change this in the options of the m-button (right-clisk on the button). First create the mask and the Euclidean Distance Transform (edt) using the m-button. Then activate the mask image and select the circle- or the line- tool. Click into the mask at the base point of the root. This will add the lines or the concentric circles to the mask. You can transfer them from one image to another, for example from the mask to the edt-image, using the key f3 (circles) or f4 (lines). Right-click on the p-button to select the features you want to plot. Press the p-button and wait until the processing finishes. 
+
+To use the batch-mode, add the circles or lines on all images beforehand. Select the features to export in the options of the p-button and start the batch-processing by pressing the b-button.
+
