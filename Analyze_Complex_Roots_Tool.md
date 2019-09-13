@@ -7,4 +7,4 @@ The following features are currently implemented:
 * The number of crossings of roots with the circles or lines.
 * The maximum distance to the left and the right from the vertical axis at crossing points with the circles or lines.
 
-[root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) | [mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
+![root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) | ![mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
