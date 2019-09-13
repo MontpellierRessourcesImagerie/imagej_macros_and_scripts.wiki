@@ -90,3 +90,26 @@ Select the tool and click at the base-point in the image to create the circles. 
 >> factor by which the difference of radius between two circles grows
 
 ![growing_delta.png](http://dev.mri.cnrs.fr/attachments/download/2087/growing_delta.png)
+
+
+# Make Lines
+Select the tool and click at the depth of the base-line in the image. As for the circles, the distance between the lines can either be constant or growing with growing depth. Once you created the lines on one image you can transfer them to another image by selecting the new image and pressing F4. The parameters of the lines will be stored in the image information and will be used when you run the tool in batch-mode.
+
+## Make Lines Options
+
+![make_lines_option.png](http://dev.mri.cnrs.fr/attachments/download/2083/make_lines_option.png)
+
+> **initial y**
+
+>> the distance of the first line from the top-border of the image, the value will be set by clicking in the image when the tool is active
+
+> **initial distance**
+
+>> the initial distance between to consecutive lines
+
+> **factor**
+
+>> the factor by which the distances between consecutive lines will grow
+
+
+
