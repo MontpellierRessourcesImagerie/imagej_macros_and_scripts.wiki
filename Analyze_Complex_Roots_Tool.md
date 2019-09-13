@@ -47,4 +47,24 @@ The root must not touch the borders to the right, left or at the bottom of the i
 
 ## Create Mask Options
 
+![create-mask-options.png](http://dev.mri.cnrs.fr/attachments/download/2085/create-mask-options.png)
 
+> **height of the image in cm**
+
+>> the tool will assume that the height of the image corresponds to the given length in cm for the spatial calibration
+
+> **enhance contrast**
+
+>> if activated the contrast of each channel is enhanced independently before the segmentation
+
+> **distance to border** 
+
+>> the distance from the border at which a black line is drawn at the top of the image, so that the segmented object will not touch the top border of the image
+
+> **thresholding method**
+
+>> the thresholding method that is used to create the binary mask
+
+> **min. area**
+
+>> isolated objects with a smaller area will be removed from the binary mask
