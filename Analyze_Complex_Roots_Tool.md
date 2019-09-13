@@ -41,3 +41,10 @@ Open the image of the root. Per default the height of the image is assumed to be
 
 To use the batch-mode, add the circles or lines on all images beforehand. Select the features to export in the options of the p-button and start the batch-processing by pressing the b-button.
 
+# Create Mask
+
+The root must not touch the borders to the right, left or at the bottom of the image. If this is the case and you want to analyze the image nevertheless, draw a black line with an adequate width to cut the root from the border. The tool takes care of the top of the image on its own.
+
+## Create Mask Options
+
+
