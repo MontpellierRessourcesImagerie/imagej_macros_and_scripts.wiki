@@ -7,4 +7,30 @@ The following features are currently implemented:
 * The number of crossings of roots with the circles or lines.
 * The maximum distance to the left and the right from the vertical axis at crossing points with the circles or lines.
 
-![root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) | ![mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
+***
+
+**IMPORTANT NOTE: The tool in the current version is experimental and has not been validated yet. If you want to use it you must make sure yourself that the results are correct and meaningful. **
+
+***
+
+![root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) ![mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
+
+Plot of the area [cm^2] per distance [cm] for different roots of the same condition.
+![Plot%20of%20area_per-distance.jpg](http://dev.mri.cnrs.fr/attachments/download/2080/Plot%20of%20area_per-distance.jpg) 
+
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_complex-roots_tools).
+
+# Getting started
+
+To install the tool, save the file [analyze_complex_roots_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_complex-roots_tools/analyze_complex_roots_tools.ijm) into the folder macros/toolsets of your FIJI installation and restart FIJI.
+
+Select the "analyze_complex_roots_tools" toolset from the >> button of the ImageJ launcher.
+
+![complex_roots_tool.png](http://dev.mri.cnrs.fr/attachments/download/2081/complex_roots_tool.png)
+
+* The first button (the one with the image) opens this help page
+* The m-button creates the binary mask and the distance transform of the image. 
+* The c-button activates the circle tool. With the tool active, click on the base point of the root.
+* The l-button activates the lines tool. With the tool active, click in the image at the base-height of the root.
+* Plot the selected features per distance or depth.
+* Export the selected features in batch-mode.
