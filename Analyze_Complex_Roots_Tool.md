@@ -89,4 +89,4 @@ Select the tool and click at the base-point in the image to create the circles. 
 
 >> factor by which the difference of radius between two circles grows
 
-[growing_delta.png](http://dev.mri.cnrs.fr/attachments/download/2086/growing_delta.png)
+![growing_delta.png](http://dev.mri.cnrs.fr/attachments/download/2086/growing_delta.png)
