@@ -2,7 +2,7 @@
 
 17.09.2019
 
-Steger, C. (1998). An unbiased detector of curvilinear structures. IEEE Transactions on Pattern Analysis and Machine Intelligence, 20(2), 113–125. doi:10.1109/34.659930
+**Steger, C. (1998). An unbiased detector of curvilinear structures. IEEE Transactions on Pattern Analysis and Machine Intelligence, 20(2), 113–125. doi:10.1109/34.659930**
 
 The paper describes a method to extract lines and their widths. The method proposed has some characteristics, that make it extremely useful for the detection of filament like structures in biological images.
 
