@@ -14,3 +14,6 @@ The paper describes a method to extract lines and their widths. The method propo
 
 An ImageJ-plugin named [Ridge Detection](https://imagej.net/Ridge_Detection) implementing the method has been written by Thorsten Wagner and Mark Hiner. 
 
+It seems to work well for young roots up to roots of intermediate complexity. Like in this image:
+
+![inter-root.png](http://dev.mri.cnrs.fr/attachments/download/2088/inter-root.png)
