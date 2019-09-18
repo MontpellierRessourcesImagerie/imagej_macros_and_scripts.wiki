@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lee, C.-C., Shih, Y.-C., Kang, M.-L., Chang, Y.-C., Chuang, L.-M., Devaraj, R., and Juan, L.-J. (2019). [Naa10p Inhibits Beige Adipocyte-Mediated Thermogenesis through N-α-acetylation of Pgc1α](https://www.sciencedirect.com/science/article/abs/pii/S1097276519305647?via%3Dihub). Molecular Cell S1097276519305647.
+
 1. Berthelot, E., Ducousso, M., Macia, J.-L., Bogaert, F., *Baecker, V.*, Thébaud, G., Gallet, R., Yvon, M., Blanc, S., Khelifa, M., et al. (2019). [Turnip mosaic virus is a second example of a virus using transmission activation for plant-to-plant propagation by aphids](https://jvi.asm.org/content/early/2019/02/08/JVI.01822-18.long). Journal of Virology.
 
 1. Yagnik, G., Rutowski, M.J., Shah, S.S., and Aghi, M.K. (2019). [Stratifying nonfunctional pituitary adenomas into two groups distinguished by macrophage subtypes](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path[]=26775&path[]=83195). Oncotarget 10.
