@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Lee, C.-C., Shih, Y.-C., Kang, M.-L., Chang, Y.-C., Chuang, L.-M., Devaraj, R., and Juan, L.-J. (2019). [Naa10p Inhibits Beige Adipocyte-Mediated Thermogenesis through N-α-acetylation of Pgc1α](https://www.sciencedirect.com/science/article/abs/pii/S1097276519305647?via%3Dihub). Molecular Cell S1097276519305647.
+
 1. Lemecha, M., Morino, K., Imamura, T., Iwasaki, H., Ohashi, N., Ida, S., Sato, D., Sekine, O., Ugi, S., and Maegawa, H. (2018). [MiR-494-3p regulates mitochondrial biogenesis and thermogenesis through PGC1-α signalling in beige adipocytes](https://www.nature.com/articles/s41598-018-33438-3). Sci Rep 8, 15096.
 
 1. Zhai, X., Lin, D., Zhao, Y., Li, W., and Yang, X. (2018). [Enhanced anti-obesity effects of bacterial cellulose combined with konjac glucomannan in high-fat diet-fed C57BL/6J mice](https://www.ncbi.nlm.nih.gov/pubmed/30238111). Food & Function 9, 5260–5272.
