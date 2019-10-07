@@ -3,6 +3,8 @@ The tool creates images of 2D-spots for the evaluation and benchmarking of spot 
 | ![example image spot](http://dev.mri.cnrs.fr/attachments/download/2055/spots.png) |
 ![example image ground truth](http://dev.mri.cnrs.fr/attachments/download/2054/spots%20ground-truth.png) |
 
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/create_synthetic_spots_tool).
+
 # Getting Started
 
 To install the tool save the file [create_synthetic_spots_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/create_synthetic_spots_tool/create_synthetic_spots_tool.ijm) into the folder `macros/toolsets` of your FIJI installation.
