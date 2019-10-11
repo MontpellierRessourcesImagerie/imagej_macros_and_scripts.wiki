@@ -6,5 +6,8 @@ Run the [Directionality plugin](https://imagej.net/Directionality) on your image
 ## INSTALLATION
 Open the macro [discrete_histogram_entropy_.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/macros/discrete_histogram_entropy_.ijm) with ImageJ and run it from the macro-editor.
 
+## NOTE
+If you use the macro on other histograms, the table must contain the values (used to calculate the bin-width) in the first column and the normalized frequencies in the second column.
+
 ## SOURCE CODE
 You find the source code in git-hub [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/macros/discrete_histogram_entropy_.ijm).
