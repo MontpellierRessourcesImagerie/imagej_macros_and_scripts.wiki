@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Lalwani, A., Warren, J., Liuwantara, D., Hawthorne, W.J., O’Connell, P.J., Gonzalez, F.J., Stokes, R.A., Chen, J., Laybutt, D.R., Craig, M.E., et al. (2019). [β Cell Hypoxia-Inducible Factor-1α Is Required for the Prevention of Type 1 Diabetes](https://www.cell.com/cell-reports/pdf/S2211-1247(19)30566-2.pdf). Cell Reports 27, 2370-2384.e6.
+
 1. Lee, C.-C., Shih, Y.-C., Kang, M.-L., Chang, Y.-C., Chuang, L.-M., Devaraj, R., and Juan, L.-J. (2019). [Naa10p Inhibits Beige Adipocyte-Mediated Thermogenesis through N-α-acetylation of Pgc1α](https://www.sciencedirect.com/science/article/abs/pii/S1097276519305647?via%3Dihub). Molecular Cell S1097276519305647.
 
 1. Lemecha, M., Morino, K., Imamura, T., Iwasaki, H., Ohashi, N., Ida, S., Sato, D., Sekine, O., Ugi, S., and Maegawa, H. (2018). [MiR-494-3p regulates mitochondrial biogenesis and thermogenesis through PGC1-α signalling in beige adipocytes](https://www.nature.com/articles/s41598-018-33438-3). Sci Rep 8, 15096.
