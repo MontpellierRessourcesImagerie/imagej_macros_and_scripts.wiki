@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lalwani, A., Warren, J., Liuwantara, D., Hawthorne, W.J., O’Connell, P.J., Gonzalez, F.J., Stokes, R.A., Chen, J., Laybutt, D.R., Craig, M.E., et al. (2019). [β Cell Hypoxia-Inducible Factor-1α Is Required for the Prevention of Type 1 Diabetes](https://www.cell.com/cell-reports/pdf/S2211-1247(19)30566-2.pdf). Cell Reports 27, 2370-2384.e6.
+
 1. Fenu, M., Bettermann, T., Vogl, C., Darwish-Miranda, N., Schramel, J., Jenner, F., and Ribitsch, I. (2019). [A novel magnet-based scratch method for standardisation of wound-healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6718675/). Sci Rep 9, 12625.
 
 1. Abdallah, S., Abu-Reidah, I., Mousa, A., and Abdel-Latif, T. (2019). [Rhus coriaria (sumac) extract reduces migration capacity of uterus cervix cancer cells.](https://www.sciencedirect.com/science/article/pii/S0102695X19300547) Revista Brasileira de Farmacognosia S0102695X19300547.
