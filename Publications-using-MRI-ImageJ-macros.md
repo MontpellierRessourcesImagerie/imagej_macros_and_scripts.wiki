@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Fang, L.-W., Kao, Y.-H., Chuang, Y.-T., Huang, H.-L., and Tai, T.-S. (2019). [Ets-1 enhances tumor migration through regulation of CCR7 expression](http://www.bmbreports.org/journal/view.html?uid=1410&vmd=Full&). BMB Rep. 52, 548–553.
+
 1. Lalwani, A., Warren, J., Liuwantara, D., Hawthorne, W.J., O’Connell, P.J., Gonzalez, F.J., Stokes, R.A., Chen, J., Laybutt, D.R., Craig, M.E., et al. (2019). [β Cell Hypoxia-Inducible Factor-1α Is Required for the Prevention of Type 1 Diabetes](https://www.cell.com/cell-reports/pdf/S2211-1247(19)30566-2.pdf). Cell Reports 27, 2370-2384.e6.
 
 1. Fenu, M., Bettermann, T., Vogl, C., Darwish-Miranda, N., Schramel, J., Jenner, F., and Ribitsch, I. (2019). [A novel magnet-based scratch method for standardisation of wound-healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6718675/). Sci Rep 9, 12625.
