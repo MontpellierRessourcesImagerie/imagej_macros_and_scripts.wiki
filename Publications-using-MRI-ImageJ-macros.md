@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Rossi, E.L., Khatib, S.A., Doerstling, S.S., Bowers, L.W., Pruski, M., Ford, N.A., Glickman, R.D., Niu, M., Yang, P., Cui, Z., et al. (2018). [Resveratrol inhibits obesity-associated adipose tissue dysfunction and tumor growth in a mouse model of postmenopausal claudin-low breast cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053655/). Mol Carcinog 57, 393–407.
+
 1. Venturi, G., Gomes Ferreira, I., Pucci, M., Ferracin, M., Malagolini, N., Chiricolo, M., and Dall’Olio, F. (2019). [Impact of sialyltransferase ST6GAL1 overexpression on different colon cancer cell types](https://academic.oup.com/glycob/article-abstract/29/10/684/5533448). Glycobiology 29, 684–695.
 1. Fang, L.-W., Kao, Y.-H., Chuang, Y.-T., Huang, H.-L., and Tai, T.-S. (2019). [Ets-1 enhances tumor migration through regulation of CCR7 expression](http://www.bmbreports.org/journal/view.html?uid=1410&vmd=Full&). BMB Rep. 52, 548–553.
 
