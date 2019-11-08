@@ -11,4 +11,48 @@ Select the "intensity_per_nucleus_tool" toolset from the >> button of the ImageJ
 
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2109/toolset.png)
 
+# The input images
+
+The input image must be a multi-channel image with at least two channels. One of the channels must contain a staining of the nuclei, while the other channels contain the signals to be measured. By default the images are expected to have the ``.nd``-file extension. A channel with the name ``hoechst`` or ``dapi`` is by default considered as the channel containing the nuclei.
+
+# Usage
+
+First set the features you want to measure via the ImageJ-menu ``Analyze>Set Measurements``. 
+
+For a manual analysis, for example to test the tool, open an image and press the ``m``-button.
+
+For a batch analysis, press the ``b``-button and select the root-folder of the directory-tree that contains your input images.
+
+# Method
+
+The method to detect the nuclei works in the following way:
+
+1. The image is scaled down to a smaller size using bilinear interpolation
+1. An auto-threshold is set on the image. By default the ``Huang`` method is used.
+1. The image is converted to a mask and holes in the mask are filled with the ``Fill Holes`` command of ImageJ
+1. A binary watershed is applied to the mask
+1. The mask is scaled back to the original image size using bilinear interpolation again
+1. ImageJ's ``particle analyzer`` is used to create a roi for each nucleus, to remove objects with a too small area and to remove objects touching the border of the image.
+
+# Options
+
+# Image analysis options
+
+![measure_intensity_options.png](http://dev.mri.cnrs.fr/attachments/download/2113/measure_intensity_options.png)
+
+* **nuclei channels** -
+: A comma separated list of channel-names. These are the possible names of the channel containing the nuclei.
+
+* **scale factor** -
+: The factor by which the image is scaled down before the watershed is applied. The bigger the value the smaller the risk of getting over-segmentation from the watershed algorithm. In the same time a bigger value will provide less accurate contours of the nuclei.
+
+* **min size** -
+: The minimum area in square-micrometer of the objects that will be considered nuclei.
+
+* **thresholding method** -
+: The auto-threshold method used to create the mask for the segmentation of the nuclei.
+
+# Batch processing options 
+
+![batch_processing_options.png](http://dev.mri.cnrs.fr/attachments/download/2112/batch_processing_options.png)
 
