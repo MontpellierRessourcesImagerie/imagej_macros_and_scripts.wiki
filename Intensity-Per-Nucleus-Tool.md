@@ -40,16 +40,16 @@ The method to detect the nuclei works in the following way:
 
 ![measure_intensity_options.png](http://dev.mri.cnrs.fr/attachments/download/2113/measure_intensity_options.png)
 
-* **nuclei channels** -
+* **nuclei channels** \
 : A comma separated list of channel-names. These are the possible names of the channel containing the nuclei.
 
-* **scale factor** -
+* **scale factor** \
 : The factor by which the image is scaled down before the watershed is applied. The bigger the value the smaller the risk of getting over-segmentation from the watershed algorithm. In the same time a bigger value will provide less accurate contours of the nuclei.
 
-* **min size** -
+* **min size** \
 : The minimum area in square-micrometer of the objects that will be considered nuclei.
 
-* **thresholding method** -
+* **thresholding method** \
 : The auto-threshold method used to create the mask for the segmentation of the nuclei.
 
 # Batch processing options 
