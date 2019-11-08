@@ -56,3 +56,5 @@ The method to detect the nuclei works in the following way:
 
 ![batch_processing_options.png](http://dev.mri.cnrs.fr/attachments/download/2112/batch_processing_options.png)
 
+* **file ext.** \
+: The file extension of the input-image-files.
