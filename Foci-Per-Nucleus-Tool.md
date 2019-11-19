@@ -20,11 +20,42 @@ Select the ``foci_per_nucleus_tool`` toolset from the >> button of the ImageJ la
 
 Open the options-dialog by right-clicking on the ``m``-button.
 
-![foci_options.png](http://dev.mri.cnrs.fr/attachments/download/2119/foci_options.png)
+![foci_options.png](http://dev.mri.cnrs.fr/attachments/download/2120/foci_options.png)
+
+<dl>
+
+  <dt>threshold one and threshold two</dt>
+  <dd>The numbers of foci with an area below <em>threshold one</em>, between <em>threshold one</em> and <em>threshold two</em> and above <em>threshold two</em> will be reported</dd>
+
+  <dt>scale factor</dt>
+  <dd>The nuclei are detected on a down-scaled image, this is the factor by which the image is reduced in size for the nuclei segmentation. If over--segmentation occurs, try a higher factor</dd>
+
+<dt>min. area</dt>
+  <dd>Objects detected during the nuclei segmentation, which have a smaller area than <em>min. area</em> will be eliminated from the analysis.</dd>
+
+<dt>nuclei thresholding method</dt>
+  <dd>The auto-treshold method used for the segmentation of the nuclei.</dd>
+
+<dt>sigma of Gaussian blur filter</dt>
+  <dd>During the segmentation of the foci a blurred version of the image is subtracted from the original image to eliminate the nuclei and the background. This parameter is the sigma of the <em>Gaussian blur filter</em> used.</dd>
+
+<dt>min. prominence of maxima</dt>
+  <dd>A seeded watershed is used to separate touching foci. Local maxima in the image are used as seeds. The parameter gives the min. prominence of a maximum from the background to be used as a seed</dd>
+
+<dt>foci thresholding method</dt>
+  <dd>The auto-threshold method used for the segmentation of the foci.</dd>
+
+</dl>
+
 
 Open the options-dialog by right-clicking on the ``b``-button.
 
 ![foci_batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2114/foci_batch_options.png)
+
+<dl>
+<dt>file extension</dt>
+  <dd>The <em>file-extension</em> of the image-files that will be processed in the batch-processing.</dd>
+</dl>
 
 # Methods
 
