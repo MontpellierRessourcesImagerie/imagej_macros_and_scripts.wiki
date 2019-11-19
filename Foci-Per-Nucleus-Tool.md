@@ -63,7 +63,7 @@ Open the options-dialog by right-clicking on the ``b``-button.
 
 The image is scaled-down by a given factor using bilinear interpolation. A threshold determined by the given auto-thresholding method is applied. The image is converted to a binary mask and the holes of the objects are filled before the binary watershed is applied. The image is scaled back to its original size and the particle analyzer is used to detect the nuclei and to filter out nuclei with a too small area. Nuclei touching the edges of the image are also eliminated.
 
-# Foci segmentation
+## Foci segmentation
 
 A blurred version of the image is subtracted from the original image to eliminate most of the nuclei and the background resulting in the image C. The auto-thresholding method is used and a binary mask M is created. On the image C the maxima are detected and used as seeds for a seeded watershed resulting in the image D containing the watershed dams. To separate foci touching each other the AND-operation is applied to the mask M and the dam-image D resulting in the image I. The particle analyzer is used on the image I, individually for each nucleus in the image to detect the foci.
  
