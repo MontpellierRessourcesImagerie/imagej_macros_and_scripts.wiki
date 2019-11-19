@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Nguyen, L.V., Ta, Q.V., Dang, T.B., Nguyen, P.H., Nguyen, T., Pham, T.V.H., Nguyen, T.H., Baker, S., Le Tran, T., Yang, D.J., et al. (2019). [Carvedilol improves glucose tolerance and insulin sensitivity in treatment of adrenergic overdrive in high fat diet-induced obesity in mice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224674). PLoS ONE 14, e0224674.
+
 1. Rossi, E.L., Khatib, S.A., Doerstling, S.S., Bowers, L.W., Pruski, M., Ford, N.A., Glickman, R.D., Niu, M., Yang, P., Cui, Z., et al. (2018). [Resveratrol inhibits obesity-associated adipose tissue dysfunction and tumor growth in a mouse model of postmenopausal claudin-low breast cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053655/). Mol Carcinog 57, 393–407.
 
 1. Lalwani, A., Warren, J., Liuwantara, D., Hawthorne, W.J., O’Connell, P.J., Gonzalez, F.J., Stokes, R.A., Chen, J., Laybutt, D.R., Craig, M.E., et al. (2019). [β Cell Hypoxia-Inducible Factor-1α Is Required for the Prevention of Type 1 Diabetes](https://www.cell.com/cell-reports/pdf/S2211-1247(19)30566-2.pdf). Cell Reports 27, 2370-2384.e6.
