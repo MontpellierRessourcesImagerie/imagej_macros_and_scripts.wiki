@@ -25,10 +25,10 @@ Open the options-dialog by right-clicking on the ``m``-button.
 <dl>
 
   <dt>threshold one and threshold two</dt>
-  <dd>The numbers of foci with an area below <em>threshold one</em>, between <em>threshold one</em> and <em>threshold two</em> and above <em>threshold two</em> will be reported</dd>
+  <dd>The numbers of foci with an area below <em>threshold one</em>, between <em>threshold one</em> and <em>threshold two</em> and above <em>threshold two</em> will be reported.</dd>
 
   <dt>scale factor</dt>
-  <dd>The nuclei are detected on a down-scaled image, this is the factor by which the image is reduced in size for the nuclei segmentation. If over--segmentation occurs, try a higher factor</dd>
+  <dd>The nuclei are detected on a down-scaled image, this is the factor by which the image is reduced in size for the nuclei segmentation. If over--segmentation occurs, try a higher factor.</dd>
 
 <dt>min. area</dt>
   <dd>Objects detected during the nuclei segmentation, which have a smaller area than <em>min. area</em> will be eliminated from the analysis.</dd>
@@ -40,7 +40,7 @@ Open the options-dialog by right-clicking on the ``m``-button.
   <dd>During the segmentation of the foci a blurred version of the image is subtracted from the original image to eliminate the nuclei and the background. This parameter is the sigma of the <em>Gaussian blur filter</em> used.</dd>
 
 <dt>min. prominence of maxima</dt>
-  <dd>A seeded watershed is used to separate touching foci. Local maxima in the image are used as seeds. The parameter gives the min. prominence of a maximum from the background to be used as a seed</dd>
+  <dd>A seeded watershed is used to separate touching foci. Local maxima in the image are used as seeds. The parameter gives the min. prominence of a maximum from the background to be used as a seed.</dd>
 
 <dt>foci thresholding method</dt>
   <dd>The auto-threshold method used for the segmentation of the foci.</dd>
@@ -58,4 +58,13 @@ Open the options-dialog by right-clicking on the ``b``-button.
 </dl>
 
 # Methods
+
+## Nuclei segmentation
+
+The image is scaled-down by a given factor using bilinear interpolation. A threshold determined by the given auto-thresholding method is applied. The image is converted to a binary mask and the holes of the objects are filled before the binary watershed is applied. The image is scaled back to its original size and the particle analyzer is used to detect the nuclei and to filter out nuclei with a too small area. Nuclei touching the edges of the image are also eliminated.
+
+# Foci segmentation
+
+A blurred version of the image is subtracted from the original image to eliminate most of the nuclei and the background resulting in the image C. The auto-thresholding method is used and a binary mask M is created. On the image C the maxima are detected and used as seeds for a seeded watershed resulting in the image D containing the watershed dams. To separate foci touching each other the AND-operation is applied to the mask M and the dam-image D resulting in the image I. The particle analyzer is used on the image I, individually for each nucleus in the image to detect the foci.
+ 
 
