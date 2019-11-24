@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Michel, M., Hollenbach, M., Pohl, S., Ripoll, C., and Zipprich, A. (2019). [Inhibition of Glyoxalase-I Leads to Reduced Proliferation, Migration and Colony Formation, and Enhanced Susceptibility to Sorafenib in Hepatocellular Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.00785/full). Front. Oncol. 9, 785.
+
 1. Yasi, E.A., Allen, A.A., Sugianto, W., and Peralta-Yahya, P. (2019). [Identification of Three Antimicrobials Activating Serotonin Receptor 4 in Colon Cells](https://pubs.acs.org/doi/full/10.1021/acssynbio.9b00310). ACS Synth. Biol. acssynbio.9b00310.
 
 1. Marzoq, A.J., Mustafa, S.A., Heidrich, L., Hoheisel, J.D., and Alhamdani, M.S.S. (2019). [Impact of the secretome of activated pancreatic stellate cells on growth and differentiation of pancreatic tumour cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6438963/). Sci Rep 9, 5303.
