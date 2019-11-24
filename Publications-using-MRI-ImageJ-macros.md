@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Marzoq, A.J., Mustafa, S.A., Heidrich, L., Hoheisel, J.D., and Alhamdani, M.S.S. (2019). [Impact of the secretome of activated pancreatic stellate cells on growth and differentiation of pancreatic tumour cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6438963/). Sci Rep 9, 5303.
+
 1. Nguyen, L.V., Ta, Q.V., Dang, T.B., Nguyen, P.H., Nguyen, T., Pham, T.V.H., Nguyen, T.H., Baker, S., Le Tran, T., Yang, D.J., et al. (2019). [Carvedilol improves glucose tolerance and insulin sensitivity in treatment of adrenergic overdrive in high fat diet-induced obesity in mice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224674). PLoS ONE 14, e0224674.
 
 1. Schäfer, A., Gjerga, E., Welford, R.W., Renz, I., Lehembre, F., Groenen, P.M., Saez‐Rodriguez, J., Aebersold, R., and Gstaiger, M. (2019). [Elucidating essential kinases of endothelin signalling by logic modelling of phosphoproteomics data](https://www.embopress.org/doi/10.15252/msb.20198828). Mol Syst Biol 15.
