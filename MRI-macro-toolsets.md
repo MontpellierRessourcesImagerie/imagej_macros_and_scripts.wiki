@@ -12,6 +12,7 @@
 1.   [[Cluster Analysis of Nuclei Tool]]
 1.   [[Foci-Per-Nucleus-Tool]]
 1.   [[MRI_Heights_of_Surfaces_Tools]]
+1.   [[Intensity Per Nucleus Tool]]
 1.   [[Positions_In_Cell_Tool]]
 
 ### Workflow and Conversion Toolsets
