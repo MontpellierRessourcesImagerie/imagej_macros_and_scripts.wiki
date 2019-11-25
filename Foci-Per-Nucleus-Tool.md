@@ -16,6 +16,10 @@ Select the ``foci_per_nucleus_tool`` toolset from the >> button of the ImageJ la
 * The ``m``-button runs the foci-analysis on the current image.
 * The ``b``-button runs the foci-analysis on all the images in a given folder.
 
+You can find example input images here:
+* [Ctr_SerP_2.tif](http://dev.mri.cnrs.fr/attachments/download/2121/Ctr_SerP_2.tif)
+* [HU2h_Rad51_8.tif](http://dev.mri.cnrs.fr/attachments/download/2122/HU2h_Rad51_8.tif)
+
 # Options
 
 Open the options-dialog by right-clicking on the ``m``-button.
