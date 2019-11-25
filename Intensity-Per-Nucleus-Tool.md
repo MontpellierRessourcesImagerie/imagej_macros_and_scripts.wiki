@@ -3,6 +3,8 @@ The tool segments the nuclei in the dapi or hoechst channel of the  image and me
 ![the control image of the mri intensity per nucleus tool](http://dev.mri.cnrs.fr/attachments/download/2111/intensity_per_nucleus.png) 
 ![the measurements of the mri intensity per nucleus tool](http://dev.mri.cnrs.fr/attachments/download/2110/results_table.png)
 
+You can find the source-code in github here: [intensity_per_nucleus_tool](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/intensity_per_nucleus_tool)
+
 # Getting started
 
 To install the tool save the file [intensity_per_nucleus_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/intensity_per_nucleus_tool/intensity_per_nucleus_tool.ijm) into the folder macros/toolsets of your FIJI installation.
