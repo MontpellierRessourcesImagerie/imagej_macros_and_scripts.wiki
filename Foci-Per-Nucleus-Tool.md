@@ -4,6 +4,8 @@ The tool detects, counts and measures the foci per nucleus. It reports the numbe
 ![foci_measurements.png](http://dev.mri.cnrs.fr/attachments/download/2116/foci_measurements.png)
 ![foci_resuls_table.png](http://dev.mri.cnrs.fr/attachments/download/2117/foci_resuls_table.png)
 
+You can find the source code in git-hub here: [foci_per_nucleus](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/foci_per_nucleus)
+
 # Getting started
 
 To install the tool save the file [foci_per_nucleus_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/foci_per_nucleus/foci_per_nucleus_tool.ijm) under macros/toolsets in your FIJI installation.
