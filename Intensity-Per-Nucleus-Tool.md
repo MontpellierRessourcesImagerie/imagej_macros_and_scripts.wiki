@@ -13,6 +13,10 @@ Select the "intensity_per_nucleus_tool" toolset from the >> button of the ImageJ
 
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2109/toolset.png)
 
+ * The first button on the toolset opens this help page.
+ * The m-button runs the analysis on the current image.
+ * The b-button runs the analysis on all the images in a given folder.
+
 You can find example input images here:
  * [h2axrTICRRv1.zip](http://dev.mri.cnrs.fr/attachments/download/2123/h2axrTICRRv1.zip)
  * [gwlmabrp875gwlv1.zip](http://dev.mri.cnrs.fr/attachments/download/2124/gwlmabrp875gwlv1.zip)
