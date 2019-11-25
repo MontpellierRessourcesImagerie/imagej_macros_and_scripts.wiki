@@ -11,6 +11,10 @@ Select the "intensity_per_nucleus_tool" toolset from the >> button of the ImageJ
 
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2109/toolset.png)
 
+You can find example input images here:
+ * [h2axrTICRRv1.zip](http://dev.mri.cnrs.fr/attachments/download/2123/h2axrTICRRv1.zip)
+ * [gwlmabrp875gwlv1.zip](http://dev.mri.cnrs.fr/attachments/download/2124/gwlmabrp875gwlv1.zip)
+
 # The input images
 
 The input image must be a multi-channel image with at least two channels. One of the channels must contain a staining of the nuclei, while the other channels contain the signals to be measured. By default the images are expected to have the ``.nd``-file extension. A channel with the name ``hoechst`` or ``dapi`` is by default considered as the channel containing the nuclei.
