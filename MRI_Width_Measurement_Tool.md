@@ -4,8 +4,7 @@ Measure the width of a gap between cells where the gap is dark and the membranes
 ![measure-width-results-table.png](http://dev.mri.cnrs.fr/attachments/download/2127/measure-width-results-table.png)
 ![measure-width-summary.png](http://dev.mri.cnrs.fr/attachments/download/2128/measure-width-summary.png)
 
-You can find the source code in git-hub here: [width_measurement_tool](https://github.com/MontpellierRessourcesImagerie
-/imagej_macros_and_scripts/tree/master/volker/toolsets/width_measurement_tool)
+You can find the source code in git-hub here: [width_measurement_tool](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/width_measurement_tool)
 
 # Getting Started
 
