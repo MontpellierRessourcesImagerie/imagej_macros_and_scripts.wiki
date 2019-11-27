@@ -29,4 +29,24 @@ Open the z-stack. Press the ``r``-button rotate the image. Make sure the cells a
 
 # Method
 
+![measure-width-derivative.png](http://dev.mri.cnrs.fr/attachments/download/2133/measure-width-derivative.png)
 
+First the profile-plot of a vertical line with either the width of the image (``w``) or a width set by the user [``m``] is created. The lowest minimum between the highest maxima is detected. The two maxima the closest around the detected minimum are found. The inflection points (the second derivative is zero) between the minimum and the surrounding maxima are detected. The width is calculated as the difference of the x-coordinates of the inflection points.
+
+# Options
+
+![options1.png](http://dev.mri.cnrs.fr/attachments/download/2135/options1.png)
+
+<dl>
+  <dt>tolerance</dt>
+  <dd>The tolerance used when searching the extrema. The tolerance is the minimum amplitude difference needed to separate two peaks.
+ </dd>
+  <dt>display plot</dt>
+  <dd>When selected the profile plot is displayed.
+  </dd>
+  <dt>measure stack</dt>
+  <dd>When selected the gap is measured on all z-slices, otherwise only on the current z-slice.
+  </dd>
+</dl>
+
+![options2.png](http://dev.mri.cnrs.fr/attachments/download/2134/options2.png)
