@@ -15,6 +15,7 @@
 1.   [[Intensity Per Nucleus Tool]]
 1.   [[MRI_Plot_Tool]]
 1.   [[Positions_In_Cell_Tool]]
+1.   [[MRI_Width_Measurement_Tool]]
 
 ### Workflow and Conversion Toolsets
 
