@@ -22,3 +22,11 @@ Select the width_measurement_tool toolset from the >> button of the ImageJ launc
 You can find an input image here:
  * [measure-width-input-stack.tif](http://dev.mri.cnrs.fr/attachments/download/2131/measure-width-input-stack.tif)
  * Use a tolerance value of 3000 for the example input image
+
+# Usage
+
+Open the z-stack. Press the ``r``-button rotate the image. Make sure the cells are parallel to the horizontal axis after the rotation. Make a rectangular selection around the zone containing the gap you are interested in. You can either duplicate the zone as a 2D-image or as a stack. If you use a stack and the option ``measure stack`` is selected, the gap will be detected on all z-slices. Press the ``w``-button to measure the mean width of the gap from a plot averaged over the whole length of the input-zone. Press the ``m``-button to measure the width at a given number of positions. You might need to adapt the ``tolerance``-parameter that is used for finding the maxima and the minimum of the profile-plot.
+
+# Method
+
+
