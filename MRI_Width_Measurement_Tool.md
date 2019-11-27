@@ -50,3 +50,12 @@ First the profile-plot of a vertical line with either the width of the image (``
 </dl>
 
 ![options2.png](http://dev.mri.cnrs.fr/attachments/download/2134/options2.png)
+
+<dl>
+  <dt>nr. of lines</dt>
+  <dd> The number of lines equally distributed along the width of the image, for which the width of the gap will be measured.
+  </dd>
+  <dt>line width</dt>
+  <dd>The width over which the profile plots are averaged.
+  </dd>
+</dl>
