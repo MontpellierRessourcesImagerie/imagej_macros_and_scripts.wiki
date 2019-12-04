@@ -1,3 +1,13 @@
+# Adaptive particle representation (APR)
+
+04.12.2019
+
+Cheeseman, B.L., Günther, U., Gonciarz, K., Susik, M., and Sbalzarini, I.F. (2018). [Adaptive particle representation of fluorescence microscopy images](https://www.nature.com/articles/s41467-018-07390-9#citeas). Nat Commun 9, 5160.
+
+The approach replaces pixel by particles. Particles can have different sizes and are not on a regular grid like pixel. In regions with a lot of intensity changes small particles are used and in more homogeneous regions larger particles. The APR provides local gain control by guiding the adaptation with a local intensity scale.
+
+There is an implementation on github here: [AdaptiveParticles on github](https://github.com/AdaptiveParticles)
+
 # Ridge Detection
 
 17.09.2019
