@@ -1,3 +1,16 @@
+# Simple Linear Iterative Clustering (SLIC) Superpixels
+
+11.12.2019
+
+Borovec, J., & Kybic, J. (2014). [jSLIC : superpixels in ImageJ](https://imagej.net/CMP-BIA_tools). Computer Vision Winter Workshop. Praha. 
+
+Achanta, R., Shaji A., Smith K., Lucchi AA., Fua, P., Süsstrunk, S., [SLIC Superpixels](http://infoscience.epfl.ch/record/149300), EPFL, 2010
+
+Superpixel group homogeneous regions of pixel which are then used in image processing and analysis instead of  the pixel. The SLIC consists in creating the superpixel in an efficient way, by using a simplified k-means clustering on the 5 dimensional space of LAB-color plus the 2 spacial coordinates. 
+
+[lipid-droplets.png](http://dev.mri.cnrs.fr/attachments/download/2143/lipid-droplets.png) 
+[spots-2.png](http://dev.mri.cnrs.fr/attachments/download/2142/spots-2.png) 
+
 # Adaptive particle representation (APR)
 
 04.12.2019
