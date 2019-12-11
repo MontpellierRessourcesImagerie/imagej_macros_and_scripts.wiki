@@ -8,8 +8,9 @@ Achanta, R., Shaji A., Smith K., Lucchi AA., Fua, P., Süsstrunk, S., [SLIC Supe
 
 Superpixel group homogeneous regions of pixel which are then used in image processing and analysis instead of  the pixel. The SLIC consists in creating the superpixel in an efficient way, by using a simplified k-means clustering on the 5 dimensional space of LAB-color plus the 2 spacial coordinates. 
 
-[lipid-droplets.png](http://dev.mri.cnrs.fr/attachments/download/2143/lipid-droplets.png) 
-[spots-2.png](http://dev.mri.cnrs.fr/attachments/download/2142/spots-2.png) 
+![lipid-droplets.png](http://dev.mri.cnrs.fr/attachments/download/2143/lipid-droplets.png) 
+
+![spots-2.png](http://dev.mri.cnrs.fr/attachments/download/2142/spots-2.png) 
 
 # Adaptive particle representation (APR)
 
