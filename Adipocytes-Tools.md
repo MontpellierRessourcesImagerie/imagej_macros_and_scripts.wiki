@@ -65,6 +65,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Lapid, K., Lim, A., Berglund, E.D., and Lu, Y. (2019). [Estrogen receptor inhibition enhances cold-induced adipocyte beiging and glucose tolerance](https://www.researchgate.net/publication/335159884_Estrogen_receptor_inhibition_enhances_cold-_induced_adipocyte_beiging_and_glucose_tolerance). DMSO Volume 12, 1419–1436.
+
 1. Nguyen, L.V., Ta, Q.V., Dang, T.B., Nguyen, P.H., Nguyen, T., Pham, T.V.H., Nguyen, T.H., Baker, S., Le Tran, T., Yang, D.J., et al. (2019). [Carvedilol improves glucose tolerance and insulin sensitivity in treatment of adrenergic overdrive in high fat diet-induced obesity in mice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224674). PLoS ONE 14, e0224674.
 
 1. Lalwani, A., Warren, J., Liuwantara, D., Hawthorne, W.J., O’Connell, P.J., Gonzalez, F.J., Stokes, R.A., Chen, J., Laybutt, D.R., Craig, M.E., et al. (2019). [β Cell Hypoxia-Inducible Factor-1α Is Required for the Prevention of Type 1 Diabetes](https://www.cell.com/cell-reports/pdf/S2211-1247(19)30566-2.pdf). Cell Reports 27, 2370-2384.e6.
