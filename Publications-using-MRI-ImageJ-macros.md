@@ -2,7 +2,10 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lapid, K., Lim, A., Berglund, E.D., and Lu, Y. (2019). [Estrogen receptor inhibition enhances cold-induced adipocyte beiging and glucose tolerance](https://www.researchgate.net/publication/335159884_Estrogen_receptor_inhibition_enhances_cold-_induced_adipocyte_beiging_and_glucose_tolerance). DMSO Volume 12, 1419–1436.
+
 1. Pavlovic, N., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2019). [Blocking IRE1a;-endoribonuclease activity in hepatic stellate cells decreases tumor cell proliferation and metastasis in hepatocellular carcinoma](https://www.biorxiv.org/content/10.1101/826453v1.full) (Cancer Biology).
+
 1. Michel, M., Hollenbach, M., Pohl, S., Ripoll, C., and Zipprich, A. (2019). [Inhibition of Glyoxalase-I Leads to Reduced Proliferation, Migration and Colony Formation, and Enhanced Susceptibility to Sorafenib in Hepatocellular Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.00785/full). Front. Oncol. 9, 785.
 
 1. Yasi, E.A., Allen, A.A., Sugianto, W., and Peralta-Yahya, P. (2019). [Identification of Three Antimicrobials Activating Serotonin Receptor 4 in Colon Cells](https://pubs.acs.org/doi/full/10.1021/acssynbio.9b00310). ACS Synth. Biol. acssynbio.9b00310.
