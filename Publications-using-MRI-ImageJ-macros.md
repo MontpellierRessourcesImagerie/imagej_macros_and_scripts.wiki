@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Nakos, K., Rosenberg, M., and Spiliotis, E.T. (2019). [Regulation of microtubule plus end dynamics by septin 9](https://onlinelibrary.wiley.com/doi/full/10.1002/cm.21488). Cytoskeleton 76, 83–91.
+
 1. Trigo, D., Goncalves, M.B., and Corcoran, J.P.T. (2019). [The regulation of mitochondrial dynamics in neurite outgrowth by retinoic acid receptor β signaling](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6529336/). The FASEB Journal 33, 7225–7235.
 
 1. Lapid, K., Lim, A., Berglund, E.D., and Lu, Y. (2019). [Estrogen receptor inhibition enhances cold-induced adipocyte beiging and glucose tolerance](https://www.researchgate.net/publication/335159884_Estrogen_receptor_inhibition_enhances_cold-_induced_adipocyte_beiging_and_glucose_tolerance). DMSO Volume 12, 1419–1436.
