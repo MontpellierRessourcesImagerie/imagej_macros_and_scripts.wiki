@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Davis, J.B., Krishna, S.S., Abi Jomaa, R., Duong, C.T., Espina, V., Liotta, L.A., and Mueller, C. (2019). [A new model isolates glioblastoma clonal interactions and reveals unexpected modes for regulating motility, proliferation, and drug resistance](https://www.nature.com/articles/s41598-019-53850-7). Sci Rep 9, 17380.
+
 1. Galiana, E., Cohen, C., Thomen, P., Etienne, C., and Noblin, X. (2019). [Guidance of zoospores by potassium gradient sensing mediates aggregation](https://www.biorxiv.org/content/10.1101/470864v1.full). J. R. Soc. Interface 16, 20190367.
 
 1. Nakos, K., Rosenberg, M., and Spiliotis, E.T. (2019). [Regulation of microtubule plus end dynamics by septin 9](https://onlinelibrary.wiley.com/doi/full/10.1002/cm.21488). Cytoskeleton 76, 83–91.
