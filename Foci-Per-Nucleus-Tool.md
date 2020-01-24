@@ -72,5 +72,9 @@ The image is scaled-down by a given factor using bilinear interpolation. A thres
 ## Foci segmentation
 
 A blurred version of the image is subtracted from the original image to eliminate most of the nuclei and the background resulting in the image C. The auto-thresholding method is used and a binary mask M is created. On the image C the maxima are detected and used as seeds for a seeded watershed resulting in the image D containing the watershed dams. To separate foci touching each other the AND-operation is applied to the mask M and the dam-image D resulting in the image I. The particle analyzer is used on the image I, individually for each nucleus in the image to detect the foci.
- 
 
+# Changelog
+
+## 24.01.2020
+
+It now works with multi-channel images.
