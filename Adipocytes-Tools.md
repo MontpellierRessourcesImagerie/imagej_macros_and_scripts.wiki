@@ -18,7 +18,7 @@ Select the "MRI Adipocytes Tools" toolset from the >> button of the ImageJ launc
 
 # Preprocessing
 
-Open an image and press the **p** button. After a moment of calculation the background should become black. This preprocessing is used in the two segmentation methods when "watershed" is used. Without it the watershed-algorithm would split the background into objects as well. A right click on the **p** button opens the parameter dialog.
+Open an image and press the **p** button. After a moment of calculation the background should become black. This preprocessing is used in the two segmentation methods when "watershed" is used. Without it the watershed-algorithm would split the background into objects as well. A right click on the **p** button opens the options dialog.
 
 ![options](http://dev.mri.cnrs.fr/attachments/download/193/preprocessing-options.jpeg)
 
