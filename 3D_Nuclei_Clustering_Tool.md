@@ -19,6 +19,17 @@ Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launc
 
 ![3D_nuclei_clustering.png](http://dev.mri.cnrs.fr/attachments/download/2152/toolset.png)
 
+* the first button (the one with the image) opens this help page
+* the ``p``-button runs the complete analysis on the active image
+* the ``b``-button runs the batch analysis on all images in a folder
+---
+The remaining buttons execute one of the steps of the analysis at a time. This can be helpful for finding the best option-values.
+* the ``d``-button detects the nuclei in the image
+* the ``f``-button filters the nuclei, so that only nuclei with an intensity above a threshold in another channel remain.
+* the ``c``-button runs the cluster analysis.
+* the ``n``-button calculates the nearest-neighbor distances for the active table
+* the ``v``-button visualizes the nearest-neighbor connections
+
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
