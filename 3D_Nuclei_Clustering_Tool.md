@@ -5,6 +5,20 @@ Analyze the clustering behavior of nuclei in 3D images. The centers of the nucle
 <img src="http://dev.mri.cnrs.fr/attachments/download/2148/clusters.png" width="32%">
 <img src="http://dev.mri.cnrs.fr/attachments/download/2151/results.png" width="99%">
 
-You can download an example data-set: 
+You can download an example data-set: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3636087.svg)](https://doi.org/10.5281/zenodo.3636087)
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/3D-nuclei-clustering).
+
+# Getting started
+
+You must have the [3D ImageJ Suite](https://imagejdocu.tudor.lu/plugin/stacks/3d_ij_suite/start) [1] and [FeatureJ](https://imagescience.org/meijering/software/featurej/) installed. They are available via the FIJI-update-sites ``3D ImageJ Suite`` and ``ImageScience``.
+
+To install the tool save the three files [3D_nuclei_clustering.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/3D-nuclei-clustering/3D_nuclei_clustering.ijm), [dbscan_clustering_3D.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/3D-nuclei-clustering/dbscan_clustering_3D.py) and [nearest_neighbor_distances_3D.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/3D-nuclei-clustering/nearest_neighbor_distances_3D.py) into the folder macros/toolsets of your FIJI installation.
+
+Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
+
+![3D_nuclei_clustering.png](http://dev.mri.cnrs.fr/attachments/download/2152/toolset.png)
+
+# Literature
+[1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
+
