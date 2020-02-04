@@ -5,7 +5,7 @@ The source code in git-hub can be found [here](https://github.com/MontpellierRes
 
 # Getting started
 
-To install the tool save the three files [cluster_analysis_of_nuclei_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/cluster_analysis_of_nuclei_tool.ijm), [dbscan_clustering.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/dbscan_clustering.py) and [find_nearest_neighbors.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/find_nearest_neighbors.py) into the folder macros/toolsets of your FIJI installation and restart FIJI.
+To install the tool save the three files [cluster_analysis_of_nuclei_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/cluster_analysis_of_nuclei_tool.ijm), [dbscan_clustering.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/dbscan_clustering.py) and [find_nearest_neighbors.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/cluster_analysis_of_nuclei/find_nearest_neighbors.py) into the folder macros/toolsets of your FIJI installation.
 
 Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the ImageJ launcher.
 
