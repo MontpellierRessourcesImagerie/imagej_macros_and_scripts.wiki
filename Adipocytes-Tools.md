@@ -40,7 +40,6 @@ A right click on the *s* button opens the options dialog. In addition to the opt
 
 ## Hints for usage
 
-1.  The image you use must be saved on the disk, since the macro will reload it to display the result on the original image
 1.  You can exclude regions from the analysis by making a selection and calling _Edit>Clear_ from ImageJ (supposed that the background color is black).
 1.  You can select a detected cell by clicking on its label in the image. This will select the cell in the roi-manager as well.
 1.  To delete a cell, select it and press the _Delete_ button on the roi-manager
