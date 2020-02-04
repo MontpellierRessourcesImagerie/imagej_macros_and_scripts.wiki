@@ -30,6 +30,18 @@ The remaining buttons execute one of the steps of the analysis at a time. This c
 * the ``n``-button calculates the nearest-neighbor distances for the active table
 * the ``v``-button visualizes the nearest-neighbor connections
 
+# Options
+
+Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-dialog of each analysis step. 
+
+## Batch-analysis
+
+## Nuclei-detection
+
+## Filtering by signal in another channel
+
+## Clustering
+
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
