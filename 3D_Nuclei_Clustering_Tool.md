@@ -4,3 +4,7 @@ Analyze the clustering behavior of nuclei in 3D images. The centers of the nucle
 <img src="http://dev.mri.cnrs.fr/attachments/download/2149/nuclei-above-threshold.png" width="32%">
 <img src="http://dev.mri.cnrs.fr/attachments/download/2148/clusters.png" width="32%">
 <img src="http://dev.mri.cnrs.fr/attachments/download/2151/results.png" width="99%">
+
+You can download an example data-set: 
+
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/3D-nuclei-clustering).
