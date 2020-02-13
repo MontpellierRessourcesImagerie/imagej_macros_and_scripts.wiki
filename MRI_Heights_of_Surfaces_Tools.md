@@ -39,21 +39,20 @@ The method tries to find background regions and calculates the mean-background i
 
 The image is thresholded and a new 2d-image is created, in which each pixel value represents the maximum z-position of the pixel for which the thresholded intensity is not zero.
 
-![sdata03.tif-surface.png](http://dev.mri.cnrs.fr/attachments/download/2005/sdata03.tif-surface.png)
-![Surface_Plot_of_sdata03.png](http://dev.mri.cnrs.fr/attachments/download/2006/Surface_Plot_of_sdata03.png)
+![sdata03.tif-surface.png](http://dev.mri.cnrs.fr/attachments/download/2160/sdata03.tif-surface.png)
+![Surface_Plot_of_sdata03.png](http://dev.mri.cnrs.fr/attachments/download/2158/Surface_Plot_of_sdata03.png)
 
 ## Plot heights
 
 A line is drawn on the image and a line plot is displayed. The the x-axis represents the distance from the start of the line and the y-axis the maximum height of the signal. The result for both channels is displayed in the same plot. If the image already has a line selection when the command is run, the already existing selection is used, otherwise a default selection from the upper-right corner to the lower left corner is used.
 
-![Height_of_channels_plot.png](http://dev.mri.cnrs.fr/attachments/download/2003/Height%20of%20channels_plot.png)
+![Height_of_channels_plot.png](http://dev.mri.cnrs.fr/attachments/download/2159/Height%20of%20channels_plot.png)
 
 ## Calculate volumes
+The heights of the surfaces are reported in the results table. The columns ``Mean`` to ``Median`` report the absolute values, while the remaining columns report the values relative to the maximal height in the reference channel.
 
-The volume of the red channel above the blue channel and the volume of the blue channel above the red channel (which is in the same time the volume of the gap between the red channel and the blue channel when the red signal is lower than the blue one) are calculated and reported as fractions of the total volume and as absolute values. Only positions for which both signals have a height bigger than zero are taken into account.
-
-![results.png](http://dev.mri.cnrs.fr/attachments/download/2004/results.png)
+![results.png](http://dev.mri.cnrs.fr/attachments/download/2157/results-table.png)
 
 ## Batch processing
 
-When you run the batch-processing a first dialog will ask for the path to the folder containing the input images. All images that have the right file extension in the subtree of the input folder will be processed. A second dialog will ask for an output folder. The line plot, a control image of the 2D-surface image with the region that has been taken into account and the final results-table, containg the measurements of all images will be saved into this folder.
+When you run the batch-processing a first dialog will ask for the path to the folder containing the input images. All images that have the right file extension in the subtree of the input folder will be processed. A second dialog will ask for an output folder. The line plot, a control image of the 2D-surface image, the image with the measured regions as overlays (par default not displayed but accessible via the Overlay-menu in ImageJ) and the final results-table, containg the measurements of all images will be saved into this folder.
