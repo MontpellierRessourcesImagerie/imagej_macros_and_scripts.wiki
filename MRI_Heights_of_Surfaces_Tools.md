@@ -1,10 +1,10 @@
-The tools help to compare the height in the z-dimension of the signals in two different channels (red and blue). It calculates the fraction of the volume of the red signal that lies above the blue signal and the fraction of the red signal that lies below the blue signal. Only places where both signals are present (heights of red and blue bigger than zero) are taken into account. You can find a synthetic example image here: [sdata03.tif](http://dev.mri.cnrs.fr/attachments/download/1998/sdata03.tif).
+The tools help to compare the height in the z-dimension of the signals in different channels. It calculates the heights normalized by the maximum height in a reference channel. Only places where the signal is not zero and the reference channel maximal are taken into account. You can find a synthetic example image here: [sdata03.tif](http://dev.mri.cnrs.fr/attachments/download/1998/sdata03.tif).
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/heights_of_surfaces_tool).
 
 # Getting started
 
-To install the tools, drag the link [heights_of_surfaces_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/heights_of_surfaces_tool/heights_of_surfaces_tools.ijm) to the FIJI launcher window, save it under _macros/toolsets_ in the FIJI installation and restart FIJI. 
+To install the tools, drag the link [heights_of_surfaces_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/heights_of_surfaces_tool/heights_of_surfaces_tools.ijm) to the FIJI launcher window and save it under _macros/toolsets_ in the FIJI installation. 
 
 Select the "heights of surfaces tools" toolset from the >> button of the ImageJ launcher.
 
@@ -13,8 +13,8 @@ Select the "heights of surfaces tools" toolset from the >> button of the ImageJ 
 * the first button (the one with an image) open this help page
 * the _b_-button runs the background correction on the input image
 * the _c_-button creates a 2D-surface image in which the pixel values correspond to the max. z-position at a point after the image has been thresholded
-* the _p_-button will display a line-profile plot, containing the red and blue channels, on the surface image.
-* the _v_-button will calculate the volume of the red signal above the blue signal and the volume of the gap between the red signal and the blue signal for places where the red signal is below the blue signal
+* the _p_-button will display a line-profile plot of the different channels.
+* the _h_-button will calculate the heights of the signals in the different channels.
 * the last button (with the gear-icon) will run the batch processing on a folder containing the input images
 
 ## Options
