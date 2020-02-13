@@ -8,7 +8,7 @@ To install the tools, drag the link [heights_of_surfaces_tools.ijm](https://raw.
 
 Select the "heights of surfaces tools" toolset from the >> button of the ImageJ launcher.
 
-![toolset](http://dev.mri.cnrs.fr/attachments/download/1999/toolset.png)
+![toolset](http://dev.mri.cnrs.fr/attachments/download/2167/toolbar.png)
 
 * the first button (the one with an image) open this help page
 * the _b_-button runs the background correction on the input image
