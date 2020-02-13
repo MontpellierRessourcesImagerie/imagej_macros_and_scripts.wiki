@@ -19,15 +19,15 @@ Select the "heights of surfaces tools" toolset from the >> button of the ImageJ 
 
 ## Options
 
-Options are available for the background correction, the creation of the surface image and the batch-processing. The option dialogs can be opened by a right-click on the _b_, _c_ and gear-buttons.
+Options are available for the the creation of the surface image the creation of plots of the heights and the batch-processing. The options dialogs can be opened by a right-click on the _c_, _p_ and gear-buttons.
 
-![options-channels.png](http://dev.mri.cnrs.fr/attachments/download/2001/options-channels.png)
-![options-create-surface.png](http://dev.mri.cnrs.fr/attachments/download/2002/options-create-surface.png)
+![options-create-surface.png](http://dev.mri.cnrs.fr/attachments/download/2155/options_create_surface.png)
+![options-plots.png](http://dev.mri.cnrs.fr/attachments/download/2156/options_plot.png)
 ![options-batch.png](http://dev.mri.cnrs.fr/attachments/download/2000/options-batch.png)
 
-* _Blue channel_: The index of the blue channel in the image
-* _Red channel_: The index of the red channel in the image
 * _Auto-threshold method_: The method used to automatically determine the threshold for each channel
+* _Reference channel_: The channel that defines the maximal height
+* _Plot_channel_: Select the channels, which will be displayed in the plot
 * _File extension_: The file extension of the input image files
 * _Remove background_: If selected the background correction will be used in the batch processing
 
