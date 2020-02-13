@@ -1,4 +1,4 @@
-The tools help to compare the height in the z-dimension of the signals in different channels. It calculates the heights normalized by the maximum height in a reference channel. Only places where the signal is not zero and the reference channel maximal are taken into account. You can find a synthetic example image here: [sdata03.tif](http://dev.mri.cnrs.fr/attachments/download/1998/sdata03.tif).
+The tools help to compare the height in the z-dimension of the signals in different channels. It calculates the heights normalized by the maximum height in a reference channel. Only places where the signal is not zero and the reference channel maximal are taken into account. You can find a synthetic example image here: [sdata03.tif](http://dev.mri.cnrs.fr/attachments/download/2166/sdata03.tif).
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/heights_of_surfaces_tool).
 
