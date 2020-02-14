@@ -48,7 +48,7 @@ A line is drawn on the image and a line plot is displayed. The the x-axis repres
 
 ![Height_of_channels_plot.png](http://dev.mri.cnrs.fr/attachments/download/2159/Height%20of%20channels_plot.png)
 
-## Calculate volumes
+## Measure heights
 The heights of the surfaces are reported in the results table. The columns ``Mean`` to ``Median`` report the absolute values, while the remaining columns report the values relative to the maximal height in the reference channel.
 
 ![results.png](http://dev.mri.cnrs.fr/attachments/download/2157/results-table.png)
