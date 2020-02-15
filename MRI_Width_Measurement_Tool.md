@@ -33,6 +33,9 @@ Open the z-stack. Press the ``r``-button rotate the image. Make sure the cells a
 
 First the profile-plot of a vertical line with either the width of the image (``w``) or a width set by the user [``m``] is created. The lowest minimum between the highest maxima is detected. The two maxima the closest around the detected minimum are found. The inflection points (the second derivative is zero) between the minimum and the surrounding maxima are detected. The width is calculated as the difference of the x-coordinates of the inflection points.
 
+See also: 
+ * [[MRI_Plot_Tool]]
+
 # Options
 
 ![options1.png](http://dev.mri.cnrs.fr/attachments/download/2135/options1.png)
