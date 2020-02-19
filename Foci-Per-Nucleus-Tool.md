@@ -78,3 +78,7 @@ A blurred version of the image is subtracted from the original image to eliminat
 ## 24.01.2020
 
 It now works with multi-channel images.
+
+## 19.02.2020
+
+It is now possible to detect the nuclei in one channel and the foci in another.
