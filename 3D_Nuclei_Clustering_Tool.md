@@ -17,7 +17,7 @@ To install the tool save the three files [3D_nuclei_clustering.ijm](https://raw.
 
 Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
 
-![3D_nuclei_clustering.png](http://dev.mri.cnrs.fr/attachments/download/2152/toolset.png)
+![3D_nuclei_clustering.png](http://dev.mri.cnrs.fr/attachments/download/2173/toolbar.png)
 
 * the first button (the one with the image) opens this help page
 * the ``p``-button runs the complete analysis on the active image
@@ -29,6 +29,7 @@ The remaining buttons execute one of the steps of the analysis at a time. This c
 * the ``c``-button runs the cluster analysis.
 * the ``n``-button calculates the nearest-neighbor distances for the active table
 * the ``v``-button visualizes the nearest-neighbor connections
+* the images menu-button allows to download an example dataset and to open the contained images
 
 # Options
 
@@ -36,12 +37,61 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Batch-analysis
 
+![batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2168/batch_options.png)
+
+<dl>
+<dt>image file-extension </dt>
+<dd>The file extension of the input images</dd>
+<dt>name of the image series (empty if n none)</dt>
+<dd>The series in the image file that will be used. If your image files do not contain series enter an empty text.</dd>
+</dl>
+
 ## Nuclei-detection
+
+![detect-options.png](http://dev.mri.cnrs.fr/attachments/download/2170/detect-options.png)
+
+<dl>
+<dt>scale</dt>
+<dd>The smoothing scale of the [LoG filter](https://imagescience.org/meijering/software/featurej/laplacian/) used in the detection of the nuclei.</dd>
+<dt>radius xy</dt>
+<dd>The radius of the spots in the x and y dimension for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder).</dd>
+<dt>radius z</dt>
+<dd>The radius of the spots in the z dimension for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder).</dd>
+<dt>noise</dt>
+<dd>The noise value for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder). Only local maxima above the noise-value are detected.</dd>
+<dt>exclude on edges</dt>
+<dd>If selected no nuclei will be detected on the first and last slice of the stack (recommended).</dd>
+<dt>nuclei channel</dt>
+<dd>The number of the channel containing the nuclei.</dd>
+<dt>create results channel</dt>
+<dd>If selected a channel containing spheres, indicating the detected nuclei, is added to the stack.</dd>
+</dl>
 
 ## Filtering by signal in another channel
 
+![filter-options.png](http://dev.mri.cnrs.fr/attachments/download/2171/filter-options.png)
+
+<dl>
+<dt>signal channel </dt>
+<dd>The channel containing the signal by which the nuclei will be filtered.</dd>
+<dt>radius</dt>
+<dd>The radius of the circle (2D) in which the mean intensity is measured</dd>
+<dt>threshold</dt>
+<dd>The threshold value above which the nuclei are kept for the clustering</dd>
+</dl>
+
 ## Clustering
+
+![clustering-options.png](http://dev.mri.cnrs.fr/attachments/download/2169/clustering-options.png)
+
+<dl>
+<dt>max. distance</dt>
+<dd>The maximum distance for the DBScan-clustering algorithm [2]</dd>
+<dt>min. nr. points</dt>
+<dd>The minimum number of points a cluster must have.</dd>
+</dl>
 
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
+[2]  Ester, M., Kriegel, H.P., Sander, J., and Xu Xiaowei. A density-based algorithm for discovering clusters in large spatial databases with noise. Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD-96). AAAI Press. pp. 226–231. ISBN 1-57735-004-9
