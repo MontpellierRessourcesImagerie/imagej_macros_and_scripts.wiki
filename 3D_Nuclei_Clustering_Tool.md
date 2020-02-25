@@ -31,6 +31,22 @@ The remaining buttons execute one of the steps of the analysis at a time. This c
 * the ``v``-button visualizes the nearest-neighbor connections
 * the images menu-button allows to download an example dataset and to open the contained images
 
+# Method
+
+The centres of the 3D-nuclei will be detected using spot-detection. First a 3D-LoG is applied to the nuclei-channel. Then the 3D local maxima above a noise threshold are detected. If the mean intensity around the centre of the nucleus (2D) is above the given threshold the coordinates of the nucleus are kept for the cluster analysis. DBScan clustering is used on the 3D coordinates of the centres of the nuclei to form the clusters and the nearest-neighbour distances for all positive nuclei, the unclustered nuclei and the clustered nuclei are calculated. The nn-distances for the clustered nuclei are calculated per cluster.
+
+# Usage
+
+## Process Image
+
+Detects, filters and finds the clusters of the nuclei on the active image. You might first want to try the single steps, `detect nuclei`, `filter above threshold` and `cluster nuclei` and set the option values appropriate for your images (see below).
+
+Open an image, set the nuclei channel (options of the `d`-button) and the signal channel (options on the f-button). Press the `p`-button to run the analysis on the image.
+
+
+
+
+
 # Options
 
 Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-dialog of each analysis step. 
