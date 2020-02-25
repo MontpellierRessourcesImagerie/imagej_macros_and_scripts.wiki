@@ -43,7 +43,13 @@ Detects, filters and finds the clusters of the nuclei on the active image. You m
 
 Open an image, set the nuclei channel (options of the `d`-button) and the signal channel (options on the f-button). Press the `p`-button to run the analysis on the image.
 
+3 output channels will be added to the image. Each channel will tag certain nuclei by drawing a sphere of radius 3 in the spatial units of the image, for example µm.
 
+1. The spheres in output channel 1 tag all detected nuclei
+1. The spheres in output channel 2 tag all detected nuclei with a signal above the threshold in the signal channel
+1. The spheres in output channel 3 tag the nuclei in clusters. The pixel-value of each sphere represents number of the cluster to which the nucleus belongs.
+
+## Run batch analysis
 
 
 
