@@ -91,6 +91,15 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 <dd>The minimum number of points a cluster must have.</dd>
 </dl>
 
+## Images Menu options
+
+![mri-bia-options.png](http://dev.mri.cnrs.fr/attachments/download/2172/mri-bia-options.png)
+
+<dl>
+<dt>input dataset directory</dt>
+<dd>The base directory for datasets. A sub-directory `spheroids` will be created in the base directory. The images of the dataset will be downloaded into this directory.</dd>
+</dl>
+
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
