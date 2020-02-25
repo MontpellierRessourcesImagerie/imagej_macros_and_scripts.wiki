@@ -49,6 +49,36 @@ Open an image, set the nuclei channel (options of the `d`-button) and the signal
 1. The spheres in output channel 2 tag all detected nuclei with a signal above the threshold in the signal channel
 1. The spheres in output channel 3 tag the nuclei in clusters. The pixel-value of each sphere represents number of the cluster to which the nucleus belongs.
 
+4 tables will be created.
+
+1. The table `clusters` contains contains the coordinates of all nuclei that belong to a cluster. 
+1. The table `unclustered` contains the coordinates of the nuclei that do not belong to a cluster
+1. The table `Results` contains the coordinates of all positive nuclei
+1. The table `cluster analysis of nuclei` contains the summary of the analysis
+
+The columns of the nuclei tables are:
+
+ * The `NR` column displays the index of the nucleus (starting with 1)
+ * The `X`, `Y`, `Z` columns are the 3D coordinates. 
+ * The `C`-column indicates the number of the cluster to which the nucleus belongs. 
+ * The `nn. dist` column shows the nearest-neighbour distance of the nucleus
+ * The `neighbor` column shows the index of the nearest neighbour of the nucleus
+
+The columns of the summary table are:
+
+ * title
+ * total nr. of nuclei
+ * nr. of nuclei above thr.
+ * nr. of clusters
+ * clustered
+ * unclustered
+ * mean nn-distance all
+ * stddev. all
+ * mean nn-distance unclustered
+ * stddev. unclustered
+ * mean nn-distance clustered
+ * stddev. clustered
+
 ## Run batch analysis
 
 
