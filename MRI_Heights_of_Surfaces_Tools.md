@@ -17,7 +17,7 @@ Select the "heights of surfaces tools" toolset from the >> button of the ImageJ 
 * the _h_-button will calculate the heights of the signals in the different channels.
 * the last button (with the gear-icon) will run the batch processing on a folder containing the input images
 
-## Options
+# Options
 
 Options are available for the the creation of the surface image the creation of plots of the heights and the batch-processing. The options dialogs can be opened by a right-click on the _c_, _p_ and gear-buttons.
 
@@ -31,28 +31,32 @@ Options are available for the the creation of the surface image the creation of 
 * _File extension_: The file extension of the input image files
 * _Remove background_: If selected the background correction will be used in the batch processing
 
-## Background correction
+# Background correction
 
 The method tries to find background regions and calculates the mean-background intensity per z-slice. The mean value of each z-slice is subtracted from the slice.
 
-## 2D-Surface creation
+First regions that are clearly background for all z-positions are detected in the channel. The mean intensity  per z-position, in the background regions, is measured and a 3rd degree polynomial is fit to the data, in order to smooth it. The resulting mean background intensity is subtracted for each z-position. 
+
+![2_Airyscan%20Processing.czi-0-0_HiRes.png](http://dev.mri.cnrs.fr/attachments/download/2174/2_Airyscan%20Processing.czi-0-0_HiRes.png)
+
+# 2D-Surface creation
 
 The image is thresholded and a new 2d-image is created, in which each pixel value represents the maximum z-position of the pixel for which the thresholded intensity is not zero.
 
 ![sdata03.tif-surface.png](http://dev.mri.cnrs.fr/attachments/download/2160/sdata03.tif-surface.png)
 ![Surface_Plot_of_sdata03.png](http://dev.mri.cnrs.fr/attachments/download/2158/Surface_Plot_of_sdata03.png)
 
-## Plot heights
+# Plot heights
 
 A line is drawn on the image and a line plot is displayed. The the x-axis represents the distance from the start of the line and the y-axis the maximum height of the signal. The result for both channels is displayed in the same plot. If the image already has a line selection when the command is run, the already existing selection is used, otherwise a default selection from the upper-right corner to the lower left corner is used.
 
 ![Height_of_channels_plot.png](http://dev.mri.cnrs.fr/attachments/download/2159/Height%20of%20channels_plot.png)
 
-## Measure heights
+# Measure heights
 The heights of the surfaces are reported in the results table. The columns ``Mean`` to ``Median`` report the absolute values, while the remaining columns report the values relative to the maximal height in the reference channel.
 
 ![results.png](http://dev.mri.cnrs.fr/attachments/download/2157/results-table.png)
 
-## Batch processing
+# Batch processing
 
-When you run the batch-processing a first dialog will ask for the path to the folder containing the input images. All images that have the right file extension in the subtree of the input folder will be processed. A second dialog will ask for an output folder. The line plot, a control image of the 2D-surface image, the image with the measured regions as overlays (par default not displayed but accessible via the Overlay-menu in ImageJ) and the final results-table, containg the measurements of all images will be saved into this folder.
+When you run the batch-processing a first dialog will ask for the path to the folder containing the input images. All images that have the right file extension in the subtree of the input folder will be processed. A second dialog will ask for an output folder. The line plot, a control image of the 2D-surface image, the image with the measured regions as overlays (par default not displayed but accessible via the Overlay-menu in ImageJ) and the final results-table, containing the measurements of all images will be saved into this folder.
