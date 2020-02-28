@@ -60,3 +60,7 @@ The heights of the surfaces are reported in the results table. The columns ``Mea
 # Batch processing
 
 When you run the batch-processing a first dialog will ask for the path to the folder containing the input images. All images that have the right file extension in the subtree of the input folder will be processed. A second dialog will ask for an output folder. The line plot, a control image of the 2D-surface image, the image with the measured regions as overlays (par default not displayed but accessible via the Overlay-menu in ImageJ) and the final results-table, containing the measurements of all images will be saved into this folder.
+
+# Version history
+
+**28.02.2020** [First version](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/fcf6ed0d39dd2ad6961e42c29161611f73b7141c/volker/toolsets/heights_of_surfaces_tool/heights_of_surfaces_tools.ijm)
