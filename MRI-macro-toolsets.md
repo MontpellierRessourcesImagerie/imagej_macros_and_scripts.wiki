@@ -25,6 +25,7 @@
 1.   [[MRI_Convert_Opera_To_Hyperstack]]
 1.   [[Load-Corresponding-Images]]
 1.   [[MRI_ND_To_Hyperstack]]
+1.   [[MuVi SPIM_Convert_Tools]]
 
 ### Single Plugin Tools
 
