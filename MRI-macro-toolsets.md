@@ -2,6 +2,7 @@
 
 1.   [[3D_Nuclei_Clustering_Tool]]
 1.   [[Adipocytes Tools]]
+1.   [[MRI_Analyze_Alignment_of_Muscles_Tool]]
 1.   [[Analyze_Calcium_Signals_In_Spines]]
 1.   [[Analyze_Cardiomyocytes]]
 1.   [[Analyze_Complex_Roots_Tool]]
