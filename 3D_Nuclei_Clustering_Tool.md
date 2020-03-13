@@ -104,13 +104,13 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 <dl>
 <dt>scale</dt>
-<dd>The smoothing scale of the [LoG filter](https://imagescience.org/meijering/software/featurej/laplacian/) used in the detection of the nuclei.</dd>
+<dd>The smoothing scale of the <a href='https://imagescience.org/meijering/software/featurej/laplacian/'>LoG filter</a> used in the detection of the nuclei.</dd>
 <dt>radius xy</dt>
-<dd>The radius of the spots in the x and y dimension for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder).</dd>
+<dd>The radius of the spots in the x and y dimension for the <a href='https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder'>3D maximum detection</a>.</dd>
 <dt>radius z</dt>
-<dd>The radius of the spots in the z dimension for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder).</dd>
+<dd>The radius of the spots in the z dimension for the <a href='https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder'>3D maximum detection</a>.</dd>
 <dt>noise</dt>
-<dd>The noise value for the [3D maximum detection](https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder). Only local maxima above the noise-value are detected.</dd>
+<dd>The noise value for the <a href='https://imagejdocu.tudor.lu/tutorial/plugins/3d_maxima_finder'>3D maximum detection</a>. Only local maxima above the noise-value are detected.</dd>
 <dt>exclude on edges</dt>
 <dd>If selected no nuclei will be detected on the first and last slice of the stack (recommended).</dd>
 <dt>nuclei channel</dt>
