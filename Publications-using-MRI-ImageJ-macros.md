@@ -14,6 +14,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Persson, S.T., Ekström, S., Papareddy, P., and Herwald, H. (2019). [Cold Atmospheric Plasma Disarms M1 Protein, an Important Streptococcal Virulence Factor](https://www.karger.com/Article/FullText/502959). J Innate Immun 1–14.
+
 1. Juárez-Cruz, J.C., Zuñiga-Eulogio, M.D., Olea-Flores, M., Castañeda-Saucedo, E., Mendoza-Catalán, M.Á., Ortuño-Pineda, C., Moreno-Godínez, M.E., Villegas-Comonfort, S., Padilla-Benavides, T., and Navarro-Tito, N. (2019). [Leptin induces cell migration and invasion in a FAK-Src- dependent manner in breast cancer cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6893313/) (Cell Biology).
 
 1. Gong, S., Qu, X., Yang, S., Zhou, S., Li, P., and Zhang, Q. (2019). [RFC3 induces epithelial‑mesenchymal transition in lung adenocarcinoma cells through the Wnt/β‑catenin pathway and possesses prognostic value in lung adenocarcinoma](https://www.ncbi.nlm.nih.gov/pubmed/31661124). Int J Mol Med.
