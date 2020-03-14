@@ -286,6 +286,8 @@ Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http:
 
 1. Mary Elizabeth Cole. [A Semi-Automatic Method for Intracortical Porosity Quantification With Application to Intraskeletal Variability](https://etd.ohiolink.edu/!etd.send_file?accession=osu1397722882&disposition=inline). Ohio State University. 2014
 
+1. Lehmann, Mareike (2014). [ARTD1 and poly-ADP-ribosylation enhance PPAR-dependent adipogenesis in vitro and in vivo](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=60&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAl6BAgEEAE&url=https%3A%2F%2Fwww.zora.uzh.ch%2Fid%2Feprint%2F103783%2F1%2F20142047.pdf&usg=AOvVaw29Sh3JKuMUzUeo22GGf9IX). Dissertation. University of Zurich.
+
 1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations). (2014). Theses and Dissertations (ETD). Paper 141.
 
 1. Rode NO, Lievens EJP, Flaven E, Segard A, Jabbour-Zahab R, Sanchez MI, et al. 
