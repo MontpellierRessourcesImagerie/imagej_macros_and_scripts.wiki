@@ -14,6 +14,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Gong, S., Qu, X., Yang, S., Zhou, S., Li, P., and Zhang, Q. (2019). [RFC3 induces epithelial‑mesenchymal transition in lung adenocarcinoma cells through the Wnt/β‑catenin pathway and possesses prognostic value in lung adenocarcinoma](https://www.ncbi.nlm.nih.gov/pubmed/31661124). Int J Mol Med.
+
 1. Marques, M.C., Albuquerque, I.S., Vaz, S.H., and Bernardes, G.J.L. (2019). [Overexpression of osmosensitive Ca 2+ -activated channel TMEM63B promotes migration in HEK293T cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=24&ved=2ahUKEwic3baHiZvoAhVfA2MBHeZNC0A4FBAWMAN6BAgEEAE&url=https%3A%2F%2Fwww.biorxiv.org%2Fcontent%2Fbiorxiv%2Fearly%2F2019%2F05%2F02%2F626010.full.pdf&usg=AOvVaw3Z-xBEaUn81eq42ZUKleS1) (Biochemistry).
 
 1. Aijaz, A., Teryek, M., Goedken, M., Polunas, M., and Olabisi, R.M. (2019). [Coencapsulation of ISCs and MSCs Enhances Viability and Function of both Cell Types for Improved Wound Healing](https://link.springer.com/article/10.1007/s12195-019-00582-3). Cel. Mol. Bioeng. 12, 481–493.
