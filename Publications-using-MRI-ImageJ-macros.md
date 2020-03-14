@@ -200,6 +200,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Lucija Kovačević (2017). [NEDOSTATAK S-ADENOZILHOMOCISTEIN HIDROLAZE: MOLEKULARNI MEHANIZMI NOVOG OBOLJENJA](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). UNIVERSITIY OF RIJEKA.
 
+1. YUTA MIZUNO, SHIGETO SENOO, SEIRYO WATANABE, YOICHI TAKENAKA, TAKURO HIRAMATSU, TSUYOSHI GOTO, TERUO KAWADA, and HIDEO MATSUDA (2016). [Recognition of the cells in adipose tissue image using Deep learning](https://ipsj.ixsq.nii.ac.jp/ej/index.php?action=pages_view_main&active_action=repository_action_common_download&item_id=157922&item_no=1&attribute_id=1&file_no=1&page_id=13&block_id=8). IPSJ Technical Report VOL.2016-MPS-107,NO.10. (Japanese)
+
 1. Tantale, K., Mueller, F., Kozulic-Pirher, A., Lesne, A., Victor, J.-M., Robert, M.-C., Capozi, S., Chouaib, R., *Bäcker, V.*, Mateos-Langerak, J., et al. (2016). [A single-molecule view of transcription reveals convoys of RNA polymerases and multi-scale bursting.](https://www.ncbi.nlm.nih.gov/pubmed/27461529). Nature Communications 7, 12248.
 
 1. Saleur, A., *Baecker, V.*, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
