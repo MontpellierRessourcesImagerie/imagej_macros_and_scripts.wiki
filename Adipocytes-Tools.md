@@ -121,6 +121,8 @@ Endocrinology 157, 220–232 (2016)
 1. Celia Lopez Herrera. [A novel strategy for the treatment of Obesity using the small molecule ABX300,
 a modulator of the LMNA gene splicing](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=2ahUKEwjjvMqlnOzgAhWNgM4BHTiHAzEQFjADegQIBxAC&url=https%3A%2F%2Ftel.archives-ouvertes.fr%2Ftel-01549093%2Fdocument&usg=AOvVaw0ew6q2RKffqUead829fkvl). Human health and pathology. Université Montpellier, 2015.
 
+1. Lehmann, Mareike (2014). [ARTD1 and poly-ADP-ribosylation enhance PPAR-dependent adipogenesis in vitro and in vivo](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=60&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAl6BAgEEAE&url=https%3A%2F%2Fwww.zora.uzh.ch%2Fid%2Feprint%2F103783%2F1%2F20142047.pdf&usg=AOvVaw29Sh3JKuMUzUeo22GGf9IX). Dissertation. University of Zurich.
+
 1. Li, Jingjing , [Effect of Nedd4 Haploinsufficiency on Insulin Sensitivity, Adiposity and Neuronal Behaviors](http://dc.uthsc.edu/cgi/viewcontent.cgi?article=1151&context=dissertations), (2014). Theses and Dissertations (ETD). Paper 141.
 
 # Referenced at
