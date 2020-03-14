@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Garivet, G., Hofer, W., Konitsiotis, A., Klein, C., Kaiser, N., Mejuch, T., Fansa, E., Alsaabi, R., Wittinghofer, A., Bastiaens, P.I.H., et al. (2019). [Small-Molecule Inhibition of the UNC-Src Interaction Impairs Dynamic Src Localization in Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=55&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAR6BAgHEAE&url=https%3A%2F%2Fpure.mpg.de%2Frest%2Fitems%2Fitem_3046150%2Fcomponent%2Ffile_3046664%2Fcontent&usg=AOvVaw0b5cEiNiTj3_AAebcf5q3k). Cell Chemical Biology 26, 842-851.e7.
+
 1. Capdevielle, C., Desplat, A., Charpentier, J., Saggliocco, F., Thiebaud, P., Thézé, N., Fédou, S., Hooks, K.B., Silvestri, R., Guyonnet-Duperat, V., et al. (2019). [HDAC inhibition induces expression of scaffolding proteins critical for tumor progression in pediatric glioma: focus on EBP50 and IRSp53](https://academic.oup.com/neuro-oncology/advance-article-abstract/doi/10.1093/neuonc/noz215/5618834?redirectedFrom=fulltext). Neuro-Oncology noz215.
 
 1. Yuan, T., Chu, C., Shi, R., Cui, T., Zhang, X., Zhao, Y., Shi, X., Hui, Y., Pan, J., Qian, R., et al. (2019). [ApoE-Dependent Protective Effects of Sesamol on High-Fat Diet-Induced Behavioral Disorders: Regulation of the Microbiome-Gut–Brain Axis](https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.9b01436). J. Agric. Food Chem. 67, 6190–6201.
