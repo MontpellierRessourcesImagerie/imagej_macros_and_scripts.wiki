@@ -63,6 +63,7 @@ In this case the whole image should be filled with adipocytes. The background in
 ![result](http://dev.mri.cnrs.fr/attachments/download/195/result.png)
 
 # Publications using this tool
+1. Yuan, T., Chu, C., Shi, R., Cui, T., Zhang, X., Zhao, Y., Shi, X., Hui, Y., Pan, J., Qian, R., et al. (2019). [ApoE-Dependent Protective Effects of Sesamol on High-Fat Diet-Induced Behavioral Disorders: Regulation of the Microbiome-Gut–Brain Axis](https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.9b01436). J. Agric. Food Chem. 67, 6190–6201.
 
 1. Lapid, K., Lim, A., Berglund, E.D., and Lu, Y. (2019). [Estrogen receptor inhibition enhances cold-induced adipocyte beiging and glucose tolerance](https://www.researchgate.net/publication/335159884_Estrogen_receptor_inhibition_enhances_cold-_induced_adipocyte_beiging_and_glucose_tolerance). DMSO Volume 12, 1419–1436.
 
