@@ -17,6 +17,7 @@
 1.   [[MRI_Plot_Tool]]
 1.   [[Positions_In_Cell_Tool]]
 1.   [[MRI_Root_Hair_Tools]]
+1.   [[Track_Microtubules_Tool]]
 1.   [[MRI_Width_Measurement_Tool]]
 
 ### Workflow and Conversion Toolsets
