@@ -95,6 +95,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=#!). Molecular Nutrition & Food Research 61, 1600717.
 
+1. YUTA MIZUNO, SHIGETO SENOO, SEIRYO WATANABE, YOICHI TAKENAKA, TAKURO HIRAMATSU, TSUYOSHI GOTO, TERUO KAWADA, and HIDEO MATSUDA (2016). [Recognition of the cells in adipose tissue image using Deep learning](https://ipsj.ixsq.nii.ac.jp/ej/index.php?action=pages_view_main&active_action=repository_action_common_download&item_id=157922&item_no=1&attribute_id=1&file_no=1&page_id=13&block_id=8). IPSJ Technical Report VOL.2016-MPS-107,NO.10. (Japanese)
+
 1. Giorgio Caratti (2016). [Modulation of Glucocorticoid Action in vivo: Role of Lipid Rafts and Clocks](https://www.research.manchester.ac.uk/portal/files/55559394/FULL_TEXT.PDF). University of Manchester.
 
 1. Ceddia, R. P. et al.  [The PGE 2 EP3 Receptor Regulates Diet-Induced Adiposity in Male Mice.](http://www.ncbi.nlm.nih.gov/pubmed/26485614) 
