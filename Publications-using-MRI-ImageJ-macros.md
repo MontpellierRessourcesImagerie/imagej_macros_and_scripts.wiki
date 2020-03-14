@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Endo, M., Tanaka, Y., Otsuka, M., and Minami, Y. (2020). [E2F1‐Ror2 signaling mediates coordinated transcriptional regulation to promote G1/S phase transition in bFGF‐stimulated NIH/3T3 fibroblasts](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.201902849R). FASEB J. 34, 3413–3428.
+
 1. Lucchetti, D., Colella, F., Perelli, L., Ricciardi-Tenore, C., Calapà, F., Fiori, M.E., Carbone, F., De Maria, R., and Sgambato, A. (2020). [CD147 Promotes Cell Small Extracellular Vesicles Release during Colon Cancer Stem Cells Differentiation and Triggers Cellular Changes in Recipient Cells](https://www.mdpi.com/2072-6694/12/2/260/htm). Cancers 12, 260.
 
 1. Liu, Z., Dai, X., Zhang, H., Shi, R., Hui, Y., Jin, X., Zhang, W., Wang, L., Wang, Q., Wang, D., et al. (2020). [Gut microbiota mediates intermittent-fasting alleviation of diabetes-induced cognitive impairment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7029019/). Nat Commun 11, 855.
