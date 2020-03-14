@@ -93,6 +93,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. Caratti, G., Iqbal, M., Hunter, L., Kim, D., Wang, P., Vonslow, R.M., Begley, N., Tetley, A.J., Woodburn, J.L., Pariollaud, M., et al. (2018). [REVERBa couples the circadian clock to hepatic glucocorticoid action](https://www.jci.org/articles/view/96138). Journal of Clinical Investigation 128, 4454–4471.
 
+1. Steven S. Doerstling (2017). [Comprehensive molecular characterization of surgical vs. dietary weight loss: impact on mammary tumor burden](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=53&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAJ6BAgCEAE&url=https%3A%2F%2Fpdfs.semanticscholar.org%2F9351%2Fb95b1de347f1a484550c7e873cc199d2d810.pdf&usg=AOvVaw3fKsvsKVVqi_aFYTF_tqRJ). The University of North Carolina at Chapel Hill.
+
 1. Colitti, M., Pošćić, N., and Stefanon, B. (2017). [Proliferation and apoptosis in subcutaneous adipose tissue of lactating cows with different genetic merit for milk yield.](http://www.sciencedirect.com/science/article/pii/S0040816616302087), Tissue and Cell 49, 72–77.
 
 1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=#!). Molecular Nutrition & Food Research 61, 1600717.
