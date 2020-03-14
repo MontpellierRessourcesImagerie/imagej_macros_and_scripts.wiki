@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Yuan, T., Chu, C., Shi, R., Cui, T., Zhang, X., Zhao, Y., Shi, X., Hui, Y., Pan, J., Qian, R., et al. (2019). [ApoE-Dependent Protective Effects of Sesamol on High-Fat Diet-Induced Behavioral Disorders: Regulation of the Microbiome-Gut–Brain Axis](https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.9b01436). J. Agric. Food Chem. 67, 6190–6201.
+
 1. Yu, S., Steuer Costa, W., Liewald, J.F., Shao, J., and Gottschalk, A. (2019). [Synapsin is required for dense core vesicle capture and cAMP-dependent neuropeptide release](https://www.biorxiv.org/content/10.1101/838953v1) (Neuroscience).
 
 1. Lundby, A., Franciosa, G., Emdal, K.B., Refsgaard, J.C., Gnosa, S.P., Bekker-Jensen, D.B., Secher, A., Maurya, S.R., Paul, I., Mendez, B.L., et al. (2019). [Oncogenic Mutations Rewire Signaling Pathways by Switching Protein Recruitment to Phosphotyrosine Sites](https://www.cell.com/cell/fulltext/S0092-8674(19)31014-1?rss=yes). Cell 179, 543-560.e26.
