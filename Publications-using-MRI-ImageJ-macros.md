@@ -12,6 +12,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. 1. Aijaz, A., Teryek, M., Goedken, M., Polunas, M., and Olabisi, R.M. (2019). [Coencapsulation of ISCs and MSCs Enhances Viability and Function of both Cell Types for Improved Wound Healing](https://link.springer.com/article/10.1007/s12195-019-00582-3). Cel. Mol. Bioeng. 12, 481–493.
+
 1. Rabacal, W., Schweitzer, F., Rayens, E., Tarantelli, R., Whang, P., Jimenez, V.C., Outwater, J.A., and Norris, K.A. (2019). [Statin treatment prevents the development of pulmonary arterial hypertension in a nonhuman primate model of HIV-associated PAH](https://www.nature.com/articles/s41598-019-55301-9). Sci Rep 9, 19832.
 
 1. Ishiuchi, T., Ohishi, H., Sato, T., Kamimura, S., Yorino, M., Abe, S., Suzuki, A., Wakayama, T., Suyama, M., and Sasaki, H. (2019). [Zfp281 Shapes the Transcriptome of Trophoblast Stem Cells and Is Essential for Placental Development](https://www.sciencedirect.com/science/article/pii/S2211124719304930). Cell Reports 27, 1742-1754.e6.
