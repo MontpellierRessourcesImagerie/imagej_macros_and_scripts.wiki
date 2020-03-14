@@ -48,6 +48,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Schäfer, A., Gjerga, E., Welford, R.W., Renz, I., Lehembre, F., Groenen, P.M., Saez‐Rodriguez, J., Aebersold, R., and Gstaiger, M. (2019). [Elucidating essential kinases of endothelin signalling by logic modelling of phosphoproteomics data](https://www.embopress.org/doi/10.15252/msb.20198828). Mol Syst Biol 15.
 
+1. Ryan, H.A., Hirakawa, S., Yang, E., Zhou, C., and Xiao, S. (2018). [High-Voltage, Multiphasic, Nanosecond Pulses to Modulate Cellular Responses](https://ieeexplore.ieee.org/document/8293833). IEEE Trans. Biomed. Circuits Syst. 12, 338–350.
+
 1. Grunden, Amy Michele, Sederoff, Heike, Smith, Caroline Michael, and Aslett, Lola Denise (2018). [METHODS AND COMPOSITIONS FOR ENHANCED BIOMASS PRODUCTION AND INCREASED ABIOTIC STRESS TOLERANCE](http://www.freepatentsonline.com/y2018/0168120.html)., United States Patent Application 20180168120, NORTH CAROLINA STATE UNIVERSITY
 
 1. H. A. Ryan, S. Hirakawa, E. Yang, C. Zhou and S. Xiao, [High-Voltage, Multiphasic, Nanosecond Pulses to Modulate Cellular Responses](https://ieeexplore.ieee.org/document/8293833), in IEEE Transactions on Biomedical Circuits and Systems, vol. 12, no. 2, pp. 338-350, April 2018.
