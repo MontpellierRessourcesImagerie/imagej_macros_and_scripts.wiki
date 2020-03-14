@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Li, P., Butcher, N.J., and Minchin, R.F. (2020). [Effect arylamine N-acetyltransferase 1 on morphology, adhesion, migration, and invasion of MDA-MB-231 cells: role of matrix metalloproteinases and integrin αV](https://www.tandfonline.com/doi/full/10.1080/19336918.2019.1710015). Cell Adhesion & Migration 14, 1–11.
+
 1. Hámori, L., Kudlik, G., Szebényi, K., Kucsma, N., Szeder, B., Póti, Á., Uher, F., Várady, G., Szüts, D., Tóvári, J., et al. (2020). [Establishment and Characterization of a Brca1−/−, p53−/− Mouse Mammary Tumor Cell Line](https://www.mdpi.com/1422-0067/21/4/1185/htm). IJMS 21, 1185.
 
 1. Endo, M., Tanaka, Y., Otsuka, M., and Minami, Y. (2020). [E2F1‐Ror2 signaling mediates coordinated transcriptional regulation to promote G1/S phase transition in bFGF‐stimulated NIH/3T3 fibroblasts](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.201902849R). FASEB J. 34, 3413–3428.
