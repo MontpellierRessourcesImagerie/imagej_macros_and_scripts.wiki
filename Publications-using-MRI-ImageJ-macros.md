@@ -16,6 +16,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Bloch, E., Sikorski, E.L., Pontoriero, D., Day, E.K., Berger, B.W., Lazzara, M.J., and Thévenin, D. (2019).  [Disrupting the transmembrane domain–mediated oligomerization of protein tyrosine phosphatase receptor J inhibits EGFR-driven cancer cell phenotypes](https://www.jbc.org/content/early/2019/11/01/jbc.RA119.010229). J. Biol. Chem. 294, 18796–18806.
+
 1. Johanna De Vestele (2019). [MEASURING THE CELLULAR RESPONSE OF MEAT-RELATED COMPONENTS ON HCT-COLON CANCER CELLS USING IN VITRO ASSAYS](https://lib.ugent.be/fulltxt/RUG01/002/791/226/RUG01-002791226_2019_0001_AC.pdf). Universiteit Gent.
 
 1. Samantha Hain (2019). [The Roles of CXCR4 and CXCR7 in Melanocyte and Melanoma Motility](http://scholarworks.csun.edu/handle/10211.3/213151). Master of Science in Biology. CALIFORNIA STATE UNIVERSITY.
