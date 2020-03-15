@@ -131,6 +131,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
 
+1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
+
 1. Steven S. Doerstling (2017). [Comprehensive molecular characterization of surgical vs. dietary weight loss: impact on mammary tumor burden](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=53&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAJ6BAgCEAE&url=https%3A%2F%2Fpdfs.semanticscholar.org%2F9351%2Fb95b1de347f1a484550c7e873cc199d2d810.pdf&usg=AOvVaw3fKsvsKVVqi_aFYTF_tqRJ). The University of North Carolina at Chapel Hill.
 
 1. Porter, K.M. (2018). [Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology](https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1). Apollo - University of Cambridge Repository.
