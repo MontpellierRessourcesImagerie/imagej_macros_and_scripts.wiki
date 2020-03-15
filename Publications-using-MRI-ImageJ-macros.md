@@ -16,6 +16,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Hashimoto, Y., Shiina, M., Dasgupta, P., Kulkarni, P., Kato, T., Wong, R.K., Tanaka, Y., Shahryari, V., Maekawa, S., Yamamura, S., et al. (2019). [Upregulation of miR-130b Contributes to Risk of Poor Prognosis and Racial Disparity in African-American Prostate Cancer](https://cancerpreventionresearch.aacrjournals.org/content/early/2019/07/02/1940-6207.CAPR-18-0509). Cancer Prev Res 12, 585–598.
+
 1. Jain, M., Dhanesha, N., Doddapattar, P., Chorawala, M.R., Nayak, M.K., Cornelissen, A., Guo, L., Finn, A.V., Lentz, S.R., and Chauhan, A.K. (2019). [Smooth muscle cell–specific fibronectin-EDA mediates phenotypic switching and neointimal hyperplasia](https://www.jci.org/articles/view/124708#B57). Journal of Clinical Investigation 130, 295–314.
 
 1. Fink, A.F., Ciliberti, G., Popp, R., Sirait-Fischer, E., Frank, A.-C., Fleming, I., Sekar, D., Weigert, A., and Brüne, B. (2019). [IL27Rα Deficiency Alters Endothelial Cell Function and Subverts Tumor Angiogenesis in Mammary Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.01022/full). Front. Oncol. 9, 1022.
