@@ -24,8 +24,8 @@ Left-click the button to run the tool on the current image. Right-click the butt
 
 ![dhe-options.png](http://dev.mri.cnrs.fr/attachments/download/2194/dhe-options.png)
 
- * number of bins - the number of bins of the histogram when the input is an image
- * epsilon - a small number used to determine if the sum of the counts in the histogram is close enough to one to consider it normalized
- * bin column - the column containing the bin-starts when running on a table
- * count column - the column containing the counts when running on a table
- * auto - the auto is selected the bin- and count columns are found automatically (either ``bin start`` or ``index`` and ``count``)
+ * ``number of bins`` - the number of bins of the histogram when the input is an image
+ * ``epsilon`` - a small number used to determine if the sum of the counts in the histogram is close enough to one to consider it normalized
+ * ``bin column`` - the column containing the bin-starts when running on a table
+ * ``count column`` - the column containing the counts when running on a table
+ * ``auto`` - when auto is selected the bin- and count columns are found automatically (either ``bin start`` or ``index`` and ``count``)
