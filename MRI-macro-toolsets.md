@@ -30,6 +30,6 @@
 
 ### Single Plugin Tools
 
-1. Find_and_Subtract_Background_Tool
+1. [[Find_and_Subtract_Background_Tool]]
 
 ### Acquisition
