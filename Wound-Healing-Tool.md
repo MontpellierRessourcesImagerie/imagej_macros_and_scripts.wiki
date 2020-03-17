@@ -1,0 +1,230 @@
+# Wound Healing Tool
+
+The *MRI Wound Healing Tool* can be used to analyze scratch assays. It measures the area of a wound in a cellular tissue on a stack of images representing a time-series. An example image can be found [here](http://dev.mri.cnrs.fr/attachments/323/wound_healing.tif). An example image for the find-edges method (see below) can be found [here](http://dev.mri.cnrs.fr/attachments/464/t_003.tif). 
+
+
+## Getting Started
+
+To install the tools, drag the link [MRI_Wound_Healing_Tool.ijm](http://dev.mri.cnrs.fr/attachments/download/1992/MRI_Wound_Healing_Tool.ijm) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation and restart ImageJ.
+
+
+Select the MRI Wound Healing Tool toolset from the >> button of the ImageJ launcher.
+
+![Wound_Healing-Tool.png](http://dev.mri.cnrs.fr/attachments/download/321/Wound_Healing-Tool.png)
+
+* the first button opens this help-page. 
+* the *m* button starts the measurement on the active stack
+
+## Options
+
+By right-clicking on the *m* button you can open the options dialog.
+
+![wound_healing_options.png](http://dev.mri.cnrs.fr/attachments/download/1820/wound_healing_options.png)
+
+* *method:* You can choose between a *variance* based method and a method based on *find edges*. Note that for *find edges* the parameters variance-filter-radius and threshold are not taken into account.
+* *variance filter radius:* The radius of the variance filter that is applied to separate the zone occupied by tissue from the empty zone. The radius must be big enough so that the variance due to the tissue plays a role compared to the variance of the noise in the image. Note that the calculation time becomes longer with a bigger radius.
+* *threshold* The image resulting from the variance filter is converted to a mask by applying the given threshold. If the input images are 16bit the threshold 1 will probably work. 
+* *radius open* This operation will close holes in the tissue. It must be big enough to close small holes in the tissue and small enough to not close the area of the wound in later images.
+* *min. size* Minimum size from which on the wound is taken into account. This excludes small remaining holes in the tissue. 
+* *ignore spatial calibration* If checked the measurements will be in pixel otherwise the spatial calibration of the image if any is used.
+
+## Hints
+
+* In ImageJ, select _Analyze>Set Measurements_ to select the features you want to measure. You should at least select _area_ and _Display_ _label_.
+* It can happen that the result at one time-point consists of more then one area. You can recognize it because they have the same number in the column _slice_ of the results table. To get the total area for one time-point you need to add all the surfaces measured for that time-point
+* Make sure that the option *Black background* is set in dialog accesible via the menu Process>Binary>options.... Without this option the tool will not work correctly.
+
+## Results
+
+![wound-healing-res01.png](http://dev.mri.cnrs.fr/attachments/download/324/wound-healing-res01.png) ![wound-healing-res02.png](http://dev.mri.cnrs.fr/attachments/download/325/wound-healing-res02.png) 
+![wound-healing-res03.png](http://dev.mri.cnrs.fr/attachments/download/326/wound-healing-res03.png)
+
+## See also
+
+* [Wound Healing Coherency Tool](http://dev.mri.cnrs.fr/projects/imagej-macros/wiki/Wound_Healing_Coherency_Tool)
+
+## Other (third party) software for scratch assay analysis
+
+* [ScratchAssayAnalyzer](http://mitobo.informatik.uni-halle.de/index.php/Applications/ScratchAssayAnalyzer) in [MiToBo - A microscope image analysis toolbox](http://mitobo.informatik.uni-halle.de/index.php/Main_Page)
+* [Robust quantitative scratch assay](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4848397/) runs in Matlab or Octave
+* [TScratch](https://www.future-science.com/doi/10.2144/000113083), Matlab with Windows and Mac binaries
+
+## Publications using this tool
+
+1. Carlsson, E., Supharattanasitthi, W., Jackson, M., and Paraoan, L. (2020). [Increased Rate of Retinal Pigment Epithelial Cell Migration and Pro-Angiogenic Potential Ensuing From Reduced Cystatin C Expression](https://www.ncbi.nlm.nih.gov/pubmed/32049341). Invest. Ophthalmol. Vis. Sci. 61, 9.
+
+1. Nguyen, H.M.-H., Torres, J.A., Agrawal, S., and Agrawal, A. (2020). [Nicotine Impairs the Response of Lung Epithelial Cells to IL-22. Mediators of Inflammation](https://www.hindawi.com/journals/mi/2020/6705428/), 2020, 1–9.
+
+1. Li, P., Butcher, N.J., and Minchin, R.F. (2020). [Effect arylamine N-acetyltransferase 1 on morphology, adhesion, migration, and invasion of MDA-MB-231 cells: role of matrix metalloproteinases and integrin αV](https://www.tandfonline.com/doi/full/10.1080/19336918.2019.1710015). Cell Adhesion & Migration 14, 1–11.
+
+1. Hámori, L., Kudlik, G., Szebényi, K., Kucsma, N., Szeder, B., Póti, Á., Uher, F., Várady, G., Szüts, D., Tóvári, J., et al. (2020). [Establishment and Characterization of a Brca1−/−, p53−/− Mouse Mammary Tumor Cell Line](https://www.mdpi.com/1422-0067/21/4/1185/htm). IJMS 21, 1185.
+
+1. Li, J., Cheng, D., Zhu, M., Yu, H., Pan, Z., Liu, L., Geng, Q., Pan, H., Yan, M., and Yao, M. (2019). [OTUB2 stabilizes U2AF2 to promote the Warburg effect and tumorigenesis via the AKT/mTOR signaling pathway in non-small cell lung cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332791/). Theranostics 9, 179–195.
+
+1. Bloch, E., Sikorski, E.L., Pontoriero, D., Day, E.K., Berger, B.W., Lazzara, M.J., and Thévenin, D. (2019).  [Disrupting the transmembrane domain–mediated oligomerization of protein tyrosine phosphatase receptor J inhibits EGFR-driven cancer cell phenotypes](https://www.jbc.org/content/early/2019/11/01/jbc.RA119.010229). J. Biol. Chem. 294, 18796–18806.
+
+1. Johanna De Vestele (2019). [MEASURING THE CELLULAR RESPONSE OF MEAT-RELATED COMPONENTS ON HCT-COLON CANCER CELLS USING IN VITRO ASSAYS](https://lib.ugent.be/fulltxt/RUG01/002/791/226/RUG01-002791226_2019_0001_AC.pdf). Universiteit Gent.
+
+1. Samantha Hain (2019). [The Roles of CXCR4 and CXCR7 in Melanocyte and Melanoma Motility](http://scholarworks.csun.edu/handle/10211.3/213151. Master of Science in Biology). CALIFORNIA STATE UNIVERSITY.
+
+1. Harmati, M., Gyukity-Sebestyen, E., Dobra, G., Janovak, L., Dekany, I., Saydam, O., Hunyadi-Gulyas, E., Nagy, I., Farkas, A., Pankotai, T., et al. (2019). [Small extracellular vesicles convey the stress-induced adaptive responses of melanoma cells](https://www.nature.com/articles/s41598-019-51778-6). Sci Rep 9, 15329.
+
+1. Hashimoto, Y., Shiina, M., Dasgupta, P., Kulkarni, P., Kato, T., Wong, R.K., Tanaka, Y., Shahryari, V., Maekawa, S., Yamamura, S., et al. (2019). [Upregulation of miR-130b Contributes to Risk of Poor Prognosis and Racial Disparity in African-American Prostate Cancer](https://cancerpreventionresearch.aacrjournals.org/content/early/2019/07/02/1940-6207.CAPR-18-0509). Cancer Prev Res 12, 585–598.
+
+1. Jain, M., Dhanesha, N., Doddapattar, P., Chorawala, M.R., Nayak, M.K., Cornelissen, A., Guo, L., Finn, A.V., Lentz, S.R., and Chauhan, A.K. (2019). [Smooth muscle cell–specific fibronectin-EDA mediates phenotypic switching and neointimal hyperplasia](https://www.jci.org/articles/view/1247081.B57). Journal of Clinical Investigation 130, 295–314.
+
+1. Kim, K.Y., Yoon, M., Cho, Y., Lee, K.-H., Park, S., Lee, S., Choi, S.-Y., Lee, D., Yang, C., Cho, E.H., et al. (2019). [Targeting metastatic breast cancer with peptide epitopes derived from autocatalytic loop of Prss14/ST14 membrane serine protease and with monoclonal antibodies](https://jeccr.biomedcentral.com/articles/10.1186/s13046-019-1373-y). J Exp Clin Cancer Res 38, 363.
+
+1. Torrens-Mas, M., Hernández-López, R., Pons, D.-G., Roca, P., Oliver, J., and Sastre-Serra, J. (2019). [Sirtuin 3 silencing impairs mitochondrial biogenesis and metabolism in colon cancer cells](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00112.2019%40apsselect.2019.6.issue-8?journalCode=apsselect). American Journal of Physiology-Cell Physiology 317, C398–C404.
+
+1. Fink, A.F., Ciliberti, G., Popp, R., Sirait-Fischer, E., Frank, A.-C., Fleming, I., Sekar, D., Weigert, A., and Brüne, B. (2019). [IL27Rα Deficiency Alters Endothelial Cell Function and Subverts Tumor Angiogenesis in Mammary Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.01022/full). Front. Oncol. 9, 1022.
+
+1. Juárez-Cruz, J.C., Zuñiga-Eulogio, M.D., Olea-Flores, M., Castañeda-Saucedo, E., Mendoza-Catalán, M.Á., Ortuño-Pineda, C., Moreno-Godínez, M.E., Villegas-Comonfort, S., Padilla-Benavides, T., and Navarro-Tito, N. (2019). [Leptin induces cell migration and invasion in a FAK-Src- dependent manner in breast cancer cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6893313/), Cell Biology.
+
+1. Persson, S.T., Ekström, S., Papareddy, P., and Herwald, H. (2019). [Cold Atmospheric Plasma Disarms M1 Protein, an Important Streptococcal Virulence Factor](https://www.karger.com/Article/FullText/502959). J Innate Immun 1–14.
+
+1. Gong, S., Qu, X., Yang, S., Zhou, S., Li, P., and Zhang, Q. (2019). [RFC3 induces epithelial‑mesenchymal transition in lung adenocarcinoma cells through the Wnt/β‑catenin pathway and possesses prognostic value in lung adenocarcinoma](https://www.ncbi.nlm.nih.gov/pubmed/31661124). Int J Mol Med.
+
+1. Roca-Lema, D., Martinez-Iglesias, O., Portela, C.F. de A., Rodríguez-Blanco, A., Valladares-Ayerbes, M., Díaz-Díaz, A., Casas-Pais, A., Prego, C., and Figueroa, A. (2019). [In Vitro Anti-proliferative and Anti-invasive Effect of Polysaccharide-rich Extracts from Trametes Versicolor and Grifola Frondosa in Colon Cancer Cells](https://www.medsci.org/v16p0231.htm). Int. J. Med. Sci. 16, 231–240.
+
+1. Altemus, M.A., Goo, L.E., Little, A.C., Yates, J.A., Cheriyan, H.G., Wu, Z.F., and Merajver, S.D. (2019). [Breast cancers utilize hypoxic glycogen stores via PYGB, the brain isoform of glycogen phosphorylase, to promote metastatic phenotypes](https://www.ncbi.nlm.nih.gov/pubmed/31536495). PLoS ONE 14, e0220973.
+
+1. Aijaz, A., Teryek, M., Goedken, M., Polunas, M., and Olabisi, R.M. (2019). [Coencapsulation of ISCs and MSCs Enhances Viability and Function of both Cell Types for Improved Wound Healing](https://link.springer.com/article/10.1007/s12195-019-00582-3). Cel. Mol. Bioeng. 12, 481–493.
+
+1. Garivet, G., Hofer, W., Konitsiotis, A., Klein, C., Kaiser, N., Mejuch, T., Fansa, E., Alsaabi, R., Wittinghofer, A., Bastiaens, P.I.H., et al. (2019). [Small-Molecule Inhibition of the UNC-Src Interaction Impairs Dynamic Src Localization in Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=55&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAR6BAgHEAE&url=https%3A%2F%2Fpure.mpg.de%2Frest%2Fitems%2Fitem_3046150%2Fcomponent%2Ffile_3046664%2Fcontent&usg=AOvVaw0b5cEiNiTj3_AAebcf5q3k). Cell Chemical Biology 26, 842-851.e7.
+
+1. Marques, M.C., Albuquerque, I.S., Vaz, S.H., and Bernardes, G.J.L. (2019). [Overexpression of osmosensitive Ca 2+-activated channel TMEM63B promotes migration in HEK293T cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=24&ved=2ahUKEwic3baHiZvoAhVfA2MBHeZNC0A4FBAWMAN6BAgEEAE&url=https%3A%2F%2Fwww.biorxiv.org%2Fcontent%2Fbiorxiv%2Fearly%2F2019%2F05%2F02%2F626010.full.pdf&usg=AOvVaw3Z-xBEaUn81eq42ZUKleS1), Biochemistry.
+
+1. Capdevielle, C., Desplat, A., Charpentier, J., Saggliocco, F., Thiebaud, P., Thézé, N., Fédou, S., Hooks, K.B., Silvestri, R., Guyonnet-Duperat, V., et al. (2019). [HDAC inhibition induces expression of scaffolding proteins critical for tumor progression in pediatric glioma: focus on EBP50 and IRSp53](https://academic.oup.com/neuro-oncology/advance-article-abstract/doi/10.1093/neuonc/noz215/5618834?redirectedFrom=fulltext). Neuro-Oncology noz215.
+
+1. Lundby, A., Franciosa, G., Emdal, K.B., Refsgaard, J.C., Gnosa, S.P., Bekker-Jensen, D.B., Secher, A., Maurya, S.R., Paul, I., Mendez, B.L., et al. (2019). [Oncogenic Mutations Rewire Signaling Pathways by Switching Protein Recruitment to Phosphotyrosine Sites](https://www.cell.com/cell/fulltext/S0092-8674(19)31014-1?rss=yes). Cell 179, 543-560.e26.
+
+1. Davis, J.B., Krishna, S.S., Abi Jomaa, R., Duong, C.T., Espina, V., Liotta, L.A., and Mueller, C. (2019). [A new model isolates glioblastoma clonal interactions and reveals unexpected modes for regulating motility, proliferation, and drug resistance](https://www.nature.com/articles/s41598-019-53850-7). Sci Rep 9, 17380.
+
+1. Pavlovic, N., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2019). [Blocking IRE1a;-endoribonuclease activity in hepatic stellate cells decreases tumor cell proliferation and metastasis in hepatocellular carcinoma](https://www.biorxiv.org/content/10.1101/826453v1.full),  Cancer Biology.
+
+1. Michel, M., Hollenbach, M., Pohl, S., Ripoll, C., and Zipprich, A. (2019). [Inhibition of Glyoxalase-I Leads to Reduced Proliferation, Migration and Colony Formation, and Enhanced Susceptibility to Sorafenib in Hepatocellular Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.00785/full). Front. Oncol. 9, 785.
+
+1. Yasi, E.A., Allen, A.A., Sugianto, W., and Peralta-Yahya, P. (2019). [Identification of Three Antimicrobials Activating Serotonin Receptor 4 in Colon Cells](https://pubs.acs.org/doi/full/10.1021/acssynbio.9b00310). ACS Synth. Biol. acssynbio.9b00310.
+
+1. Marzoq, A.J., Mustafa, S.A., Heidrich, L., Hoheisel, J.D., and Alhamdani, M.S.S. (2019). [Impact of the secretome of activated pancreatic stellate cells on growth and differentiation of pancreatic tumour cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6438963/). Sci Rep 9, 5303.
+
+1. Schäfer, A., Gjerga, E., Welford, R.W., Renz, I., Lehembre, F., Groenen, P.M., Saez‐Rodriguez, J., Aebersold, R., and Gstaiger, M. (2019). [Elucidating essential kinases of endothelin signalling by logic modelling of phosphoproteomics data](https://www.embopress.org/doi/10.15252/msb.20198828). Mol Syst Biol 15.
+
+1. Venturi, G., Gomes Ferreira, I., Pucci, M., Ferracin, M., Malagolini, N., Chiricolo, M., and Dall’Olio, F. (2019). [Impact of sialyltransferase ST6GAL1 overexpression on different colon cancer cell types](https://academic.oup.com/glycob/article-abstract/29/10/684/5533448). Glycobiology 29, 684–695.
+
+1. Fang, L.-W., Kao, Y.-H., Chuang, Y.-T., Huang, H.-L., and Tai, T.-S. (2019). [Ets-1 enhances tumor migration through regulation of CCR7 expression](http://www.bmbreports.org/journal/view.html?uid=1410&vmd=Full). BMB Rep. 52, 548–553.
+
+1. Fenu, M., Bettermann, T., Vogl, C., Darwish-Miranda, N., Schramel, J., Jenner, F., and Ribitsch, I. (2019). [A novel magnet-based scratch method for standardisation of wound-healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6718675/). Sci Rep 9, 12625.
+
+1. Abdallah, S., Abu-Reidah, I., Mousa, A., and Abdel-Latif, T. (2019). [Rhus coriaria (sumac) extract reduces migration capacity of uterus cervix cancer cells.](https://www.sciencedirect.com/science/article/pii/S0102695X19300547), Revista Brasileira de Farmacognosia S0102695X19300547.
+
+1. Yagnik, G., Rutowski, M.J., Shah, S.S., and Aghi, M.K. (2019). [Stratifying nonfunctional pituitary adenomas into two groups distinguished by macrophage subtypes](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path[]=26775&path[]=83195). Oncotarget 10.
+
+1. Bashari, M.H., Huda, F., Tartila, T.S., Shabrina, S., Putri, T., Qomarilla, N., Atmaja, H., Subhan, B., Sudji, I.R., and Meiyanto, E. (2019). [Bioactive Compounds in the Ethanol Extract of Marine Sponge Stylissa carteri Demonstrates Potential Anti-Cancer Activity in Breast Cancer Cells](http://journal.waocp.org/article_86807_cd42585884b6645b3c32e401648270d7.pdf). Asian Pac J Cancer Prev 20, 1199–1206.
+
+1. Stafman, L.L., Waldrop, M.G., Williams, A.P., Aye, J.M., Stewart, J.E., Mroczek-Musulman, E., Yoon, K.J., Whelan, K., and Beierle, E.A. (2019). [The Presence of PIM3 Increases Hepatoblastoma Tumorigenesis and Tumor Initiating Cell Phenotype and is Associated with Decreased Patient Survival](https://www.sciencedirect.com/science/article/pii/S0022346819301708). Journal of Pediatric Surgery.
+
+1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
+
+1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104). Science Repository Oü.
+
+1. Brissos, R.F., Clavero, P., Gallen, A., Grabulosa, A., Barrios, L.A., Caballero, A.B., Korrodi-Gregório, L., Pérez-Tomás, R., Muller, G., Soto-Cerrato, V., et al. (2018). [Highly Cytotoxic Ruthenium(II)-Arene Complexes from Bulky 1-Pyrenylphosphane Ligands](https://pubs.acs.org/doi/10.1021/acs.inorgchem.8b02541). Inorg. Chem. 57, 14786–14797.
+
+1. Lasiste, J.M., Zoroquiain, P., Miyamoto, D., and Burnier, M. (2018). [Metformin activity in an in vitro model of posterior capsule opacification](http://journals.sfu.ca/paao/index.php/journal/article/view/511/pdf). Vision Pan-America, The Pan-American Journal of Ophthalmology 17, 105–112.
+
+1. Jessica Warrington (2018). [The Role of Receptor Activity Modifying Protein 1 in Prostate Cancer](http://etheses.whiterose.ac.uk/20913/). PhD thesis. University of Sheffield.
+
+1. Asiri, A., Toss, M.S., Raposo, T.P., Akhlaq, M., Thorpe, H., Alfahed, A., Asiri, A., and Ilyas, M. (2018). [The Cten signalling pathway stabilises Src protein to promote Epithelial-Mesenchymal Transition (EMT) in colorectal cancer](https://www.biorxiv.org/content/early/2018/10/31/458109.full.pdf). BioRxiv.
+
+1. Anne Lewis Carlton (2018). [The role of CBFβ in ovarian cancer](https://libraetd.lib.virginia.edu/downloads/9s161667m?filename=1_Carlton_Anne_2018_PHD.pdf). University of Virginia.
+
+1. Walerych, D., Pruszko, M., Zyla, L., Wezyk, M., Gaweda-Walerych, K., and Zylicz, A. (2018). [Wild-type p53 oligomerizes more efficiently than p53 hot-spot mutants and overcomes mutant p53 gain-of-function via a &quot;dominant-positive&quot; mechanism](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=25944&path%5B%5D=80970). Oncotarget 9.
+
+1. Accornero, P., Martignani, E., Miretti, S., and Baratta, M. (2018). [Murine and Human Mammary Cancer Cell Lines: Functional Tests](http://b-ok.cc/book/3573465/e13404). In Epithelial Cell Culture, M. Baratta, ed. (New York, NY: Springer New York), pp. 169–183.
+
+1. Daniel, B., Nagy, G., Czimmerer, Z., Horvath, A., Hammers, D.W., Cuaranta-Monroy, I., Poliska, S., Tzerpos, P., Kolostyak, Z., Hays, T.T., et al. (2018). [The Nuclear Receptor PPARγ Controls Progressive Macrophage Polarization as a Ligand-Insensitive Epigenomic Ratchet of Transcriptional Memory](https://www.mdc-berlin.de/research/publications/nuclear-receptor-pparg-controls-progressive-macrophage-polarization-ligand). Immunity 49, 615-626.e6.
+
+1. Carlton, A.L., Illendula, A., Gao, Y., Llaneza, D.C., Boulton, A., Shah, A., Rajewski, R.A., Landen, C.N., Wotton, D., and Bushweller, J.H. (2018). [Small molecule inhibition of the CBFβ/RUNX interaction decreases ovarian cancer growth and migration through alterations in genes related to epithelial-to-mesenchymal transition](https://www.gynecologiconcology-online.net/article/S0090-8258(18)30174-4/pdf). Gynecologic Oncology 149, 350–360.
+
+1. Stamm, A., Strauß, S., Vogt, P., Scheper, T., and Pepelanova, I. (2018). [Positive in vitro wound healing effects of functional inclusion bodies of a lipoxygenase from the Mexican axolotl](https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-018-0904-0). Microbial Cell Factories 17.
+
+1. Berning, P., Schaefer, C., Clemens, D., Korsching, E., Dirksen, U., and Potratz, J. (2018). [The CXCR4 antagonist plerixafor (AMD3100) promotes proliferation of Ewing sarcoma cell lines in vitro and activates receptor tyrosine kinase signaling](https://biosignaling.biomedcentral.com/track/pdf/10.1186/s12964-018-0233-2). Cell Communication and Signaling 16.
+
+1. Prestigiacomo, V., and Suter-Dick, L. (2018). [Nrf2 protects stellate cells from Smad-dependent cell activation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054401/). PLOS ONE 13, e0201044.
+
+1. Leifheit-Nestler, M., Kirchhoff, F., Nespor, J., Richter, B., Soetje, B., Klintschar, M., Heineke, J., and Haffner, D. (2018). [Fibroblast growth factor 23 is induced by an activated renin–angiotensin–aldosterone system in cardiac myocytes and promotes the pro-fibrotic crosstalk between cardiac myocytes and fibroblasts](https://academic.oup.com/ndt/article-abstract/33/10/1722/4841773). Nephrology Dialysis Transplantation, 33, 1722–1734.
+
+1. Hopkins, B.L., Nadler, M., Skoko, J.J., Bertomeu, T., Pelosi, A., Shafaei, P.M., Levine, K., Schempf, A., Pennarun, B., Yang, B., et al. (2018). [A Peroxidase Peroxiredoxin 1-Specific Redox Regulation of the Novel FOXO3 microRNA Target let-7](https://dash.harvard.edu/bitstream/handle/1/34868804/5695745.pdf?sequence=1). Antioxidants & Redox Signaling 28, 62–77.
+
+1. Saini, M., Verma, A., and Mathew, S.J. (2018). [SPRY2 is a novel MET interactor that regulates metastatic potential and differentiation in rhabdomyosarcoma](https://www.ncbi.nlm.nih.gov/pubmed/29445192). Cell Death & Disease 9.
+
+1. Fung, E., Richter, C., Yang, H., Schäffer, I., Fischer, R., Kessler, B.M., Bassermann, F., and D’Angiolella, V. (2018). [FBXL13 directs the proteolysis of CEP192 to regulate centrosome homeostasis and cell migration](http://embor.embopress.org/content/early/2018/01/18/embr.201744799). EMBO Reports e44799.
+
+1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unaut#!divAbstract). Nanoscale 9, 11222–11230.
+
+1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/15/11/1598). Molecular Cancer Research 15, 1598–1607.
+
+1. Sun, X., Wang, S.C., Wei, Y., Luo, X., Jia, Y., Li, L., Gopal, P., Zhu, M., Nassour, I., Chuang, J.-C., et al. (2017). [Arid1a Has Context-Dependent Oncogenic and Tumor Suppressor Functions in Liver Cancer](http://www.cell.com/cancer-cell/abstract/S1535-6108(17)30460-9). Cancer Cell 32, 574–589.e6.
+
+1. Castañón, E., Soltermann, A., López, I., Román, M., Ecay, M., Collantes, M., Redrado, M., Baraibar, I., López-Picazo, J.M., Rolfo, C., et al. (2017). [The inhibitor of differentiation-1 ( Id1 ) enables lung cancer liver colonization through activation of an EMT program in tumor cells and establishment of the pre-metastatic niche](https://www.sciencedirect.com/science/article/pii/S0304383517303427). Cancer Letters 402, 43–51.
+
+1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
+
+1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/early/2017/08/28/1541-7786.MCR-17-0174). Molecular Cancer Research 15, 1598–1607.
+
+1. Duanduan Cong (2017). [Identification of functional single nucleotide polymorphisms (SNPs) in High Risk-Human Papillomavirus (HR-HPV) related diseases](https://www.era.lib.ed.ac.uk/handle/1842/31174). The University of Edinburgh.
+
+1. Auer, S., Rinnerthaler, M., Bischof, J., Streubel, M.K., Breitenbach-Koller, H., Geisberger, R., Aigner, E., Cadamuro, J., Richter, K., Sopjani, M., et al. (2017). [The Human NADPH Oxidase, Nox4, Regulates Cytoskeletal Organization in Two Cancer Cell Lines](https://www.frontiersin.org/articles/10.3389/fonc.2017.00111/full), HepG2 and SH-SY5Y. Frontiers in Oncology 7.
+
+1. Kabała-Dzik, A., Rzepecka-Stojko, A., Kubina, R., Jastrzębska-Stojko, Ż., Stojko, R., Wojtyczka, R., and Stojko, J. (2017). [Migration Rate Inhibition of Breast Cancer Cells Treated by Caffeic Acid and Caffeic Acid Phenethyl Ester: An In Vitro Comparison Study](https://www.mdpi.com/2072-6643/9/10/1144/pdf). Nutrients 9, 1144.
+
+1. Juneja, M., Kobelt, D., Walther, W., Voss, C., Smith, J., Specker, E., Neuenschwander, M., Gohlke, B.-O., Dahlmann, M., Radetzki, S., et al. (2017). [Statin and rottlerin small-molecule inhibitors restrict colon cancer progression and metastasis via MACC1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453412/). PLOS Biology 15, e2000784.
+
+1. Morry, J., Ngamcherdtrakul, W., Gu, S., Reda, M., Castro, D.J., Sangvanich, T., Gray, J.W., and Yantasee, W. (2017). [Targeted Treatment of Metastatic Breast Cancer by PLK1 siRNA Delivered by an Antioxidant Nanoparticle Platform](http://mct.aacrjournals.org/content/16/4/763.long). Molecular Cancer Therapeutics 16, 763–772.
+
+1. Qiao, Y., Chen, J., Lim, Y.B., Finch-Edmondson, M.L., Seshachalam, V.P., Qin, L., Jiang, T., Low, B.C., Singh, H., Lim, C.T., et al. (2017). [YAP Regulates Actin Dynamics through ARHGAP29 and Promotes Metastasis](https://www.ncbi.nlm.nih.gov/pubmed/28538170). Cell Reports 19, 1495–1502.
+
+1. Mahendra, A., Yang, X., Abnouf, S., Park, D., Soomro, S., Adolacion, J.R.T., Roszik, J., Coarfa, C., Romain, G., Wanzeck, K., et al. (2017). [Beyond Autoantibodies: Biological Roles Of Human Autoreactive B Cells In Rheumatoid Arthritis Revealed By Whole Transcriptome Profiling](https://www.biorxiv.org/content/early/2017/06/01/144121). preprint
+
+1. Ottosson, M., Jakobsson, A., and Johansson, F. (2017). [Accelerated Wound Closure - Differently Organized Nanofibers Affect Cell Migration and Hence the Closure of Artificial Wounds in a Cell Based In Vitro Model.](http://dx.doi.org/10.1371/journal.pone.0169419). PLOS ONE 12, e0169419.
+
+1. Buesch, S., Schaepermeier, S., D’Souza, T., Ortmann, B., Schwartz, C., and Schroeder, J. (2017). [Abstract 822: Simple and easy monitoring of tube formation and migration assays with the CytoSMART TM Live Cell Imaging System.](http://cancerres.aacrjournals.org/content/77/13_Supplement/8221.page).  Cancer Research 77, 822–822. See also this [poster](http://bio.lonza.com/uploads/tx_mwaxmarketingmaterial/Lonza_Posters_Simple_and_Easy_Monitoring_of_Tube_Formation_and_Migration_Assays_with_the_CytoSMART_Live_Cell_Imaging_System.pdf)
+
+1. Walter, Thomas M. & Merish, S. (2016). [In-Vitro wound healing activity of Herbal topical formulation on H9C2 Heart cells](http://www.academia.edu/24899145/In-Vitro_wound_healing_activity_of_Herbal_topical_formulation_on_H9C2_Heart_cells). Siddha Papers 0974-2522. 2016(1). 1-11. 
+
+1. Saenz-de-Viteri, M., Fernández-Robredo, P., Hernández, M., Bezunartea, J., Reiter, N., Recalde, S., and García-Layana, A. (2016). [Single- and repeated-dose toxicity study of bevacizumab, ranibizumab, and aflibercept in ARPE-19 cells under normal and oxidative stress conditions](https://www.sciencedirect.com/science/article/abs/pii/S0006295215007923). Biochemical Pharmacology 103, 129–139.
+
+1. Yong, L.-K., Lai, S., Liang, Z., Poteet, E., Chen, F., van Buren, G., Fisher, W., Mo, Q., Chen, C., and Yao, Q. (2016). [Overexpression of Semaphorin-3E enhances pancreatic cancer cell growth and associates with poor patient survival](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=13704&path%5B%5D=43554). Oncotarget 7.
+
+1. Urello, M.A., Kiick, K.L., and Sullivan, M.O. (2016). [Integration of growth factor gene delivery with collagen-triggered wound repair cascades using collagen-mimetic peptides](https://pdfs.semanticscholar.org/20ba/97582002bec8688e19ef0560d4ba86f66396.pdf). Urello et al. Bioengineering & Translational Medicine 1, 207–219.
+
+1. Bissonnette, L., Drissennek, L., Antoine, Y., Tiers, L., Hirtz, C., Lehmann, S., Perrochia, H., Bissonnette, F., Kadoch, I.-J., Haouzi, D., et al. (2016). [Human S100A10 plays a crucial role in the acquisition of the endometrial receptivity phenotype](http://www.tandfonline.com/doi/pdf/10.1080/19336918.2015.1128623). Cell Adhesion & Migration 10, 282–298.
+
+1. Alvarado-Ruiz, L., Martinez-Silva, M.G., Torres-Reyes, L.A., Pina-Sanchez, P., Ortiz-Lazareno, P., Bravo-Cuellar, A., Aguilar-Lemarroy, A., and Jave-Suarez, L.F. (2016). [HOXA9 is Underexpressed in Cervical Cancer Cells and its Restoration Decreases Proliferation, Migration and Expression of Epithelial-to-Mesenchymal Transition Genes](http://journal.waocp.org/article_32194_772e33605efd521e1bc3825d0266344d.pdf). Asian Pacific Journal of Cancer Prevention 17, 1037–1047.
+
+1. Zhang, R.-Y., Yu, Z.-H., Zeng, L., Zhang, S., Bai, Y., Miao, J., Chen, L., Xie, J., and Zhang, Z.-Y. (2016). [SHP2 phosphatase as a novel therapeutic target for melanoma treatment](https://scholarworks.iupui.edu/bitstream/handle/1805/13704/oncotarget-07-73817.pdf?sequence=1). Oncotarget.
+
+1. Cormier, N., Yeo, A., Fiorentino, E., and Paxson, J. (2015). [Optimization of the Wound Scratch Assay to Detect Changes in Murine Mesenchymal Stromal Cell Migration After Damage by Soluble Cigarette Smoke Extract.](https://www.ncbi.nlm.nih.gov/pubmed/26709527). Journal of Visualized Experiments.
+
+1. Leach, D.A., Need, E.F., Toivanen, R., Trotta, A.P., Palenthorpe, H.M., Tamblyn, D.J., Kopsaftis, T., England, G.M., Smith, E., Drew, P.A., et al. (2015). [Stromal androgen receptor regulates the composition of the microenvironment to influence prostate cancer outcome](https://digital.library.adelaide.edu.au/dspace/bitstream/2440/91447/2/hdl_91447.pdf). Oncotarget 6, 16135–16150.
+
+1. Nathalia S. Laszkiewicz, Graziela G. Romagnoli, Carolina M. Gorgulho, Ethel
+Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular invasion of human cells expressing variants of the Epstein-Barr virus LMP1 oncoprotein. In Nathália Suiti Laszkiewicz (2015). [Migração e invasão celular in vitro de células humanas expressando variantes da proteína LMP1 do vírus de Epstein-Barr (EBV)](https://repositorio.unesp.br/handle/11449/132046). Mestre em Patologia. UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO.”
+
+1. Sánchez-Bailón, M.P., Calcabrini, A., Mayoral-Varo, V., Molinari, A., Wagner, K.-U., Losada, J.P., Ciordia, S., Albar, J.P., and Martín-Pérez, J. (2015). [Cyr61 as mediator of Src signaling in triple negative breast cancer cells](https://www.ncbi.nlm.nih.gov/pubmed/25980494). Oncotarget 6, 13520–13538.
+
+1. Sushobhna Batra, Richard A. Rabin
+Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http://curca.buffalo.edu/students/pdfs/2015_posters/effects-of-ethanol-on-brain-injury-role-of-microglial-migration.pdf). 2015, University at Buffalo
+
+## Other references
+
+1. Palacio, J., Johanna, L., n, G., Pablo, J., Carolina, D., and Carlos, J. [ENSAYO DE CICATRIZACIÓN IN VITRO, PARA EVALUAR MIGRACIÓN CELULAR v2](https://www.protocols.io/view/ensayo-de-cicatrizaci-n-in-vitro-para-evaluar-migr-kdics4e). protocols.io.kdics4e.
+
+1. [Protocolo de ENSAYO DE HERIDA](https://www.iib.uam.es/portal/documents/75233/75263/rev+Lucia+Ensayo+herida+final+4+formato.pdf/003270e1-8139-4a58-b77f-bd29b967cf77) (Spanish), Universidad Autonoma de Madrid, 2013
+
+## Literature
+
+[1] Jonkman, J.E.N., Cathcart, J.A., Xu, F., Bartolini, M.E., Amon, J.E., Stevens, K.M., and Colarusso, P. (2014). [An introduction to the wound healing assay using live-cell microscopy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5154238/). Cell Adhesion & Migration 8, 440–451.
+
+  
