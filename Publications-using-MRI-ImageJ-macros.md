@@ -98,8 +98,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Schäfer, A., Gjerga, E., Welford, R.W., Renz, I., Lehembre, F., Groenen, P.M., Saez‐Rodriguez, J., Aebersold, R., and Gstaiger, M. (2019). [Elucidating essential kinases of endothelin signalling by logic modelling of phosphoproteomics data](https://www.embopress.org/doi/10.15252/msb.20198828). Mol Syst Biol 15.
 
-1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104) (Science Repository Oü).
-
 1. Venturi, G., Gomes Ferreira, I., Pucci, M., Ferracin, M., Malagolini, N., Chiricolo, M., and Dall’Olio, F. (2019). [Impact of sialyltransferase ST6GAL1 overexpression on different colon cancer cell types](https://academic.oup.com/glycob/article-abstract/29/10/684/5533448). Glycobiology 29, 684–695.
 1. Fang, L.-W., Kao, Y.-H., Chuang, Y.-T., Huang, H.-L., and Tai, T.-S. (2019). [Ets-1 enhances tumor migration through regulation of CCR7 expression](http://www.bmbreports.org/journal/view.html?uid=1410&vmd=Full&). BMB Rep. 52, 548–553.
 
@@ -126,6 +124,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2019). [Programmed knockout mutation of liver fluke granulin attenuates virulence of infection-induced hepatobiliary morbidity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6355195/). ELife 8.
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
+
+1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104) (Science Repository Oü).
 
 1. Grunden, Amy Michele, Sederoff, Heike, Smith, Caroline Michael, and Aslett, Lola Denise (2018). [METHODS AND COMPOSITIONS FOR ENHANCED BIOMASS PRODUCTION AND INCREASED ABIOTIC STRESS TOLERANCE](http://www.freepatentsonline.com/y2018/0168120.html)., United States Patent Application 20180168120, NORTH CAROLINA STATE UNIVERSITY
 
