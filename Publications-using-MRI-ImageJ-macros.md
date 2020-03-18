@@ -24,7 +24,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Petkov, P.V., and Radoev, B. (2019). [Investigation of Single and Binary of “Sandwich” Type Convex Liquid Capillary Bridges, Stretched between Two Flat Surfaces (Experimental Approach)](https://www.mdpi.com/2504-5377/3/4/68/pdf). Colloids and Interfaces 3, 68.
 
-1. Pinto, R.V., Fernandes, A.C., Antunes, F., Lin, Z., Rocha, J., Pires, J., and Pinto, M.L. (2019). "New generation of nitric oxide-releasing porous materials: Assessment of their potential to regulate biological functions":https://www.sciencedirect.com/science/article/abs/pii/S1089860319300436. Nitric Oxide 90, 29–36.
+1. Pinto, R.V., Fernandes, A.C., Antunes, F., Lin, Z., Rocha, J., Pires, J., and Pinto, M.L. (2019). [New generation of nitric oxide-releasing porous materials: Assessment of their potential to regulate biological functions](https://www.sciencedirect.com/science/article/abs/pii/S1089860319300436). Nitric Oxide 90, 29–36.
 
 1. Montanari, T., Boschi, F., and Colitti, M. (2019). [Comparison of the Effects of Browning-Inducing Capsaicin on Two Murine Adipocyte Models](https://www.frontiersin.org/articles/10.3389/fphys.2019.01380/full). Front. Physiol. 10, 1380.
 
