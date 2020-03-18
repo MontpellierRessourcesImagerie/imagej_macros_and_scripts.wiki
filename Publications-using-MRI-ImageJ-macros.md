@@ -20,6 +20,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Caseiro, A.R., Santos Pedrosa, S., Ivanova, G., Vieira Branquinho, M., Almeida, A., Faria, F., Amorim, I., Pereira, T., and Maurício, A.C. (2019). [Mesenchymal Stem/ Stromal Cells metabolomic and bioactive factors profiles: A comparative analysis on the umbilical cord and dental pulp derived Stem/ Stromal Cells secretome](https://paperity.org/p/212513752/mesenchymal-stem-stromal-cells-metabolomic-and-bioactive-factors-profiles-a-comparative). PLoS ONE 14, e0221378.
+
 1. Petkov, P.V., and Radoev, B. (2019). [Investigation of Single and Binary of “Sandwich” Type Convex Liquid Capillary Bridges, Stretched between Two Flat Surfaces (Experimental Approach)](https://www.mdpi.com/2504-5377/3/4/68/pdf). Colloids and Interfaces 3, 68.
 
 1. Pinto, R.V., Fernandes, A.C., Antunes, F., Lin, Z., Rocha, J., Pires, J., and Pinto, M.L. (2019). "New generation of nitric oxide-releasing porous materials: Assessment of their potential to regulate biological functions":https://www.sciencedirect.com/science/article/abs/pii/S1089860319300436. Nitric Oxide 90, 29–36.
