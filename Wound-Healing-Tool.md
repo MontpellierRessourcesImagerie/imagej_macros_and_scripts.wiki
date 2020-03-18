@@ -59,6 +59,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Hámori, L., Kudlik, G., Szebényi, K., Kucsma, N., Szeder, B., Póti, Á., Uher, F., Várady, G., Szüts, D., Tóvári, J., et al. (2020). [Establishment and Characterization of a Brca1−/−, p53−/− Mouse Mammary Tumor Cell Line](https://www.mdpi.com/1422-0067/21/4/1185/htm). IJMS 21, 1185.
 
+1. Caseiro, A.R., Santos Pedrosa, S., Ivanova, G., Vieira Branquinho, M., Almeida, A., Faria, F., Amorim, I., Pereira, T., and Maurício, A.C. (2019). [Mesenchymal Stem/ Stromal Cells metabolomic and bioactive factors profiles: A comparative analysis on the umbilical cord and dental pulp derived Stem/ Stromal Cells secretome](https://paperity.org/p/212513752/mesenchymal-stem-stromal-cells-metabolomic-and-bioactive-factors-profiles-a-comparative). PLoS ONE 14, e0221378.
+
 1. Li, J., Cheng, D., Zhu, M., Yu, H., Pan, Z., Liu, L., Geng, Q., Pan, H., Yan, M., and Yao, M. (2019). [OTUB2 stabilizes U2AF2 to promote the Warburg effect and tumorigenesis via the AKT/mTOR signaling pathway in non-small cell lung cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332791/). Theranostics 9, 179–195.
 
 1. Bloch, E., Sikorski, E.L., Pontoriero, D., Day, E.K., Berger, B.W., Lazzara, M.J., and Thévenin, D. (2019).  [Disrupting the transmembrane domain–mediated oligomerization of protein tyrosine phosphatase receptor J inhibits EGFR-driven cancer cell phenotypes](https://www.jbc.org/content/early/2019/11/01/jbc.RA119.010229). J. Biol. Chem. 294, 18796–18806.
