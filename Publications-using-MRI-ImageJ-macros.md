@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Tam, S.Y., Wu, V.W.C., and Law, H.K.W. (2020). [JNK Pathway Mediates Low Oxygen Level Induced Epithelial–Mesenchymal Transition and Stemness Maintenance in Colorectal Cancer Cells](https://www.mdpi.com/2072-6694/12/1/224/htm). Cancers 12, 224.
+
 1. Carlsson, E., Supharattanasitthi, W., Jackson, M., and Paraoan, L. (2020). [Increased Rate of Retinal Pigment Epithelial Cell Migration and Pro-Angiogenic Potential Ensuing From Reduced Cystatin C Expression](https://www.ncbi.nlm.nih.gov/pubmed/32049341). Invest. Ophthalmol. Vis. Sci. 61, 9.
 
 1. Nguyen, H.M.-H., Torres, J.A., Agrawal, S., and Agrawal, A. (2020). [Nicotine Impairs the Response of Lung Epithelial Cells to IL-22. Mediators of Inflammation](https://www.hindawi.com/journals/mi/2020/6705428/) 2020, 1–9.
