@@ -18,6 +18,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
+1. Montanari, T., Boschi, F., and Colitti, M. (2019). [Comparison of the Effects of Browning-Inducing Capsaicin on Two Murine Adipocyte Models](https://www.frontiersin.org/articles/10.3389/fphys.2019.01380/full). Front. Physiol. 10, 1380.
+
 1. Li, J., Cheng, D., Zhu, M., Yu, H., Pan, Z., Liu, L., Geng, Q., Pan, H., Yan, M., and Yao, M. (2019). [OTUB2 stabilizes U2AF2 to promote the Warburg effect and tumorigenesis via the AKT/mTOR signaling pathway in non-small cell lung cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332791/). Theranostics 9, 179–195.
 
 1. Bloch, E., Sikorski, E.L., Pontoriero, D., Day, E.K., Berger, B.W., Lazzara, M.J., and Thévenin, D. (2019).  [Disrupting the transmembrane domain–mediated oligomerization of protein tyrosine phosphatase receptor J inhibits EGFR-driven cancer cell phenotypes](https://www.jbc.org/content/early/2019/11/01/jbc.RA119.010229). J. Biol. Chem. 294, 18796–18806.
