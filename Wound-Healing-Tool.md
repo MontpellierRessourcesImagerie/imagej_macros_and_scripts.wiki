@@ -73,6 +73,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Kim, K.Y., Yoon, M., Cho, Y., Lee, K.-H., Park, S., Lee, S., Choi, S.-Y., Lee, D., Yang, C., Cho, E.H., et al. (2019). [Targeting metastatic breast cancer with peptide epitopes derived from autocatalytic loop of Prss14/ST14 membrane serine protease and with monoclonal antibodies](https://jeccr.biomedcentral.com/articles/10.1186/s13046-019-1373-y). J Exp Clin Cancer Res 38, 363.
 
+1. Pinto, R.V., Fernandes, A.C., Antunes, F., Lin, Z., Rocha, J., Pires, J., and Pinto, M.L. (2019). "New generation of nitric oxide-releasing porous materials: Assessment of their potential to regulate biological functions":https://www.sciencedirect.com/science/article/abs/pii/S1089860319300436. Nitric Oxide 90, 29–36.
+
 1. Torrens-Mas, M., Hernández-López, R., Pons, D.-G., Roca, P., Oliver, J., and Sastre-Serra, J. (2019). [Sirtuin 3 silencing impairs mitochondrial biogenesis and metabolism in colon cancer cells](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00112.2019%40apsselect.2019.6.issue-8?journalCode=apsselect). American Journal of Physiology-Cell Physiology 317, C398–C404.
 
 1. Fink, A.F., Ciliberti, G., Popp, R., Sirait-Fischer, E., Frank, A.-C., Fleming, I., Sekar, D., Weigert, A., and Brüne, B. (2019). [IL27Rα Deficiency Alters Endothelial Cell Function and Subverts Tumor Angiogenesis in Mammary Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.01022/full). Front. Oncol. 9, 1022.
