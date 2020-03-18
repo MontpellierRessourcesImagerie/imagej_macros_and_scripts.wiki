@@ -159,10 +159,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
 
-1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
-
-1. Steven S. Doerstling (2017). [Comprehensive molecular characterization of surgical vs. dietary weight loss: impact on mammary tumor burden](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=53&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAJ6BAgCEAE&url=https%3A%2F%2Fpdfs.semanticscholar.org%2F9351%2Fb95b1de347f1a484550c7e873cc199d2d810.pdf&usg=AOvVaw3fKsvsKVVqi_aFYTF_tqRJ). The University of North Carolina at Chapel Hill.
-
 1. Porter, K.M. (2018). [Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology](https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1). Apollo - University of Cambridge Repository.
 
 1. Colitti, M., Boschi, F., and Montanari, T. (2018). [Dynamic of lipid droplets and gene expression in response to β-aminoisobutyric acid treatment on 3T3-L1 cells](https://www.ejh.it/index.php/ejh/article/download/2984/2846). European Journal of Histochemistry 62.
@@ -218,6 +214,10 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2018). [Programmed mutation of liver fluke granulin using CRISPR/Cas9 attenuates virulence of infection-induced hepatobiliary morbidity](https://www.biorxiv.org/content/early/2018/08/17/386219).  Preprint at bioRxiv
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
+
+1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
+
+1. Steven S. Doerstling (2017). [Comprehensive molecular characterization of surgical vs. dietary weight loss: impact on mammary tumor burden](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=53&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAJ6BAgCEAE&url=https%3A%2F%2Fpdfs.semanticscholar.org%2F9351%2Fb95b1de347f1a484550c7e873cc199d2d810.pdf&usg=AOvVaw3fKsvsKVVqi_aFYTF_tqRJ). The University of North Carolina at Chapel Hill.
 
 1. Hollenbach, M., Thonig, A., Pohl, S., Ripoll, C., Michel, M., and Zipprich, A. (2017). [Expression of glyoxalase-I is reduced in cirrhotic livers: A possible mechanism in the development of cirrhosis](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=68&cad=rja&uact=8&ved=2ahUKEwin9pqD_uvgAhUEhxoKHRgQCPo4PBAWMAd6BAgDEAI&url=https%3A%2F%2Fjournals.plos.org%2Fplosone%2Farticle%2Ffile%3Fid%3D10.1371%2Fjournal.pone.0171260%26type%3Dprintable&usg=AOvVaw2f-AXSSunitlfHE8h2UaMg). PLOS ONE 12, e0171260.
 
