@@ -20,6 +20,7 @@
 1.   [[MRI_Root_Hair_Tools]]
 1.   [[Track_Microtubules_Tool]]
 1.   [[MRI_Width_Measurement_Tool]]
+1.   [[Wound Healing Tool]]
 
 ### Workflow and Conversion Toolsets
 
