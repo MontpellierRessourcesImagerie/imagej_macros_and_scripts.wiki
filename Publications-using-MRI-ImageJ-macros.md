@@ -100,14 +100,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104) (Science Repository Oü).
 
-1. Grunden, Amy Michele, Sederoff, Heike, Smith, Caroline Michael, and Aslett, Lola Denise (2018). [METHODS AND COMPOSITIONS FOR ENHANCED BIOMASS PRODUCTION AND INCREASED ABIOTIC STRESS TOLERANCE](http://www.freepatentsonline.com/y2018/0168120.html)., United States Patent Application 20180168120, NORTH CAROLINA STATE UNIVERSITY
-
-1. H. A. Ryan, S. Hirakawa, E. Yang, C. Zhou and S. Xiao, [High-Voltage, Multiphasic, Nanosecond Pulses to Modulate Cellular Responses](https://ieeexplore.ieee.org/document/8293833), in IEEE Transactions on Biomedical Circuits and Systems, vol. 12, no. 2, pp. 338-350, April 2018.
-
-1. Brissos, R.F., Clavero, P., Gallen, A., Grabulosa, A., Barrios, L.A., Caballero, A.B., Korrodi-Gregório, L., Pérez-Tomás, R., Muller, G., Soto-Cerrato, V., et al. (2018). [Highly Cytotoxic Ruthenium(II)-Arene Complexes from Bulky 1-Pyrenylphosphane Ligands](https://pubs.acs.org/doi/10.1021/acs.inorgchem.8b02541). Inorg. Chem. 57, 14786–14797.
-
-1. Rossi, E.L., Khatib, S.A., Doerstling, S.S., Bowers, L.W., Pruski, M., Ford, N.A., Glickman, R.D., Niu, M., Yang, P., Cui, Z., et al. (2018). [Resveratrol inhibits obesity-associated adipose tissue dysfunction and tumor growth in a mouse model of postmenopausal claudin-low breast cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053655/). Mol Carcinog 57, 393–407.
-
 1. Venturi, G., Gomes Ferreira, I., Pucci, M., Ferracin, M., Malagolini, N., Chiricolo, M., and Dall’Olio, F. (2019). [Impact of sialyltransferase ST6GAL1 overexpression on different colon cancer cell types](https://academic.oup.com/glycob/article-abstract/29/10/684/5533448). Glycobiology 29, 684–695.
 1. Fang, L.-W., Kao, Y.-H., Chuang, Y.-T., Huang, H.-L., and Tai, T.-S. (2019). [Ets-1 enhances tumor migration through regulation of CCR7 expression](http://www.bmbreports.org/journal/view.html?uid=1410&vmd=Full&). BMB Rep. 52, 548–553.
 
@@ -134,6 +126,14 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2019). [Programmed knockout mutation of liver fluke granulin attenuates virulence of infection-induced hepatobiliary morbidity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6355195/). ELife 8.
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
+
+1. Grunden, Amy Michele, Sederoff, Heike, Smith, Caroline Michael, and Aslett, Lola Denise (2018). [METHODS AND COMPOSITIONS FOR ENHANCED BIOMASS PRODUCTION AND INCREASED ABIOTIC STRESS TOLERANCE](http://www.freepatentsonline.com/y2018/0168120.html)., United States Patent Application 20180168120, NORTH CAROLINA STATE UNIVERSITY
+
+1. H. A. Ryan, S. Hirakawa, E. Yang, C. Zhou and S. Xiao, [High-Voltage, Multiphasic, Nanosecond Pulses to Modulate Cellular Responses](https://ieeexplore.ieee.org/document/8293833), in IEEE Transactions on Biomedical Circuits and Systems, vol. 12, no. 2, pp. 338-350, April 2018.
+
+1. Brissos, R.F., Clavero, P., Gallen, A., Grabulosa, A., Barrios, L.A., Caballero, A.B., Korrodi-Gregório, L., Pérez-Tomás, R., Muller, G., Soto-Cerrato, V., et al. (2018). [Highly Cytotoxic Ruthenium(II)-Arene Complexes from Bulky 1-Pyrenylphosphane Ligands](https://pubs.acs.org/doi/10.1021/acs.inorgchem.8b02541). Inorg. Chem. 57, 14786–14797.
+
+1. Rossi, E.L., Khatib, S.A., Doerstling, S.S., Bowers, L.W., Pruski, M., Ford, N.A., Glickman, R.D., Niu, M., Yang, P., Cui, Z., et al. (2018). [Resveratrol inhibits obesity-associated adipose tissue dysfunction and tumor growth in a mouse model of postmenopausal claudin-low breast cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6053655/). Mol Carcinog 57, 393–407.
 
 1. Lemecha, M., Morino, K., Imamura, T., Iwasaki, H., Ohashi, N., Ida, S., Sato, D., Sekine, O., Ugi, S., and Maegawa, H. (2018). [MiR-494-3p regulates mitochondrial biogenesis and thermogenesis through PGC1-α signalling in beige adipocytes](https://www.nature.com/articles/s41598-018-33438-3). Sci Rep 8, 15096.
 
