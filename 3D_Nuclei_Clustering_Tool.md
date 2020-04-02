@@ -171,6 +171,8 @@ or run the macro
 
 from the macro-editor.
 
+If your data is big, it can be good idea to sort the table by the values in the Z-column (Results>Sort...).
+
 # Clustering 2D-points
 
 You can also use the tool if you have a table with 2D-points in the columns X and Y. Open the input image or create an empty image with the spatial scale that corresponds to the data in the table. Create the Z-column by applying a table-macro. On the Results-table select ``Edit>Apply Macro...`` and enter the text:
