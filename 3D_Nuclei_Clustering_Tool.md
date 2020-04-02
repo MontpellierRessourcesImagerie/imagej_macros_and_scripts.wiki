@@ -187,7 +187,6 @@ or run the macro
 
 from the macro-editor.
 
-
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
