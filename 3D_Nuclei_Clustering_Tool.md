@@ -81,7 +81,9 @@ The columns of the summary table are:
 
 ## Run batch analysis
 
+Set the options for the nuclei detection (d-button), the filtering (f-button) and the clustering (c-button). Right click on the b-button to open the options-dialog for the batch processing. Enter the file-extension of your input images. If the input images contain multiple series you can set the series to be used, otherwise remove the text from this input-field. Press the b-button and select the folder containing the input images.
 
+The results will be written into a subfolder of the input folder. 
 
 # Options
 
@@ -151,6 +153,38 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 <dt>input dataset directory</dt>
 <dd>The base directory for datasets. A sub-directory `spheroids` will be created in the base directory. The images of the dataset will be downloaded into this directory.</dd>
 </dl>
+
+# Clustering points from a table
+
+You can also skip the nuclei detection and filtering and apply the clustering from a Results-table from another source. The name of the table must be ``Results``. If that is not the case, rename the table accordingly. The tool expects a table with the columns X, Y and Z, containig the spatially calibrated coordinate values. It also expects a 16-bit input image with a corresponding spatial calibration to be open. If these conditions are given you can directly apply the clustering (c-button). 
+
+If you have a table with calibrated values in the X and Y columns but a Slice column instead of the Z column, you can easily create the Z-column. First open the input image, or if you do not have one, create an empty 16-bit input image, big enough to contain all coordinates and with the correct scales for x,y and z. Then add the Z column by applying a table-macro. On the Results-table select ``Edit>Apply Macro...`` and enter the text:
+ 
+ ```
+    getVoxelSize(width, height, depth, unit)
+    Z = Slice * depth
+ ```
+
+or run the macro
+
+  ```Table.applyMacro("getVoxelSize(width, height, depth, unit) Z = Slice * depth");```
+
+from the macro-editor.
+
+# Clustering 2D-points
+
+You can also use the tool if you have a table with 2D-points in the columns X and Y. Open the input image or create an empty image with the spatial scale that corresponds to the data in the table. Create the Z-column by applying a table-macro. On the Results-table select ``Edit>Apply Macro...`` and enter the text:
+ 
+ ```
+    Z = 1
+ ```
+
+or run the macro
+
+  ```Table.applyMacro("Z = 1");```
+
+from the macro-editor.
+
 
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
