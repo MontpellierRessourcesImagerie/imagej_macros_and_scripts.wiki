@@ -1,4 +1,4 @@
-The tool detects and and counts the spots (or blobs) in an image. It has been created for the counting of bacteria colonies in in Petri-dishes. It separates the spots into two populations of different sizes and counts each population individually. It uses expectation maximisation clustering from the weka software.
+The tool detects and and counts the spots (or blobs) in an image. It has been created for the counting of bacteria colonies in in Petri-dishes. It separates the spots into two populations and counts each population individually. The populations are separated by the area of the spots. The tool uses expectation maximisation clustering from the weka software.
 
 <table>
 <tr>
@@ -27,3 +27,69 @@ To install the tool save the files [Count_Spot_Populations_Tool.ijm](https://raw
 Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
 
 ![toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2215/toolbar.png)
+
+ * the first button opens this help page
+ * the *c*-button starts counting and clustering of the spots on the active image
+ * the *d*-button runs a DoG-filter on the active image
+ * the *r*-button runs the clustering by area on a results table
+ * the *p*-button plots a histogram and the distributions of the spot areas
+ * the *e*-button opens an extras menu, from which example images can be downloaded
+
+# Usage
+
+## Complete analysis
+
+Open an input image. The tool will detect dark spots on a bright background. If necessary invert the contrast of the image (Edit>Invert) before running the tool. Set the options for the detection of the Petri-dish and the spots (see below). Make sure that ``Area`` is selected in ``Analyze>Set Measurements...``. Press the c-button to run the analysis.
+
+## Running the analysis on a results table
+
+The clustering can also be run on a results table, using the *r*-button. The results table must contain the column ``Area``. The plotting of the area-histogram and distributions with the *p*-button is also possible in this case.
+
+# Options
+
+## Count spot populations
+
+Right-click on the *c*-button to open the options dialog.
+
+![count_options.png](http://dev.mri.cnrs.fr/attachments/download/2205/count_options.png)
+
+ <dl>
+<dt>Petri-dish margin</dt>
+<dd> Allows to exclude a smaller or bigger part that coresponds to the border of the Petri-dish.</dd>
+<dt>threshold method</dt>
+<dd> The auto-thresholding method used for the spot-segmentation.</dd>
+<dt>min. circularity</dt>
+<dd> Allows to filter spots by their circularity.</dd>
+<dt>fit ellipse</dt>
+<dd> If selected an ellipse will be fit to each segmented spots.</dd>
+</dl>
+
+## DoG Filter
+
+![DoG_options.png](http://dev.mri.cnrs.fr/attachments/download/2206/DoG_options.png)
+
+ <dl>
+<dt>contrast</dt>
+<dd> Select the contrast of the image: auto, normal or inverted.</dd>
+<dt>min. diameter of spots</dt>
+<dd>The minimum diameter of the spots</dd>
+<dt>max. diameter of spots</dt>
+<dd>The maximum diameter of the spots</dd>
+</dl>
+
+## Plot options
+
+![plot_options.png](http://dev.mri.cnrs.fr/attachments/download/2208/plot_options.png)
+
+<dl>
+<dt>color cluster one</dt>
+<dd>the color in which the distribution of the smaller areas is displayed</dd>
+<dt>color cluster two</dt>
+<dd>the color in which the distribution of the bigger areas is displayed</dd>
+<dt>color histogram</dt>
+<dd>the color in which the histogram of the areas is displayed</dd>
+<dt>histogram bin width</dt>
+<dd>the bin width of the area-histogram</dd>
+<dt>distribution line width</dt>
+<dd>the line width for the distributions in the plot</dd>
+</dl>
