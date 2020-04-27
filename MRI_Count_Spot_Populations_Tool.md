@@ -19,3 +19,11 @@ The tool detects and and counts the spots (or blobs) in an image. It has been cr
 </td>
 </tr>
 </table>
+
+# Getting Started
+
+To install the tool save the files [Count_Spot_Populations_Tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/count_spot_populations_tool/Count_Spot_Populations_Tool.ijm) and [results_table-clusterer.py](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/count_spot_populations_tool/results_table-clusterer.py) into the folder macros/toolsets of your FIJI installation.
+
+Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
+
+![toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2215/toolbar.png)
