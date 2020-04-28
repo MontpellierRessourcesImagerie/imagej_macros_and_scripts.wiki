@@ -94,6 +94,10 @@ Right-click on the *c*-button to open the options dialog.
 <dd>the line width for the distributions in the plot</dd>
 </dl>
 
+# See also
+
+* [[MRI_Create_Synthetic_Spots_Tool]]
+
 # Literature
 
 1. Yong Gyu Jung, Min Soo Kang & Jun Heo (2014) Clustering performance comparison using K-means and expectation maximization algorithms, Biotechnology & Biotechnological Equipment, 28:sup1, S44-S48, DOI: 10.1080/13102818.2014.949045
