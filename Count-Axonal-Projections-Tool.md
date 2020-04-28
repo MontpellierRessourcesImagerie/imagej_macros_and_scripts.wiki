@@ -1,8 +1,20 @@
 Count the number of axonal projections that cross a given line. The tool detects and counts the maxima along a line-selection, for example a segmented line.
 
-![projections.png](http://dev.mri.cnrs.fr/attachments/download/2219/projections.png)
-![synthetic02.png](http://dev.mri.cnrs.fr/attachments/download/2218/synthetic02.png)
-![results_table.png](http://dev.mri.cnrs.fr/attachments/download/2221/results_table.png)
+<table>
+<tr>
+<td>
+<img src='http://dev.mri.cnrs.fr/attachments/download/2219/projections.png'>
+</td>
+<td>
+<img src='http://dev.mri.cnrs.fr/attachments/download/2218/synthetic02.png'>
+</td>
+</tr>
+<tr>
+<td>
+<img src='http://dev.mri.cnrs.fr/attachments/download/2221/results_table.png'>
+</td>
+</tr>
+</table>
 
 # Getting started
 
