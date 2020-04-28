@@ -67,4 +67,6 @@ This is a two-channel image. Channel 1 contains an indexed mask of the spots of 
 * No PSF is used for the convolution, only a Gaussian
 * Spots are created independently and the overlap can not be controlled
 
+# See also
 
+* [[MRI_Count_Spot_Populations_Tool]]
