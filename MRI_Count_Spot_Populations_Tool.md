@@ -1,4 +1,4 @@
-The tool detects and and counts the spots (or blobs) in an image. It has been created for the counting of bacteria colonies in in Petri-dishes. It separates the spots into two populations and counts each population individually. The populations are separated by the area of the spots. The tool uses expectation maximisation clustering from the [weka software][1].
+The tool detects and and counts the spots (or blobs) in an image. It has been created for the counting of bacteria colonies in in Petri-dishes. It separates the spots into two populations and counts each population individually. The populations are separated by the area of the spots. The tool uses expectation maximisation clustering [1] from the weka software [2].
 
 <table>
 <tr>
@@ -96,4 +96,6 @@ Right-click on the *c*-button to open the options dialog.
 
 # Literature
 
-[1]: Eibe Frank, Mark A. Hall, and Ian H. Witten (2016). The WEKA Workbench. Online Appendix for "Data Mining: Practical Machine Learning Tools and Techniques", Morgan Kaufmann, Fourth Edition, 2016.
+1. Yong Gyu Jung, Min Soo Kang & Jun Heo (2014) Clustering performance comparison using K-means and expectation maximization algorithms, Biotechnology & Biotechnological Equipment, 28:sup1, S44-S48, DOI: 10.1080/13102818.2014.949045
+
+2. Eibe Frank, Mark A. Hall, and Ian H. Witten (2016). The WEKA Workbench. Online Appendix for "Data Mining: Practical Machine Learning Tools and Techniques", Morgan Kaufmann, Fourth Edition, 2016.
