@@ -55,7 +55,7 @@ Right-click on the *c*-button to open the options dialog.
 
  <dl>
 <dt>Petri-dish margin</dt>
-<dd> Allows to exclude a smaller or bigger part that coresponds to the border of the Petri-dish.</dd>
+<dd> Allows to exclude a smaller or bigger part that corresponds to the border of the Petri-dish. Set to zero to use the whole Petri-dish or the whole image</dd>
 <dt>threshold method</dt>
 <dd> The auto-thresholding method used for the spot-segmentation.</dd>
 <dt>min. circularity</dt>
