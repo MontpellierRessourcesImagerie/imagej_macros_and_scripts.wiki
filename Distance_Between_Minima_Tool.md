@@ -1,7 +1,7 @@
+The tool measures the mean distance between the minima in the profile plot.
+
  ![image.png](http://dev.mri.cnrs.fr/attachments/download/2223/image.png)  ![plot.png](http://dev.mri.cnrs.fr/attachments/download/2224/plot.png) 
 ![results.png](http://dev.mri.cnrs.fr/attachments/download/2226/results.png)
-
-The tool measures the mean distance between the minima in the profile plot.
 
 # Getting Started
 
