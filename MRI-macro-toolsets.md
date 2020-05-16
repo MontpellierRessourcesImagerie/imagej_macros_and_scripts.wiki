@@ -35,6 +35,7 @@
 ### Single Plugin Tools
 
 1. [[Discrete_Histogram_Entropy_Tool]]
+1. [[Distance_Between_Minima_Tool]]
 1. [[Find_and_Subtract_Background_Tool]]
 
 ### Acquisition
