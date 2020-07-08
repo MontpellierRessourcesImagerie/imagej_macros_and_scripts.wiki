@@ -41,3 +41,29 @@ Select the channel of your image, that contains the DAPI-staining of the nuclei.
 Press the **m**-button to activate the merge tool. Click into one part of a split nucleus. The selected roi will be displayed in green. Now click into the second part of the nucleus. The two parts will be merged.
 
 ![merge.png](http://dev.mri.cnrs.fr/attachments/download/2246/merge.png)
+
+# Split Tool
+
+Make a line selection at the place where you want to cut the roi and press the **s**-button. Make sure the line goes a bit further than roi-boundary on each side. The roi will be cut into two.
+
+![split.png](http://dev.mri.cnrs.fr/attachments/download/2247/split.png)
+
+# Analyze Tool
+
+Select the channel containing the signal for which you want to measure the transfection on the image. Press the a button to get a result-table with the mean-intensities of nuclei sorted in descending order.
+
+![Results.png](http://dev.mri.cnrs.fr/attachments/download/2240/Results.png)
+
+# Below and Above
+
+Select a line in the results table and press the **b**-button. The nuclei below the intensity value from the selected line, will be marked in red in the image. 
+
+# Count transfected cells
+
+Press the **c**-button to count the transfected cells and add the result to a table. If the rois have been coloured (see the last step) and the threshold value set in the options (see below) is -1, the non-red rois will be counted. Otherwise the nuclei above the given threshold value will be counted.
+
+## Options
+
+![count-options.png](http://dev.mri.cnrs.fr/attachments/download/2236/count-options.png)
+
+* **threshold** - nuclei with a mean intensity above the threshold will be considered as transfected. If the value is -1, the rois previously coloured red will be considered as non-transfected instead.
