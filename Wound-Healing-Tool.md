@@ -49,7 +49,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
-1. Wierzbicki, M., Hotowy, A., Kutwin, M., Jaworski, S., Bałaban, J., Sosnowska, M., Wójcik, B., Wędzińska, A., Chwalibog, A., and Sawosz, E. (2020). Graphene Oxide Scaffold Stimulates Differentiation and Proangiogenic Activities of Myogenic Progenitor Cells. IJMS 21, 4173.
+1. Wierzbicki, M., Hotowy, A., Kutwin, M., Jaworski, S., Bałaban, J., Sosnowska, M., Wójcik, B., Wędzińska, A., Chwalibog, A., and Sawosz, E. (2020). [Graphene Oxide Scaffold Stimulates Differentiation and Proangiogenic Activities of Myogenic Progenitor Cells](https://www.mdpi.com/1422-0067/21/11/4173/htm). IJMS 21, 4173.
 
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
 
