@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Wierzbicki, M., Hotowy, A., Kutwin, M., Jaworski, S., Bałaban, J., Sosnowska, M., Wójcik, B., Wędzińska, A., Chwalibog, A., and Sawosz, E. (2020). [Graphene Oxide Scaffold Stimulates Differentiation and Proangiogenic Activities of Myogenic Progenitor Cells](https://www.mdpi.com/1422-0067/21/11/4173/htm). IJMS 21, 4173.
+
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
 
 1. Tam, S.Y., Wu, V.W.C., and Law, H.K.W. (2020). [JNK Pathway Mediates Low Oxygen Level Induced Epithelial–Mesenchymal Transition and Stemness Maintenance in Colorectal Cancer Cells](https://www.mdpi.com/2072-6694/12/1/224/htm). Cancers 12, 224.
