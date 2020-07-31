@@ -1,7 +1,7 @@
-The tool estimates the number of comets per cell. 
+The tool measures the areal number density of comets in cells.
 
-![comets](http://dev.mri.cnrs.fr/attachments/download/2231/comets.png)
-![comets_table](http://dev.mri.cnrs.fr/attachments/download/2232/comets_table.png)
+![comets](http://dev.mri.cnrs.fr/attachments/download/2255/comets.png)
+![comets_table](http://dev.mri.cnrs.fr/attachments/download/2253/results.png)
 
 # Getting started
 
@@ -15,49 +15,69 @@ Select the analyze_comets_tool toolset from the >> button of the ImageJ launcher
    * The a-button runs the analysis on the current image.
    * The b-button runs the analysis on all the images in a given folder.
 
+# Method
 
-# Options
+The comets are segmented and the binary mask is skeletonized. The end-points of the skeleton are marked and the number of end-points divided by two is given as an estimation of the number of comets.
 
-![comets_options.png](http://dev.mri.cnrs.fr/attachments/download/2235/comets_options.png)
+# Options (analyze image)
 
-## Cell Segmentation
+Right-click on the *a*-button to open the options-dialog.
+
+![comets_options.png](http://dev.mri.cnrs.fr/attachments/download/2254/options.png)
+
+## Stack layout
+
 <dl>
-<dt>comets channel</dt>
-<dd>The number of the channel containing the comets.</dd>
+<dt>red channel</dt>
+<dd>The number of the channel in which the cells are stained.</dd>
 
-<dt>other channel</dt>
-<dd>The number of another channel in which the cells are stained. If none use the same number as for the comets channel.</dd>
+<dt>comet channel</dt>
+<dd>The number of channel containing the comets.</dd>
 
-<dt>sigma Gaussian blur for cell detection</dt>
-<dd>The sigma of the Gaussian blur filter used for the cell segmentation. If cell are not separated, try a smaller value.</dd>
+<dt>nuclei channel</dt>
+<dd>The number of channel containing the nuclei.</dd>
 
-<dt>thresholding method for cells</dt>
-<dd>The auto-thresholding method used for the segmentation of the cells.</dd>
-
-<dt>proeminence for maxima detection</dt>
-<dd>The proeminence of the maxima for the seeded watershed.</dd>
-
+<dt>z-slice</dt>
+<dd>The number of the z-slice that will be used for the analysis.</dd>
 </dl>
 
-## Border Correction
+## Cell segmentation
+
 <dl>
-<dt>delta x for border direction</dt>
-<dd>The distance betwwen points used to calculate the perpendicular direction for the border points.<dd>
+<dt>min size</dt>
+<dd>Smaller objects will not be considered cells and will be removed from the analysis.</dd>
 
-<dt>radius for border correction</dt>
-<dd>The radius around the border points in which the minima a searched to correct the border.<dd>
+<dt>min. intensity red</dt>
+<dd>Cells with a smaller mean intensity (in the nucleus area) will be removed.</dd>
 
-<dt>line width for profile<dt>
-<dd>The width over which the profile plot is averaged when searching for the minima to correct the border.</dd>
-
-<dt>min. tolerance minima detection</dt>
-<dd>The tolerance used when detecting the minima in the profile</dd>
+<dt>thresholding method cytoplasm</dt>
+<dd>The auto-thresholding method used for the segmentation of the cells (the cytoplasm).</dd>
 </dl>
 
-## Comets Segmentation
+## Comet segmentation
+
 <dl>
 <dt>min. size comets</dt>
-<dd>The minimum area for a particle to be considered a comet.</dd>
-<dt>thresholding method for comets</dt>
+<dd>Smaller objects will not be considered comets and will be removed from the analysis.</dd>
+
+<dt>max. circularity comets</dt>
+<dd>Objects more circular will not be considered comets and will be removed from the analysis.</dd>
+
+<dt>thresholding method comets</dt>
 <dd>The auto-thresholding method used for the segmentation of the comets.</dd>
+
+<dt>number of dilates</dt>
+<dd>After segmentation and before skeletonization a number of dilate operations is executed, followed by a number of erode operations.</dd>
+
+<dt>number of erodes</dt>
+<dd>After segmentation and before skeletonization a number of dilate operations is executed, followed by a number of erode operations.</dd>
 </dl>
+
+# Options (batch analysis)
+
+![batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2252/batch_options.png)
+
+<dl>
+<dt>file ext.</dt>
+<dd>The file-extension of the input images.</dd>
+<dl>
