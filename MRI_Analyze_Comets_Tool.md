@@ -7,7 +7,7 @@ The tool measures the areal number density of comets in cells.
 
 To install the tool save the file [analyze_comets_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_comets_tool/analyze_comets_tool.ijm) under macros/toolsets in your FIJI installation.
 
-Select the analyze_comets_tool toolset from the >> button of the ImageJ launcher.
+Select the analyze_comets_tool toolset from the >> button of the ImageJ launcher. You need to have [FeatureJ](https://imagescience.org/meijering/software/featurej/) installed.
 
 ![comets_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2233/comets_toolset.png)
 
