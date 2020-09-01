@@ -13,7 +13,7 @@
 1.   [[Count Axonal Projections Tool]]
 1.   [[MRI_Count_Spot_Populations_Tool]]
 1.   [[MRI_Create_Synthetic_Spots_Tool]]
-1.   [[MRI Fibrosis Tool]]
+1.   [[MRI_Fibrosis_Tool]]
 1.   [[FLIM FRET_Volume_Tool]]
 1.   [[Foci-Per-Nucleus-Tool]]
 1.   [[MRI_Heights_of_Surfaces_Tools]]
