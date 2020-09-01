@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
+
 1. Rabacal, W., Schweitzer, F., Rayens, E., Tarantelli, R., Whang, P., Jimenez, V.C., Outwater, J.A., and Norris, K.A. (2019). [Statin treatment prevents the development of pulmonary arterial hypertension in a nonhuman primate model of HIV-associated PAH](https://www.nature.com/articles/s41598-019-55301-9). Sci Rep 9, 19832.
 
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2019). [Programmed knockout mutation of liver fluke granulin attenuates virulence of infection-induced hepatobiliary morbidity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6355195/). ELife 8.
