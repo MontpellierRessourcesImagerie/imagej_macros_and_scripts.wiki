@@ -1,0 +1,66 @@
+# MRI Fibrosis Tool
+
+Measure the relative area of sirius red stained fibrosis. The tool uses the [colour deconvolution plugin](https://imagej.net/Colour_Deconvolution) from Gabriel Landini.
+
+You can find test images [here](http://dev.mri.cnrs.fr/attachments/download/1518/15010060%20RS1%20-%202015-04-24%2015.49.35.ndpi) and [here](http://dev.mri.cnrs.fr/attachments/download/1519/15010060%20RS2%20-%202015-04-24%2015.52.21.ndpi).
+
+## Getting started
+
+To install the tool, drag the link [MRI_Fibrosis_Tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/fibrosis_tool/MRI_Fibrosis_Tool.ijm) to the ImageJ launcher window, save it under macros/toolsets in the ImageJ installation.
+
+Select the "MRI_Fibrosis_Tool" toolset from the >> button of the ImageJ launcher.
+
+![fibrosis-toolset.png](http://dev.mri.cnrs.fr/attachments/download/1520/fibrosis-toolset.png)
+
+* the first button (the one with the image) opens this help page.
+* the *m*-button runs the analysis on the active window. Note that you should crop the image and that there should be a selection (roi) on the cropped image.
+* the *b*-button runs the analysis on a folder containing cropped images with a selection (roi) in tif-format.
+
+## Options
+
+Right-click on the *m*-button to open the general options dialog:
+
+![general-options.png](http://dev.mri.cnrs.fr/attachments/download/1521/general-options.png)
+
+* !r1, g1, b1 - the RGB-components (between 0 and 1) of the colour we want to segment.
+* !r2, g2, b2 - the RGB-components (between 0 and 1) of the first background colour.  
+* !r3, g3, b3 - the RGB-components (between 0 and 1) of the second background colour.
+* file ext. - the file extension (including the dot) of the input files
+
+Right-click on the *b*-button to open the batch-options dialog:
+
+![Batch-options.png](http://dev.mri.cnrs.fr/attachments/download/1522/Batch-options.png)
+
+* control folder - the name of the sub-folder into which the control images will be saved
+* results table - the name of the results table and the results spreadsheet file (csv text saved as .xls)
+
+## Method
+
+Colour deconvolution is used to separate the staining into a single image. A simple auto-threshold with the default method is applied and a selection is created. The area of the selection is measured and compared to the area of the selection on the input image. The colour deconvolution is done using the Colour Deconvolution Plugin<sup>[1](#myfootnote1)</sup> from Gabriel Landini
+
+Note that you can use the colour deconvolution plugin if you need to find different colour vectors. You can then enter the new values in the options dialog or change the default values in the macro's source code.
+
+<a name="myfootnote1">1</a>: [ImageJ.net - Colour Deconvolution](https://imagej.net/Colour_Deconvolution)
+
+## Results
+
+ ![input01.png](http://dev.mri.cnrs.fr/attachments/download/1523/input01.png)  ![result01.png](http://dev.mri.cnrs.fr/attachments/download/1524/result01.png)  ![input02.png](http://dev.mri.cnrs.fr/attachments/download/1525/input02.png)  ![result02.png](http://dev.mri.cnrs.fr/attachments/download/1526/result02.png) 
+       ![result-measurements.png](http://dev.mri.cnrs.fr/attachments/download/1528/result-measurements.png) |                        
+
+## Publications using the tool
+
+1. Rabacal, W., Schweitzer, F., Rayens, E., Tarantelli, R., Whang, P., Jimenez, V.C., Outwater, J.A., and Norris, K.A. (2019). [Statin treatment prevents the development of pulmonary arterial hypertension in a nonhuman primate model of HIV-associated PAH](https://www.nature.com/articles/s41598-019-55301-9). Sci Rep 9, 19832.
+
+1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2019). [Programmed knockout mutation of liver fluke granulin attenuates virulence of infection-induced hepatobiliary morbidity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6355195/). ELife 8.
+
+1. Romano, G., Reggi, S., Kutryb-Zajac, B., Facoetti, A., Chisci, E., Pettinato, M., Giuffrè, M.R., Vecchio, F., Leoni, S., De Giorgi, M., et al. (2018). [APOA-1Milano muteins, orally delivered via genetically modified rice, show anti-atherogenic and anti-inflammatory properties in vitro and in Apoe atherosclerotic mice](https://www.sciencedirect.com/science/article/pii/S0167527317362472). International Journal of Cardiology 271, 233–239.
+
+1. Rinrada Kietadisorn (2018). [Drainage versus defense: The management of vascular leakage in cardiovascular diseases](https://cris.maastrichtuniversity.nl/portal/files/26669792/c6003_embargo.pdf), Maastricht University.
+
+1. Hollenbach, M., Thonig, A., Pohl, S., Ripoll, C., Michel, M., and Zipprich, A. (2017). [Expression of glyoxalase-I is reduced in cirrhotic livers: A possible mechanism in the development of cirrhosis](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=68&cad=rja&uact=8&ved=2ahUKEwin9pqD_uvgAhUEhxoKHRgQCPo4PBAWMAd6BAgDEAI&url=https%3A%2F%2Fjournals.plos.org%2Fplosone%2Farticle%2Ffile%3Fid%3D10.1371%2Fjournal.pone.0171260%26type%3Dprintable&usg=AOvVaw2f-AXSSunitlfHE8h2UaMg). PLOS ONE 12, e0171260.
+
+1. MARCIO APARECIDO PEREIRA (2016). [Tratamento com células derivadas do fígado embrionário retarda a progressão da fibrose hepática em ratos](http://www.teses.usp.br/teses/disponiveis/10/10132/tde-21032017-154002/publico/MARCIO_APARECIDO_PEREIRA_original.pdf). Universidade de São Paulo.
+
+## Other (third party) tools for the same problem
+
+1. [Medindo fibrose com ImageJ/Measuring fibrosis with ImageJ](https://www.youtube.com/watch?v=beggMFwJqCk) (Portuguese)
