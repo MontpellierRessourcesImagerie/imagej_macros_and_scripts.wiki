@@ -61,6 +61,10 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. MARCIO APARECIDO PEREIRA (2016). [Tratamento com células derivadas do fígado embrionário retarda a progressão da fibrose hepática em ratos](http://www.teses.usp.br/teses/disponiveis/10/10132/tde-21032017-154002/publico/MARCIO_APARECIDO_PEREIRA_original.pdf). Universidade de São Paulo.
 
+## Links
+
+1. [Mondor Biomedical Research Institute](https://www.imrb.inserm.fr/en/news/imaging-platform-is-enriched-once-again-with-new-equipment/)
+
 ## Other (third party) tools for the same problem
 
 1. [Medindo fibrose com ImageJ/Measuring fibrosis with ImageJ](https://www.youtube.com/watch?v=beggMFwJqCk) (Portuguese)
