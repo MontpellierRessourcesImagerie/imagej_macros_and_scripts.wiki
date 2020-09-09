@@ -2,7 +2,7 @@
 
 The *Arabidopsis Seedlings Tool* allows to measure the surface of green pixels per well in images containing multiple wells. It can be run in batch mode on a series of images. It writes a spreadsheet file with the measured area per well and saves a control image showing the green surface that has been detected per well. Two example images can be found here:  [A008d05.JPG](http://dev.mri.cnrs.fr/attachments/448/A008d05.JPG) and [A010d05.JPG](http://dev.mri.cnrs.fr/attachments/449/A010d05.JPG)
 
-License: [CeCILL-C](http://www.cecill.info/licences/Licence_CeCILL-C_V1-en.html)
+License: [CeCILL-C](https://cecill.info/licences/Licence_CeCILL-C_V1-en.txt)
 
 ## Getting started
 
