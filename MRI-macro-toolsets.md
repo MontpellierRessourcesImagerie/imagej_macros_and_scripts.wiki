@@ -8,7 +8,7 @@
 1.   [[Analyze_Complex_Roots_Tool]]
 1.   [[Analyze Spheroid Cell Invasion In 3D Matrix]]
 1.   [[Analyse Spots Per Protoplast]]
-1.   [^Arabidopsis_Seedlings_Tool](http://dev.mri.cnrs.fr/projects/imagej-macros/wiki/Arabidopsis_Seedlings_Tool)
+1.   [[Arabidopsis Seedlings Tool]]
 1.   [[Cluster Analysis of Nuclei Tool]]
 1.   [[Count Axonal Projections Tool]]
 1.   [[MRI_Count_Spot_Populations_Tool]]
