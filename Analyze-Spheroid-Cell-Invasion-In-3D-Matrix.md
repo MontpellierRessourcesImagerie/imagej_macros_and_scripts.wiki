@@ -71,3 +71,6 @@ The image containing the rois as overlays and the results-table are saved into t
 
 1. Sperlich, J., and Teusch, N. (2018). [Pseudopterosin Inhibits Proliferation and 3D Invasion in Triple-Negative Breast Cancer by Agonizing Glucocorticoid Receptor Alpha](https://www.preprints.org/manuscript/201807.0224/v1). Molecules 23, 1992.
 
+## Other solutions for the problem (3rd party)
+
+1. [INSIDIA: A FIJI Macro Delivering High-Throughput and High-Content Spheroid Invasion Analysis](https://pubmed.ncbi.nlm.nih.gov/28786556/)
