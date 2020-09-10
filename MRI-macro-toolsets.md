@@ -18,6 +18,7 @@
 1.   [[Foci-Per-Nucleus-Tool]]
 1.   [[MRI_Heights_of_Surfaces_Tools]]
 1.   [[Intensity Per Nucleus Tool]]
+1.   [[Phase Contrast Cell Analysis Tool (Trainable WEKA Segmentation)]]
 1.   [[MRI_Plot_Tool]]
 1.   [[Positions_In_Cell_Tool]]
 1.   [[MRI_Root_Hair_Tools]]
