@@ -22,9 +22,9 @@ Right-click on the *m*-button to open the general options dialog:
 
 ![general-options.png](http://dev.mri.cnrs.fr/attachments/download/1521/general-options.png)
 
-* !r1, g1, b1 - the RGB-components (between 0 and 1) of the colour we want to segment.
-* !r2, g2, b2 - the RGB-components (between 0 and 1) of the first background colour.  
-* !r3, g3, b3 - the RGB-components (between 0 and 1) of the second background colour.
+* r1, g1, b1 - the RGB-components (between 0 and 1) of the colour we want to segment.
+* r2, g2, b2 - the RGB-components (between 0 and 1) of the first background colour.  
+* r3, g3, b3 - the RGB-components (between 0 and 1) of the second background colour.
 * file ext. - the file extension (including the dot) of the input files
 
 Right-click on the *b*-button to open the batch-options dialog:
