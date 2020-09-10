@@ -55,6 +55,10 @@ The *c*-button allows to open the weka-plugin to create a new classifier. A dial
 
 1. Planchon, D., Rios Morris, E., Genest, M., Comunale, F., Vacher, S., Bièche, I., Denisov, E.V., Tashireva, L.A., Perelmuter, V.M., Linder, S., et al. (2018). [MT1-MMP targeting to endolysosomes is mediated by upregulation of flotillins](http://jcs.biologists.org/content/early/2018/08/14/jcs.218925). Journal of Cell Science 131, jcs218925.
 
+# See also
+
+1. [[Analyze Spheroid Cell Invasion In 3D Matrix]]
+
 # Other solutions (third party) for the problem
 
 1. [PHANTAST-FIJI-plugin](https://github.com/nicjac/PHANTAST-FIJI/wiki/PHANTAST-FIJI-plugin-tutorial)
