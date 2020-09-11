@@ -4,7 +4,7 @@ Welcome to the imagej_macros_and_scripts wiki!
 
 ## ImageJ Macro Tool Sets for Biological Image Analysis
 
-* <a href='biat'>MRI-macro-toolsets</a>
+* <a href='#biat'>MRI-macro-toolsets</a>
 * [[macros]]
 * [[Publications using MRI-ImageJ-macros]]
 
