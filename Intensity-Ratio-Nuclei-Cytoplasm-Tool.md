@@ -1,0 +1,98 @@
+The tool calculates the ratio of the intensity in the nuclei and the cytoplasm. It needs two images as input: the cytoplasm channel and the nuclei channel. The nuclei channel is used to segment the nuclei. The measurements are made in the cytoplasm channel after the background intensity has been corrected.
+
+# Getting started
+
+To install the tools, drag the link [Intensity_Ratio_Nuclei_Cytoplasm.ijm](http://dev.mri.cnrs.fr/attachments/download/1931/Intensity_Ratio_Nuclei_Cytoplasm.ijm) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation.
+
+Select the "Intensity_Ratio_Nuclei_Cytoplasm" toolset from the >> button of the ImageJ launcher.
+
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1213/toolset.png)
+
+* the first button (the one with the image) opens this help page
+* the *c*-button runs the *correct background* method on the current image
+* the *s*-button measures the the intensity ratio for a *single image* (the second channel is loaded automatically)
+* the *b*-button runs the tool in *batch mode* on a given folder 
+
+# Background correction
+
+Open an image (cytoplasm channel) and press the *c*-button. The image will become black and after a moment the correction is done. Zero values will be displayed in blue. Everything displayed in grey will be counted as cytoplasm intensity later.
+
+The operation will search the minimum value in the image and than take into account all pixels with intensities smaller than the minimum value in the image plus the offset. For all these pixels it will search the biggest value in the neighbourhood defined by the radius option. The biggest value found in one of those neighbourhoods will than be subtracted from the image.
+
+Right click on the *c*-button to modify the options of the operation:
+
+![correct-background-options.png](http://dev.mri.cnrs.fr/attachments/download/1214/correct-background-options.png)
+
+* *radius* - the radius of the neighbourhood in which the max. value near a minimum is searched.
+* *offset* - the maximum is searches around pixels with an intensity smaller than the global minimum plus the offset
+* *iterations* - the number of times the procedure is repeated
+* *skip limit* - the ratio of pixels with intensity zero in the image above which the operation is skipped to avoid subtracting from images for which the background is already zero
+
+# Intensity ratio for single image
+
+Open an image and press the *s*-button. The corresponding second channel will be loaded and the intensity ratio between the intensity within the nuclei and the cytoplasm will be measured.
+
+A right click on the *s*-button (or the *b*-button) opens the options-dialog:
+
+![intensity-ratio-options.png](http://dev.mri.cnrs.fr/attachments/download/1452/intensity-ratio-options.png)
+
+* *nuclei channel* - name of the staining for the nuclei channel (must be part of the filename)
+* *cytoplasm channel* - name of the staining of the cytoplasm channel (must be part of the filename and the rest of the filename must be the same as for the nuclei image).
+* *max. % saturation* - maximal percentage of saturated pixels allowed for the image to be taken into account
+* *thresholding method* - the thresholding method used to segment the nuclei
+* *min. nucleus area* - when selecting the nuclei, objects smaller than the min. area will not be taken into account 
+
+# Intensity ratio batch
+
+Click on the *b*-button. A file-dialog will be opened. Browse to the folder containing the input images and select it. The progress will be displayed in a log window. When the batch processing finished you can find a file "INTENSITY-RATIO.xls" containing the result measurements in the input folder. A subfolder containing the control images has been created in the input folder as well.
+
+# Results
+
+![results-table.png](http://dev.mri.cnrs.fr/attachments/download/1217/results-table.png)
+
+The measured result values are:
+
+* image - the name of the image
+* icn factor - the factor between the cytoplasm and the nuclei intensity (%nuclei = %cytoplasm * icn)
+* % nuclei - percentage of the total intensity in the nuclei area
+* % cytoplasm - percentage of the total intensity in the cytoplasm area
+* av. nuclei intensity - the average intensity in the nuclei area
+* av. cytoplasm intensity - the average intensity in the cytoplasm area
+* nuclei area - the surface of the nuclei area (in pixel or in the scale set in the image)
+* cytoplasm area - the surface of the cytoplasm area (in pixel or in the scale set in the image)
+* t. nuclei intensity - the total intensity in the nuclei area (sum of all the intensity values)
+* t. cytoplasm intensity - the total intensity in the cytoplasm area (sum of all the intensity values)
+* folder - the folder from which the image was loaded
+
+The control image shows the segmented nuclei and the cytoplasm area taken into account:
+
+![control-image.png](http://dev.mri.cnrs.fr/attachments/download/1216/control-image.png)
+
+# Publications using the tool
+
+1. Endo, M., Tanaka, Y., Otsuka, M., and Minami, Y. (2020). [E2F1‐Ror2 signaling mediates coordinated transcriptional regulation to promote G1/S phase transition in bFGF‐stimulated NIH/3T3 fibroblasts](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.201902849R). FASEB J. 34, 3413–3428.
+
+1. Lucchetti, D., Colella, F., Perelli, L., Ricciardi-Tenore, C., Calapà, F., Fiori, M.E., Carbone, F., De Maria, R., and Sgambato, A. (2020). [CD147 Promotes Cell Small Extracellular Vesicles Release during Colon Cancer Stem Cells Differentiation and Triggers Cellular Changes in Recipient Cells](https://www.mdpi.com/2072-6694/12/2/260/htm). Cancers 12, 260.
+
+1. Harman, J. (2019). [Investigating the role of histone H3 lysine 9 dimethylation in regulating disease-associated vascular smooth muscle cell gene expression (Doctoral thesis)](https://doi.org/10.17863/CAM.37204). https://doi.org/10.17863/CAM.37204
+
+1. Zhong, X., Lee, H.-N., Kim, S.H., Park, S.-A., Kim, W., Cha, Y.-N., and Surh, Y.-J. (2018). [Myc-nick promotes efferocytosis through M2 macrophage polarization during resolution of inflammation](https://www.fasebj.org/doi/full/10.1096/fj.201800223R). The FASEB Journal 32, 5312–5325.
+
+1. Wan, Y., and Hopper, A.K. (2018). [From powerhouse to processing plant: conserved roles of mitochondrial outer membrane proteins in tRNA splicing](http://genesdev.cshlp.org/content/early/2018/09/18/gad.316257.118). Genes & Development 32, 1309–1314.
+
+1. Sociale, M., Wulf, A.-L., Breiden, B., Klee, K., Thielisch, M., Eckardt, F., Sellin, J., Bülow, M.H., Löbbert, S., Weinstock, N., et al. (2018). [Ceramide Synthase Schlank Is a Transcriptional Regulator Adapting Gene Expression to Energy Requirements](http://www.cell.com/cell-reports/fulltext/S2211-1247(17)31927-7). Cell Reports 22, 967–978
+
+1. Chulkina, M., Negmadjanov, U., Lebedeva, E., Pichugin, A., Mazurov, D., Ataullakhanov, R., and Holmuhamedov, E. (2017). [Synthetic peptide TEKKRRETVEREKE derived from ezrin induces differentiation of NIH/3T3 fibroblasts](https://www.sciencedirect.com/science/article/pii/S0014299917304417). European Journal of Pharmacology 811, 249–259.
+
+1. Purohit, M.P., Verma, N.K., Kar, A.K., Singh, A., Ghosh, D., and Patnaik, S. (2017). [Inhibition of Thioredoxin Reductase by Targeted Selenopolymeric Nanocarriers Synergizes the Therapeutic Efficacy of Doxorubicin in MCF7 Human Breast Cancer Cells](https://pubs.acs.org/doi/abs/10.1021/acsami.7b07056?src=recsys&journalCode=aamick). ACS Applied Materials & Interfaces 9, 36493–36512.
+
+1. Grbeša, I., Kalo, A., Belužić, R., Kovačević, L., Lepur, A., Rokić, F., Hochberg, H., Kanter, I., Simunović, V., Muńoz-Torres, P.M., et al. (2017). [Mutations in S-adenosylhomocysteine hydrolase (AHCY) affect its nucleocytoplasmic distribution and capability to interact with S-adenosylhomocysteine hydrolase-like 1 protein](http://www.sciencedirect.com/science/article/pii/S0171933516300371?via%3Dihub). European Journal of Cell Biology 96, 579–590.
+
+1. Sahoo, S.S., Quah, M.Y., Nielsen, S., Atkins, J., Au, G.G., Cairns, M.J., Nahar, P., Lombard, J.M., and Tanwar, P.S. (2017). [Inhibition of extracellular matrix mediated TGF-β signalling suppresses endometrial cancer metastasis](http://www.impactjournals.com/oncotarget/index.php?journal=oncotarget&page=article&op=view&path[]=18069&path[]=57899). Oncotarget.
+
+1. Lucija Kovačević (2017). [NEDOSTATAK S-ADENOZILHOMOCISTEIN HIDROLAZE: MOLEKULARNI MEHANIZMI NOVOG OBOLJENJA](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). UNIVERSITIY OF RIJEKA.
+
+1. Lounis, M.A., Bergeron, K.-F., Burhans, M.S., Ntambi, J.M., and Mounier, C. (2017). [Oleate activates SREBP-1 signaling activity in SCD1-deficient hepatocytes](https://www.physiology.org/doi/abs/10.1152/ajpendo.00151.2017?journalCode=ajpendo#). American Journal of Physiology-Endocrinology and Metabolism 313, E710–E720.
+
+1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada
+ 
