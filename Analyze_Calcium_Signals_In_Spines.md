@@ -3,7 +3,7 @@ Analyze calcium signals in dendritic spines. The images consist of time-series o
 ![time-series.gif](http://dev.mri.cnrs.fr/attachments/download/2063/time-series.gif)
 ![plot.png](http://dev.mri.cnrs.fr/attachments/download/2064/plot.png)
 
-The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/blob/master/volker/toolsets/analyze_calcium_signals_in_dendritic_spine/analyze_calcium_signals_in_dendritic_spines.ijm).
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_calcium_signals_in_dendritic_spine).
 
 # Getting started
 
