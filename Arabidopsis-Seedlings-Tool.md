@@ -4,6 +4,8 @@ The *Arabidopsis Seedlings Tool* allows to measure the surface of green pixels p
 
 License: [CeCILL-C](https://cecill.info/licences/Licence_CeCILL-C_V1-en.txt)
 
+You can find the source code of the tool [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/arabidopsis_seedlings_tool).
+
 ## Getting started
 
 Install the "Macro_IO_Settings plugin". Download the file [iosettings.zip](http://dev.mri.cnrs.fr/attachments/download/1788/iosettings.zip) and unzip the archive file in the plugins folder of your ImageJ installation. Drag the link [Arabidopsis_Seedlings_Tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/arabidopsis_seedlings_tool/Arabidopsis_Seedlings_Tool.ijm) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation.
