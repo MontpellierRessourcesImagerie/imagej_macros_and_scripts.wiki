@@ -1,4 +1,4 @@
-Welcome to the imagej_macros_and_scripts wiki!
+Welcome to the imagej_macros_and_scripts wiki! You can find a pdf-snapshot of the wiki [here](http://dev.mri.cnrs.fr/attachments/download/2272/MRI%20Image%20Analysis%20Tools%202020.pdf).
 
 # MRI ImageJ-macros
 
