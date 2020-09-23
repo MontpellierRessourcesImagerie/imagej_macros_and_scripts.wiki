@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., *de Rossi, S.*, Matile, S., Gaudin, R.,  *Bäcker, V.*, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
+
 1. Santos, T.E., Schaffran, B., Broguière, N., Meyn, L., Zenobi-Wong, M., and Bradke, F. (2020). [Axon Growth of CNS Neurons in Three Dimensions Is Amoeboid and Independent of Adhesions](https://www.sciencedirect.com/science/article/pii/S2211124720308883). Cell Reports 32, 107907.
 
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
