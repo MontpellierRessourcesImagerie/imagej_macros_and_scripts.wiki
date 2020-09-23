@@ -63,6 +63,9 @@ In this case the whole image should be filled with adipocytes. The background in
 ![result](http://dev.mri.cnrs.fr/attachments/download/195/result.png)
 
 # Publications using this tool
+
+1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
+
 1. Liu, Z., Dai, X., Zhang, H., Shi, R., Hui, Y., Jin, X., Zhang, W., Wang, L., Wang, Q., Wang, D., et al. (2020). [Gut microbiota mediates intermittent-fasting alleviation of diabetes-induced cognitive impairment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7029019/). Nat Commun 11, 855.
 
 1. Yuan, T., Chu, C., Shi, R., Cui, T., Zhang, X., Zhao, Y., Shi, X., Hui, Y., Pan, J., Qian, R., et al. (2019). [ApoE-Dependent Protective Effects of Sesamol on High-Fat Diet-Induced Behavioral Disorders: Regulation of the Microbiome-Gut–Brain Axis](https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.9b01436). J. Agric. Food Chem. 67, 6190–6201.
