@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
 
+1. Wang, Y., Liu, Y., Nham, A., Sherbaf, A., Quach, D., Yahya, E., Ranburger, D., Bi, X., and Baudry, M. (2020). [Calpain-2 as a therapeutic target in repeated concussion–induced neuropathy and behavioral impairment](https://advances.sciencemag.org/content/6/27/eaba5547). Sci. Adv. 6, eaba5547.
+
 1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
 
 1. Santos, T.E., Schaffran, B., Broguière, N., Meyn, L., Zenobi-Wong, M., and Bradke, F. (2020). [Axon Growth of CNS Neurons in Three Dimensions Is Amoeboid and Independent of Adhesions](https://www.sciencedirect.com/science/article/pii/S2211124720308883). Cell Reports 32, 107907.
