@@ -50,6 +50,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Badaoui, M., Zoso, A., Idris, T., Bacchetta, M., Simonin, J., Lemeille, S., Wehrle-Haller, B., and Chanson, M. (2020). [Vav3 Mediates Pseudomonas aeruginosa Adhesion to the Cystic Fibrosis Airway Epithelium](https://www.cell.com/cell-reports/fulltext/S2211-1247(20)30823-8). Cell Reports 32, 107842.
+
 1. Sierra-Parraga, J.M., Merino, A., Eijken, M., Leuvenink, H., Ploeg, R., Møller, B.K., Jespersen, B., Baan, C.C., and Hoogduijn, M.J. (2020). [Reparative effect of mesenchymal stromal cells on endothelial cells after hypoxic and inflammatory injury](https://link.springer.com/article/10.1186/s13287-020-01869-3). Stem Cell Res Ther 11, 352.
 
 1. Wierzbicki, M., Hotowy, A., Kutwin, M., Jaworski, S., Bałaban, J., Sosnowska, M., Wójcik, B., Wędzińska, A., Chwalibog, A., and Sawosz, E. (2020). [Graphene Oxide Scaffold Stimulates Differentiation and Proangiogenic Activities of Myogenic Progenitor Cells](https://www.mdpi.com/1422-0067/21/11/4173/htm). IJMS 21, 4173.
