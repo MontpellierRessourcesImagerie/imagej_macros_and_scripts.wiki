@@ -298,7 +298,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Liu, Z., Qiao, Q., Sun, Y., Chen, Y., Ren, B., and Liu, X. (2017). [Sesamol ameliorates diet-induced obesity in C57BL/6J mice and suppresses adipogenesis in 3T3-L1 cells via regulating mitochondria-lipid metabolism](http://pubs.rsc.org/en/content/articlelanding/2017/fo/c6fo01562j?_escaped_fragment_=1.!). Molecular Nutrition & Food Research 61, 1600717.
 
-1. Lucija Kovačević (2017). [NEDOSTATAK S-ADENOZILHOMOCISTEIN HIDROLAZE: MOLEKULARNI MEHANIZMI NOVOG OBOLJENJA](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). UNIVERSITIY OF RIJEKA.
+1. Lucija Kovačević (2017). [S-ADENOSYLHOMOCYSTEINE HYDROLASE DEFICIENCY: MOLECULAR MECHANISMS OF NOVEL DISORDER](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). University of Rijeka.
 
 1. Bouschet, T., Dubois, E., Reynès, C., Kota, S.K., Rialle, S., Maupetit-Méhouas, S., Pezet, M., Le Digarcher, A., Nidelet, S., Demolombe, V., et al. (2016). [In Vitro Corticogenesis from Embryonic Stem Cells Recapitulates the In Vivo Epigenetic Control of Imprinted Gene Expression](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=61&ved=2ahUKEwjf17ia-5roAhVNBWMBHVETAbQ4PBAWMAB6BAgHEAE&url=https%3A%2F%2Facademic.oup.com%2Fcercor%2Farticle-pdf%2F27%2F3%2F2418%2F11124326%2Fbhw102.pdf&usg=AOvVaw3-w_SR74-YDEu9XbWHKFxf). Cereb. Cortex bhw102.
 
