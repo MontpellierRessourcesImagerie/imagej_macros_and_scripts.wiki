@@ -210,6 +210,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Juneja, M., Kobelt, D., Walther, W., Voss, C., Smith, J., Specker, E., Neuenschwander, M., Gohlke, B.-O., Dahlmann, M., Radetzki, S., et al. (2017). [Statin and rottlerin small-molecule inhibitors restrict colon cancer progression and metastasis via MACC1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453412/). PLOS Biology 15, e2000784.
 
+1. Hoyle, N.P., Seinkmane, E., Putker, M., Feeney, K.A., Krogager, T.P., Chesham, J.E., Bray, L.K., Thomas, J.M., Dunn, K., Blaikley, J., et al. (2017). [Circadian actin dynamics drive rhythmic fibroblast mobilization during wound healing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837001/). Sci. Transl. Med. 9, eaal2774.
+
 1. Morry, J., Ngamcherdtrakul, W., Gu, S., Reda, M., Castro, D.J., Sangvanich, T., Gray, J.W., and Yantasee, W. (2017). [Targeted Treatment of Metastatic Breast Cancer by PLK1 siRNA Delivered by an Antioxidant Nanoparticle Platform](http://mct.aacrjournals.org/content/16/4/763.long). Molecular Cancer Therapeutics 16, 763–772.
 
 1. Qiao, Y., Chen, J., Lim, Y.B., Finch-Edmondson, M.L., Seshachalam, V.P., Qin, L., Jiang, T., Low, B.C., Singh, H., Lim, C.T., et al. (2017). [YAP Regulates Actin Dynamics through ARHGAP29 and Promotes Metastasis](https://www.ncbi.nlm.nih.gov/pubmed/28538170). Cell Reports 19, 1495–1502.
