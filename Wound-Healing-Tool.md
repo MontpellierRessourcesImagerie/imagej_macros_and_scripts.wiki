@@ -50,6 +50,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Dashdulam, D., Kim, I.-D., Lee, H., Lee, H.-K., Kim, S.-W., and Lee, J.-K. (2020). [Osteopontin heptamer peptide containing the RGD motif enhances the phagocytic function of microglia](https://www.sciencedirect.com/science/article/abs/pii/S0006291X20301753?via%3Dihub). Biochemical and Biophysical Research Communications 524, 371–377.
+
 1. Wallace, R.G., Kenealy, M.-R., Brady, A.J., Twomey, L., Duffy, E., Degryse, B., Caballero-Lima, D., Moyna, N.M., Custaud, M.-A., Meade-Murphy, G., et al. (2020). [Development of dynamic cell and organotypic skin models, for the investigation of a novel visco-elastic burns treatment using molecular and cellular approaches](https://www.sciencedirect.com/science/article/pii/S0305417920303478). Burns S0305417920303478.
 
 1. Khong, Z.-J., Lai, S.-K., Koh, C.-G., Geifman-Shochat, S., and Li, H.-Y. (2020). [A novel function of AAA-ATPase p97/VCP in the regulation of cell motility](https://www.oncotarget.com/article/27419/text/). Oncotarget 11, 74–85.
