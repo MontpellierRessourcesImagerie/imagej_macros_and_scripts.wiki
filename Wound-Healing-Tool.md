@@ -50,6 +50,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Calvo, N., Carriere, P., Martin, M.J., and Gentili, C. (2017). [RSK activation via ERK modulates human colon cancer cells response to PTHrP](https://jme.bioscientifica.com/downloadpdf/journals/jme/59/1/13.pdf). Journal of Molecular Endocrinology 59, 13–27.
+
 1. Zegeye, M.M., Andersson, B., Sirsjö, A., and Ljungberg, L.U. (2020). [IL-6 trans-Signaling Impairs Sprouting Angiogenesis by Inhibiting Migration, Proliferation and Tube Formation of Human Endothelial Cells](http://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-83063
 ). Cells 9, 1414.
 
