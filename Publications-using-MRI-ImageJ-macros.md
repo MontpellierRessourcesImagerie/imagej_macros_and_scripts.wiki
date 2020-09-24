@@ -266,6 +266,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
 
+1. Calvo, N., Carriere, P., Martin, M.J., and Gentili, C. (2017). [RSK activation via ERK modulates human colon cancer cells response to PTHrP](https://jme.bioscientifica.com/downloadpdf/journals/jme/59/1/13.pdf). Journal of Molecular Endocrinology 59, 13–27.
+
 1. Steven S. Doerstling (2017). [Comprehensive molecular characterization of surgical vs. dietary weight loss: impact on mammary tumor burden](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=53&cad=rja&uact=8&ved=2ahUKEwiLn9qK_5joAhWSyoUKHYGTBSE4MhAWMAJ6BAgCEAE&url=https%3A%2F%2Fpdfs.semanticscholar.org%2F9351%2Fb95b1de347f1a484550c7e873cc199d2d810.pdf&usg=AOvVaw3fKsvsKVVqi_aFYTF_tqRJ). The University of North Carolina at Chapel Hill.
 
 1. Hollenbach, M., Thonig, A., Pohl, S., Ripoll, C., Michel, M., and Zipprich, A. (2017). [Expression of glyoxalase-I is reduced in cirrhotic livers: A possible mechanism in the development of cirrhosis](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=68&cad=rja&uact=8&ved=2ahUKEwin9pqD_uvgAhUEhxoKHRgQCPo4PBAWMAd6BAgDEAI&url=https%3A%2F%2Fjournals.plos.org%2Fplosone%2Farticle%2Ffile%3Fid%3D10.1371%2Fjournal.pone.0171260%26type%3Dprintable&usg=AOvVaw2f-AXSSunitlfHE8h2UaMg). PLOS ONE 12, e0171260.
