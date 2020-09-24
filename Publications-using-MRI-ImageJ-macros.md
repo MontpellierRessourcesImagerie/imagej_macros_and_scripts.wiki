@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
 
+1. Badaoui, M., Zoso, A., Idris, T., Bacchetta, M., Simonin, J., Lemeille, S., Wehrle-Haller, B., and Chanson, M. (2020). [Vav3 Mediates Pseudomonas aeruginosa Adhesion to the Cystic Fibrosis Airway Epithelium](https://www.cell.com/cell-reports/fulltext/S2211-1247(20)30823-8). Cell Reports 32, 107842.
+
 1. Sierra-Parraga, J.M., Merino, A., Eijken, M., Leuvenink, H., Ploeg, R., Møller, B.K., Jespersen, B., Baan, C.C., and Hoogduijn, M.J. (2020). [Reparative effect of mesenchymal stromal cells on endothelial cells after hypoxic and inflammatory injury](https://link.springer.com/article/10.1186/s13287-020-01869-3). Stem Cell Res Ther 11, 352.
 
 1. Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J.C., and Muñoz-Camargo, C. (2020). [An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386569/). PLoS ONE 15, e0232565.
