@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
 
+1. Khong, Z.-J., Lai, S.-K., Koh, C.-G., Geifman-Shochat, S., and Li, H.-Y. (2020). [A novel function of AAA-ATPase p97/VCP in the regulation of cell motility](https://www.oncotarget.com/article/27419/text/). Oncotarget 11, 74–85.
+
 1. Azar, W.J., Christie, E.L., Mitchell, C., Liu, D.S., Au-Yeung, G., and Bowtell, D.D.L. (2020). [Non-canonical IL-6 signaling-mediated activation of YAP regulates cell migration and invasion in ovarian clear cell cancer](https://cancerres.aacrjournals.org/content/early/2020/09/11/0008-5472.CAN-19-3044). Cancer Res canres.3044.2019.
 
 1. Pucci, M., Gomes Ferreira, I., Orlandani, M., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [High Expression of the Sda Synthase B4GALNT2 Associates with Good Prognosis and Attenuates Stemness in Colon Cancer](https://www.mdpi.com/2073-4409/9/4/948). Cells 9, 948.
