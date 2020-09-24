@@ -90,6 +90,8 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 1. Sociale, M., Wulf, A.-L., Breiden, B., Klee, K., Thielisch, M., Eckardt, F., Sellin, J., Bülow, M.H., Löbbert, S., Weinstock, N., et al. (2018). [Ceramide Synthase Schlank Is a Transcriptional Regulator Adapting Gene Expression to Energy Requirements](http://www.cell.com/cell-reports/fulltext/S2211-1247(17)31927-7). Cell Reports 22, 967–978
 
+1. Liang-Fu Chen (2017). [Mechanisms of Specificity in Neuronal Activity-regulated Gene Transcription](https://dukespace.lib.duke.edu/dspace/bitstream/handle/10161/16387/Chen_duke_0066D_14353.pdf?sequence=1&isAllowed=y). Duke University.
+
 1. Chulkina, M., Negmadjanov, U., Lebedeva, E., Pichugin, A., Mazurov, D., Ataullakhanov, R., and Holmuhamedov, E. (2017). [Synthetic peptide TEKKRRETVEREKE derived from ezrin induces differentiation of NIH/3T3 fibroblasts](https://www.sciencedirect.com/science/article/pii/S0014299917304417). European Journal of Pharmacology 811, 249–259.
 
 1. Purohit, M.P., Verma, N.K., Kar, A.K., Singh, A., Ghosh, D., and Patnaik, S. (2017). [Inhibition of Thioredoxin Reductase by Targeted Selenopolymeric Nanocarriers Synergizes the Therapeutic Efficacy of Doxorubicin in MCF7 Human Breast Cancer Cells](https://pubs.acs.org/doi/abs/10.1021/acsami.7b07056?src=recsys&journalCode=aamick). ACS Applied Materials & Interfaces 9, 36493–36512.
