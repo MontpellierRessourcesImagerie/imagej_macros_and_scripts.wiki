@@ -253,6 +253,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
 
+1. Liang-Fu Chen (2017). [Mechanisms of Specificity in Neuronal Activity-regulated Gene Transcription](https://dukespace.lib.duke.edu/dspace/bitstream/handle/10161/16387/Chen_duke_0066D_14353.pdf?sequence=1&isAllowed=y). Duke University.
+
 1. Sun, X., Wang, S.C., Wei, Y., Luo, X., Jia, Y., Li, L., Gopal, P., Zhu, M., Nassour, I., Chuang, J.-C., et al. (2017). [Arid1a Has Context-Dependent Oncogenic and Tumor Suppressor Functions in Liver Cancer](http://www.cell.com/cancer-cell/abstract/S1535-6108(17)30460-9). Cancer Cell 32, 574–589.e6.
 
 1. Chulkina, M., Negmadjanov, U., Lebedeva, E., Pichugin, A., Mazurov, D., Ataullakhanov, R., and Holmuhamedov, E. (2017). [Synthetic peptide TEKKRRETVEREKE derived from ezrin induces differentiation of NIH/3T3 fibroblasts](https://www.sciencedirect.com/science/article/pii/S0014299917304417). European Journal of Pharmacology 811, 249–259.
