@@ -105,4 +105,5 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 1. Lounis, M.A., Bergeron, K.-F., Burhans, M.S., Ntambi, J.M., and Mounier, C. (2017). [Oleate activates SREBP-1 signaling activity in SCD1-deficient hepatocytes](https://www.physiology.org/doi/abs/10.1152/ajpendo.00151.2017?journalCode=ajpendo#). American Journal of Physiology-Endocrinology and Metabolism 313, E710–E720.
 
 1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada
- 
+
+1. Dissertation zur Erlangung des Doktorgrades der Fakultät für Chemie und Pharmazie der Ludwig-Maximilians-Universität München. [The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism](https://core.ac.uk/download/pdf/161997211.pdf). Marco Wachowius (2016). The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism. Ludwig-Maximilians-University.
