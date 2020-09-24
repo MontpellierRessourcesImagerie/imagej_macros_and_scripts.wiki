@@ -2,9 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
-
-1. Hoyle, N.P., Seinkmane, E., Putker, M., Feeney, K.A., Krogager, T.P., Chesham, J.E., Bray, L.K., Thomas, J.M., Dunn, K., Blaikley, J., et al. (2017). [Circadian actin dynamics drive rhythmic fibroblast mobilization during wound healing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837001/). Sci. Transl. Med. 9, eaal2774.
+1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432
 
 1. Zubčić, V., Rinčić, N., Kurtović, M., Trnski, D., Musani, V., Ozretić, P., Levanat, S., Leović, D., and Sabol, M. (2020). [GANT61 and Lithium Chloride Inhibit the Growth of Head and Neck Cancer Cell Lines Through the Regulation of GLI3 Processing by GSK3β](https://www.mdpi.com/1422-0067/21/17/6410). IJMS 21, 6410.
 
@@ -260,6 +258,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2018). [Programmed mutation of liver fluke granulin using CRISPR/Cas9 attenuates virulence of infection-induced hepatobiliary morbidity](https://www.biorxiv.org/content/early/2018/08/17/386219).  Preprint at bioRxiv
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., **Baecker, V.**, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
+
+1. Hoyle, N.P., Seinkmane, E., Putker, M., Feeney, K.A., Krogager, T.P., Chesham, J.E., Bray, L.K., Thomas, J.M., Dunn, K., Blaikley, J., et al. (2017). [Circadian actin dynamics drive rhythmic fibroblast mobilization during wound healing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837001/). Sci. Transl. Med. 9, eaal2774.
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
 
