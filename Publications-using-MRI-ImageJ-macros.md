@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
 
+1. Xia, C., Wolf, J.J., Sun, C., Xu, M., Studstill, C.J., Chen, J., Ngo, H., Zhu, H., and Hahm, B. (2020). [PARP1 Enhances Influenza A Virus Propagation by Facilitating Degradation of Host Type I Interferon Receptor](https://pubmed.ncbi.nlm.nih.gov/31915279/). J Virol 94, e01572-19, /jvi/94/7/JVI.01572-19.atom.
+
 1. Lavau, C.P., Aumann, W.K., Sze, S.-G.K., Gupta, V., Ripple, K., Port, S.A., Kehlenbach, R.H., and Wechsler, D.S. (2020). [The SQSTM1-NUP214 fusion protein interacts with Crm1, activates Hoxa and Meis1 genes, and drives leukemogenesis in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7188244/). PLoS ONE 15, e0232036.
 
 1. Wang, Y., Liu, Y., Nham, A., Sherbaf, A., Quach, D., Yahya, E., Ranburger, D., Bi, X., and Baudry, M. (2020). [Calpain-2 as a therapeutic target in repeated concussion–induced neuropathy and behavioral impairment](https://advances.sciencemag.org/content/6/27/eaba5547). Sci. Adv. 6, eaba5547.
@@ -129,7 +131,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
  
 1. Lee, C.-C., Shih, Y.-C., Kang, M.-L., Chang, Y.-C., Chuang, L.-M., Devaraj, R., and Juan, L.-J. (2019). [Naa10p Inhibits Beige Adipocyte-Mediated Thermogenesis through N-α-acetylation of Pgc1α](https://www.sciencedirect.com/science/article/abs/pii/S1097276519305647?via%3Dihub). Molecular Cell S1097276519305647.
 
-1. Berthelot, E., Ducousso, M., Macia, J.-L., Bogaert, F., *Baecker, V.*, Thébaud, G., Gallet, R., Yvon, M., Blanc, S., Khelifa, M., et al. (2019). [Turnip mosaic virus is a second example of a virus using transmission activation for plant-to-plant propagation by aphids](https://jvi.asm.org/content/early/2019/02/08/JVI.01822-18.long). Journal of Virology.
+1. Berthelot, E., Ducousso, M., Macia, J.-L., Bogaert, F., **Baecker, V.**, Thébaud, G., Gallet, R., Yvon, M., Blanc, S., Khelifa, M., et al. (2019). [Turnip mosaic virus is a second example of a virus using transmission activation for plant-to-plant propagation by aphids](https://jvi.asm.org/content/early/2019/02/08/JVI.01822-18.long). Journal of Virology.
 
 1. Yagnik, G., Rutowski, M.J., Shah, S.S., and Aghi, M.K. (2019). [Stratifying nonfunctional pituitary adenomas into two groups distinguished by macrophage subtypes](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path[]=26775&path[]=83195). Oncotarget 10.
 
@@ -233,7 +235,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Arunsan, P., Ittiprasert, W., Smout, M.J., Cochran, C.J., Mann, V.H., Chaiyadet, S., Karinshak, S.E., Sripa, B., Young, N.D., Sotillo, J., et al. (2018). [Programmed mutation of liver fluke granulin using CRISPR/Cas9 attenuates virulence of infection-induced hepatobiliary morbidity](https://www.biorxiv.org/content/early/2018/08/17/386219).  Preprint at bioRxiv
 
-1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., *Baecker, V.*, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
+1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., **Baecker, V.**, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
 
@@ -298,9 +300,9 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. YUTA MIZUNO, SHIGETO SENOO, SEIRYO WATANABE, YOICHI TAKENAKA, TAKURO HIRAMATSU, TSUYOSHI GOTO, TERUO KAWADA, and HIDEO MATSUDA (2016). [Recognition of the cells in adipose tissue image using Deep learning](https://ipsj.ixsq.nii.ac.jp/ej/index.php?action=pages_view_main&active_action=repository_action_common_download&item_id=157922&item_no=1&attribute_id=1&file_no=1&page_id=13&block_id=8). IPSJ Technical Report VOL.2016-MPS-107,NO.10. (Japanese)
 
-1. Tantale, K., Mueller, F., Kozulic-Pirher, A., Lesne, A., Victor, J.-M., Robert, M.-C., Capozi, S., Chouaib, R., *Bäcker, V.*, Mateos-Langerak, J., et al. (2016). [A single-molecule view of transcription reveals convoys of RNA polymerases and multi-scale bursting.](https://www.ncbi.nlm.nih.gov/pubmed/27461529). Nature Communications 7, 12248.
+1. Tantale, K., Mueller, F., Kozulic-Pirher, A., Lesne, A., Victor, J.-M., Robert, M.-C., Capozi, S., Chouaib, R., **Bäcker, V.**, Mateos-Langerak, J., et al. (2016). [A single-molecule view of transcription reveals convoys of RNA polymerases and multi-scale bursting.](https://www.ncbi.nlm.nih.gov/pubmed/27461529). Nature Communications 7, 12248.
 
-1. Saleur, A., *Baecker, V.*, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
+1. Saleur, A., **Baecker, V.**, Dyhrfjeld-Johnsen, J., poster: AUTOMATED CELL COUNTING IN COCHLEAR HISTOLOGICAL SAMPLES, [53. Workshop Inner Ear Biology](http://www.innerearbiology.eu/abstracts/IEB2016-AbstractBook-Montpellier.pdf), Montpellier, 2016 
 
 1. Giorgio Caratti (2016). [Modulation of Glucocorticoid Action in vivo: Role of Lipid Rafts and Clocks](https://www.research.manchester.ac.uk/portal/files/55559394/FULL_TEXT.PDF). University of Manchester.
 
@@ -355,7 +357,7 @@ Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular inv
 
 1. Pfister, N.T., Fomin, V., Regunath, K., Zhou, J.Y., Zhou, W., Silwal-Pandit, L., Freed-Pastor, W.A., Laptenko, O., Neo, S.P., Bargonetti, J., et al. (2015). [Mutant p53 cooperates with the SWI/SNF chromatin remodeling complex to regulate VEGFR2 in breast cancer cells.](http://genesdev.cshlp.org/content/early/2015/06/12/gad.263202.115.full.pdf). Genes & Development 29, 1298–1315.
 
-1. Gutiérrez, S., Pirolles, E., Yvon, M., *Baecker, V.*, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
+1. Gutiérrez, S., Pirolles, E., Yvon, M., **Baecker, V.**, Michalakis, Y., and Blanc, S. (2015). [The Multiplicity of Cellular Infection Changes Depending on the Route of Cell Infection in a Plant Virus](http://jvi.asm.org/content/89/18/9665.short). Journal of Virology 89, 9665–9675.
 
 1. Celia Lopez Herrera. [A novel strategy for the treatment of Obesity using the small molecule ABX300,
 a modulator of the LMNA gene splicing](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=2ahUKEwjjvMqlnOzgAhWNgM4BHTiHAzEQFjADegQIBxAC&url=https%3A%2F%2Ftel.archives-ouvertes.fr%2Ftel-01549093%2Fdocument&usg=AOvVaw0ew6q2RKffqUead829fkvl). Human health and pathology. Université Montpellier, 2015.
@@ -386,11 +388,11 @@ Ostfeld R, editor. Ecology Letters. 2013 Apr;16(4):493–501.
 [A novel automated image analysis method for accurate adipocyte quantification.](http://www.landesbioscience.com/journals/adipocyte/article/24652/)
  Adipocyte. 2013 Jul 1;2(3):0–1. 
 
-1. Macherel D, Abdelilah BENAMAR, Pierart A, *Baecker V*, Avelange-Macherel M-H, Rolland A, Gaudichon S, Di Gioia L. 
+1. Macherel D, Abdelilah BENAMAR, Pierart A, **Baecker V**, Avelange-Macherel M-H, Rolland A, Gaudichon S, Di Gioia L. 
 [Simple system using natural mineral water for high-throughput phenotyping of Arabidopsis thaliana seedlings in liquid culture.](http://www.dovepress.com/articles.php?article_id=12330)
 International Journal of High Throughput Screening 2013 Feb;1.
 
-1. *Baecker V.* 
+1. **Baecker V.** 
 [ImageJ Macro Tool Sets for Biological Image Analysis](http://dev.mri.cnrs.fr/documents/89). 
 In: ImageJ User and Developer Conference 2012. Luxembourg: 
 Centre de Recherche Public Henri Tudor; 2012; ISBN: 2-919941-18-6; DOI: 10.13140/RG.2.1.2868.9446 
