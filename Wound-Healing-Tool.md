@@ -176,6 +176,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Saini, M., Verma, A., and Mathew, S.J. (2018). [SPRY2 is a novel MET interactor that regulates metastatic potential and differentiation in rhabdomyosarcoma](https://www.ncbi.nlm.nih.gov/pubmed/29445192). Cell Death & Disease 9.
 
+1. Persson, S.T., Hauri, S., Malmström, J., and Herwald, H. (2018). [Leucocyte recruitment and molecular fortification of keratinocytes triggered by streptococcal M1 protein](https://onlinelibrary.wiley.com/doi/full/10.1111/cmi.12792). Cellular Microbiology 20, e12792.
+
 1. Fung, E., Richter, C., Yang, H., Schäffer, I., Fischer, R., Kessler, B.M., Bassermann, F., and D’Angiolella, V. (2018). [FBXL13 directs the proteolysis of CEP192 to regulate centrosome homeostasis and cell migration](http://embor.embopress.org/content/early/2018/01/18/embr.201744799). EMBO Reports e44799.
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unaut#!divAbstract). Nanoscale 9, 11222–11230.
