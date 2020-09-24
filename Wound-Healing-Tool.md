@@ -50,8 +50,6 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
-1. Calvo, N., Carriere, P., Martin, M.J., and Gentili, C. (2017). [RSK activation via ERK modulates human colon cancer cells response to PTHrP](https://jme.bioscientifica.com/downloadpdf/journals/jme/59/1/13.pdf). Journal of Molecular Endocrinology 59, 13–27.
-
 1. Zegeye, M.M., Andersson, B., Sirsjö, A., and Ljungberg, L.U. (2020). [IL-6 trans-Signaling Impairs Sprouting Angiogenesis by Inhibiting Migration, Proliferation and Tube Formation of Human Endothelial Cells](http://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-83063
 ). Cells 9, 1414.
 
@@ -206,6 +204,8 @@ By right-clicking on the *m* button you can open the options dialog.
 1. Jade Marie Edenvirg Fontanilla Lasiste (2017). [METFORMIN INHIBITS EPITHELIAL-TO-MESENCHYMAL TRANSITION IN LENS EPITHELIAL CELLS](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&cad=rja&uact=8&ved=0ahUKEwiVufLIouTYAhWBrRQKHex3Das4ChAWCC8wAQ&url=http%3A%2F%2Fdigitool.library.mcgill.ca%2Fwebclient%2FDeliveryManager%3Fpid%3D147093%26custom_att_2%3Ddirect&usg=AOvVaw0pv03fv3ck8IYKELvKWD7l). Master of Science (MSc) in Pathology. McGill University.
 
 1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/early/2017/08/28/1541-7786.MCR-17-0174). Molecular Cancer Research 15, 1598–1607.
+
+1. Calvo, N., Carriere, P., Martin, M.J., and Gentili, C. (2017). [RSK activation via ERK modulates human colon cancer cells response to PTHrP](https://jme.bioscientifica.com/downloadpdf/journals/jme/59/1/13.pdf). Journal of Molecular Endocrinology 59, 13–27.
 
 1. Duanduan Cong (2017). [Identification of functional single nucleotide polymorphisms (SNPs) in High Risk-Human Papillomavirus (HR-HPV) related diseases](https://www.era.lib.ed.ac.uk/handle/1842/31174). The University of Edinburgh.
 
