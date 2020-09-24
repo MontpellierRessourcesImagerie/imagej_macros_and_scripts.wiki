@@ -189,6 +189,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. A. M. Danev, R. N. Gabrova, T. Yaneva-Marinova, and A. I. Angelov (2018). [Application possibilities of open-source software for microbiological analyses](http://www.bcc.bas.bg/BCC_Volumes/Volume_50_Special_G_2018/50G_PD_239-245.147.pdf). Bulgarian Chemical Communications V. 50, Special Issue G, 239–245
 
+1. Persson, S.T., Hauri, S., Malmström, J., and Herwald, H. (2018). [Leucocyte recruitment and molecular fortification of keratinocytes triggered by streptococcal M1 protein](https://onlinelibrary.wiley.com/doi/full/10.1111/cmi.12792). Cellular Microbiology 20, e12792.
+
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
 
 1. Porter, K.M. (2018). [Impact of the chromatin remodeller SMARCAD1 on murine intestinal intraepithelial lymphocyte and white adipose tissue biology](https://www.repository.cam.ac.uk/bitstream/handle/1810/270296/Porter-2017-PhD.pdf?sequence=1). Apollo - University of Cambridge Repository.
