@@ -50,6 +50,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Saidu, N.E.B., Filić, V., Thomas, M., Sarabia-Vega, V., Đukić, A., Miljković, F., Banks, L., and Tomaić, V. (2019). [PDZ Domain-Containing Protein NHERF-2 Is a Novel Target of Human Papillomavirus 16 (HPV-16) and HPV-18](https://jvi.asm.org/content/jvi/early/2019/10/03/JVI.00663-19.full.pdf). J Virol 94, e00663-19, /jvi/94/1/JVI.00663-19.atom.
+
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
 
 1. Zegeye, M.M., Andersson, B., Sirsjö, A., and Ljungberg, L.U. (2020). [IL-6 trans-Signaling Impairs Sprouting Angiogenesis by Inhibiting Migration, Proliferation and Tube Formation of Human Endothelial Cells](http://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-83063
