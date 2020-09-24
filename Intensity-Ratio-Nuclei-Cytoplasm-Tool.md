@@ -102,6 +102,8 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 1. Lucija Kovačević (2017). [NEDOSTATAK S-ADENOZILHOMOCISTEIN HIDROLAZE: MOLEKULARNI MEHANIZMI NOVOG OBOLJENJA](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). UNIVERSITIY OF RIJEKA.
 
+1. Lucija Kovačević (2017). [S-ADENOSYLHOMOCYSTEINE HYDROLASE DEFICIENCY: MOLECULAR MECHANISMS OF NOVEL DISORDER](https://repository.biotech.uniri.hr/islandora/object/biotechri%3A50/datastream/PDF/view). University of Rijeka.
+
 1. Lounis, M.A., Bergeron, K.-F., Burhans, M.S., Ntambi, J.M., and Mounier, C. (2017). [Oleate activates SREBP-1 signaling activity in SCD1-deficient hepatocytes](https://www.physiology.org/doi/abs/10.1152/ajpendo.00151.2017?journalCode=ajpendo#). American Journal of Physiology-Endocrinology and Metabolism 313, E710–E720.
 
 1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada
