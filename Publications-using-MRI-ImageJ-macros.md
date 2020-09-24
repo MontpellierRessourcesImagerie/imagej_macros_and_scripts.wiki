@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432.
 
+1. Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J.C., and Muñoz-Camargo, C. (2020). [An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386569/). PLoS ONE 15, e0232565.
+
 1. Xia, C., Wolf, J.J., Sun, C., Xu, M., Studstill, C.J., Chen, J., Ngo, H., Zhu, H., and Hahm, B. (2020). [PARP1 Enhances Influenza A Virus Propagation by Facilitating Degradation of Host Type I Interferon Receptor](https://pubmed.ncbi.nlm.nih.gov/31915279/). J Virol 94, e01572-19, /jvi/94/7/JVI.01572-19.atom.
 
 1. Dill, T.L., Carroll, A., Gao, J., and Naya, F.J. (2020). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://www.biorxiv.org/content/10.1101/2020.06.15.152884v1.full) (Developmental Biology).
