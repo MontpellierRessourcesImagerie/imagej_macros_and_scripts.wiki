@@ -50,6 +50,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Jain, M., Dhanesha, N., Doddapattar, P., Chorawala, M.R., Nayak, M.K., Cornelissen, A., Guo, L., Finn, A.V., Lentz, S.R., and Chauhan, A.K. (2019). [Smooth muscle cell–specific fibronectin-EDA mediates phenotypic switching and neointimal hyperplasia](https://dm5migu4zj3pb.cloudfront.net/manuscripts/124000/124708/JCI124708.v2.pdf). Journal of Clinical Investigation 130, 295–314.
+
 1. Saidu, N.E.B., Filić, V., Thomas, M., Sarabia-Vega, V., Đukić, A., Miljković, F., Banks, L., and Tomaić, V. (2019). [PDZ Domain-Containing Protein NHERF-2 Is a Novel Target of Human Papillomavirus 16 (HPV-16) and HPV-18](https://jvi.asm.org/content/jvi/early/2019/10/03/JVI.00663-19.full.pdf). J Virol 94, e00663-19, /jvi/94/1/JVI.00663-19.atom.
 
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
