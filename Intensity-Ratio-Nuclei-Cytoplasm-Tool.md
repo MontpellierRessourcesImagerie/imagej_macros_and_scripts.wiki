@@ -106,4 +106,4 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 1. Alexandra Candib (2016). [Characterization and Validation of MGMT-binding Partners Using a Proteomic-based Approach in Glioblastoma](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=143742). McGill University, Montreal, Canada
 
-1. Dissertation zur Erlangung des Doktorgrades der Fakultät für Chemie und Pharmazie der Ludwig-Maximilians-Universität München. [The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism](https://core.ac.uk/download/pdf/161997211.pdf). Marco Wachowius (2016). The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism. Ludwig-Maximilians-University.
+1. Dissertation zur Erlangung des Doktorgrades der Fakultät für Chemie und Pharmazie der Ludwig-Maximilians-Universität München. [The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism](https://core.ac.uk/download/pdf/161997211.pdf). Marco Wachowius (2016). Ludwig-Maximilians-University, Munich.
