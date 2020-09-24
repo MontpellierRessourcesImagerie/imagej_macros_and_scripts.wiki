@@ -344,6 +344,8 @@ Endocrinology 157, 220–232 (2016)
 
 1. MARCIO APARECIDO PEREIRA (2016). [Tratamento com células derivadas do fígado embrionário retarda a progressão da fibrose hepática em ratos](http://www.teses.usp.br/teses/disponiveis/10/10132/tde-21032017-154002/publico/MARCIO_APARECIDO_PEREIRA_original.pdf). Universidade de São Paulo.
 
+1. Dissertation zur Erlangung des Doktorgrades der Fakultät für Chemie und Pharmazie der Ludwig-Maximilians-Universität München. [The Rabies Virus Phosphoprotein:  Novel Targets and Functions Involved  in Interferon Antagonism](https://core.ac.uk/download/pdf/161997211.pdf). Marco Wachowius (2016). Ludwig-Maximilians-University, Munich.
+
 1. Cormier, N., Yeo, A., Fiorentino, E., and Paxson, J. (2015). [Optimization of the Wound Scratch Assay to Detect Changes in Murine Mesenchymal Stromal Cell Migration After Damage by Soluble Cigarette Smoke Extract.](https://www.ncbi.nlm.nih.gov/pubmed/26709527) Journal of Visualized Experiments.
 
 1. René Boesten (2015). [Functional analysis of two photosynthesis related genes (ASN2 and PAH2) in the response to high light](http://edepot.wur.nl/389528). WAGENINGEN UNIVERSITY.
