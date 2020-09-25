@@ -262,7 +262,7 @@ Cesarman, Ramon Kaneno, Deilson E. Oliveira. In vitro migration and cellular inv
 1. Sánchez-Bailón, M.P., Calcabrini, A., Mayoral-Varo, V., Molinari, A., Wagner, K.-U., Losada, J.P., Ciordia, S., Albar, J.P., and Martín-Pérez, J. (2015). [Cyr61 as mediator of Src signaling in triple negative breast cancer cells](https://www.ncbi.nlm.nih.gov/pubmed/25980494). Oncotarget 6, 13520–13538.
 
 1. Sushobhna Batra, Richard A. Rabin
-Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http://curca.buffalo.edu/students/pdfs/2015_posters/effects-of-ethanol-on-brain-injury-role-of-microglial-migration.pdf). 2015, University at Buffalo
+Presentation: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](https://digitalcommons.brockport.edu/cgi/viewcontent.cgi?article=1209&context=surc). 2015, University at Buffalo
 
 ## Other references
 
