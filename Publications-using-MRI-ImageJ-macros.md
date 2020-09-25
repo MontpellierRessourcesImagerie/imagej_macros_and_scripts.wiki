@@ -414,8 +414,7 @@ Neuroscience Letters. 2015 Mar;589:88–91.
 1. McGlashon, J.M., Gorecki, M.C., Kozlowski, A.E., Thirnbeck, C.K., Markan, K.R., Leslie, K.L., Kotas, M.E., Potthoff, M.J., Richerson, G.B., and Gillum, M.P. (2015). [Central Serotonergic Neurons Activate and Recruit Thermogenic Brown and Beige Fat and Regulate Glucose and Lipid Homeostasis](https://www.cell.com/cell-metabolism/fulltext/S1550-4131(15)00163-1). Cell Metabolism 21, 692–705.
 
 1. Sushobhna Batra, Richard A. Rabin
-Poster: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](http://curca.buffalo.edu/students/pdfs/2015_posters/effects-of-ethanol-on-brain-injury-role-of-microglial-migration.pdf)
-2015, University at Buffalo
+Presentation: [Effects of Ethanol on Brain Injury: Role of Microglial Migration](https://digitalcommons.brockport.edu/cgi/viewcontent.cgi?article=1209&context=surc). 2015, University at Buffalo
 
 1. Mary Elizabeth Cole. [A Semi-Automatic Method for Intracortical Porosity Quantification With Application to Intraskeletal Variability](https://etd.ohiolink.edu/!etd.send_file?accession=osu1397722882&disposition=inline). Ohio State University. 2014
 
