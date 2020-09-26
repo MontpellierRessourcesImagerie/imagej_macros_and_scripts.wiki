@@ -10,8 +10,8 @@ Select the "Measure_Wound_Healing_Coherency" toolset from the >> button of the I
 
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1783/toolset.png)
  
-    * the first button opens this help-page.
-    * the *m* button starts the measurement on the active stack
+* the first button opens this help-page.
+* the *m* button starts the measurement on the active stack
 
 # Options
 
