@@ -39,7 +39,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## See also
 
-* [Wound Healing Coherency Tool](http://dev.mri.cnrs.fr/projects/imagej-macros/wiki/Wound_Healing_Coherency_Tool)
+* [[Wound Healing Coherency Tool]]
 
 ## Other (third party) software for scratch assay analysis
 
