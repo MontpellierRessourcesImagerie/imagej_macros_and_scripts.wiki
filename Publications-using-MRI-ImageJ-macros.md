@@ -192,6 +192,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Lemecha, M., Morino, K., Imamura, T., Iwasaki, H., Ohashi, N., Ida, S., Sato, D., Sekine, O., Ugi, S., and Maegawa, H. (2018). [MiR-494-3p regulates mitochondrial biogenesis and thermogenesis through PGC1-α signalling in beige adipocytes](https://www.nature.com/articles/s41598-018-33438-3). Sci Rep 8, 15096.
 
+1. Botelho, C.M., Gonçalves, O., Marques, R., Thiagarajan, V., Vorum, H., Gomes, A.C., and Neves-Petersen, M.T. (2018). [Photonic modulation of epidermal growth factor receptor halts receptor activation and cancer cell migration](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjFtrTL94fsAhVNRBoKHTUeAoU4MhAWMAB6BAgCEAE&url=http%3A%2F%2Frepositorium.sdum.uminho.pt%2Fbitstream%2F1822%2F56359%2F1%2Fdocument_47482_1.pdf&usg=AOvVaw1ZDyjJBZcGzZLs79IgUfAZ). J. Biophotonics 11, e201700323.
+
 1. Zhai, X., Lin, D., Zhao, Y., Li, W., and Yang, X. (2018). [Enhanced anti-obesity effects of bacterial cellulose combined with konjac glucomannan in high-fat diet-fed C57BL/6J mice](https://www.ncbi.nlm.nih.gov/pubmed/30238111). Food & Function 9, 5260–5272.
 
 1. Jessica Warrington (2018). [The Role of Receptor Activity Modifying Protein 1 in Prostate Cancer](http://etheses.whiterose.ac.uk/20913/). PhD thesis. University of Sheffield.
