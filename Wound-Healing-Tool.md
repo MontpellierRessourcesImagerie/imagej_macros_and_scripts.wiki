@@ -166,6 +166,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
 
+1. Botelho, C.M., Gonçalves, O., Marques, R., Thiagarajan, V., Vorum, H., Gomes, A.C., and Neves-Petersen, M.T. (2018). [Photonic modulation of epidermal growth factor receptor halts receptor activation and cancer cell migration](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjFtrTL94fsAhVNRBoKHTUeAoU4MhAWMAB6BAgCEAE&url=http%3A%2F%2Frepositorium.sdum.uminho.pt%2Fbitstream%2F1822%2F56359%2F1%2Fdocument_47482_1.pdf&usg=AOvVaw1ZDyjJBZcGzZLs79IgUfAZ). J. Biophotonics 11, e201700323.
+
 1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104). Science Repository Oü.
 
 1. Brissos, R.F., Clavero, P., Gallen, A., Grabulosa, A., Barrios, L.A., Caballero, A.B., Korrodi-Gregório, L., Pérez-Tomás, R., Muller, G., Soto-Cerrato, V., et al. (2018). [Highly Cytotoxic Ruthenium(II)-Arene Complexes from Bulky 1-Pyrenylphosphane Ligands](https://pubs.acs.org/doi/10.1021/acs.inorgchem.8b02541). Inorg. Chem. 57, 14786–14797.
