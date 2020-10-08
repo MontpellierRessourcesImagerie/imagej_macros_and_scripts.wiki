@@ -4,7 +4,7 @@ The tool copies the images in a stack into a new image and places them in a spir
 # Getting started
 
 Copy the file [Create_Spiral_Image.bsh](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/spiral_mosaic_tools/Create_Spiral_Image.bsh) into the plugins folder of your FIJI installation and restart FIJI. Note: when you run it for the first time it might want to download the beanshell-interpreter. In this case answer yes in the dialog and restart FIJI after the downloaded finished.
-
+<br><br><br><br><br><br><br><br><br>
 Run the tool from the Plugins-menu:
 
 ![spiral_mosaic_dialog.png](http://dev.mri.cnrs.fr/attachments/download/2277/spiral_mosaic_dialog.png)
