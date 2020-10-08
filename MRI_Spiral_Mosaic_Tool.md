@@ -1,7 +1,7 @@
 <img align='right' src="http://dev.mri.cnrs.fr/attachments/download/2278/t1-head.tif-%20reconstructed-1.png" height='400'/> 
 The tool copies the images in a stack into a new image and places them in a spiral order, i.e. the first image is in the middle, the second right of the first, the third above the second, the fourth left of the third, and so on. The spiral can be clockwise or anticlockwise. It can start to the east (right) or to the west (left) side of the first image.
-
-You can find the source code of the tool [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/spiral_mosaic_tools).
+<br><br>
+You can find the source code of the tool <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/spiral_mosaic_tools'>here</a>.
 
 # Getting started
 
