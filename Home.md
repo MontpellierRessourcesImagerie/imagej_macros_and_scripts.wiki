@@ -6,6 +6,7 @@ Welcome to the imagej_macros_and_scripts wiki! You can find a pdf-snapshot of th
 
 * <a href='#biat'>MRI-macro-toolsets</a>
 * [[macros]]
+* <a href='#scripts'>scripts</a>
 * [[Publications using MRI-ImageJ-macros]]
 
 * [[How-to]]
