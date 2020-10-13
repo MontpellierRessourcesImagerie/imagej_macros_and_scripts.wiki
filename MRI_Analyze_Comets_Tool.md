@@ -3,6 +3,8 @@ The tool measures the areal number density of comets in cells.
 ![comets](http://dev.mri.cnrs.fr/attachments/download/2255/comets.png)
 ![comets_table](http://dev.mri.cnrs.fr/attachments/download/2253/results.png)
 
+You can find the tool's source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_comets_tool).
+
 # Getting started
 
 To install the tool save the file [analyze_comets_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_comets_tool/analyze_comets_tool.ijm) under macros/toolsets in your FIJI installation.
