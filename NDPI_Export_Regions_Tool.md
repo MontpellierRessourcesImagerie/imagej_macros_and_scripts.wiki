@@ -1,5 +1,3 @@
-WORK IN PROGRESS: This is not currently working. Calculating the regions from the small image is to inexact. It should be possible to use metadata only, but currently the regions are wrong.
-
 The tool exports rectangular regions, defined with the NDP.view 2 software from the highest resolution version of the image and saves them as tif-files.
 
 You can find the source code in git-hub [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/ndpi_export_regions).
