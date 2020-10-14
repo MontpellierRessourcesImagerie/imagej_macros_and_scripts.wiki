@@ -17,7 +17,3 @@ Click the button and select the input folder. The input folder must contain pair
 # Restrictions 
 
 The tool only exports rectangular regions.
-
-# Known problems
-
-The exported region is not exactly the region defined in the ndpa-file. There is a small shift between the two.
