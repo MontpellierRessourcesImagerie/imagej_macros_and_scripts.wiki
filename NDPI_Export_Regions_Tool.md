@@ -4,7 +4,7 @@ You can find the source code in git-hub [here](https://github.com/MontpellierRes
 
 # Getting started 
 
-To install the tool, download the file [ndpi_export_regions.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/ndpi_export_regions/ndpi_export_regions.ijm) and save it into the folder macros/toolsets of your FIJI installation.
+To install the tool, download the file [ndpi_export_regions.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/ndpi_export_regions/ndpi_export_regions.ijm) and save it into the folder macros/toolsets of your FIJI installation. You also need to install the [tiff-tags plugin](https://imagej.nih.gov/ij/plugins/tiff-tags.html).
 
 Select the "NDPI_Export_Regions_Tool" tool from the >> button of the ImageJ launcher.
 
