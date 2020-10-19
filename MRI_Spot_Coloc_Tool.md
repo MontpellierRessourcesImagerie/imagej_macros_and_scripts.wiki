@@ -4,6 +4,8 @@
 <br>
 The tool counts the number of co-localized spots in two channels over time. It also exports the intensity of each spot over time. 
 
+You can download an example image [here](http://dev.mri.cnrs.fr/attachments/download/2287/example.tif). You will need to change the prominence values for this example. 
+
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/mri_spot_coloc).
 
 # Getting started
