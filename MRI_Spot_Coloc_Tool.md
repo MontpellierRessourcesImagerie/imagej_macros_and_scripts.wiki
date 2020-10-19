@@ -20,7 +20,7 @@ Open a two channel time series image and press the d-button.
 
 # Options
 
-[options.png](http://dev.mri.cnrs.fr/attachments/download/2286/options.png)
+![options.png](http://dev.mri.cnrs.fr/attachments/download/2286/options.png)
 
 * sigma LoG filter: The sigma of the laplacian of gaussian filter (depends on the size of the spots)
 * red min. prominence: The minimum prominence of the minima for the spots in the red channel (channel 1)
