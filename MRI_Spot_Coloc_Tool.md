@@ -27,7 +27,7 @@ Open a two channel time series image and press the d-button.
 * green min. prominence: The minimum prominence of the minima for the spots in the green channel (channel 2)
 * max. radius: spots closer to each other than 2*(radius + 1) pixel are considered co-localized.
 * red style: the style in which the detected red spots are displayed.
-* green style: the style in which the detected green² spots are displayed.
+* green style: the style in which the detected green spots are displayed.
 * red size: the size of the roi marking a red spot.
 * green size: the size of the roi marking a green spot.
 
