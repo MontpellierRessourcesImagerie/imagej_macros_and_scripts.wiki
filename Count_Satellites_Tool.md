@@ -1,7 +1,8 @@
 The tool detects and counts the neurons and the neurons with satellite cells. The first channel is supposed to contain a staining of the neurons and the second channel a staining of all nuclei (neurons and satellite cells).
 
-![TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-2.png](http://dev.mri.cnrs.fr/attachments/download/2305/TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-2.png)
+<img src='http://dev.mri.cnrs.fr/attachments/download/2305/TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-2.png' height=300/>
 <img src='http://dev.mri.cnrs.fr/attachments/download/2299/sel_TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-1_2020-11-17T17-29-30.474.png' height=396/>
+
 ![results.png](http://dev.mri.cnrs.fr/attachments/download/2303/results.png)
 ![measurements.png](http://dev.mri.cnrs.fr/attachments/download/2302/measurements.png)
 
