@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Panagiotakopoulou, V., Ivanyuk, D., De Cicco, S., Haq, W., Arsić, A., Yu, C., Messelodi, D., Oldrati, M., Schöndorf, D.C., Perez, M.-J., et al. (2020). [Interferon-γ signaling synergizes with LRRK2 in neurons and microglia derived from human induced pluripotent stem cells](https://pubmed.ncbi.nlm.nih.gov/33057020/). Nat Commun 11, 5163.
+
 1. Deville, S.S., Delgadillo Silva, L.F., Vehlow, A., and Cordes, N. (2020). [c-Abl Tyrosine Kinase Is Regulated Downstream of the Cytoskeletal Protein Synemin in Head and Neck Squamous Cell Carcinoma Radioresistance and DNA Repair](https://pubmed.ncbi.nlm.nih.gov/33019757/). IJMS 21, 7277.
 
 1. Sansen, T., Sanchez-Fuentes, D., Rathar, R., Colom-Diego, A., El Alaoui, F., Viaud, J., Macchione, M., **de Rossi, S.**, Matile, S., Gaudin, R.,  **Bäcker, V.**, Carretero-Genevrier, A. and Picas L. (2020). [Mapping Cell Membrane Organization and Dynamics Using Soft Nanoimprint Lithography](https://pubs.acs.org/doi/10.1021/acsami.0c05432). ACS Appl. Mater. Interfaces acsami.0c05432
