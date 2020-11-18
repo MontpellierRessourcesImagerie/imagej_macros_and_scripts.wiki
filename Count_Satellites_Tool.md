@@ -52,6 +52,7 @@ Two tables are created. One displays the number of neurons and satellite cells p
 * Use the 3d-viewer on the result image.
 * Use the channels-tool  (Image>Color>Channels Tool) to switch on and of the channels in the result image.
 * Use Image>Overlay>Labels to switch on and of the labels of the rois. The labels correspond to the ids in the result-table.
+* If the input image has a selection, the analysis is run on the selected area. For big images it could be useful to select the region containing the cells.
 
 # Literature
 
