@@ -70,6 +70,8 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 # Publications using the tool
 
+1. Deville, S.S., Delgadillo Silva, L.F., Vehlow, A., and Cordes, N. (2020). [c-Abl Tyrosine Kinase Is Regulated Downstream of the Cytoskeletal Protein Synemin in Head and Neck Squamous Cell Carcinoma Radioresistance and DNA Repair](https://pubmed.ncbi.nlm.nih.gov/33019757/). IJMS 21, 7277.
+
 1. Xia, C., Wolf, J.J., Sun, C., Xu, M., Studstill, C.J., Chen, J., Ngo, H., Zhu, H., and Hahm, B. (2020). [PARP1 Enhances Influenza A Virus Propagation by Facilitating Degradation of Host Type I Interferon Receptor](https://pubmed.ncbi.nlm.nih.gov/31915279/). J Virol 94, e01572-19, /jvi/94/7/JVI.01572-19.atom.
 
 1. Dill, T.L., Carroll, A., Gao, J., and Naya, F.J. (2020). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://www.biorxiv.org/content/10.1101/2020.06.15.152884v1.full) (Developmental Biology).
