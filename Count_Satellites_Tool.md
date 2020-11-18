@@ -6,6 +6,8 @@ The tool detects and counts the neurons and the neurons with satellite cells. Th
 ![results.png](http://dev.mri.cnrs.fr/attachments/download/2303/results.png)
 ![measurements.png](http://dev.mri.cnrs.fr/attachments/download/2302/measurements.png)
 
+You can find the tool's source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/count_satellites_tool).
+
 # Getting started
 
 You must have the plugins [3D ImageJ Suite](https://imagejdocu.tudor.lu/plugin/stacks/3d_ij_suite/start) [1] and [MorphoLibJ](https://imagej.net/MorphoLibJ.html) [2] installed. They are available via the FIJI-update-sites ``3D ImageJ Suite`` and ``IJPB-plugins``.
