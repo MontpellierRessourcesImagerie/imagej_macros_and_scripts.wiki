@@ -68,6 +68,12 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 ![control-image.png](http://dev.mri.cnrs.fr/attachments/download/1216/control-image.png)
 
+# How to cite the tool
+
+You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/)):
+
+(Intensity Ratio Nuclei Cytoplasm Tool, RRID:SCR_018573)
+
 # Publications using the tool
 
 1. Panagiotakopoulou, V., Ivanyuk, D., De Cicco, S., Haq, W., Arsić, A., Yu, C., Messelodi, D., Oldrati, M., Schöndorf, D.C., Perez, M.-J., et al. (2020). [Interferon-γ signaling synergizes with LRRK2 in neurons and microglia derived from human induced pluripotent stem cells](https://pubmed.ncbi.nlm.nih.gov/33057020/). Nat Commun 11, 5163.
