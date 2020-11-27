@@ -62,7 +62,17 @@ In this case the whole image should be filled with adipocytes. The background in
 # Results
 ![result](http://dev.mri.cnrs.fr/attachments/download/195/result.png)
 
+# Other solutions (third party) for the problem
+
+1. [Adiposoft](http://imagej.net/Adiposoft)
+
+1. Zhi, X., Wang, J., Lu, P., Jia, J., Shen, H.-B., and Ning, G. (2018). [AdipoCount: A New Software for Automatic Adipocyte Counting](https://www.frontiersin.org/articles/10.3389/fphys.2018.00085/full). Frontiers in Physiology 9.
+
+1. [Adipocyte_QuPath](https://github.com/asm0028/Adipocyte_QuPath) - An ImageJ plugin (qupath is used to send regions of the slide containing tissue to ImageJ). See: Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
+
 # Publications using this tool
+
+1. Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
 
 1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
 
@@ -133,9 +143,3 @@ a modulator of the LMNA gene splicing](https://www.google.com/url?sa=t&rct=j&q=&
 # Referenced at
 
 1. [The Bridges Lab protocol site](http://bridgeslab.sph.umich.edu/protocols/index.php/Adipocyte_Cell_Counting_with_ImageJ)
-
-# Other solutions (third party) for the problem
-
-1. [Adiposoft](http://imagej.net/Adiposoft)
-
-1. Zhi, X., Wang, J., Lu, P., Jia, J., Shen, H.-B., and Ning, G. (2018). [AdipoCount: A New Software for Automatic Adipocyte Counting](https://www.frontiersin.org/articles/10.3389/fphys.2018.00085/full). Frontiers in Physiology 9.
