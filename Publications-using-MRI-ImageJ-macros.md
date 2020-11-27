@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Fomicheva, M., and Macara, I.G. (2020). [Genome-wide CRISPR screen identifies noncanonical NF-κB signaling as a regulator of density-dependent proliferation](https://elifesciences.org/articles/63603). ELife 9, e63603.
+
 1. Leclair, N.K., Brugiolo, M., Urbanski, L., Lawson, S.C., Thakar, K., Yurieva, M., George, J., Hinson, J.T., Cheng, A., Graveley, B.R., et al. (2020). [Poison Exon Splicing Regulates a Coordinated Network of SR Protein Expression during Differentiation and Tumorigenesis](https://www.sciencedirect.com/science/article/pii/S1097276520307267?dgcid=rss_sd_all). Molecular Cell 80, 648-665.e9.
 
 1. Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
