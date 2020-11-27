@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
+
 1. Pucci, M., Gomes Ferreira, I., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [The Sda Synthase B4GALNT2 Reduces Malignancy and Stemness in Colon Cancer Cell Lines Independently of Sialyl Lewis X Inhibition](https://www.mdpi.com/1422-0067/21/18/6558). IJMS 21, 6558.
 
 1. Birladeanu, A., Rogalska, M., Potiri, M., Papadaki, V., Andreadou, M., Kontoyiannis, D., Erpapazoglou, Z., Lewis, J.D., and Kafasla, P. (2020). [The IQGAP1-hnRNPM interaction links tumour-promoting alternative splicing to heat-induced signals](https://www.biorxiv.org/content/10.1101/2020.05.11.089656v2.full) (Molecular Biology).
