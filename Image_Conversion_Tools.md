@@ -8,7 +8,7 @@ You must have the *Bio-Formats* plugin installed. Check if you find *Bio-Formats
 
 Select the "MRI Image Conversion Tools" toolset from the >> button of the ImageJ launcher.
 
-!mri_image_conversion_toolset.png!
+![mri_image_conversion_toolset.png](http://dev.mri.cnrs.fr/attachments/download/288/mri_image_conversion_toolset.png)
 
 * the *?* button opens this help page
 * the *Lif* button runs the Lif2Tif conversion
@@ -21,7 +21,7 @@ When the macro is started a file-dialog is opened. Select the folder containing 
 
 By right-clicking on the *Lif* or *Lsm* button you can open the options dialog. Note that the same options are applied to both conversions, i.e. it does not matter on which button you change them. 
 
-!mri_image_conversion_tools_options.png!
+![mri_image_conversion_tools_options.png](http://dev.mri.cnrs.fr/attachments/download/334/mri_image_conversion_tools_options.png)
 
 projection options
 * *do z-projection:* if selected a z-projection is applied to stacks, otherwise the result images are saved as tif-stacks
@@ -35,8 +35,8 @@ colour options
 
 # Hints for usage
 
-# Options that you set remain valid until you change the current toolset or until you close ImageJ. After that the default-options well be active.
-# If you select the toolset with _Shift_ held down, the toolset will be opened in a text-editor you can change the default values for the options and save the file.
+* Options that you set remain valid until you change the current toolset or until you close ImageJ. After that the default-options well be active.
+* If you select the toolset with _Shift_ held down, the toolset will be opened in a text-editor you can change the default values for the options and save the file.
 
 # Results
 
