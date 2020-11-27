@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Leclair, N.K., Brugiolo, M., Urbanski, L., Lawson, S.C., Thakar, K., Yurieva, M., George, J., Hinson, J.T., Cheng, A., Graveley, B.R., et al. (2020). [Poison Exon Splicing Regulates a Coordinated Network of SR Protein Expression during Differentiation and Tumorigenesis](https://www.sciencedirect.com/science/article/pii/S1097276520307267?dgcid=rss_sd_all). Molecular Cell 80, 648-665.e9.
+
 1. Pucci, M., Gomes Ferreira, I., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [The Sda Synthase B4GALNT2 Reduces Malignancy and Stemness in Colon Cancer Cell Lines Independently of Sialyl Lewis X Inhibition](https://www.mdpi.com/1422-0067/21/18/6558). IJMS 21, 6558.
 
 1. Birladeanu, A., Rogalska, M., Potiri, M., Papadaki, V., Andreadou, M., Kontoyiannis, D., Erpapazoglou, Z., Lewis, J.D., and Kafasla, P. (2020). [The IQGAP1-hnRNPM interaction links tumour-promoting alternative splicing to heat-induced signals](https://www.biorxiv.org/content/10.1101/2020.05.11.089656v2.full) (Molecular Biology).
