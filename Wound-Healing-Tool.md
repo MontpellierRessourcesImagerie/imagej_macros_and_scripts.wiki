@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Pucci, M., Gomes Ferreira, I., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [The Sda Synthase B4GALNT2 Reduces Malignancy and Stemness in Colon Cancer Cell Lines Independently of Sialyl Lewis X Inhibition](https://www.mdpi.com/1422-0067/21/18/6558). IJMS 21, 6558.
+
 1. Birladeanu, A., Rogalska, M., Potiri, M., Papadaki, V., Andreadou, M., Kontoyiannis, D., Erpapazoglou, Z., Lewis, J.D., and Kafasla, P. (2020). [The IQGAP1-hnRNPM interaction links tumour-promoting alternative splicing to heat-induced signals](https://www.biorxiv.org/content/10.1101/2020.05.11.089656v2.full) (Molecular Biology).
 
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
