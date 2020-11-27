@@ -2,9 +2,7 @@ The *MRI Image Conversion Tools* allow to convert .lei or .lif and .lsm files to
 
 # Getting Started
 
-To install the tools, drag the link [MRI Image Conversion Tools.txt](http://dev.mri.cnrs.fr/attachments/download/932/MRI_Image_Conversion_Tools.txt) to the ImageJ launcher window, save it under _macros/toolsets_ in the ImageJ installation and restart ImageJ.
-
-You must have the *Bio-Formats* plugin installed. Check if you find *Bio-Formats* in the menu _Plugins_. If it is not installed, download the file _bioformats_package.jar_ from the [Bio-Formats download page](http://downloads.openmicroscopy.org/latest/bio-formats5/). Save it into the plugins folder of your ImageJ.
+To install the tools, save the file [MRI_Image_Conversion_Tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/image_conversion_tools/MRI_Image_Conversion_Tools.ijm) under `macros/toolsets` in the Fiji installation folder.
 
 Select the "MRI Image Conversion Tools" toolset from the >> button of the ImageJ launcher.
 
@@ -15,7 +13,7 @@ Select the "MRI Image Conversion Tools" toolset from the >> button of the ImageJ
 * the *Lsm* button runs the Lsm2Tif conversion
 * the *Zvi* button runs the Zvi2Tif conversion 
 
-When the macro is started a file-dialog is opened. Select the folder containing the images to be converted. The converted images will be written into a sub-folder *tif* of the input folder. For each channel the letter C and the number of the channel will be added to the filename. For the rgb-image [RGB" will be added to the filename.
+When the macro is started a file-dialog is opened. Select the folder containing the images to be converted. The converted images will be written into a sub-folder *tif* of the input folder. For each channel the letter C and the number of the channel will be added to the filename. For the rgb-image "RGB" will be added to the filename.
 
 # Options
 
