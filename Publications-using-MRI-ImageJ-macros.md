@@ -192,6 +192,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Schacke, M., Kumar, J., Colwell, N., Hermanson, K., Folle, G., Nechaev, S., Dhasarathy, A., and Lafon-Hughes, L. (2019). [PARP-1/2 Inhibitor Olaparib Prevents or Partially Reverts EMT Induced by TGF-β in NMuMG Cells](https://www.mdpi.com/1422-0067/20/3/518/htm). International Journal of Molecular Sciences 20, 518.
 
+1. Edwige Berthelot. [Etude de l’activation de la transmission du Turnip mosaic virus par pucerons](https://tel.archives-ouvertes.fr/tel-02533857/document). Sciences agricoles. Montpellier SupAgro, 2018. Français. ffNNT : 2018NSAM0039ff. fftel-02533857f
+
 1. Rogers, S., McCloy, R.A., Parker, B.L., Gallego-Ortega, D., Law, A.M.K., Chin, V.T., Conway, J.R.W., Fey, D., Millar, E.K.A., O’Toole, S., et al. (2018). [MASTL overexpression promotes chromosome instability and metastasis in breast cancer](https://www.semanticscholar.org/paper/MASTL-overexpression-promotes-chromosome-and-in-Rogers-McCloy/e2e49096c39f43cd9b0590f072247f2a1e2aeb4a). Oncogene 37, 4518–4533.
 
 1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104) (Science Repository Oü).
