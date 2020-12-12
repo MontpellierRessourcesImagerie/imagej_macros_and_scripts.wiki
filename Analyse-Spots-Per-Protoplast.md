@@ -43,3 +43,5 @@ Open an image which contains the two or three channels needed and press the *a*-
 ## Publications using this tool
 
 1. Berthelot, E., Ducousso, M., Macia, J.-L., Bogaert, F., *Baecker, V.*, Thébaud, G., Gallet, R., Yvon, M., Blanc, S., Khelifa, M., et al. (2019). [Turnip mosaic virus is a second example of a virus using transmission activation for plant-to-plant propagation by aphids](https://jvi.asm.org/content/early/2019/02/08/JVI.01822-18.long). Journal of Virology.
+
+1. Edwige Berthelot. [Etude de l’activation de la transmission du Turnip mosaic virus par pucerons](https://tel.archives-ouvertes.fr/tel-02533857/document). Sciences agricoles. Montpellier SupAgro, 2018. Français. ffNNT : 2018NSAM0039ff. fftel-02533857f
