@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Arildsen, N.S., and Hedenfalk, I. (2020). [Simvastatin is a potential candidate drug in ovarian clear cell carcinomas](https://pubmed.ncbi.nlm.nih.gov/33088426/). Oncotarget 11, 3660–3674.
+
 1. Leclair, N.K., Brugiolo, M., Urbanski, L., Lawson, S.C., Thakar, K., Yurieva, M., George, J., Hinson, J.T., Cheng, A., Graveley, B.R., et al. (2020). [Poison Exon Splicing Regulates a Coordinated Network of SR Protein Expression during Differentiation and Tumorigenesis](https://www.sciencedirect.com/science/article/pii/S1097276520307267?dgcid=rss_sd_all). Molecular Cell 80, 648-665.e9.
 
 1. Pucci, M., Gomes Ferreira, I., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [The Sda Synthase B4GALNT2 Reduces Malignancy and Stemness in Colon Cancer Cell Lines Independently of Sialyl Lewis X Inhibition](https://www.mdpi.com/1422-0067/21/18/6558). IJMS 21, 6558.
