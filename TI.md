@@ -1,3 +1,16 @@
+# ComDet - Spot detection and object-based colocalization
+
+18.12.2020
+
+Developed in Cell Biology group of Utrecht University. Please visit the project on [github](https://github.com/ekatrukha/ComDet/tree/ce126e5d4d4ea777e2f5ca8debf2f02833050412) for more information.
+
+This is an open-source ImageJ plugin for finding spots and for analyzing colocalization (particles, vesicles, comets, dots, etc) in images with heterogeneous background (microscopy, astronomy, engineering, etc). 
+
+![1_TCRgd_CD73_Ratex10_001_ICC%20-%20C1-1.png](http://dev.mri.cnrs.fr/attachments/download/2320/1_TCRgd_CD73_Ratex10_001_ICC%20-%20C1-1.png)
+![2_TCRgd_CD73_Tum_x40_001_ICC%20-%20C1-1.png](http://dev.mri.cnrs.fr/attachments/download/2321/2_TCRgd_CD73_Tum_x40_001_ICC%20-%20C1-1.png)
+
+The plugin has a preview when setting the parameter. The parameter are the sigma for the LoG filter and the threshold. The result of the LoG-filter is thresholded, some morphology is applied and the object centers are calculated. Objects in different channels closer then a min. distance are reported as colocalized.
+
 # Simple Linear Iterative Clustering (SLIC) Superpixels
 
 11.12.2019
