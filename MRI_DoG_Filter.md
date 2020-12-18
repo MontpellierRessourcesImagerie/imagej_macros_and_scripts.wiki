@@ -15,3 +15,8 @@ To install the tool save the file [MRI_DoG_Filter.ijm](https://raw.githubusercon
 Select the "MRI_DoG_Filter" tool from the >> button of the ImageJ launcher.
 
 Left-click the button to run the tool on the current image. Right-click the button to open the options dialog.
+
+# 3rd party tools
+
+* [ImageJ-op filter.dog](https://imagej.net/ImageJ2_Python_Scripts#Apply_DOG_Filter)
+* The [gscd-utility plugins](http://www.sussex.ac.uk/gdsc/intranet/microscopy/UserSupport/AnalysisProtocol/imagej/utility) contain a DoG-filter
