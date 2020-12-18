@@ -1,4 +1,4 @@
-The tool applies a "Difference of Gaussians"-filter to the active image. 
+The tool applies a "Difference of Gaussians"-filter to a copy of the active image. 
 
 ![dog.png](http://dev.mri.cnrs.fr/attachments/download/2317/dog.png)
 
