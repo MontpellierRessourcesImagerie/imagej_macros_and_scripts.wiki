@@ -1,0 +1,26 @@
+Calculate the area-fraction of the image filled with (septin) filaments.
+
+![Image%2059_Out-3.png](http://dev.mri.cnrs.fr/attachments/download/2332/Image%2059_Out-3.png)
+![results.png](http://dev.mri.cnrs.fr/attachments/download/2331/results.png)
+
+## Getting started
+
+To install the tool save the file [filament_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/filament_tools/filament_tools.ijm) into the folder macros/toolsets of your FIJI installation.
+
+Select the "filament tools" toolset from the >> button of the ImageJ launcher.
+
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2330/toolset.png)
+
+* press the *a*-button to analyze the active image
+* press the *b*-button to analyze the images in a folder in batch-mode.
+
+## Options
+
+Right-click the *a*-button to open the options dialog.
+
+![options1.png](http://dev.mri.cnrs.fr/attachments/download/2328/options1.png)
+
+* filament channel - the number of the channel containing the filament image.
+* min. area - the minimal area an object must have to be considered a filament.
+* max. circularity - allows to remove objects too round to be filaments
+
