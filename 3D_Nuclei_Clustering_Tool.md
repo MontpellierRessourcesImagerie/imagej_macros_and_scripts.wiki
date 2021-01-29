@@ -142,7 +142,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 <dt>max. distance</dt>
 <dd>The maximum distance for the DBScan-clustering algorithm [2]</dd>
 <dt>min. nr. points</dt>
-<dd>The minimum number of points a cluster must have.</dd>
+<dd>The minimum number of points in a neighbourhood to create a cluster. Should be chosen at least 3. However, larger values are usually better for data sets with noise and will yield more significant clusters. As a rule of thumb, 2·dim can be used, but it may be necessary to choose larger values for very large data, for noisy data or for data that contains many duplicates</dd>
 </dl>
 
 ## Images Menu options
