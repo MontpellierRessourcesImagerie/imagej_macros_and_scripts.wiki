@@ -22,3 +22,7 @@ Make a line-selection on the image covering a repetitive structure. Set the line
  * **tolerance** - the minimum difference needed to separate two minima
  * **remove edge minima** - if checked minima at the beginning and the end of the selection are excluded
  * **show plot** - if checked the profile plot with the detected minima is shown
+
+# Publications using the tool
+
+Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., Baecker, V., Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
