@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., Baecker, V., Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
+1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
 1. Arildsen, N.S., and Hedenfalk, I. (2020). [Simvastatin is a potential candidate drug in ovarian clear cell carcinomas](https://pubmed.ncbi.nlm.nih.gov/33088426/). Oncotarget 11, 3660–3674.
 
