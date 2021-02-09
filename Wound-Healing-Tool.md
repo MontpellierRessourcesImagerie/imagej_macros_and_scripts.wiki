@@ -8,10 +8,11 @@ To install the tools, drag the link [MRI_Wound_Healing_Tool.ijm](https://raw.git
 
 Select the MRI Wound Healing Tool toolset from the >> button of the ImageJ launcher.
 
-![Wound_Healing-Tool.png](http://dev.mri.cnrs.fr/attachments/download/321/Wound_Healing-Tool.png)
+![Wound_Healing-Tool.png](http://dev.mri.cnrs.fr/attachments/download/2335/toolset.png)
 
 * the first button opens this help-page. 
 * the *m* button starts the measurement on the active stack
+* the *b* button measures all tif-stacks in a folder
 
 ## Options
 
