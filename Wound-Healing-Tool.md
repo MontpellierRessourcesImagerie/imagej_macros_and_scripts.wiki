@@ -3,7 +3,7 @@ The *MRI Wound Healing Tool* can be used to analyze scratch assays. It measures 
 
 ## Getting Started
 
-To install the tools, save the file [MRI_Wound_Healing_Tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/scratch_assay/MRI_Wound_Healing_Tool.ijm) under _macros/toolsets_ in the ImageJ installation and restart ImageJ.
+To install the tools, save the file [MRI_Wound_Healing_Tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/scratch_assay/MRI_Wound_Healing_Tool.ijm) under _macros/toolsets_ in your ImageJ installation.
 
 Select the MRI Wound Healing Tool toolset from the >> button of the ImageJ launcher.
 
