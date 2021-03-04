@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Chen, L.-F., Lyons, M.R., Liu, F., Green, M.V., Hedrick, N.G., Williams, A.B., Narayanan, A., Yasuda, R., and West, A.E. (2020). The NMDA receptor subunit GluN3A regulates synaptic activity-induced and myocyte enhancer factor 2C (MEF2C)-dependent transcription. Journal of Biological Chemistry 295, 8613–8627.
+
 1. Fomicheva, M., and Macara, I.G. (2020). [Genome-wide CRISPR screen identifies noncanonical NF-κB signaling as a regulator of density-dependent proliferation](https://elifesciences.org/articles/63603). ELife 9, e63603.
 
 1. Panagiotakopoulou, V., Ivanyuk, D., De Cicco, S., Haq, W., Arsić, A., Yu, C., Messelodi, D., Oldrati, M., Schöndorf, D.C., Perez, M.-J., et al. (2020). [Interferon-γ signaling synergizes with LRRK2 in neurons and microglia derived from human induced pluripotent stem cells](https://pubmed.ncbi.nlm.nih.gov/33057020/). Nat Commun 11, 5163.
