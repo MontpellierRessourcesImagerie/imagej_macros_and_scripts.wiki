@@ -100,6 +100,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Harman, J. (2019). [Investigating the role of histone H3 lysine 9 dimethylation in regulating disease-associated vascular smooth muscle cell gene expression (Doctoral thesis)](https://doi.org/10.17863/CAM.37204). https://doi.org/10.17863/CAM.37204
 
+1. Sociale, Mariangela: [Ceramide Synthase in Transcriptional Regulation and Lipid Sensing](https://nbn-resolving.org/urn:nbn:de:hbz:5n-54540). - Bonn, 2019. - Dissertation, Rheinische Friedrich-Wilhelms-Universität Bonn.
+
 1. Zhong, X., Lee, H.-N., Kim, S.H., Park, S.-A., Kim, W., Cha, Y.-N., and Surh, Y.-J. (2018). [Myc-nick promotes efferocytosis through M2 macrophage polarization during resolution of inflammation](https://www.fasebj.org/doi/full/10.1096/fj.201800223R). The FASEB Journal 32, 5312–5325.
 
 1. Wan, Y., and Hopper, A.K. (2018). [From powerhouse to processing plant: conserved roles of mitochondrial outer membrane proteins in tRNA splicing](http://genesdev.cshlp.org/content/early/2018/09/18/gad.316257.118). Genes & Development 32, 1309–1314.
