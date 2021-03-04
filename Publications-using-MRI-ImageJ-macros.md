@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
+1. Chen, L.-F., Lyons, M.R., Liu, F., Green, M.V., Hedrick, N.G., Williams, A.B., Narayanan, A., Yasuda, R., and West, A.E. (2020). [The NMDA receptor subunit GluN3A regulates synaptic activity-induced and myocyte enhancer factor 2C (MEF2C)-dependent transcription](https://www.jbc.org/article/S0021-9258(17)49254-4/pdf). Journal of Biological Chemistry 295, 8613–8627.
+
 1. Arildsen, N.S., and Hedenfalk, I. (2020). [Simvastatin is a potential candidate drug in ovarian clear cell carcinomas](https://pubmed.ncbi.nlm.nih.gov/33088426/). Oncotarget 11, 3660–3674.
 
 1. Fomicheva, M., and Macara, I.G. (2020). [Genome-wide CRISPR screen identifies noncanonical NF-κB signaling as a regulator of density-dependent proliferation](https://elifesciences.org/articles/63603). ELife 9, e63603.
