@@ -67,6 +67,8 @@ The image containing the rois as overlays and the results-table are saved into t
 
 ## Publications using this tool
 
+1. Nousi, A., Søgaard, M.T., and Jauffred, L. (2020). [Single-cell tracking reveals super-spreading cells with high persistence in invasive brain cancer](https://www.biorxiv.org/content/10.1101/2020.10.06.32767) (Biophysics).
+
 1. Van Treuren, T., and Vishwanatha, J.K. (2018). [CRISPR deletion of MIEN1 in breast cancer cells](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204976). PLoS ONE 13, e0204976.
 
 1. Sperlich, J., and Teusch, N. (2018). [Pseudopterosin Inhibits Proliferation and 3D Invasion in Triple-Negative Breast Cancer by Agonizing Glucocorticoid Receptor Alpha](https://www.preprints.org/manuscript/201807.0224/v1). Molecules 23, 1992.
