@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
+
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
 
 1. Chen, L.-F., Lyons, M.R., Liu, F., Green, M.V., Hedrick, N.G., Williams, A.B., Narayanan, A., Yasuda, R., and West, A.E. (2020). [The NMDA receptor subunit GluN3A regulates synaptic activity-induced and myocyte enhancer factor 2C (MEF2C)-dependent transcription](https://www.jbc.org/article/S0021-9258(17)49254-4/pdf). Journal of Biological Chemistry 295, 8613–8627.
