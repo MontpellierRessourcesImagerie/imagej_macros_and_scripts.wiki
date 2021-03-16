@@ -37,3 +37,8 @@ By right-clicking on the m button you can open the options dialog.
 # Other links
 
 1. [ImageJ practical skills - cell scratch test analysis (plug-in articles)](https://zhuanlan.zhihu.com/p/82852406) (Chinese) - Instructions of how to install and use the tool.
+
+# Publications using the tool
+
+1. Ye, X., Wei, X., Liao, J., Chen, P., Li, X., Chen, Y., Yang, Y., Zhao, Q., Sun, H., Pan, L., et al. (2021). [4-Hydroxyphenylpyruvate Dioxygenase-Like Protein Promotes Pancreatic Cancer Cell Progression and Is Associated With Glutamine-Mediated Redox Balance](https://www.frontiersin.org/articles/10.3389/fonc.2020.617190/full). Front. Oncol. 10, 617190.
+
