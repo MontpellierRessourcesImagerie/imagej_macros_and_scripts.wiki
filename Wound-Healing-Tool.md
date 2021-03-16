@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Bolf, E.L., Gillis, N.E., Davidson, C.D., Rodriguez, P.D., Cozzens, L., Tomczak, J.A., Frietze, S., and Carr, F.E. (2020). [Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer](https://mcr.aacrjournals.org/content/18/10/1443). Mol Cancer Res 18, 1443–1452.
+
 1. Arildsen, N.S., and Hedenfalk, I. (2020). [Simvastatin is a potential candidate drug in ovarian clear cell carcinomas](https://pubmed.ncbi.nlm.nih.gov/33088426/). Oncotarget 11, 3660–3674.
 
 1. Leclair, N.K., Brugiolo, M., Urbanski, L., Lawson, S.C., Thakar, K., Yurieva, M., George, J., Hinson, J.T., Cheng, A., Graveley, B.R., et al. (2020). [Poison Exon Splicing Regulates a Coordinated Network of SR Protein Expression during Differentiation and Tumorigenesis](https://www.sciencedirect.com/science/article/pii/S1097276520307267?dgcid=rss_sd_all). Molecular Cell 80, 648-665.e9.
