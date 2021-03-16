@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
+1. Brugger, M.S., Schnitzler, L.G., Nieberle, T., Wixforth, A., and Westerhausen, C. (2021). [Shear-horizontal surface acoustic wave sensor for non-invasive monitoring of dynamic cell spreading and attachment in wound healing assays](https://www.sciencedirect.com/science/article/abs/pii/S0956566320307946?dgcid=rss_sd_all). Biosensors and Bioelectronics 173, 112807.
+
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
 
 1. Bolf, E.L., Gillis, N.E., Davidson, C.D., Rodriguez, P.D., Cozzens, L., Tomczak, J.A., Frietze, S., and Carr, F.E. (2020). [Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer](https://mcr.aacrjournals.org/content/18/10/1443). Mol Cancer Res 18, 1443–1452.
