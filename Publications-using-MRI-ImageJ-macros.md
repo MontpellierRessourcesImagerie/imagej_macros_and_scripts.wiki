@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
 
+1. Bolf, E.L., Gillis, N.E., Davidson, C.D., Rodriguez, P.D., Cozzens, L., Tomczak, J.A., Frietze, S., and Carr, F.E. (2020). [Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer](https://mcr.aacrjournals.org/content/18/10/1443). Mol Cancer Res 18, 1443–1452.
+
 1. Nousi, A., Søgaard, M.T., and Jauffred, L. (2020). [Single-cell tracking reveals super-spreading cells with high persistence in invasive brain cancer](https://www.biorxiv.org/content/10.1101/2020.10.06.32767) (Biophysics).
 
 1. Chen, L.-F., Lyons, M.R., Liu, F., Green, M.V., Hedrick, N.G., Williams, A.B., Narayanan, A., Yasuda, R., and West, A.E. (2020). [The NMDA receptor subunit GluN3A regulates synaptic activity-induced and myocyte enhancer factor 2C (MEF2C)-dependent transcription](https://www.jbc.org/article/S0021-9258(17)49254-4/pdf). Journal of Biological Chemistry 295, 8613–8627.
