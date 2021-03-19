@@ -7,16 +7,16 @@ The following features are currently implemented:
 * The number of crossings of roots with the circles or lines.
 * The maximum distance to the left and the right from the vertical axis at crossing points with the circles or lines.
 
-***
-
-**IMPORTANT NOTE: The tool in the current version is experimental and has not been validated yet. If you want to use it you must make sure yourself that the results are correct and meaningful. **
-
-***
-
 ![root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) ![mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
 
-Plot of the area [cm^2] per distance [cm] for different roots of the same condition.
-![Plot%20of%20area_per-distance.jpg](http://dev.mri.cnrs.fr/attachments/download/2080/Plot%20of%20area_per-distance.jpg) 
+<table style="border:1px solid black;margin-left:auto;margin-right:auto;">
+<tr><td style="text-align:center">
+<img src="http://dev.mri.cnrs.fr/attachments/download/2080/Plot%20of%20area_per-distance.jpg"> 
+</td></tr>
+<tr><td style="text-align:center">
+<em>Plot of the area [cm^2] per distance [cm] for different roots of the same condition.</em>
+</td></tr>
+</table>
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_complex-roots_tools).
 
