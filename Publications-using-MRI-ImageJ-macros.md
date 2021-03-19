@@ -139,6 +139,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Torrens-Mas, M., Hernández-López, R., Pons, D.-G., Roca, P., Oliver, J., and Sastre-Serra, J. (2019). [Sirtuin 3 silencing impairs mitochondrial biogenesis and metabolism in colon cancer cells](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00112.2019%40apsselect.2019.6.issue-8?journalCode=apsselect). American Journal of Physiology-Cell Physiology 317, C398–C404.
 
+1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
+
 1. Persson, S.T., Ekström, S., Papareddy, P., and Herwald, H. (2019). [Cold Atmospheric Plasma Disarms M1 Protein, an Important Streptococcal Virulence Factor](https://www.karger.com/Article/FullText/502959). J Innate Immun 1–14.
 
 1. Juárez-Cruz, J.C., Zuñiga-Eulogio, M.D., Olea-Flores, M., Castañeda-Saucedo, E., Mendoza-Catalán, M.Á., Ortuño-Pineda, C., Moreno-Godínez, M.E., Villegas-Comonfort, S., Padilla-Benavides, T., and Navarro-Tito, N. (2019). [Leptin induces cell migration and invasion in a FAK-Src- dependent manner in breast cancer cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6893313/) (Cell Biology).
