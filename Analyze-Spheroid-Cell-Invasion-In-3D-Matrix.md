@@ -6,7 +6,7 @@ You can find the source code [here](https://github.com/MontpellierRessourcesImag
 
 ## Getting Started
 
-The macro needs [MorphoLibJ](http://imagej.net/MorphoLibJ) to be installed. In FIJI MorphoLibJ can be installed via the updater by activating the [IJPB](http://www-ijpb.versailles.inra.fr/en/bc/equipes/modelisation-imagerie/) plugins site. To install the tools, drag the link: [Analyze_Spheroid_Cell_Invasion_In_3D_Matrix.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_spheroid_cell_invasion_in_3D_matrix/Analyze_Spheroid_Cell_Invasion_In_3D_Matrix.ijm) to the ImageJ launcher window, save it under macros/toolsets in the FIJI installation and restart FIJI.
+The macro needs [MorphoLibJ](http://imagej.net/MorphoLibJ) to be installed. In FIJI MorphoLibJ can be installed via the updater by activating the [IJPB-plugins](https://github.com/ijpb/MorphoLibJ) site. To install the tools, drag the link: [Analyze_Spheroid_Cell_Invasion_In_3D_Matrix.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_spheroid_cell_invasion_in_3D_matrix/Analyze_Spheroid_Cell_Invasion_In_3D_Matrix.ijm) to the ImageJ launcher window, save it under macros/toolsets in the FIJI installation and restart FIJI.
 
 Select the ``Analyze_Spheroid_Cell_Invasion_In_3D_Matrix`` toolset from the >> button of the ImageJ launcher.
 
