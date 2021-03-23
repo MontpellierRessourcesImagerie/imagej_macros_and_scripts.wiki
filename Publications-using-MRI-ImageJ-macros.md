@@ -250,7 +250,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Zhong, X., Lee, H.-N., Kim, S.H., Park, S.-A., Kim, W., Cha, Y.-N., and Surh, Y.-J. (2018). [Myc-nick promotes efferocytosis through M2 macrophage polarization during resolution of inflammation](https://www.fasebj.org/doi/full/10.1096/fj.201800223R). The FASEB Journal 32, 5312–5325.
 
-1 Omer, Safia, [STUDIES OF DYNEIN ANCHORING PROTEIN IN BUDDING YEAST SACCHAROMYCES CEREVISIAE](https://scholarworks.umass.edu/dissertations_2/1460) (2018). Doctoral Dissertations. 1460. 
+1. Omer, Safia, [STUDIES OF DYNEIN ANCHORING PROTEIN IN BUDDING YEAST SACCHAROMYCES CEREVISIAE](https://scholarworks.umass.edu/dissertations_2/1460) (2018). Doctoral Dissertations. 1460. 
 
 1. Omer, S., Greenberg, S.R., and Lee, W.-L. (2018). [Cortical dynein pulling mechanism is regulated by differentially targeted attachment molecule Num1](https://pdfs.semanticscholar.org/c28b/7e40ddeaad25fca6fde0ff07f6ca06f5c75b.pdf). ELife 7.
 
