@@ -15,3 +15,6 @@
 
 ## Moocs
 * [Image Processing and Analysis for Life Scientists (EPFL)](https://www.edx.org/course/image-processing-and-analysis-for-life-scientists)
+
+## Machine Learning
+* [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki)
