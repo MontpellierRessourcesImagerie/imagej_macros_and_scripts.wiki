@@ -11,6 +11,8 @@
 
 * [[TI]]
 
+* [[Training, Resources and Links]]
+
 
 ### <a id="biat">Biological Image Analysis Toolsets</a>
 
