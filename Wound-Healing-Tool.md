@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 64097
+
 1. Brugger, M.S., Schnitzler, L.G., Nieberle, T., Wixforth, A., and Westerhausen, C. (2021). [Shear-horizontal surface acoustic wave sensor for non-invasive monitoring of dynamic cell spreading and attachment in wound healing assays](https://www.sciencedirect.com/science/article/abs/pii/S0956566320307946?dgcid=rss_sd_all). Biosensors and Bioelectronics 173, 112807.
 
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
