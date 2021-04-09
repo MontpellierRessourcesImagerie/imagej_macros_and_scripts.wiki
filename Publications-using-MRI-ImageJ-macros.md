@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
+1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 640972.
+
 1. Ye, X., Wei, X., Liao, J., Chen, P., Li, X., Chen, Y., Yang, Y., Zhao, Q., Sun, H., Pan, L., et al. (2021). [4-Hydroxyphenylpyruvate Dioxygenase-Like Protein Promotes Pancreatic Cancer Cell Progression and Is Associated With Glutamine-Mediated Redox Balance](https://www.frontiersin.org/articles/10.3389/fonc.2020.617190/full). Front. Oncol. 10, 617190
 
 1. Brugger, M.S., Schnitzler, L.G., Nieberle, T., Wixforth, A., and Westerhausen, C. (2021). [Shear-horizontal surface acoustic wave sensor for non-invasive monitoring of dynamic cell spreading and attachment in wound healing assays](https://www.sciencedirect.com/science/article/abs/pii/S0956566320307946?dgcid=rss_sd_all). Biosensors and Bioelectronics 173, 112807.
