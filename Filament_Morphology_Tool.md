@@ -1,0 +1,21 @@
+The tool count filaments and measure their areas and forms. It specially measures the geodesic diameter of the objects, counts the branches and measures their lengths.
+
+<img src='http://dev.mri.cnrs.fr/attachments/download/2376/input_image.png' width='250'></img>![branch_info.png](http://dev.mri.cnrs.fr/attachments/download/2373/branch_info.png)
+![summary_table.png](http://dev.mri.cnrs.fr/attachments/download/2377/summary_table.png)
+
+You can download example images here:
+- [image01.czi](http://dev.mri.cnrs.fr/attachments/download/2374/image01.czi)
+- [image02.czi](http://dev.mri.cnrs.fr/attachments/download/2375/image02.czi)
+
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/filament_morphology_tool).
+
+## Getting started
+You need to have [MorpholibJ](https://imagej.net/MorphoLibJ.html#Installation) installed. To install the tool save the file [filament_morphology_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/filament_morphology_tool/filament_morphology_tool.ijm) into the folder macros/toolsets of your FIJI installation.
+
+Select the "filament_morphology_tool" toolset from the >> button of the ImageJ launcher.
+
+![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2378/toolset.png)
+
+- the first button (the one with the image) opens this help page
+- the a-button runs the analysis on the active image
+- the b-button runs the batch analysis on all images in a folder
