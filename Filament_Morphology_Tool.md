@@ -10,7 +10,7 @@ You can download example images here:
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/filament_morphology_tool).
 
 ## Getting started
-You need to have [MorpholibJ](https://imagej.net/MorphoLibJ.html#Installation)[2] installed. To install the tool save the file [filament_morphology_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/filament_morphology_tool/filament_morphology_tool.ijm) into the folder macros/toolsets of your FIJI installation.
+You need to have [MorpholibJ](https://imagej.net/MorphoLibJ.html#Installation) [2] installed. To install the tool save the file [filament_morphology_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/filament_morphology_tool/filament_morphology_tool.ijm) into the folder macros/toolsets of your FIJI installation.
 
 Select the "filament_morphology_tool" toolset from the >> button of the ImageJ launcher.
 
@@ -31,10 +31,10 @@ Select the "filament_morphology_tool" toolset from the >> button of the ImageJ l
 
 ## Method
 
-The tool assembles the measurements of ImageJ, [AnalyzeSkeleton](https://imagej.net/AnalyzeSkeleton)[1] and the geodesic-diameter from [MorpholibJ](https://imagej.net/MorphoLibJ.html)[2] in one table. The skeletons are analysed one by one to match the order of the particle-analyzer.
+The tool assembles the measurements of ImageJ, [AnalyzeSkeleton](https://imagej.net/AnalyzeSkeleton) [1] and the geodesic-diameter from [MorpholibJ](https://imagej.net/MorphoLibJ.html) [2] in one table. The skeletons are analysed one by one to match the order of the particle-analyzer.
 
 ## Literature
 
 1. Ignacio Arganda-Carreras, Rodrigo Fernandez-Gonzalez, Arrate Munoz-Barrutia, Carlos Ortiz-De-Solorzano, [3D reconstruction of histological sections: Application to mammary gland tissue](https://pubmed.ncbi.nlm.nih.gov/20232465/), Microscopy Research and Technique, Volume 73, Issue 11, pages 1019–1029, October 2010.
 
-2. Legland, D.; Arganda-Carreras, I. & Andrey, P. (2016), "MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ", Bioinformatics (Oxford Univ Press) 32(22): 3532-3534, PMID 27412086, doi:10.1093/bioinformatics/btw413 (on Google Scholar).
+2. Legland, D.; Arganda-Carreras, I. & Andrey, P. (2016), [MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ](https://academic.oup.com/bioinformatics/article/32/22/3532/2525592), Bioinformatics (Oxford Univ Press) 32(22): 3532-3534, PMID 27412086, doi:10.1093/bioinformatics/btw413 (on Google Scholar).
