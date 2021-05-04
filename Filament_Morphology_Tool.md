@@ -19,3 +19,17 @@ Select the "filament_morphology_tool" toolset from the >> button of the ImageJ l
 - the first button (the one with the image) opens this help page
 - the a-button runs the analysis on the active image
 - the b-button runs the batch analysis on all images in a folder
+
+## Options
+
+![filament_morpho_options.png](http://dev.mri.cnrs.fr/attachments/download/2380/filament_morpho_options.png)
+
+- ``filament channel``: the channel containing the filaments
+- ``filament auto-thresholding method``: the auto-thresholding method used to segment the filaments
+- ``filament min. area``: the minimum area of filaments, smaller objects are removed
+- ``interpolation length``: the interpolation length for the geodesic-diameter
+
+## Method
+
+The tool assembles the measurements of ImageJ, [AnalyzeSkeleton](https://imagej.net/AnalyzeSkeleton) and the geodesic-diameter from [MorpholibJ](https://imagej.net/MorphoLibJ.html) in one table. The skeletons are analysed one by one to match the order of the particle-analyzer.
+
