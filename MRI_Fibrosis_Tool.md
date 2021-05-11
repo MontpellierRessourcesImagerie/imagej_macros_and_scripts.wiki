@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
+
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
 
 1. Rabacal, W., Schweitzer, F., Rayens, E., Tarantelli, R., Whang, P., Jimenez, V.C., Outwater, J.A., and Norris, K.A. (2019). [Statin treatment prevents the development of pulmonary arterial hypertension in a nonhuman primate model of HIV-associated PAH](https://www.nature.com/articles/s41598-019-55301-9). Sci Rep 9, 19832.
