@@ -150,6 +150,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Marques, M.C., Albuquerque, I.S., Vaz, S.H., and Bernardes, G.J.L. (2019). [Overexpression of osmosensitive Ca 2+-activated channel TMEM63B promotes migration in HEK293T cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=24&ved=2ahUKEwic3baHiZvoAhVfA2MBHeZNC0A4FBAWMAN6BAgEEAE&url=https%3A%2F%2Fwww.biorxiv.org%2Fcontent%2Fbiorxiv%2Fearly%2F2019%2F05%2F02%2F626010.full.pdf&usg=AOvVaw3Z-xBEaUn81eq42ZUKleS1), Biochemistry.
 
+1. Alexandre Segelle. [The role of histone modifications in the regulation of alternative splicing during epithelial-to-mesenchymal transition](https://tel.archives-ouvertes.fr/tel-03137009). Agricultural sciences. Université Montpellier, 2020. English. ⟨NNT : 2020MONTT017⟩. ⟨tel-03137009⟩
+
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
 
 1. Capdevielle, C., Desplat, A., Charpentier, J., Saggliocco, F., Thiebaud, P., Thézé, N., Fédou, S., Hooks, K.B., Silvestri, R., Guyonnet-Duperat, V., et al. (2019). [HDAC inhibition induces expression of scaffolding proteins critical for tumor progression in pediatric glioma: focus on EBP50 and IRSp53](https://academic.oup.com/neuro-oncology/advance-article-abstract/doi/10.1093/neuonc/noz215/5618834?redirectedFrom=fulltext). Neuro-Oncology noz215.
