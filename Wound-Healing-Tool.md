@@ -102,6 +102,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Carlsson, E., Supharattanasitthi, W., Jackson, M., and Paraoan, L. (2020). [Increased Rate of Retinal Pigment Epithelial Cell Migration and Pro-Angiogenic Potential Ensuing From Reduced Cystatin C Expression](https://www.ncbi.nlm.nih.gov/pubmed/32049341). Invest. Ophthalmol. Vis. Sci. 61, 9.
 
+1. Ambreen, Ghazala, et al. [Sensitivity of Papilloma Virus-Associated Cell Lines to Photodynamic Therapy with Curcumin-Loaded Liposomes.](https://go.gale.com/ps/i.do?id=GALE%7CA645023657&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=20726694&p=HRCA&sw=w&userGroupName=anon%7Ee0252071) Cancers, vol. 12, no. 11, 2020
+
 1. Nguyen, H.M.-H., Torres, J.A., Agrawal, S., and Agrawal, A. (2020). [Nicotine Impairs the Response of Lung Epithelial Cells to IL-22. Mediators of Inflammation](https://www.hindawi.com/journals/mi/2020/6705428/), 2020, 1–9.
 
 1. Li, P., Butcher, N.J., and Minchin, R.F. (2020). [Effect arylamine N-acetyltransferase 1 on morphology, adhesion, migration, and invasion of MDA-MB-231 cells: role of matrix metalloproteinases and integrin αV](https://www.tandfonline.com/doi/full/10.1080/19336918.2019.1710015). Cell Adhesion & Migration 14, 1–11.
