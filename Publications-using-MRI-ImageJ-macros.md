@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
+1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
+
 1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 640972.
 
 1. Ye, X., Wei, X., Liao, J., Chen, P., Li, X., Chen, Y., Yang, Y., Zhao, Q., Sun, H., Pan, L., et al. (2021). [4-Hydroxyphenylpyruvate Dioxygenase-Like Protein Promotes Pancreatic Cancer Cell Progression and Is Associated With Glutamine-Mediated Redox Balance](https://www.frontiersin.org/articles/10.3389/fonc.2020.617190/full). Front. Oncol. 10, 617190
@@ -70,8 +72,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J.C., and Muñoz-Camargo, C. (2020). [An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386569/). PLoS ONE 15, e0232565.
 
 1. Xia, C., Wolf, J.J., Sun, C., Xu, M., Studstill, C.J., Chen, J., Ngo, H., Zhu, H., and Hahm, B. (2020). [PARP1 Enhances Influenza A Virus Propagation by Facilitating Degradation of Host Type I Interferon Receptor](https://pubmed.ncbi.nlm.nih.gov/31915279/). J Virol 94, e01572-19, /jvi/94/7/JVI.01572-19.atom.
-
-1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
 1. Lavau, C.P., Aumann, W.K., Sze, S.-G.K., Gupta, V., Ripple, K., Port, S.A., Kehlenbach, R.H., and Wechsler, D.S. (2020). [The SQSTM1-NUP214 fusion protein interacts with Crm1, activates Hoxa and Meis1 genes, and drives leukemogenesis in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7188244/). PLoS ONE 15, e0232036.
 
