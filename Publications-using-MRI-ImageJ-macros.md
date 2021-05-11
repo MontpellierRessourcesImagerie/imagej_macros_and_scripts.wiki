@@ -81,6 +81,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Santos, T.E., Schaffran, B., Broguière, N., Meyn, L., Zenobi-Wong, M., and Bradke, F. (2020). [Axon Growth of CNS Neurons in Three Dimensions Is Amoeboid and Independent of Adhesions](https://www.sciencedirect.com/science/article/pii/S2211124720308883). Cell Reports 32, 107907.
 
+1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
+
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
 
 1. Bouzidi, A., Magnifico, M.C., Paiardini, A., Macone, A., Boumis, G., Giardina, G., Rinaldo, S., Liberati, F.R., Lauro, C., Limatola, C., et al. (2020). [Cytosolic serine hydroxymethyltransferase controls lung adenocarcinoma cells migratory ability by modulating AMP kinase activity](https://www.nature.com/articles/s41419-020-03215-0?elqTrackId=7fef1d1d3d20477cb5414182a8f8daa5#citeas). Cell Death Dis 11, 1012.
