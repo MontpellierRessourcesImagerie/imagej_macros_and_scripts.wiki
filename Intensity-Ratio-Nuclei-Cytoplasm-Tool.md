@@ -92,6 +92,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Xia, C., Wolf, J.J., Sun, C., Xu, M., Studstill, C.J., Chen, J., Ngo, H., Zhu, H., and Hahm, B. (2020). [PARP1 Enhances Influenza A Virus Propagation by Facilitating Degradation of Host Type I Interferon Receptor](https://pubmed.ncbi.nlm.nih.gov/31915279/). J Virol 94, e01572-19, /jvi/94/7/JVI.01572-19.atom.
 
+1. Fisher, M.H., Kirkpatrick, G.D., Stevens, B., Jones, C., Callaghan, M., Rajpurkar, M., Fulbright, J., Cooper, M.A., Rowley, J., Porter, C.C., et al. (2020). [ETV6 germline mutations cause HDAC3/NCOR2 mislocalization and upregulation of interferon response genes](https://scholarlyexchange.childrensmercy.org/cgi/viewcontent.cgi?article=3256&context=papers). JCI Insight 5, e140332.
+
 1. Dill, T.L., Carroll, A., Gao, J., and Naya, F.J. (2020). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://www.biorxiv.org/content/10.1101/2020.06.15.152884v1.full) (Developmental Biology).
 
 1. Lavau, C.P., Aumann, W.K., Sze, S.-G.K., Gupta, V., Ripple, K., Port, S.A., Kehlenbach, R.H., and Wechsler, D.S. (2020). [The SQSTM1-NUP214 fusion protein interacts with Crm1, activates Hoxa and Meis1 genes, and drives leukemogenesis in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7188244/). PLoS ONE 15, e0232036.
