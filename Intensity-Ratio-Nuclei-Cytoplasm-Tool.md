@@ -96,6 +96,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Dill, T.L., Carroll, A., Gao, J., and Naya, F.J. (2020). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://www.biorxiv.org/content/10.1101/2020.06.15.152884v1.full) (Developmental Biology).
 
+1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
+
 1. Lavau, C.P., Aumann, W.K., Sze, S.-G.K., Gupta, V., Ripple, K., Port, S.A., Kehlenbach, R.H., and Wechsler, D.S. (2020). [The SQSTM1-NUP214 fusion protein interacts with Crm1, activates Hoxa and Meis1 genes, and drives leukemogenesis in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7188244/). PLoS ONE 15, e0232036.
 
 1. Wang, Y., Liu, Y., Nham, A., Sherbaf, A., Quach, D., Yahya, E., Ranburger, D., Bi, X., and Baudry, M. (2020). [Calpain-2 as a therapeutic target in repeated concussion–induced neuropathy and behavioral impairment](https://advances.sciencemag.org/content/6/27/eaba5547). Sci. Adv. 6, eaba5547.
