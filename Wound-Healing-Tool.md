@@ -94,6 +94,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Pinnaratip, R. (2020). [STUDY OF SILICA NANOPARTICLE COMPOSITE ON SILICA-HYDROGEN PEROXIDE COMPLEXATIONS AND THEIR EFFECTS IN CATECHOL BASED ADHESIVES](https://digitalcommons.mtu.edu/etdr/1044/). Doctor of Philosophy in Biomedical Engineering. Michigan Technological University.
 
+1. Semina, E.V., Rubina, K.A., Shmakova, A.A., Rysenkova, K.D., Klimovich, P.S., Aleksanrushkina, N.A., Sysoeva, V.Y., Karagyaur, M.N., and Tkachuk, V.A. (2020). [Downregulation of uPAR promotes urokinase translocation into the nucleus and epithelial to mesenchymal transition in neuroblastoma](https://onlinelibrary.wiley.com/doi/full/10.1002/jcp.29555). J Cell Physiol 235, 6268–6286.
+
 1. Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J.C., and Muñoz-Camargo, C. (2020). [An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386569/). PLoS ONE 15, e0232565.
 
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
