@@ -113,6 +113,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Liu, Z., Dai, X., Zhang, H., Shi, R., Hui, Y., Jin, X., Zhang, W., Wang, L., Wang, Q., Wang, D., et al. (2020). [Gut microbiota mediates intermittent-fasting alleviation of diabetes-induced cognitive impairment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7029019/). Nat Commun 11, 855.
 
+1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
+
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
 
 1. Wang, J., Suo, Y., Zhang, J., Zou, Q., Tan, X., Yuan, T., Liu, Z., and Liu, X. (2019). [Lycopene supplementation attenuates western diet-induced body weight gain through increasing the expressions of thermogenic/mitochondrial functional genes and improving insulin resistance in the adipose tissue of obese mice](https://www.sciencedirect.com/science/article/abs/pii/S0955286318311082?via%3Dihub). The Journal of Nutritional Biochemistry 69, 63–72.
