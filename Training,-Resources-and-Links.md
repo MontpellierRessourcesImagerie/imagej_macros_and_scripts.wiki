@@ -1,5 +1,5 @@
 ## MRI training materials
-* [MRI ImageJ Workshop](http://dev.mri.cnrs.fr/projects/imagej-workshop/wiki)
+* [MRI ImageJ Workshop](https://montpellierressourcesimagerie.github.io/ij-macro-programming-workshop/)
 * [ImageJ Macro Programming for Biological Image Analysis](http://dev.mri.cnrs.fr/projects/imagej-macros/wiki/ImageJ_Macro_Programming_for_Biological_Image_Analysis)
 * [Bioimage analysis applications based on machine learning](https://github.com/MontpellierRessourcesImagerie/mri-workshop-machine-learning)
 
