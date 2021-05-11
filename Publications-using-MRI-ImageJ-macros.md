@@ -87,6 +87,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
 
+1. Alexandre Segelle. [The role of histone modifications in the regulation of alternative splicing during epithelial-to-mesenchymal transition](https://tel.archives-ouvertes.fr/tel-03137009). Agricultural sciences. Université Montpellier, 2020. English. ⟨NNT : 2020MONTT017⟩. ⟨tel-03137009⟩
+
 1. Tam, S.Y., Wu, V.W.C., and Law, H.K.W. (2020). [JNK Pathway Mediates Low Oxygen Level Induced Epithelial–Mesenchymal Transition and Stemness Maintenance in Colorectal Cancer Cells](https://www.mdpi.com/2072-6694/12/1/224/htm). Cancers 12, 224.
 
 1. Carlsson, E., Supharattanasitthi, W., Jackson, M., and Paraoan, L. (2020). [Increased Rate of Retinal Pigment Epithelial Cell Migration and Pro-Angiogenic Potential Ensuing From Reduced Cystatin C Expression](https://www.ncbi.nlm.nih.gov/pubmed/32049341). Invest. Ophthalmol. Vis. Sci. 61, 9.
