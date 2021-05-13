@@ -72,7 +72,7 @@ The control image shows the segmented nuclei and the cytoplasm area taken into a
 
 You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/)):
 
-(Intensity Ratio Nuclei Cytoplasm Tool, RRID:SCR_018573)
+(Intensity Ratio Nuclei Cytoplasm Tool, [RRID:SCR_018573](https://scicrunch.org/scicrunch/Resources/record/nlx_144509-1/SCR_018573/resolver?q=intensity%20ratio%20nuclei%20cytoplasm&l=intensity%20ratio%20nuclei%20cytoplasm))
 
 # Publications using the tool
 
