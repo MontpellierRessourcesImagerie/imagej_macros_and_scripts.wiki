@@ -115,7 +115,7 @@ Select the tool and click at the depth of the base-line in the image. As for the
 
 You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/)):
 
-(Analyze Complex Roots Tool, RRID:SCR_021019)
+(Analyze Complex Roots Tool, [RRID:SCR_021019](https://scicrunch.org/scicrunch/Resources/record/nlx_144509-1/SCR_021019/resolver?q=SCR_021019&l=SCR_021019))
 
 # Publications using the tool
 
