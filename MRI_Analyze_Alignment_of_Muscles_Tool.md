@@ -17,7 +17,7 @@ Select the "analyze_alignment_of_muscles_tool" toolset from the >> button of the
 
 The tool expects an RGB-image. In the options of the tool (right-click on the ``a``-button) set the channel you want to analyze (1-3), for example 2 for the green channel. 
 
-Open an image image and press the ``a``-button.
+Open an image and press the ``a``-button.
 
 To apply the tool to all images in a folder, first right-click on the ``b``-button and set the file-extension of your images, for example ``jpg``. Press the ``b``-button and select the folder with input images.
 
