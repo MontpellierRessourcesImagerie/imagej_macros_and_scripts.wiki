@@ -111,6 +111,12 @@ Select the tool and click at the depth of the base-line in the image. As for the
 
 >> the factor by which the distances between consecutive lines will grow
 
+# How to cite the tool
+
+You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/)):
+
+(Analyze Complex Roots Tool, RRID:SCR_021019)
+
 # Publications using the tool
 
 1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
