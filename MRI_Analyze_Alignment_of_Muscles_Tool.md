@@ -10,7 +10,7 @@ Select the "analyze_alignment_of_muscles_tool" toolset from the >> button of the
 ![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2183/toolbar.png)
 
 * the first button opens the help page
-* the ``a``-button runs teh analysis on the current image
+* the ``a``-button runs the analysis on the current image
 * the ``b``-button runs a batch-analysis on the images in a folder
 
 # Usage
