@@ -159,6 +159,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Kim, K.Y., Yoon, M., Cho, Y., Lee, K.-H., Park, S., Lee, S., Choi, S.-Y., Lee, D., Yang, C., Cho, E.H., et al. (2019). [Targeting metastatic breast cancer with peptide epitopes derived from autocatalytic loop of Prss14/ST14 membrane serine protease and with monoclonal antibodies](https://jeccr.biomedcentral.com/articles/10.1186/s13046-019-1373-y). J Exp Clin Cancer Res 38, 363.
 
+1. Fischer, A., Bockstahler, M., Müller, A.-M., Stroikova, V., Leib, C., Pfitzer, G., Katus, H.A., and Kaya, Z. (2019). [FN14 Signaling Plays a Pathogenic Role in a Mouse Model of Experimental Autoimmune Myocarditis](https://www.sciencedirect.com/science/article/abs/pii/S1071916418312387). Journal of Cardiac Failure 25, 674–685.
+
 1. Torrens-Mas, M., Hernández-López, R., Pons, D.-G., Roca, P., Oliver, J., and Sastre-Serra, J. (2019). [Sirtuin 3 silencing impairs mitochondrial biogenesis and metabolism in colon cancer cells](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00112.2019%40apsselect.2019.6.issue-8?journalCode=apsselect). American Journal of Physiology-Cell Physiology 317, C398–C404.
 
 1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
