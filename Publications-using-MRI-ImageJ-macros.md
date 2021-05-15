@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
+1. Gendrisch, F., Haarhaus, B., Krieger, N., Quirin, K.-W., Schempp, C.M., and Wölfle, U. (2021). [The Effect of Herbal Medicinal Products on Psoriasis-Like Keratinocytes](https://europepmc.org/article/pmc/pmc8000521). Biomolecules 11, 371.
+
 1. Hundsberger, H., Stierschneider, A., Sarne, V., Ripper, D., Schimon, J., Weitzenböck, H.P., Schild, D., Jacobi, N., Eger, A., Atzler, J., et al. (2021). [Concentration-Dependent Pro- and Antitumor Activities of Quercetin in Human Melanoma Spheroids: Comparative Analysis of 2D and 3D Cell Culture Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866537/). Molecules 26, 717.
 
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
