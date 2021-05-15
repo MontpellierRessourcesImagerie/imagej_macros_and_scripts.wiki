@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Arakaki, A.K.S., Pan, W.-A., Wedegaertner, H., Roca-Mercado, I., Chinn, L., Gujral, T.S., and Trejo, J. (2021). [α-Arrestin ARRDC3 tumor suppressor function is linked to GPCR-induced TAZ activation and breast cancer metastasis](https://pubmed.ncbi.nlm.nih.gov/33722977/). Journal of Cell Science 134, jcs254888.
+
 1. Gendrisch, F., Haarhaus, B., Krieger, N., Quirin, K.-W., Schempp, C.M., and Wölfle, U. (2021). [The Effect of Herbal Medicinal Products on Psoriasis-Like Keratinocytes](https://europepmc.org/article/pmc/pmc8000521). Biomolecules 11, 371.
 
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
