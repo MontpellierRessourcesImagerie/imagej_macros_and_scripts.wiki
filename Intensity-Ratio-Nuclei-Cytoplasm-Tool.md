@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Gendrisch, F., Haarhaus, B., Krieger, N., Quirin, K.-W., Schempp, C.M., and Wölfle, U. (2021). [The Effect of Herbal Medicinal Products on Psoriasis-Like Keratinocytes](https://europepmc.org/article/pmc/pmc8000521). Biomolecules 11, 371.
+
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
 
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
