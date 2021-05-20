@@ -31,7 +31,7 @@ Select the "filament_morphology_tool" toolset from the >> button of the ImageJ l
 
 ## Method
 
-The tool assembles the measurements of ImageJ, [AnalyzeSkeleton](https://imagej.net/AnalyzeSkeleton) [1] and the geodesic-diameter from [MorpholibJ](https://imagej.net/MorphoLibJ.html) [2] in one table. The skeletons are analysed one by one to match the order of the particle-analyzer.
+The tool assembles the measurements of ImageJ, [AnalyzeSkeleton](https://imagej.net/AnalyzeSkeleton) [1] and the geodesic-diameter from [MorpholibJ](https://imagej.net/MorphoLibJ.html) [2] in one table. The skeletons are analysed one by one to match the order of the particle-analyzer. It measures the curvature for each point of a filament and reports the sum, the max., the mean and the stdDev. The interpolation length will influence the measurement of the curvature.
 
 ## Literature
 
