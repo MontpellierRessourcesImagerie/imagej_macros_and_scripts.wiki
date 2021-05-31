@@ -1,4 +1,4 @@
-The tool count filaments and measure their areas and forms. It specially measures the geodesic diameter of the objects, counts the branches and measures their lengths.
+The tool count filaments and measure their areas and forms. It specially measures the geodesic diameter of the objects and its curvature, counts the branches and measures their lengths.
 
 <img src='http://dev.mri.cnrs.fr/attachments/download/2376/input_image.png' width='250'></img>![branch_info.png](http://dev.mri.cnrs.fr/attachments/download/2373/branch_info.png)
 ![summary_table.png](http://dev.mri.cnrs.fr/attachments/download/2377/summary_table.png)
