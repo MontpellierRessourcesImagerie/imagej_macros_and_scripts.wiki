@@ -23,7 +23,7 @@ Press the ``Set index-file``-button and navigate to the folder containing the im
 
 ***
 
-<strong><strong>The path (i.e. the folder names and the file name) must not contain spaces or special characters such as accents. If necessary rename folders and files before selecting the index-file!</strong></strong>
+<strong><strong>The path must not contain spaces or special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
 
 ***
 
