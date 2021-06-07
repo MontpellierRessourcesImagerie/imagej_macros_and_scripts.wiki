@@ -19,7 +19,13 @@ Select the "opera_export_tools" toolset from the >> button of the ImageJ launche
 # Usage
 
 ## Step 1 - Select the index-file
-Press the ``Set index-file``-button and navigate to the folder containing the images. Select the index file ``Index.idx.xml``.
+Press the ``Set index-file``-button and navigate to the folder containing the images. Select the index file ``Index.idx.xml``. 
+
+***
+
+<strong><strong>The path (i.e. the folder names and the file name) must not contain spaces or special characters such as accents. If necessary rename folders and files before selecting the index-file!</strong></strong>
+
+***
 
 ![opera_index.png](http://dev.mri.cnrs.fr/attachments/download/2423/opera_index.png)
 
@@ -46,6 +52,10 @@ Press ``Set options``-button.
 <dt>Fusion parameters:</dt><dd>The parameters for the <a href='https://imagej.net/plugins/image-stitching#pairwise-stitching'>stitching plugin [1]</a></dd>
 <dt>Colours</dt><dd>Set the colours of the first seven channels.</dd>
 </dl>
+
+## Step 4 - Launch the export
+
+Press the ``Launch export``-button to start the batch export of the images.
 
 # Results
 
