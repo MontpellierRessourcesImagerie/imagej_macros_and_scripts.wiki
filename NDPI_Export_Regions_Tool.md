@@ -1,4 +1,4 @@
-The tool exports rectangular regions, defined with the NDP.view 2 software from the highest resolution version of the image and saves them as tif-files.
+The tool exports rectangular regions, defined with the ``NDP.view 2`` software from the highest resolution version of the image and saves them as tif-files.
 
 You can find the source code in git-hub [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/ndpi_export_regions).
 
