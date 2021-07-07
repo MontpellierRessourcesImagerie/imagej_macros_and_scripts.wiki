@@ -6,7 +6,7 @@ The tool detects spots and measures the nearest neighbour distances between the 
 
 You can download an example image here: [spots.tif](http://dev.mri.cnrs.fr/attachments/download/2448/spots.tif)
 
-he source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/spot_distances_tool).
+The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/spot_distances_tool).
 
 # Getting started
 
