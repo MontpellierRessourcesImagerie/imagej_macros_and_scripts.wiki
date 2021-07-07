@@ -37,6 +37,7 @@ Right click on the ``a``-button to open the options-dialog.
  <dt>spots z-slice</dt><dd>the z-slice containing the spots</dd>
  <dt>av. spot radius</dt><dd>the average radius of the spots will be used to calculate the sigma for the LoG-filter</dd>
  <dt>proeminence<dt><dd>the noise tolerance for the <a href='https://imagej.nih.gov/ij/docs/guide/146-29.html#toc-Subsection-29.4'>Find Maxima</a>-command.</dd>
+ <dt>correct manually</dt><dd>if selected the execution is paused after the spot detection step and the user can manually correct the spots</dd>
  </dl>
 
 Right click on the ``b``-button to open the batch-options-dialog.
