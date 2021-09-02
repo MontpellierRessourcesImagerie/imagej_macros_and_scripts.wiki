@@ -10,27 +10,30 @@ To install the tool, drag the link [Cochlea_Hair_Cell_Counting.ijm](https://raw.
 
 Select the "Cochlea_Hair_Cell_Counting" toolset from the >> button of the ImageJ launcher.
 
-![cochlea_hair_cells_toolset.png](https://dev.mri.cnrs.fr/attachments/download/1933/cochlea_hair_cells_toolset.png)
-
+![cochlea_hair_cells_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2454/cochlea_hair_cells_toolset.png)
  * the button with the ? opens this help page
  * the second button with the image runs the hair cell counting macro
  * the third button allows to draw a grid for manual counting 
- * the fourth button with a + sign will report the manually selected cells (use the point selection tool) per segment - this is to establish the ground truth by manual counting for the evaluation of the tool 
+ * the fourth button with the label *m* will report the manually selected cells (use the point selection tool) per segment - this is to establish the ground truth by manual counting for the evaluation of the tool 
  * the button with the label *z* creates the z-rojections of the cell images. It works on all images in a folder.
  * the button with the label *zs* creates the z-projections of the spot images. It works on all image-sequence subfolders in a folder.
  * the "combine projections"-button, the button with two groups of small red dots, allows to stitch all open images. Place the image windows in an order from left to right so that images containing overlapping regions are neighbors, then press the button.
+ * the "straigthen and correct"-button (with the *sc* label) will ask the user to manually trace the hair cells of the cochlea using for example the segmented-line selection tool and then to select the spots image before pressing ok on the "Action Required" dialog. An overlay of the straightened cells and spots images will open.
+ * the "stitch straigthened parts"-button (with the *st* label), will stitch the different straigthened parts together
+ * the "find cells and measure"-button runs the hair cell counting macro on an already straigthened image
 
 # Options
 
 Right click on the "count hair cells" tool button (the one with the image) to open the options-dialog:
 
-![count-hair-cells-options.png](https://dev.mri.cnrs.fr/attachments/download/1711/count-hair-cells-options.png)
+![count-hair-cells-options.png](https://dev.mri.cnrs.fr/attachments/download/2453/count-hair-cells-options.png)
 
 * *min cell area*: objects with a smaller area are not considered to be hair cells
 * *max cell area*: objects witg a larger area are not considered to be hair cells
 * *segment length*: the length of the segments in which the cells are counted
 * *use watershed*: if selected a binary watershed is run on the cells (in the spots-image) to separate touching cells
 * *correct after straighten*: if selected the tool stops after straightening the cochlea and allows to manually remove cells before the cells are counted
+* *do not straighten*: if selected, the tool will not straighten the cochlea
 
 # Usage
 
@@ -38,7 +41,7 @@ Right click on the "count hair cells" tool button (the one with the image) to op
 1.  Use the z-projection-spots tool (*zs*) to create maximum intensity projections of the mask images. The masks are expected to be image-sequences of tif-files. You must select the folder containing the sequence subfolders (it must not contain any other subfolders). 
 1. Open a projection of a cell image and the corresponding projection of the spots image.
 1. Make sure the cells image is selected and press the "count hair cells" button. You need to do this before making the selection (see next step).
-1. Manually trace the hair cells of the cochlea using for example the segmented-line selection tool. Set the line width of the selection tool to a size that covers the 3 rows of hair cells on all points of the cochlea. Zoom into the image while you are making the selection and use space + left muse button to drag the image when the structure is not visible anymore.
+1. Manually trace the hair cells of the cochlea using for example the segmented-line selection tool. Set the line width of the selection tool to a size that covers the 3 rows of hair cells on all points of the cochlea. Zoom into the image while you are making the selection and use space + left mouse button to drag the image when the structure is not visible anymore.
 ![projection-of-cells-image-with-cochlea-selected.png](https://dev.mri.cnrs.fr/attachments/download/1712/projection-of-cells-image-with-cochlea-selected.png)
 1. Now make sure the spots image is selected and press the ok button on the "Action Required" dialog.
 1. You now get an overlay of the straightened cells and spots images. To remove unwanted cells from the count (red) select the drawing tools toolset and the paint brush tool from it. Make sure your foreground color is black and that the brush width is reasonable (double click on the tool button). By painting over cells in the red channel you can remove them.
