@@ -59,6 +59,10 @@ The tool uses the [pairwise stitching plugin](https://imagej.net/Image_Stitching
 
 |![results-table-with-counts-per-segment.png](https://dev.mri.cnrs.fr/attachments/download/1714/results-table-with-counts-per-segment.png) | ![visualization-of-results.png](https://dev.mri.cnrs.fr/attachments/download/1715/visualization-of-results.png) |
 
+# Publications citing the tool
+
+1. Cortada, M., Sauteur, L., Lanz, M., Levano, S., and Bodmer, D. (2021). [A deep learning approach to quantify auditory hair cells](https://www.sciencedirect.com/science/article/pii/S0378595521001519#coi0001). Hearing Research 409, 108317.
+
 # Publications using the tool
 
 1. Parham, K., Sohal, M., Petremann, M., Romanet, C., Broussy, A., Tran Van Ba, C., and Dyhrfjeld-Johnsen, J. (2019). [Noise-induced trauma produces a temporal pattern of change in blood levels of the outer hair cell biomarker prestin](https://www.sciencedirect.com/science/article/pii/S0378595518302879). Hearing Research 371, 98–104.
