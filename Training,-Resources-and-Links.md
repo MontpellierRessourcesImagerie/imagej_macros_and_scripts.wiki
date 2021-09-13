@@ -18,4 +18,5 @@
 * [The Life Cycle of an Image Data Set](https://www.ibiology.org/online-biology-courses/bioimage-analysis-course/)
 
 ## Machine Learning
+* [DL4Mic](https://github.com/MontpellierRessourcesImagerie/dl4mic/wiki)
 * [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki)
