@@ -89,6 +89,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Pucci, M., Gomes Ferreira, I., Orlandani, M., Malagolini, N., Ferracin, M., and Dall’Olio, F. (2020). [High Expression of the Sda Synthase B4GALNT2 Associates with Good Prognosis and Attenuates Stemness in Colon Cancer](https://www.mdpi.com/2073-4409/9/4/948). Cells 9, 948.
 
+1. Young, E.D., Manley, S.J., Beadnell, T.C., Shearin, A.E., Sasaki, K., Zimmerman, R., Kauffman, E., Vivian, C.J., Parasuram, A., Iwakuma, T., et al. (2021). [Suppression of pancreatic cancer liver metastasis by secretion-deficient ITIH5](https://www.nature.com/articles/s41416-020-01093-z?proof=t+target%3D#citeas). Br J Cancer 124, 166–175.
+
 1. Badaoui, M., Zoso, A., Idris, T., Bacchetta, M., Simonin, J., Lemeille, S., Wehrle-Haller, B., and Chanson, M. (2020). [Vav3 Mediates Pseudomonas aeruginosa Adhesion to the Cystic Fibrosis Airway Epithelium](https://www.cell.com/cell-reports/fulltext/S2211-1247(20)30823-8). Cell Reports 32, 107842.
 
 1. Whittaker, T.E., Nagelkerke, A., Nele, V., Kauscher, U., and Stevens, M.M. (2020). [Experimental artefacts can lead to misattribution of bioactivity from soluble mesenchymal stem cell paracrine factors to extracellular vesicles](https://www.tandfonline.com/doi/full/10.1080/20013078.2020.1807674). Journal of Extracellular Vesicles 9, 1807674.
