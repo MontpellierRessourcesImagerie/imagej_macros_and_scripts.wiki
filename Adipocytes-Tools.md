@@ -78,6 +78,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. Liu, Z., Dai, X., Zhang, H., Shi, R., Hui, Y., Jin, X., Zhang, W., Wang, L., Wang, Q., Wang, D., et al. (2020). [Gut microbiota mediates intermittent-fasting alleviation of diabetes-induced cognitive impairment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7029019/). Nat Commun 11, 855.
 
+1. Sonia Rodriguez Fernandez (2019). [Characterization of new regulatory mechanisms and metabolic roles for VAV proteins](https://gredos.usal.es/bitstream/handle/10366/141005/REDUCIDA_Characterization%20of%20new%20regulatory%20mechanisms.pdf?sequence=1&isAllowed=y). PhD thesis. Universidad de Salamanca.
+
 1. Wang, J., Suo, Y., Zhang, J., Zou, Q., Tan, X., Yuan, T., Liu, Z., and Liu, X. (2019). [Lycopene supplementation attenuates western diet-induced body weight gain through increasing the expressions of thermogenic/mitochondrial functional genes and improving insulin resistance in the adipose tissue of obese mice](https://www.sciencedirect.com/science/article/abs/pii/S0955286318311082?via%3Dihub). The Journal of Nutritional Biochemistry 69, 63–72.
 
 1. Yuan, T., Chu, C., Shi, R., Cui, T., Zhang, X., Zhao, Y., Shi, X., Hui, Y., Pan, J., Qian, R., et al. (2019). [ApoE-Dependent Protective Effects of Sesamol on High-Fat Diet-Induced Behavioral Disorders: Regulation of the Microbiome-Gut–Brain Axis](https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.9b01436). J. Agric. Food Chem. 67, 6190–6201.
