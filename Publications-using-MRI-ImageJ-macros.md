@@ -179,6 +179,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
 
+1. Sonia Rodriguez Fernandez (2019). [Characterization of new regulatory mechanisms and metabolic roles for VAV proteins](https://gredos.usal.es/bitstream/handle/10366/141005/REDUCIDA_Characterization%20of%20new%20regulatory%20mechanisms.pdf?sequence=1&isAllowed=y). PhD thesis. Universidad de Salamanca.
+
 1. Persson, S.T., Ekström, S., Papareddy, P., and Herwald, H. (2019). [Cold Atmospheric Plasma Disarms M1 Protein, an Important Streptococcal Virulence Factor](https://www.karger.com/Article/FullText/502959). J Innate Immun 1–14.
 
 1. Juárez-Cruz, J.C., Zuñiga-Eulogio, M.D., Olea-Flores, M., Castañeda-Saucedo, E., Mendoza-Catalán, M.Á., Ortuño-Pineda, C., Moreno-Godínez, M.E., Villegas-Comonfort, S., Padilla-Benavides, T., and Navarro-Tito, N. (2019). [Leptin induces cell migration and invasion in a FAK-Src- dependent manner in breast cancer cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6893313/) (Cell Biology).
