@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Svanström, A., Rosendahl, J., Salerno, S., Leiva, M.C., Gregersson, P., Berglin, M., Bogestål, Y., Lausmaa, J., Oko, A., Chinga-Carrasco, G., et al. (2021). [Optimized alginate-based 3D printed scaffolds as a model of patient derived breast cancer microenvironments in drug discovery](https://iopscience.iop.org/article/10.1088/1748-605X/ac0451/meta). Biomed. Mater. 16, 045046.
+
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration
  through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
