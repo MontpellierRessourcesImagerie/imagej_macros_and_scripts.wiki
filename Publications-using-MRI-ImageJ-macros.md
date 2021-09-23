@@ -28,6 +28,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
 
+1. Young, E.D., Manley, S.J., Beadnell, T.C., Shearin, A.E., Sasaki, K., Zimmerman, R., Kauffman, E., Vivian, C.J., Parasuram, A., Iwakuma, T., et al. (2021). [Suppression of pancreatic cancer liver metastasis by secretion-deficient ITIH5](https://www.nature.com/articles/s41416-020-01093-z?proof=t+target%3D#citeas). Br J Cancer 124, 166–175.
+
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
 
 1. Victor Sebastian Tapia Olivare (2020). [Understanding the mechanisms of Interleukin-1αprocessing and secretion](https://www.research.manchester.ac.uk/portal/files/182558986/FULL_TEXT.PDF). University of Manchester.
