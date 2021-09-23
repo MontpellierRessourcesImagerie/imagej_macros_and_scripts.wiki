@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Hahn, I., Voelzmann, A., Parkin, J., Fülle, J.B., Slater, P.G., Lowery, L.A., Sanchez-Soriano, N., and Prokop, A. (2021). [Tau, XMAP215/Msps and Eb1 co-operate interdependently to regulate microtubule polymerisation and bundle formation in axons](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009647). PLoS Genet 17, e1009647.
+
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
 1. Arakaki, A.K.S., Pan, W.-A., Wedegaertner, H., Roca-Mercado, I., Chinn, L., Gujral, T.S., and Trejo, J. (2021). [α-Arrestin ARRDC3 tumor suppressor function is linked to GPCR-induced TAZ activation and breast cancer metastasis](https://pubmed.ncbi.nlm.nih.gov/33722977/). Journal of Cell Science 134, jcs254888.
