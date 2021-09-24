@@ -71,6 +71,9 @@ An index mask is created from the axon image and combined with the binary mask. 
 
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
 
+# Other (third party) solutions for the problem
 
+ * [MyelTracer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298095/)
+   * An opencv based semi-automatic solution for windows and mac.
 
 
