@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Kobayashi, H., Gieniec, K.A., Ng, J.Q., Goyne, J., Lannagan, T.R.M., Thomas, E.M., Radford, G., Wang, T., Suzuki, N., Ichinose, M., et al. (2021). [Portal Vein Injection of Colorectal Cancer Organoids to Study the Liver Metastasis Stroma](https://www.jove.com/t/62630/portal-vein-injection-colorectal-cancer-organoids-to-study-liver). JoVE 62630.
+
 1. Li, L., Mangali, S., Kour, N., Dasari, D., Ghatage, T., Sharma, V., Dhar, A., and Bhat, A. (2021). [Syzygium cumini (jamun) fruit-extracted phytochemicals exert anti-proliferative effect on ovarian cancer cells](https://www.cancerjournal.net/preprintarticle.asp?id=322708). J Can Res Ther 0, 0.
 
 1. Svanström, A., Rosendahl, J., Salerno, S., Leiva, M.C., Gregersson, P., Berglin, M., Bogestål, Y., Lausmaa, J., Oko, A., Chinga-Carrasco, G., et al. (2021). [Optimized alginate-based 3D printed scaffolds as a model of patient derived breast cancer microenvironments in drug discovery](https://iopscience.iop.org/article/10.1088/1748-605X/ac0451/meta). Biomed. Mater. 16, 045046.
