@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Graupera, I., Rimola, J., Vidal, J., and de Hollanda, A. de (2021). [A Distinctive NAFLD Signature in Adipose Tissue from Women with Severe Obesity](https://www.mdpi.com/1422-0067/22/19/10541). IJMS 22, 10541.
+
 1. Kobayashi, H., Gieniec, K.A., Ng, J.Q., Goyne, J., Lannagan, T.R.M., Thomas, E.M., Radford, G., Wang, T., Suzuki, N., Ichinose, M., et al. (2021). [Portal Vein Injection of Colorectal Cancer Organoids to Study the Liver Metastasis Stroma](https://www.jove.com/t/62630/portal-vein-injection-colorectal-cancer-organoids-to-study-liver). JoVE 62630.
 
 1. Li, L., Mangali, S., Kour, N., Dasari, D., Ghatage, T., Sharma, V., Dhar, A., and Bhat, A. (2021). [Syzygium cumini (jamun) fruit-extracted phytochemicals exert anti-proliferative effect on ovarian cancer cells](https://www.cancerjournal.net/preprintarticle.asp?id=322708). J Can Res Ther 0, 0.
