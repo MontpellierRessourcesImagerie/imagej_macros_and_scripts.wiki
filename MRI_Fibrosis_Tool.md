@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Kobayashi, H., Gieniec, K.A., Ng, J.Q., Goyne, J., Lannagan, T.R.M., Thomas, E.M., Radford, G., Wang, T., Suzuki, N., Ichinose, M., et al. (2021). [Portal Vein Injection of Colorectal Cancer Organoids to Study the Liver Metastasis Stroma](https://www.jove.com/t/62630/portal-vein-injection-colorectal-cancer-organoids-to-study-liver). JoVE 62630.
+
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
