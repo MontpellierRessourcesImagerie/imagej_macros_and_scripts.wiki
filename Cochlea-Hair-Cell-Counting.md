@@ -10,7 +10,7 @@ To install the tool, drag the link [Cochlea_Hair_Cell_Counting.ijm](https://raw.
 
 Select the "Cochlea_Hair_Cell_Counting" toolset from the >> button of the ImageJ launcher.
 
-![cochlea_hair_cells_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2454/cochlea_hair_cells_toolset.png)
+![cochlea_hair_cells_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2466/cochlea_hair_cells_toolset.png)
  * the button with the ? opens this help page
  * the second button with the image runs the hair cell counting macro
  * the third button allows to draw a grid for manual counting 
@@ -26,7 +26,7 @@ Select the "Cochlea_Hair_Cell_Counting" toolset from the >> button of the ImageJ
 
 Right click on the "count hair cells" tool button (the one with the image) to open the options-dialog:
 
-![count-hair-cells-options.png](https://dev.mri.cnrs.fr/attachments/download/2453/count-hair-cells-options.png)
+![cochlea_hair_cell_options.png](https://dev.mri.cnrs.fr/attachments/download/2467/cochlea_hair_cell_options.png)
 
 * *min cell area*: objects with a smaller area are not considered to be hair cells
 * *max cell area*: objects witg a larger area are not considered to be hair cells
