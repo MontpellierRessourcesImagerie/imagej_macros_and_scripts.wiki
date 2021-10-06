@@ -25,7 +25,7 @@ Select the "cochlea_tools" toolset from the >> button of the ImageJ launcher.
 
 # Usage
 
-A right click on one of the buttons opens the options dialog. The options dialog allows to specify which channels contain the cochlea and the dead cells, to change the thresholding methods used, to modify what is cnsidered as part of the cochlea and how much to smooth the length calculation.
+A right click on one of the buttons opens the options dialog. The options dialog allows to specify which channels contain the cochlea and the dead cells, to change the thresholding methods used, to modify what is considered as part of the cochlea and how much to smooth the length calculation.
 
 You can use the buttons from left to right to run the consecutive steps, or you can use the ``a``-button to run all steps automatically.
 You can also use the ``b``-button to run all steps on all images inside a folder. 
