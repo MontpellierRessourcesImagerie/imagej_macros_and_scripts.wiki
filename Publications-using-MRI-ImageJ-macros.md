@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lo Cascio, C., McNamara, J.B., Melendez, E.L., Lewis, E.M., Dufault, M.E., Sanai, N., Plaisier, C.L., and Mehta, S. (2021). [Nonredundant, isoform-specific roles of HDAC1 in glioma stem cells](https://insight.jci.org/articles/view/149232/version/1/pdf/render.pdf). JCI Insight 6, e149232.
+
 1. Castellanet, O., Ahmad, F., Vinik, Y., Mills, G.B., Habermann, B., Borg, J.-P., Lev, S., Lamballe, F., and Maina, F. (2021). [BCL-XL blockage in TNBC models confers vulnerability to inhibition of specific cell cycle regulators](https://www.thno.org/v11p9180.pdf). Theranostics 11, 9180–9197.
 
 1. Hegemann, N., Primessnig, U., Bode, D., Wakula, P., Beindorff, N., Klopfleisch, R., Michalick, L., Grune, J., Hohendanner, F., Messroghli, D., et al. (2021). [Right‐ventricular dysfunction in HFpEF is linked to altered cardiomyocyte Ca 2+ homeostasis and myofilament sensitivity](https://europepmc.org/article/pmc/pmc8318431). ESC Heart Failure 8, 3130–3144.
