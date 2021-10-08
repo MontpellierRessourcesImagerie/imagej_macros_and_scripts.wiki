@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Lo Cascio, C., McNamara, J.B., Melendez, E.L., Lewis, E.M., Dufault, M.E., Sanai, N., Plaisier, C.L., and Mehta, S. (2021). [Nonredundant, isoform-specific roles of HDAC1 in glioma stem cells](https://insight.jci.org/articles/view/149232/version/1/pdf/render.pdf). JCI Insight 6, e149232.
+
 1. Castellanet, O., Ahmad, F., Vinik, Y., Mills, G.B., Habermann, B., Borg, J.-P., Lev, S., Lamballe, F., and Maina, F. (2021). [BCL-XL blockage in TNBC models confers vulnerability to inhibition of specific cell cycle regulators](https://www.thno.org/v11p9180.pdf). Theranostics 11, 9180–9197.
 
 1. Arakaki, A.K.S., Pan, W.-A., Wedegaertner, H., Roca-Mercado, I., Chinn, L., Gujral, T.S., and Trejo, J. (2021). [α-Arrestin ARRDC3 tumor suppressor function is linked to GPCR-induced TAZ activation and breast cancer metastasis](https://pubmed.ncbi.nlm.nih.gov/33722977/). Journal of Cell Science 134, jcs254888.
