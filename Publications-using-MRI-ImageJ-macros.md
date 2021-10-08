@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Castellanet, O., Ahmad, F., Vinik, Y., Mills, G.B., Habermann, B., Borg, J.-P., Lev, S., Lamballe, F., and Maina, F. (2021). [BCL-XL blockage in TNBC models confers vulnerability to inhibition of specific cell cycle regulators](https://www.thno.org/v11p9180.pdf). Theranostics 11, 9180–9197.
+
 1. Hegemann, N., Primessnig, U., Bode, D., Wakula, P., Beindorff, N., Klopfleisch, R., Michalick, L., Grune, J., Hohendanner, F., Messroghli, D., et al. (2021). [Right‐ventricular dysfunction in HFpEF is linked to altered cardiomyocyte Ca 2+ homeostasis and myofilament sensitivity](https://europepmc.org/article/pmc/pmc8318431). ESC Heart Failure 8, 3130–3144.
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Graupera, I., Rimola, J., Vidal, J., and de Hollanda, A. de (2021). [A Distinctive NAFLD Signature in Adipose Tissue from Women with Severe Obesity](https://www.mdpi.com/1422-0067/22/19/10541). IJMS 22, 10541.
