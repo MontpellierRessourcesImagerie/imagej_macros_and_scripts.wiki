@@ -11,9 +11,9 @@ The principal graphical interface looks like this:
 - Button b: represents the main program of Draw Growth Cone
   Diagram.
 
-
 The next window menu allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the color palette.
 
+![image](https://user-images.githubusercontent.com/89924862/139300220-b58d5a89-d570-442a-bc88-9b7bd9ffd468.png)
 
 ![Growth_Cone_Options](https://user-images.githubusercontent.com/89924862/139141576-439b9afe-7398-4765-8d2b-dba34578bef0.png)
 
