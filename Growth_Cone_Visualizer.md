@@ -15,6 +15,17 @@ The next window menu allowing the choice of plotting the baseline, the choice of
 
 ![image](https://user-images.githubusercontent.com/89924862/139300220-b58d5a89-d570-442a-bc88-9b7bd9ffd468.png)
 
+Result in RGB LookUpTable:
+
+![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-
+b1db-24d8913bb69b.png)
+
+
+
+
+
+
+
 Results regarding RGB LookUpTable:
 ![RGB LUT Gley Be Screenshot from 2021-10-28 08-32-19](https://user-images.githubusercontent.com/89924862/139302645-aa56a3c5-bbab-4d46-af82-d44ee0ecc7c5.png)
 
