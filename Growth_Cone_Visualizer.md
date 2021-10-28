@@ -2,5 +2,20 @@ Growth_Cone_Visualizer is a program that visualizes "Growth Cones diagram". It i
 
 The principal graphical interface looks like this:
 
-
 ![IG_Growth_Cone_Diagram](https://user-images.githubusercontent.com/89924862/139087779-9956f564-d964-4337-b6d6-19d0a5e037f4.png)
+
+- Button ? : is the help software program.
+
+- Button d: represents the menu options.
+
+- Button b: represents the main program of Draw Growth Cone
+  Diagram.
+
+
+The next window menu allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the color palette (default glasbey).
+
+
+
+
+
+
