@@ -15,8 +15,6 @@ The next window menu allowing the choice of plotting the baseline, the choice of
 
 ![image](https://user-images.githubusercontent.com/89924862/139300220-b58d5a89-d570-442a-bc88-9b7bd9ffd468.png)
 
-![Growth_Cone_Options](https://user-images.githubusercontent.com/89924862/139141576-439b9afe-7398-4765-8d2b-dba34578bef0.png)
-
 
 
 
