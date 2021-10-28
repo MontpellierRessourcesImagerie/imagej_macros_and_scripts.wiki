@@ -27,8 +27,7 @@ Result in RGB LookUpTable with linear sampling:
 
 
 
-Results regarding RGB LookUpTable:
-![RGB LUT Gley Be Screenshot from 2021-10-28 08-32-19](https://user-images.githubusercontent.com/89924862/139302645-aa56a3c5-bbab-4d46-af82-d44ee0ecc7c5.png)
+
 
 
 
