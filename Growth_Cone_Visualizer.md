@@ -17,8 +17,9 @@ The next window menu allowing the choice of plotting the baseline, the choice of
 
 Result in RGB LookUpTable:
 
-![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-
-b1db-24d8913bb69b.png)
+![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-b1db-24d8913bb69b.png)
+
+Result in RGB LookUpTable with linear sampling:
 
 
 
