@@ -12,7 +12,7 @@ The principal graphical interface looks like this:
   Diagram.
 
 
-The next window menu allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the color palette (default glasbey).
+The next window menu allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the color palette.
 
 
 
