@@ -21,7 +21,7 @@ Another button of this graphical interface gives the possibility to choose the s
 
 ![Screenshot from 2021-10-29 08-51-06_dMacro_ModeNlinear_GlasbeyInverted_](https://user-images.githubusercontent.com/89924862/139389471-8da773f6-dca4-458a-a3db-d1ee7cf69ab3.png)
 
-It also offers the choice of the color palette such as the RGB table in LUT_RGB, LUT_RGB_Mode_ Linear or nonlinear mode.
+It also offers the choice of the palette color such as the RGB table in LUT_RGB, LUT_RGB_Mode_Linear or nonlinear mode.
 
 By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below
 
@@ -29,11 +29,11 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 ![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-b1db-24d8913bb69b.png)
 
-2/ Mode RGB LookTable with lineau sampling:
+2/ Mode RGB LookTable with linear sampling:
 
 ![RGB Linear Mode Screenshot from 2021-10-28 08-19-31](https://user-images.githubusercontent.com/89924862/139310204-57c78d3c-4c1b-40e5-a7a9-03dc557a14a2.png)
 
-3/ Mode RGB LookTable with none lineau sampling:
+3/ Mode RGB LookTable with not linear sampling:
 
 ![RGB_LUT_Mode Non linear Screenshot from 2021-10-28 08-20-40 (copy)](https://user-images.githubusercontent.com/89924862/139310424-ca164876-5386-4ddd-9051-a6169e73fab5.png)
 
