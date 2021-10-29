@@ -4,16 +4,16 @@ The principal graphical interface looks like this:
 
 ![IG_Growth_Cone_Diagram](https://user-images.githubusercontent.com/89924862/139087779-9956f564-d964-4337-b6d6-19d0a5e037f4.png)
 
-- Button ? : is the help software program (macro).
+- Button ?: is the help software program (an url macro).
 
 - Button d: represents the variables menu options.
 
 - Button b: represents the main program of Draw Growth Cone
   Diagram.
 
-By activating the "d" button by clicking on the right button of the mouse, we will have a window menu (as shown below) allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the color palette.
+By activating the "d" button by clicking on the right button of the mouse, we will have a window menu (as shown below) allowing the choice of plotting the baseline, the choice of the display color of the output image (image in RGB color or in grayscale, also the choice of the nature of the palette colors.
 
-This interface allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Tables of ImageJ).
+This interface allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Tables (LUT) of ImageJ).
 
 Another button of this graphical interface gives the possibility to choose the sampling mode of the chosen LUT table.
 
@@ -25,7 +25,7 @@ It also offers the choice of the palette color such as the RGB table in LUT_RGB,
 
 By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below
 
-1/Result in RGB LookUpTable:
+1/Result in RGB LookUpTable Mode:
 
 ![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-b1db-24d8913bb69b.png)
 
@@ -33,7 +33,7 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 ![RGB Linear Mode Screenshot from 2021-10-28 08-19-31](https://user-images.githubusercontent.com/89924862/139310204-57c78d3c-4c1b-40e5-a7a9-03dc557a14a2.png)
 
-3/ Mode RGB LookTable with not linear sampling:
+3/ Mode RGB LookTable with nonlinear sampling:
 
 ![RGB_LUT_Mode Non linear Screenshot from 2021-10-28 08-20-40 (copy)](https://user-images.githubusercontent.com/89924862/139310424-ca164876-5386-4ddd-9051-a6169e73fab5.png)
 
