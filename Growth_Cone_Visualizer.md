@@ -53,3 +53,18 @@ https://dev.mri.cnrs.fr/attachments/download/2481/RoiSet4.zip
 https://dev.mri.cnrs.fr/attachments/download/2482/RoiSet5.zip
 
 https://dev.mri.cnrs.fr/attachments/download/2483/RoiSet6.zip
+
+We also give the the obtained results for different color palette:
+
+-RGB color:
+
+
+-RGB color table (Look Up Table) with a linear sampling:
+
+-RGB color table with a linear sampling of RGB LUT table:
+
+-RGB color table with a non-linear sampling of RGB LUT table:
+
+
+
+
