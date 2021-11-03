@@ -56,14 +56,31 @@ https://dev.mri.cnrs.fr/attachments/download/2483/RoiSet6.zip
 
 We also give the the obtained results for different color palette:
 
--RGB color:
+-RGB 12 colors:
 
+![Res_Tulipe_12Color_Screenshot from 2021-11-03 17-49-45](https://user-images.githubusercontent.com/89924862/140169892-d3e5a8d4-309d-4b74-ac88-e921435bd557.png)
 
--RGB color table (Look Up Table) with a linear sampling:
+-RGB LUT color:
+
+![Tulipe_RGB_Color](https://user-images.githubusercontent.com/89924862/140162728-41c21dcd-ccaa-476a-9562-58b3806f926b.png)
 
 -RGB color table with a linear sampling of RGB LUT table:
 
--RGB color table with a non-linear sampling of RGB LUT table:
+![Tulipe_Linear_RGB_LUT](https://user-images.githubusercontent.com/89924862/140162844-fe020ae9-4715-4b57-bf45-c838b06aad3e.png)
+
+-RGB color table with a non-linear sampling of the RGB LUT table:
+
+![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140173584-f8aad0a1-5787-4679-87f3-24f26fbdbb3d.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
