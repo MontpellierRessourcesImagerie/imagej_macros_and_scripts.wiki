@@ -75,7 +75,7 @@ We also give the the obtained results for different color palette:
 * Conclusion:
 
 
-**We notice according the look up table that the nonlinear mode shows more details than the other modes.**
+* we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image
 
 
 
