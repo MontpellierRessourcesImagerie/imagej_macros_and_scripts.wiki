@@ -71,11 +71,15 @@ We also give the the obtained results for different color palette:
 -RGB color table with a non-linear sampling of the RGB LUT table:
 
 ![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140176964-0ae76b9a-7d80-4977-8378-68a57f53157d.png)
+``
 
-* Conclusion:
+### Conclusion:
+***
 
 
-* we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image
+1/ we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image.
+
+2/ Note also that the linear sampling mode remains valid for sets of ROIs whose value or number is just at the limit.
 
 
 
