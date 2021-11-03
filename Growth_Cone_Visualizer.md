@@ -62,7 +62,7 @@ We also give the the obtained results for different color palette:
 
 -RGB LUT color:
 
-![Tulipe_RGB_Color](https://user-images.githubusercontent.com/89924862/140162728-41c21dcd-ccaa-476a-9562-58b3806f926b.png)
+![RGB LUT Table Screenshot from 2021-11-03 20-35-19](https://user-images.githubusercontent.com/89924862/140182870-e2e06027-736e-4c80-9745-ea233e86f45a.png)
 
 -RGB color table with a linear sampling of RGB LUT table:
 
@@ -71,6 +71,11 @@ We also give the the obtained results for different color palette:
 -RGB color table with a non-linear sampling of the RGB LUT table:
 
 ![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140176964-0ae76b9a-7d80-4977-8378-68a57f53157d.png)
+
+* Conclusion:
+
+
+**We notice according the look up table that the nonlinear mode shows more details than the other modes.**
 
 
 
