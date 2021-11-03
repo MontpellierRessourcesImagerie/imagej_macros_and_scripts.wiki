@@ -70,7 +70,9 @@ We also give the the obtained results for different color palette:
 
 -RGB color table with a non-linear sampling of the RGB LUT table:
 
-![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140173584-f8aad0a1-5787-4679-87f3-24f26fbdbb3d.png)
+![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140176964-0ae76b9a-7d80-4977-8378-68a57f53157d.png)
+
+
 
 
 
