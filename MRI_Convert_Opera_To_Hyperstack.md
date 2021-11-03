@@ -28,4 +28,6 @@ Right-click the **co**-button to open the options dialog:
 
 Click the **co**-button to run the script. A file dialog will be opened. Select the folder with the input images. The result images will be written into a subfolder of the input folder.
 
+## See also:
 
+[MRI_Opera_export_tools](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/MRI_Opera_export_tools)
