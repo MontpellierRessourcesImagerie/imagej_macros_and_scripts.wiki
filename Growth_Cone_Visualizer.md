@@ -27,15 +27,15 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 1/Result in RGB LookUpTable Mode:
 
-![RGB LookTable Screenshot from 2021-10-28 08-18-24](https://user-images.githubusercontent.com/89924862/139306525-101454cc-1162-4e87-b1db-24d8913bb69b.png)
+![RGB LUT with ROI_i name 2021-11-04 11-07-23](https://user-images.githubusercontent.com/89924862/140295830-1123c7a1-5821-42eb-b86e-d60ff487eded.png)
 
 2/ Mode RGB LookTable with linear sampling:
 
-![RGB Linear Mode Screenshot from 2021-10-28 08-19-31](https://user-images.githubusercontent.com/89924862/139310204-57c78d3c-4c1b-40e5-a7a9-03dc557a14a2.png)
+![RGB LUT linear sampling 2021-11-04 11-11-51](https://user-images.githubusercontent.com/89924862/140296507-632aadd2-c4ce-499e-adef-ee125a144803.png)
 
 3/ Mode RGB LookTable with nonlinear sampling:
 
-![RGB_LUT_Mode Non linear Screenshot from 2021-10-28 08-20-40 (copy)](https://user-images.githubusercontent.com/89924862/139310424-ca164876-5386-4ddd-9051-a6169e73fab5.png)
+![RGB LUT nonlinear sampling 2021-11-04 11-13-17](https://user-images.githubusercontent.com/89924862/140296561-a847b9c2-ba35-457a-b23b-4a17aad181b3.png)
 
 Remark:
 
