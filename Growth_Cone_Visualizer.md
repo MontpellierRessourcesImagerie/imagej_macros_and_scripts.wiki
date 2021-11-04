@@ -38,7 +38,8 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 ![RGB_LUT_Mode Non linear Screenshot from 2021-10-28 08-20-40 (copy)](https://user-images.githubusercontent.com/89924862/139310424-ca164876-5386-4ddd-9051-a6169e73fab5.png)
 
 Remark:
-Below one give links indicating the main program and the data associated with the area of ​​interest (ROI) of the Tulip image. 
+
+Below we give some links indicating the main program and the selected contour data (ROI). These data are files in a compressed format (* .zip) and can be downloaded
 
 [draw_growth_cone_diagram.ijm: main program](https://dev.mri.cnrs.fr/attachments/download/2477/draw_growth_cone_diagram.ijm)
 
@@ -70,21 +71,13 @@ We also give the the obtained results for different color palette:
 
 -RGB color table with a non-linear sampling of the RGB LUT table:
 
-![RGB LUT with non linear sampling Screenshot from 2021-11-03 19-41-54](https://user-images.githubusercontent.com/89924862/140176964-0ae76b9a-7d80-4977-8378-68a57f53157d.png)
-``
+![LUT_non-lineaire  021-11-04 07-46-26](https://user-images.githubusercontent.com/89924862/140269917-472cfa8a-dec8-4f9f-988f-284e5eff169d.png)
 
 ### Conclusion:
-***
-
 
 1/ we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image.
 
-2/ Note also that the linear sampling mode remains valid for sets of ROIs whose value or number is just at the limit.
-
-
-
-
-
+2/ Note also that the linear sampling mode remains valid for sets of ROIs whose value or number is quite low.
 
 
 
