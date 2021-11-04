@@ -39,7 +39,7 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 Remark:
 
-Below we give some links indicating the main program and the selected contour data (ROI). These data are files in a compressed format (* .zip) and can be downloaded
+Below we give some links indicating the main program and the selected contour data (ROI) on the Tulip image. These data are files in compressed format (* .zip) and can be downloaded
 
 [draw_growth_cone_diagram.ijm: main program](https://dev.mri.cnrs.fr/attachments/download/2477/draw_growth_cone_diagram.ijm)
 
