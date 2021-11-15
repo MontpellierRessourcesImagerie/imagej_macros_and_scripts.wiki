@@ -8,13 +8,14 @@ To install the tool save the files [opera_export_tools.ijm](https://raw.githubus
 
 Select the "opera_export_tools" toolset from the >> button of the ImageJ launcher.
 
-![opera_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2424/opera_toolset.png)
+![opera_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2485/opera_toolset.png)
 
 * the first button opens this help page
 * second button allows to select the index-file 
 * the third button allows to select the wells, that will be exported
-* the fourth button allows to modify the export options
-* the fifth button starts the batch-export
+* the fourth button allows to rename the wells
+* the fifth button allows to modify the export options
+* the sixth button starts the batch-export
 
 # Usage
 
@@ -23,7 +24,7 @@ Press the ``Set index-file``-button and navigate to the folder containing the im
 
 ***
 
-<strong><strong>The path must not contain spaces or special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
+<strong><strong>The path must not contain special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
 
 ***
 
@@ -34,17 +35,30 @@ Press the ``Select wells``-button and select the wells you want to export. If ``
 
 ![wells_dialog.png](http://dev.mri.cnrs.fr/attachments/download/2425/wells_dialog.png) 
 
-## Step 3 - Modify the export-options
+## Step 3 - Rename the wells
+Press the ``Rename wells``-button and change the names of the wells. Well names will be saved and can be loaded from a ``wellNames.txt`` file
+
+![opera_rename.png](http://dev.mri.cnrs.fr/attachments/download/2486/opera_rename.png) 
+
+## Step 4 - Modify the export-options
 Press ``Set options``-button.
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/2422/options.png)
+![opera_options.png](http://dev.mri.cnrs.fr/attachments/download/2484/opera_options.png)
 
 <dl>
 <dt>z-slice for stitching</dt><dd>The z-slice, that is used to calculate the stitching. Enter 0 to use the middle slice.<dd>
+<dt>use projection for stitching</dt><dd>calculate the stitching using a Max Intensity projection of all slices.<dd>
 <dt>channel for stitching</dt><dd>The channel, that is used to calculate the stitching</dd>
-<dt>create z-stack</dt><dd>If selected one file per z-stack is created, otherwise one per slice is created.</dd>
-<dt>merge channels</dt><dd>If selected the channels are merged into a hyperstack-image.</dd>
-<dt>apply z-projection</dt><dd>If selected a maximum intensity projection (mip) is created instead of a z-stack.</dd>
+
+<dt>Export Z-Stack of Fields</dt><dd>If selected will create a folder containing the Z-Stack.</dd>
+<dt>Export Projection of Fields</dt><dd>If selected will create a folder containing the max intensity projection of each slices.</dd>
+<dt>Export Z-Stack of Mosaics</dt><dd>If selected will create a folder containing the mosaics as a Z-Stack.</dd>
+<dt>Export Projection of Mosaics</dt><dd>If selected will create a folder containing the mosaics as a max intensity projection of each slices.</dd>
+<dt>+ Composite</dt><dd>When doing an export, also create a multi-channel composite image.</dd>
+
+<dt>RGB of Projection of Mosaics</dt><dd>If selected will create a folder containing RGB images of the  mosaics' projection.</dd>
+<dt>Export single channel</dt><dd>If selected will create a folder containing images of individual channels of the mosaics' projection.</dd>
+
 <dt>pseudo flat field radius</dt><dd>The radius for the pseudo flat field correction. Set the radius to 0 if you do not want to apply a pseudo flat field correction. You must have the <a href='https://www.biovoxxel.de/development/'>biovoxxel toolbox [2]</a> installed</dd>
 <dt>rolling ball radius</dt><dd>The radius for the rolling-ball background correction.  Set the radius to 0 if you do not want to apply a  rolling-ball background correction.</dd>
 <dt>normalize</dt><dd>If selected the the intensities of the tiles of a mosaic are normalized.</dd>
@@ -53,13 +67,25 @@ Press ``Set options``-button.
 <dt>Colours</dt><dd>Set the colours of the first seven channels.</dd>
 </dl>
 
-## Step 4 - Launch the export
+## Step 5 - Launch the export
 
 Press the ``Launch export``-button to start the batch export of the images.
 
 # Results
 
-The result images will be written into a subfolder ``out`` of the folder that contains the index-file.
+The result images will be written into subfolders of the folder that contains the index-file.
+
+Z-Stack of fields will be in the ``stack`` folder
+
+Max intensity projection of fields will be in the ``projection`` folder
+
+Z-Stack of mosaics will be in the ``stackMosaic`` folder
+
+Max intensity projection of mosaics will be in the ``projectionMosaic`` folder
+
+RGB of max intensity projections of mosaics  will be in the ``projectionMosaicRGB`` folder
+
+Single channel of max intensity projections of mosaics  will be in the ``projectionMosaicChannel`` folder
 
 # Literature
 
