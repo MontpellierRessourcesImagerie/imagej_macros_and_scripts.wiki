@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. de Bakker, D.E.M., Bouwman, M., Dronkers, E., Simões, F.C., Riley, P.R., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2021). [Prrx1b restricts fibrosis and promotes Nrg1-dependent cardiomyocyte proliferation during zebrafish heart regeneration](https://pubmed.ncbi.nlm.nih.gov/34486669/). Development 148, dev198937.
+
 1. Hegemann, N., Primessnig, U., Bode, D., Wakula, P., Beindorff, N., Klopfleisch, R., Michalick, L., Grune, J., Hohendanner, F., Messroghli, D., et al. (2021). [Right‐ventricular dysfunction in HFpEF is linked to altered cardiomyocyte Ca 2+ homeostasis and myofilament sensitivity](https://europepmc.org/article/pmc/pmc8318431). ESC Heart Failure 8, 3130–3144.
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Graupera, I., Rimola, J., Vidal, J., and de Hollanda, A. de (2021). [A Distinctive NAFLD Signature in Adipose Tissue from Women with Severe Obesity](https://www.mdpi.com/1422-0067/22/19/10541). IJMS 22, 10541.
