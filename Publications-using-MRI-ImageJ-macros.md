@@ -2,6 +2,9 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+
+1. Lee, J.H., Yoo, S.S., Hong, M.J., Choi, J.E., Kang, H., Do, S.K., Lee, W.K., Choi, S.H., Lee, Y.H., Seo, H., et al. (2021). [Epigenetic readers and lung cancer: the rs2427964C>T variant of the bromodomain and extraterminal domain gene BRD3 is associated with poorer survival outcome in NSCLC](https://febs.onlinelibrary.wiley.com/doi/pdf/10.1002/1878-0261.13109). Mol Oncol 1878-0261.13109.
+
 1. Wolfe, T., Hoffman, K., Hogan, M.K., Salazar, B., Tang, X., Chaboub, L., Quini, C.C., Lu, Z., and Horner, P.J. (2021). [Quantification of Myelinated Nerve Fraction and Degeneration in Spinal Cord Neuropil by SHIFT MRI](https://onlinelibrary.wiley.com/doi/full/10.1002/jmri.27397). J Magn Reson Imaging 53, 1162–1174.
 
 1. de Bakker, D.E.M., Bouwman, M., Dronkers, E., Simões, F.C., Riley, P.R., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2021). [Prrx1b restricts fibrosis and promotes Nrg1-dependent cardiomyocyte proliferation during zebrafish heart regeneration](https://pubmed.ncbi.nlm.nih.gov/34486669/). Development 148, dev198937.
