@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Lee, J.H., Yoo, S.S., Hong, M.J., Choi, J.E., Kang, H., Do, S.K., Lee, W.K., Choi, S.H., Lee, Y.H., Seo, H., et al. (2021). [Epigenetic readers and lung cancer: the rs2427964C>T variant of the bromodomain and extraterminal domain gene BRD3 is associated with poorer survival outcome in NSCLC](https://febs.onlinelibrary.wiley.com/doi/pdf/10.1002/1878-0261.13109). Mol Oncol 1878-0261.13109.
+
 1. Rauschendorfer, T., Gurri, S., Heggli, I., Maddaluno, L., Meyer, M., Inglés-Prieto, Á., Janovjak, H., and Werner, S. (2021). [Acute and chronic effects of a light-activated FGF receptor in keratinocytes in vitro and in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473723/). Life Sci. Alliance 4, e202101100.
 
 1. Li, L., Mangali, S., Kour, N., Dasari, D., Ghatage, T., Sharma, V., Dhar, A., and Bhat, A. (2021). [Syzygium cumini (jamun) fruit-extracted phytochemicals exert anti-proliferative effect on ovarian cancer cells](https://www.cancerjournal.net/preprintarticle.asp?id=322708). J Can Res Ther 0, 0.
