@@ -69,6 +69,8 @@ An index mask is created from the axon image and combined with the binary mask. 
 
 # Publications using this tool
 
+1. Wolfe, T., Hoffman, K., Hogan, M.K., Salazar, B., Tang, X., Chaboub, L., Quini, C.C., Lu, Z., and Horner, P.J. (2021). [Quantification of Myelinated Nerve Fraction and Degeneration in Spinal Cord Neuropil by SHIFT MRI](https://onlinelibrary.wiley.com/doi/full/10.1002/jmri.27397). J Magn Reson Imaging 53, 1162–1174.
+
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
 
 # Other (third party) solutions for the problem
