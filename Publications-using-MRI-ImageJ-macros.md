@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Wolfe, T., Hoffman, K., Hogan, M.K., Salazar, B., Tang, X., Chaboub, L., Quini, C.C., Lu, Z., and Horner, P.J. (2021). [Quantification of Myelinated Nerve Fraction and Degeneration in Spinal Cord Neuropil by SHIFT MRI](https://onlinelibrary.wiley.com/doi/full/10.1002/jmri.27397). J Magn Reson Imaging 53, 1162–1174.
+
 1. de Bakker, D.E.M., Bouwman, M., Dronkers, E., Simões, F.C., Riley, P.R., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2021). [Prrx1b restricts fibrosis and promotes Nrg1-dependent cardiomyocyte proliferation during zebrafish heart regeneration](https://pubmed.ncbi.nlm.nih.gov/34486669/). Development 148, dev198937.
 
 1. Rauschendorfer, T., Gurri, S., Heggli, I., Maddaluno, L., Meyer, M., Inglés-Prieto, Á., Janovjak, H., and Werner, S. (2021). [Acute and chronic effects of a light-activated FGF receptor in keratinocytes in vitro and in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473723/). Life Sci. Alliance 4, e202101100.
