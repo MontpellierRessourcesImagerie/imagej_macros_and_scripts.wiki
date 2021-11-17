@@ -23,6 +23,8 @@ By activating the "d" button (clicking on the right mouse button), we will have 
 
 In the same way, the button b allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Table (LUT) of ImageJ.
 
+To see the scale of the chosen color palette (spectrum), just do the following command: ImageJ → Image → Look Up Table → then choose the palette's name. 
+
 ![visualized Screenshot from 2021-10-28 08-11-42](https://user-images.githubusercontent.com/89924862/139315791-6331617b-c5e8-46a9-a50d-7bbe1d2d9a32.png)
 
 ![Screenshot from 2021-10-29 08-51-06_dMacro_ModeNlinear_GlasbeyInverted_](https://user-images.githubusercontent.com/89924862/139389471-8da773f6-dca4-458a-a3db-d1ee7cf69ab3.png)
