@@ -20,6 +20,7 @@ GC-Visualizer is represented by three buttons (3 macros) in the imageJ taskbar, 
   Diagram.
 
 By activating the "d" button by clicking on the right mouse button, we will have a window menu (as shown below) allowing the choice of plotting the baseline, the choice of the output image display color (image in RGB color or in grayscale), also the choice of the nature of the palette colors.
+
 Another button of this graphical interface gives the possibility to choose the sampling mode of the chosen LUT table.
 
 
