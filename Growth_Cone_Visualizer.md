@@ -23,6 +23,7 @@ By activating the "d" button (clicking on the right mouse button), we will have 
 
 In the same way, the button b allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Table (LUT) of ImageJ.
 
+Remark: 
 To see the scale of the chosen color palette (spectrum), just do the following command: ImageJ → Image → Look Up Table → then choose the palette's name. 
 
 ![visualized Screenshot from 2021-10-28 08-11-42](https://user-images.githubusercontent.com/89924862/139315791-6331617b-c5e8-46a9-a50d-7bbe1d2d9a32.png)
@@ -35,18 +36,17 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 ![DefaultColor_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142203146-29e6d027-b033-4492-8963-897e04486461.png)
 
-2/ Mode RGB LookTable with linear sampling:
+2/ Mode RGB Look Up Table with linear sampling:
 
 ![LinearMode_3ROI_Screenshot from 2021-11-17](https://user-images.githubusercontent.com/89924862/142206872-4a798a41-2311-4245-b24a-3798ff22233b.png)
 
-3/ Mode RGB LookTable with nonlinear sampling:
+3/ Mode RGB Look Up Table with nonlinear sampling:
 
 ![Non-Linear-Mode_RGB_Color_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142207361-88eb0cf6-d03d-43f5-a8fe-872df0acc3ef.png)
 
 
 Remark:
-
-Below we give some links indicating the main program and the selected contour data (ROI) on the Tulip image. These data are files in compressed format (* .zip) and can be downloaded
+**Below we give some links indicating the main program and the selected contour data (ROI) on the Tulip image. These data are files in compressed format (* .zip) and can be downloaded**
 
 [draw_growth_cone_diagram.ijm: main program](https://dev.mri.cnrs.fr/attachments/download/2477/draw_growth_cone_diagram.ijm)
 
