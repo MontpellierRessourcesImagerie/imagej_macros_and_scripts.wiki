@@ -25,9 +25,9 @@ It also offers the choice of the palette color such as the RGB table in LUT_RGB,
 
 By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below
 
-1/Result in RGB LookUpTable Mode:
+1/Result in Grayscale (Default) LookUpTable Mode:
 
-![RGB LUT with ROI_i name 2021-11-04 11-07-23](https://user-images.githubusercontent.com/89924862/140295830-1123c7a1-5821-42eb-b86e-d60ff487eded.png)
+![DefaultColor_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142203146-29e6d027-b033-4492-8963-897e04486461.png)
 
 2/ Mode RGB LookTable with linear sampling:
 
