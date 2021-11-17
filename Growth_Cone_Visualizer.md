@@ -29,8 +29,6 @@ To see the scale of the chosen color palette (spectrum), just do the following c
 
 ![Screenshot from 2021-10-29 08-51-06_dMacro_ModeNlinear_GlasbeyInverted_](https://user-images.githubusercontent.com/89924862/139389471-8da773f6-dca4-458a-a3db-d1ee7cf69ab3.png)
 
-Remark: It also offers the choice of the palette color such as the RGB table in LUT_RGB, LUT_RGB_Mode_Linear or nonlinear mode.
-
 By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below:
 
 1/Result in Grayscale (Default) Look Up Table Mode:
@@ -82,7 +80,7 @@ We also give the the obtained results for different color palette:
 
 ![LUT_non-lineaire  021-11-04 07-46-26](https://user-images.githubusercontent.com/89924862/140269917-472cfa8a-dec8-4f9f-988f-284e5eff169d.png)
 
-### Conclusion:
+==> Conclusion:
 
 1/ we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image.
 
