@@ -35,6 +35,8 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 3/ Mode RGB LookTable with nonlinear sampling:
 
+![Non-Linear-Mode_RGB_Color_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142207361-88eb0cf6-d03d-43f5-a8fe-872df0acc3ef.png)
+
 ![RGB LUT nonlinear sampling 2021-11-04 11-13-17](https://user-images.githubusercontent.com/89924862/140296561-a847b9c2-ba35-457a-b23b-4a17aad181b3.png)
 
 Remark:
