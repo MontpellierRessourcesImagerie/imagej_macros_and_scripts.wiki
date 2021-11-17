@@ -1,10 +1,9 @@
 The tool stitches images from the Opera Phenix HCS System. It reads the ``Index.idx.xml`` file to pre-arrange the images and then stitches and fuses them using the ``Grid/Collection stitching``-plugin [1]. Images are stitched by plane and channel. Z-stacks and multi-channel images can optionally be created. Projections can also be created.
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/opera_exporter).
-
 # Getting started
 
-To install the tool save the files [opera_export_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/v1.1/volker/toolsets/opera_exporter/opera_export_tools.ijm) and [opera_export_tools.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/v1.1/volker/toolsets/opera_exporter/opera_export_tools.py) into the folder macros/toolsets of your FIJI installation.
+To install the tool save the files [opera_export_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.ijm) and [opera_export_tools.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.py) into the folder macros/toolsets of your FIJI installation.
 
 Select the "opera_export_tools" toolset from the >> button of the ImageJ launcher.
 
