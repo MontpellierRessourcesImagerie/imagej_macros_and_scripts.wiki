@@ -1,6 +1,14 @@
 Growth_Cone_Visualizer is a program that visualizes "Growth Cones diagram". It is programmed with the ImageJ software and it is presented in the form of  an interactive graphical interface.
 
-The principal graphical interface looks like this:
+Growth Cone Visualizer Software is an imageJ-marco plugin that analyzes the morphological variability of neuronal growth cones.
+
+In a biological context, neuronal growth cones are located at the end of axons. These highly mobile structures will navigate the nervous system under the control of external stimuli such as guide molecules to find their biological targets and form functional synapses.
+
+The shape of the growth cone is highly dynamic to allow for growth, pause, and reversal events that occur in the axonal direction.
+
+Indeed, this tool was developed to measure variations in the morphology of growth cones following various disturbances such as genetic mutations, exposure to external stimuli or to drugs.
+
+GC-Visualizer is represented by three buttons (3 macros) in the imageJ taskbar, namely the: ?, d, b buttons as indicated by the following figure: Principal graphical interface of imageJ:
 
 ![IG_Growth_Cone_Diagram](https://user-images.githubusercontent.com/89924862/139087779-9956f564-d964-4337-b6d6-19d0a5e037f4.png)
 
@@ -37,7 +45,6 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 ![Non-Linear-Mode_RGB_Color_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142207361-88eb0cf6-d03d-43f5-a8fe-872df0acc3ef.png)
 
-![RGB LUT nonlinear sampling 2021-11-04 11-13-17](https://user-images.githubusercontent.com/89924862/140296561-a847b9c2-ba35-457a-b23b-4a17aad181b3.png)
 
 Remark:
 
