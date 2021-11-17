@@ -8,7 +8,7 @@ The shape of the growth cone is highly dynamic to allow for growth, pause, and r
 
 Indeed, this tool was developed to measure variations in the morphology of growth cones following various disturbances such as genetic mutations, exposure to external stimuli or to drugs.
 
-GC-Visualizer is represented by three buttons (3 macros) in the imageJ taskbar, namely the: ?, d, b buttons as indicated by the following figure (Principal Graphical Interface of ImageJ:
+GC-Visualizer is represented by three buttons (3 macros) in the imageJ taskbar, namely the: ?, d, b buttons as indicated by the following figure (Principal Graphical Interface of ImageJ):
 
 ![IG_Growth_Cone_Diagram](https://user-images.githubusercontent.com/89924862/139087779-9956f564-d964-4337-b6d6-19d0a5e037f4.png)
 
@@ -19,22 +19,19 @@ GC-Visualizer is represented by three buttons (3 macros) in the imageJ taskbar, 
 - Button b: represents the main program of Draw Growth Cone
   Diagram.
 
-By activating the "d" button by clicking on the right mouse button, we will have a window menu (as shown below) allowing the choice of plotting the baseline, the choice of the output image display color (image in RGB color or in grayscale), also the choice of the nature of the palette colors. The chosen color palette can be sampled linearly, affine or nonlinear (parabolic) in RGB mode. 
+By activating the "d" button (clicking on the right mouse button), we will have a window menu (as shown below) allowing the choice of plotting the baseline, the choice of the output image display color (image in RGB color or in grayscale), also the choice of the nature of the palette colors. The chosen color palette can be sampled linearly, affine or nonlinear (parabolic) in RGB mode. 
 
-Another button of this graphical interface gives the possibility to choose the sampling mode of the chosen LUT table.
-
-
-In the same way, the button b allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Tables (LUT) of ImageJ).
+In the same way, the button b allows the user to choose the program parameters (global variables). By default these variables are initialized. It also makes it possible to offer the possibility of choosing these own values ​​if one wishes it (like the wish of a color palette given in the list proposed by Look Up Table (LUT) of ImageJ.
 
 ![visualized Screenshot from 2021-10-28 08-11-42](https://user-images.githubusercontent.com/89924862/139315791-6331617b-c5e8-46a9-a50d-7bbe1d2d9a32.png)
 
 ![Screenshot from 2021-10-29 08-51-06_dMacro_ModeNlinear_GlasbeyInverted_](https://user-images.githubusercontent.com/89924862/139389471-8da773f6-dca4-458a-a3db-d1ee7cf69ab3.png)
 
-It also offers the choice of the palette color such as the RGB table in LUT_RGB, LUT_RGB_Mode_Linear or nonlinear mode.
+Remark: It also offers the choice of the palette color such as the RGB table in LUT_RGB, LUT_RGB_Mode_Linear or nonlinear mode.
 
-By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below
+By activating the macro "b" located on the ImageJ taskbar, we obtain these results as indicated below:
 
-1/Result in Grayscale (Default) LookUpTable Mode:
+1/Result in Grayscale (Default) Look Up Table Mode:
 
 ![DefaultColor_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142203146-29e6d027-b033-4492-8963-897e04486461.png)
 
