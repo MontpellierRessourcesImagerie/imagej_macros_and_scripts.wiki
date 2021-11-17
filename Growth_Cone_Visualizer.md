@@ -31,7 +31,7 @@ By activating the macro "b" located on the ImageJ taskbar, we obtain these resul
 
 2/ Mode RGB LookTable with linear sampling:
 
-![RGB LUT linear sampling 2021-11-04 11-11-51](https://user-images.githubusercontent.com/89924862/140296507-632aadd2-c4ce-499e-adef-ee125a144803.png)
+![LinearMode_3ROI_Screenshot from 2021-11-17](https://user-images.githubusercontent.com/89924862/142206872-4a798a41-2311-4245-b24a-3798ff22233b.png)
 
 3/ Mode RGB LookTable with nonlinear sampling:
 
