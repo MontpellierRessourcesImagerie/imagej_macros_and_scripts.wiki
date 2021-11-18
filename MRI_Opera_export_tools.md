@@ -39,6 +39,8 @@ Press the ``Rename wells``-button and change the names of the wells. Well names 
 
 ![opera_rename.png](http://dev.mri.cnrs.fr/attachments/download/2486/opera_rename.png) 
 
+You can set the names of the wells automatically from a spreadsheet using [Opera_Wellnames_from_CSV](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Opera_Wellnames_from_CSV)
+
 ## Step 4 - Modify the export-options
 Press ``Set options``-button.
 
