@@ -2,9 +2,13 @@
 ____________________
 
 
-Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. It could be loaded by clicking on the following link: [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm)  
+Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. It could be loaded by clicking on the following link: [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm). 
 
-Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
+The installation of this macro software application consists of putting the software indicated by the previous link (pointing the Fiji source code) into the folder macros/toolsets of your FIJI installation. 
+
+Select the "draw_growth_ cone_diagram" toolset from the ">>" button of the ImageJ launcher and then you will have buttons: ?, d, b macros in the imageJ toolbar.
+
+So, Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
 
 In a biological context, neuronal growth cones are located at the end of axons. These highly mobile structures will navigate the nervous system under the control of external stimuli such as guide molecules to find their biological targets and form functional synapses.
 
@@ -12,7 +16,7 @@ The shape of the growth cone is highly dynamic to allow for growth, pause, and r
 
 Indeed, this tool was developed to visualize variations in the morphology of growth cones following various disturbances such as genetic mutations, exposure to external stimuli or to drugs.
 
-GC-Visualizer is represented by three buttons (3 macros) in the imageJ toolbar, namely the: ?, d, b buttons as indicated by the following figure (Principal Graphical Interface of ImageJ):
+As indicated, GC-Visualizer is represented by three buttons (3 macros) in the imageJ toolbar, namely the: ?, d, b buttons as indicated by the following figure (Principal Graphical Interface of ImageJ):
 
 ![IG_Growth_Cone_Diagram](https://user-images.githubusercontent.com/89924862/139087779-9956f564-d964-4337-b6d6-19d0a5e037f4.png)
 
