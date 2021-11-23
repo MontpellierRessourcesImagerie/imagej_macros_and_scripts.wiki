@@ -2,7 +2,7 @@
 ____________________
 
 
-Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. It could be loaded by clicking on following link: [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm)  
+Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. It could be loaded by clicking on the following link: [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm)  
 
 Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
 
