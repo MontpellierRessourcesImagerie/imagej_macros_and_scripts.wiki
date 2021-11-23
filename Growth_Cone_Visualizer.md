@@ -1,5 +1,7 @@
 # Getting started
 
+Download [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm)
+
 Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface.
 
 Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
@@ -52,7 +54,7 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 ![Non-Linear-Mode_RGB_Color_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142207361-88eb0cf6-d03d-43f5-a8fe-872df0acc3ef.png)
 
-4. Results in the case where there is only one ROI in a compressed file as input: 
+4. Results in the case where there is only one ROI in a compressed file and LUT linear sampling as input: 
 
 ![One_Roi_Mode_linear](https://user-images.githubusercontent.com/89924862/143020343-7b0a329d-fabe-425e-8aa6-eb4b6a7b9307.png)
 
