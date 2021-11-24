@@ -46,6 +46,8 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 # Results
 
+***
+
 1. Result in Grayscale (Default) Look Up Table Mode:
 
 ![DefaultColor_3ROI_Screenshot from 2021-11-17 13-39-06](https://user-images.githubusercontent.com/89924862/142203146-29e6d027-b033-4492-8963-897e04486461.png)
