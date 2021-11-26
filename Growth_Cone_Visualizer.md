@@ -2,13 +2,13 @@
 ____________________
 
 
-Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. It could be loaded by clicking on the following link: [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm). 
+Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form of a diagram. It is programmed with the ImageJ software and it is presented in the form of an interactive graphical interface. 
 
-The installation of this macro software application consists of putting the software indicated by the previous link (pointing the Fiji source code) into the folder macros/toolsets of your FIJI installation. 
+To install the toolset, download [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm) and put it into the folder ``macros/toolsets`` of your FIJI installation. 
 
 Select the "draw_growth_ cone_diagram" toolset from the ">>" button of the ImageJ launcher and then you will have buttons: ?, d, b macros in the imageJ toolbar.
 
-So, Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
+The Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
 
 In a biological context, neuronal growth cones are located at the end of axons. These highly mobile structures will navigate the nervous system under the control of external stimuli such as guide molecules to find their biological targets and form functional synapses.
 
