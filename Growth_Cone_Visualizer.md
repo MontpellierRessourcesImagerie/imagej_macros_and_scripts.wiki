@@ -6,7 +6,7 @@ Growth_Cone_Visualizer is a program that visualizes "Growth Cones" in the form o
 
 To install the toolset, download [draw_growth_cone_diagram.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/nicolas/toolsets/growth_cone_diagram/draw_growth_cone_diagram.ijm) and put it into the folder ``macros/toolsets`` of your FIJI installation. 
 
-Select the "draw_growth_ cone_diagram" toolset from the ">>" button of the ImageJ launcher and then you will have buttons: ?, d, b macros in the imageJ toolbar.
+Select the "draw_growth_ cone_diagram" toolset from the ">>" button of the ImageJ launcher and then you will have the buttons: ?, d and b in the imageJ toolbar.
 
 The Growth Cone Visualizer Software is an imageJ-marco toolset that visualizes the morphological variability of neuronal growth cones.
 
