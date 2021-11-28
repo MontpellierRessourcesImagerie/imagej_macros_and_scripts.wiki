@@ -50,19 +50,19 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 1. Result in Grayscale (Default) Look Up Table Mode:
 
-
+![linear_distrubuted](https://user-images.githubusercontent.com/89924862/143762970-0d0ef2e5-894e-4f60-a303-5417b4648e83.png)
 
 2. Mode RGB Look Up Table with linear sampling:
 
-
+![RGB_Linear](https://user-images.githubusercontent.com/89924862/143762996-e6e69a21-497c-4acb-9b2f-6b8e8ecc0d2d.png)
 
 3. Mode RGB Look Up Table with nonlinear sampling:
 
+![RGBNonLinear](https://user-images.githubusercontent.com/89924862/143763010-ff22a84c-8f54-47e2-89bd-94f6906743c6.png)
 
 4. Results in the case where there is only one ROI-set in a compressed file and LUT linear sampling as an input: 
 
 ![One_Roi_Mode_linear](https://user-images.githubusercontent.com/89924862/143020343-7b0a329d-fabe-425e-8aa6-eb4b6a7b9307.png)
-
 
 # Notes
 
