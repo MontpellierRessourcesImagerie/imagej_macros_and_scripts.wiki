@@ -66,8 +66,7 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 # Notes
 
-1. we notice that the number of outlines of the detected ROIs depends on the sampling of the Look Up Table and the number of the interest ROIs for a given image.
-1. note also that the linear sampling mode remains valid for sets of ROIs whose value or number is quite low.
+This software application allows to visualize the different ROIsets using different color palettes and also using different linear and non-linear sampling mode among others.
 
 
 
