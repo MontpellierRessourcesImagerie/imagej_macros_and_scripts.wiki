@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Schnoell, J. et al. (2021) [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://link.springer.com/article/10.1007/s10637-021-01190-7#citeas), Investigational New Drugs [Preprint]. doi:10.1007/s10637-021-01190-7.
+
 1. Wong, K.M., Song, J. and Wong, Y.H. (2021) [CTCF and EGR1 suppress breast cancer cell migration through transcriptional control of Nm23-H1](https://d-nb.info/1226610013/34), Scientific Reports, 11(1), p. 491. doi:10.1038/s41598-020-79869-9.
 
 1. Limaye, A.J., Bendzunas, G.N. and Kennedy, E.J. (2021) [Targeted disruption of PKC from AKAP signaling complexes](https://pubs.rsc.org/en/content/articlehtml/2021/cb/d1cb00106j), RSC Chemical Biology, 2(4), pp. 1227–1231. doi:10.1039/D1CB00106J.
