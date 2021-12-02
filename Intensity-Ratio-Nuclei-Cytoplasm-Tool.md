@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Licata, N.V. et al. (2021) [C9orf72 ALS/FTD dipeptide repeat protein levels are reduced by small molecules that inhibit PKA or enhance protein degradation](https://www.embopress.org/doi/full/10.15252/embj.2020105026), The EMBO Journal [Preprint]. doi:10.15252/embj.2020105026.
+
 1. Chandrasekaran, A. et al. (2021) [Neural Derivates of Canine Induced Pluripotent Stem Cells-Like Cells From a Mild Cognitive Impairment Dog](https://www.frontiersin.org/articles/10.3389/fvets.2021.725386/full#B33), Frontiers in Veterinary Science, 8, p. 725386. doi:10.3389/fvets.2021.725386.
 
 1. Tidu, F. et al. (2021) [NFAT signaling in human mesenchymal stromal cells affects extracellular matrix remodeling and antifungal immune responses](https://pubmed.ncbi.nlm.nih.gov/34195564/), iScience, 24(6), p. 102683. doi:10.1016/j.isci.2021.102683.
