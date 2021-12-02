@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Limaye, A.J., Bendzunas, G.N. and Kennedy, E.J. (2021) [Targeted disruption of PKC from AKAP signaling complexes](https://pubs.rsc.org/en/content/articlehtml/2021/cb/d1cb00106j), RSC Chemical Biology, 2(4), pp. 1227–1231. doi:10.1039/D1CB00106J.
+
 1. Erdem, Y.S. et al. (2021) [An Image Segmentation Method for Wound Healing Assay Images](https://dergipark.org.tr/tr/download/article-file/1487143), Natural and Applied Sciences Journal [Preprint]. doi:10.38061/idunas.853356.
 
 1. Stanfield, B.A. et al. (2021) [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816993/), PLOS ONE. Edited by P. Mukhopadhyay, 16(1), p. e0245169. doi:10.1371/journal.pone.0245169.
