@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Chandrasekaran, A. et al. (2021) [Neural Derivates of Canine Induced Pluripotent Stem Cells-Like Cells From a Mild Cognitive Impairment Dog](https://www.frontiersin.org/articles/10.3389/fvets.2021.725386/full#B33), Frontiers in Veterinary Science, 8, p. 725386. doi:10.3389/fvets.2021.725386.
+
 1. Tidu, F. et al. (2021) [NFAT signaling in human mesenchymal stromal cells affects extracellular matrix remodeling and antifungal immune responses](https://pubmed.ncbi.nlm.nih.gov/34195564/), iScience, 24(6), p. 102683. doi:10.1016/j.isci.2021.102683.
 
 1. Tan, Y., and Song, J. (2021). [Independent and Synergistic Modulations of Viscoelasticity and Stiffness of Dynamically Cross-Linked Cell-Encapsulating ClickGels by Covalently Tethered Polymer Brushes](https://pubs.acs.org/doi/pdf/10.1021/acs.biomac.1c00477). Biomacromolecules 22, 3408–3415.
