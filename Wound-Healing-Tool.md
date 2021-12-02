@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Limaye, A.J., Bendzunas, G.N. and Kennedy, E.J. (2021) [Targeted disruption of PKC from AKAP signaling complexes](https://pubs.rsc.org/en/content/articlehtml/2021/cb/d1cb00106j), RSC Chemical Biology, 2(4), pp. 1227–1231. doi:10.1039/D1CB00106J.
+
 1. Erdem, Y.S. et al. (2021) [An Image Segmentation Method for Wound Healing Assay Images](https://dergipark.org.tr/tr/download/article-file/1487143), Natural and Applied Sciences Journal [Preprint]. doi:10.38061/idunas.853356.
 
 1. Lee, J.H., Yoo, S.S., Hong, M.J., Choi, J.E., Kang, H., Do, S.K., Lee, W.K., Choi, S.H., Lee, Y.H., Seo, H., et al. (2021). [Epigenetic readers and lung cancer: the rs2427964C>T variant of the bromodomain and extraterminal domain gene BRD3 is associated with poorer survival outcome in NSCLC](https://febs.onlinelibrary.wiley.com/doi/pdf/10.1002/1878-0261.13109). Mol Oncol 1878-0261.13109.
