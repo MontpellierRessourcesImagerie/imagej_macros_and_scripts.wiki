@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Stanfield, B.A. et al. (2021) [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816993/), PLOS ONE. Edited by P. Mukhopadhyay, 16(1), p. e0245169. doi:10.1371/journal.pone.0245169.
+
 1. Licata, N.V. et al. (2021) [C9orf72 ALS/FTD dipeptide repeat protein levels are reduced by small molecules that inhibit PKA or enhance protein degradation](https://www.embopress.org/doi/full/10.15252/embj.2020105026), The EMBO Journal [Preprint]. doi:10.15252/embj.2020105026.
 
 1. Chandrasekaran, A. et al. (2021) [Neural Derivates of Canine Induced Pluripotent Stem Cells-Like Cells From a Mild Cognitive Impairment Dog](https://www.frontiersin.org/articles/10.3389/fvets.2021.725386/full#B33), Frontiers in Veterinary Science, 8, p. 725386. doi:10.3389/fvets.2021.725386.
