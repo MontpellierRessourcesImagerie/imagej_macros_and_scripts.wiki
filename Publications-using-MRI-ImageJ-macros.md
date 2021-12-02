@@ -2,6 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Tidu, F. et al. (2021) [NFAT signaling in human mesenchymal stromal cells affects extracellular matrix remodeling and antifungal immune responses](https://pubmed.ncbi.nlm.nih.gov/34195564/), iScience, 24(6), p. 102683. doi:10.1016/j.isci.2021.102683.
 
 1. Lee, J.H., Yoo, S.S., Hong, M.J., Choi, J.E., Kang, H., Do, S.K., Lee, W.K., Choi, S.H., Lee, Y.H., Seo, H., et al. (2021). [Epigenetic readers and lung cancer: the rs2427964C>T variant of the bromodomain and extraterminal domain gene BRD3 is associated with poorer survival outcome in NSCLC](https://febs.onlinelibrary.wiley.com/doi/pdf/10.1002/1878-0261.13109). Mol Oncol 1878-0261.13109.
 
