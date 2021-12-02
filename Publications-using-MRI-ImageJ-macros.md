@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Jain, M. et al. (2021) [Integrin α9 regulates smooth muscle cell phenotype switching and vascular remodeling](https://df6sxcketz7bb.cloudfront.net/manuscripts/147000/147134/cache/147134.1-20210506111951-covered-e0fd13ba177f913fd3156f593ead4cfd.pdf), JCI Insight, 6(10), p. e147134. doi:10.1172/jci.insight.147134.
+
 1. Schnoell, J. et al. (2021) [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://link.springer.com/article/10.1007/s10637-021-01190-7#citeas), Investigational New Drugs [Preprint]. doi:10.1007/s10637-021-01190-7.
 
 1. Wong, K.M., Song, J. and Wong, Y.H. (2021) [CTCF and EGR1 suppress breast cancer cell migration through transcriptional control of Nm23-H1](https://d-nb.info/1226610013/34), Scientific Reports, 11(1), p. 491. doi:10.1038/s41598-020-79869-9.
