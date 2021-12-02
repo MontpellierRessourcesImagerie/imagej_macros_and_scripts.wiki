@@ -53,6 +53,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Bownes, L.V. et al. (2021) [EZH2 inhibition decreases neuroblastoma proliferation and in vivo tumor growth](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246244&type=printable), PLOS ONE. Edited by J.W. Ramos, 16(3), p. e0246244. doi:10.1371/journal.pone.0246244.
+
 1. Jain, M. et al. (2021) [Integrin α9 regulates smooth muscle cell phenotype switching and vascular remodeling](https://df6sxcketz7bb.cloudfront.net/manuscripts/147000/147134/cache/147134.1-20210506111951-covered-e0fd13ba177f913fd3156f593ead4cfd.pdf), JCI Insight, 6(10), p. e147134. doi:10.1172/jci.insight.147134.
 
 1. Wong, K.M., Song, J. and Wong, Y.H. (2021) [CTCF and EGR1 suppress breast cancer cell migration through transcriptional control of Nm23-H1](https://d-nb.info/1226610013/34), Scientific Reports, 11(1), p. 491. doi:10.1038/s41598-020-79869-9.
