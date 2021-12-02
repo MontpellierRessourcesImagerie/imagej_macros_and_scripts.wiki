@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
+
 1. Wong, K.M., Song, J. and Wong, Y.H. (2021) [CTCF and EGR1 suppress breast cancer cell migration through transcriptional control of Nm23-H1](https://d-nb.info/1226610013/34), Scientific Reports, 11(1), p. 491. doi:10.1038/s41598-020-79869-9.
 
 1. Schnoell, J. et al. (2021) [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://link.springer.com/article/10.1007/s10637-021-01190-7#citeas), Investigational New Drugs [Preprint]. doi:10.1007/s10637-021-01190-7.
