@@ -61,6 +61,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
+1. Thesis: Helena Fisk (2020) [Adipose tissue inflammation in obesity and the influence of marine long chain polyunsaturated omega-3 fatty acids](https://eprints.soton.ac.uk/449021/1/Adipose_tissue_inflammation_in_obesity_and_the_influence_of_marine_long_chain_polyunsaturated_omega_3_fatty_acids_H_FISK_Thesis_.pdf), University of Southampton, of Medicine, PhD Thesis.
+
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
 
 1. Fischer, A., Bockstahler, M., Müller, A.-M., Stroikova, V., Leib, C., Pfitzer, G., Katus, H.A., and Kaya, Z. (2019). [FN14 Signaling Plays a Pathogenic Role in a Mouse Model of Experimental Autoimmune Myocarditis](https://www.sciencedirect.com/science/article/abs/pii/S1071916418312387). Journal of Cardiac Failure 25, 674–685.
