@@ -70,7 +70,9 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 6. Results in the case where there is only one ROI-set in a compressed file and LUT linear sampling with one color: 
 
-![Res_Growth_Cone_Mlineaire_Palette_Rouge](https://user-images.githubusercontent.com/89924862/145093175-d8b92607-1ec4-46ac-a2f8-edee68a61683.png)
+![Growth_Cone_1_Seul_Ensemble _Roi](https://user-images.githubusercontent.com/89924862/145094688-fbab29e6-3d4c-44e8-acc7-153c63e33f07.png)
+
+![1seulRoi_1seulCouleur_Rouge](https://user-images.githubusercontent.com/89924862/145095277-5ab225c5-a3dd-4973-8d2e-5d3286746294.png)
 
 # Notes
 
