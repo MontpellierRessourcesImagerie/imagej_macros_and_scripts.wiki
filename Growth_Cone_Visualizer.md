@@ -64,6 +64,14 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 ![One_Roi_Mode_linear](https://user-images.githubusercontent.com/89924862/143020343-7b0a329d-fabe-425e-8aa6-eb4b6a7b9307.png)
 
+5. Results in the case where ROI-sets are in a compressed files,LUT linear sampling with one color (Red) as following: 
+
+![Res_Growth_Cone_Mlineaire_Palette_Rouge](https://user-images.githubusercontent.com/89924862/145093175-d8b92607-1ec4-46ac-a2f8-edee68a61683.png)
+
+6. Results in the case where there is only one ROI-set in a compressed file and LUT linear sampling with one color: 
+
+![Res_Growth_Cone_Mlineaire_Palette_Rouge](https://user-images.githubusercontent.com/89924862/145093175-d8b92607-1ec4-46ac-a2f8-edee68a61683.png)
+
 # Notes
 
 This software application allows to visualize the different ROIsets using different color palettes and also using different linear and non-linear sampling mode among others.
