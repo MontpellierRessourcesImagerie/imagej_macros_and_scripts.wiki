@@ -74,6 +74,11 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 ![1seulRoi_1seulCouleur_Rouge](https://user-images.githubusercontent.com/89924862/145095277-5ab225c5-a3dd-4973-8d2e-5d3286746294.png)
 
+7. Results in the case where there ROI-sets come from Tulipe image and which are in a compressed file and LUT linear sampling with one color (Green): 
+
+![image_tulipe_Rois](https://user-images.githubusercontent.com/89924862/146198110-cdb55e4f-6cd9-4124-ad87-b250fd7a541a.png)
+
+
 # Notes
 
 This software application allows to visualize the different ROIsets using different color palettes and also using different linear and non-linear sampling mode among others.
