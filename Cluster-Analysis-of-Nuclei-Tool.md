@@ -19,14 +19,23 @@ Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the I
 * the **sc** button can be used to select the clustered nuclei after a cluster analysis has been run using the **c**-button.
 * the **r** button runs the batch cluster analysis on a folder containing the input images.
 
+# Usage and method
+
+The nuclei are detected as maxima in the image using the "Find Maxima..." command of ImageJ. Only maxima with an intensity above a threshold value are taken into account. Set the detection parameters by right-clicking on the 'c'-button (see below). If you select the 'no detection'-option, the nuclei detection will be skipped and the values from the ImageJ-results table are used. In this case the table must at least contain the columns `X`, `Y` and `Mean`.
+
+Press the 'c'-button to run the clustering. For the clustering the (DBSCANClusterer)[https://commons.apache.org/proper/commons-math/javadocs/api-3.6/org/apache/commons/math3/stat/clustering/DBSCANClusterer.html] from apache is used.
+
+After the clustering the nearest neighbor relations of the clustered nuclei are shown. To display and measure individually the nearest neighbor distances between the unclustered or all nuclei, press first the 'su' or 'sa'-button to select them and then the 'n'-button. With the 'sc"-button you can display the nearest neighbor relations between the clustered nuclei again. 
+
 # Options
 
 ## Options of the cluster analysis
 
-![dialog-cluster-nuclei.png](http://dev.mri.cnrs.fr/attachments/download/1968/dialog-cluster-nuclei.png)
+![dialog-cluster-nuclei.png](https://dev.mri.cnrs.fr/attachments/download/2501/Screenshot%20from%202021-12-22%2000-48-34.png)
 
 * **sigma of gaussian filter** - Sigma of the Gaussian filter applied before the maxima are detected.
 * **noise** - Noise parameter of the "find maxima" tool.
+* **no detection** - Do not detect the nuclei, use the data (X, Y, Mean) from the Results-table instead.
 * **threshold** - The intensity threshold above which the maxima are taken into account.
 * **max. dist.** - The maximum radius for the DBSCAN clustering algorithm, see [DBSCANClusterer.html](https://commons.apache.org/proper/commons-math/javadocs/api-3.6/org/apache/commons/math3/ml/clustering/DBSCANClusterer.html) 
 * **min. pts.** - The number of points up to which it is not yet a cluster, i.e. clusters must minimally have min. pts. + 1 nuclei.
