@@ -21,11 +21,11 @@ Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the I
 
 # Usage and method
 
-The nuclei are detected as maxima in the image using the "Find Maxima..." command of ImageJ. Only maxima with an intensity above a threshold value are taken into account. Set the detection parameters by right-clicking on the 'c'-button (see below). If you select the 'no detection'-option, the nuclei detection will be skipped and the values from the ImageJ-results table are used. In this case the table must at least contain the columns `X`, `Y` and `Mean`.
+The nuclei are detected as maxima in the image using the "Find Maxima..." command of ImageJ. Only maxima with an intensity above a threshold value are taken into account. Set the detection parameters by right-clicking on the 'c'-button (see below). If you select the 'no detection'-option, the nuclei detection will be skipped and the values from the ImageJ-results table are used. In this case the table must at least contain the columns `X` and `Y`. If the table also contains a column `Mean` the above mentioned threshold is applied, otherwise not.
 
 Press the 'c'-button to run the clustering. For the clustering the [DBSCANClusterer](https://commons.apache.org/proper/commons-math/javadocs/api-3.6/org/apache/commons/math3/stat/clustering/DBSCANClusterer.html) from apache is used.
 
-After the clustering the nearest neighbor relations of the clustered nuclei are shown. To display and measure individually the nearest neighbor distances between the unclustered or all nuclei, press first the 'su' or 'sa'-button to select them and then the 'n'-button. With the 'sc"-button you can display the nearest neighbor relations between the clustered nuclei again. 
+After the clustering, the nearest neighbor relations of the clustered nuclei are shown. To display and measure individually the nearest neighbor distances between the unclustered or all nuclei, press first the 'su' or 'sa'-button to select them and then the 'n'-button. With the 'sc"-button you can display the nearest neighbor relations between the clustered nuclei again. 
 
 # Options
 
