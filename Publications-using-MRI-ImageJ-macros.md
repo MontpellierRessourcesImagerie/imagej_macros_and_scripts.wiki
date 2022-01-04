@@ -96,7 +96,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
 
-1. Victor Sebastian Tapia Olivare (2020). [Understanding the mechanisms of Interleukin-1αprocessing and secretion](https://www.research.manchester.ac.uk/portal/files/182558986/FULL_TEXT.PDF). University of Manchester.
+1. Victor Sebastian Tapia Olivare (2020). [Understanding the mechanisms of Interleukin-1α processing and secretion](https://www.research.manchester.ac.uk/portal/files/182558986/FULL_TEXT.PDF). University of Manchester.
 
 1. Bolf, E.L., Gillis, N.E., Davidson, C.D., Rodriguez, P.D., Cozzens, L., Tomczak, J.A., Frietze, S., and Carr, F.E. (2020). [Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer](https://mcr.aacrjournals.org/content/18/10/1443). Mol Cancer Res 18, 1443–1452.
 
