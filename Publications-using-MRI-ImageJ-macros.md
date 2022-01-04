@@ -86,6 +86,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
 
+1. Roggero, C. M. et al. [Poly-glutamine-dependent self-association as a potential mechanism for regulation of androgen receptor activity](https://www.biorxiv.org/content/10.1101/2021.10.08.463684v1.full). http://biorxiv.org/lookup/doi/10.1101/2021.10.08.463684 (2021) doi:10.1101/2021.10.08.463684.
+
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
 
 1. Young, E.D., Manley, S.J., Beadnell, T.C., Shearin, A.E., Sasaki, K., Zimmerman, R., Kauffman, E., Vivian, C.J., Parasuram, A., Iwakuma, T., et al. (2021). [Suppression of pancreatic cancer liver metastasis by secretion-deficient ITIH5](https://www.nature.com/articles/s41416-020-01093-z?proof=t+target%3D#citeas). Br J Cancer 124, 166–175.
