@@ -4,8 +4,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
-1. Roggero, C. M. et al. Poly-glutamine-dependent self-association as a potential mechanism for regulation of androgen receptor activity. http://biorxiv.org/lookup/doi/10.1101/2021.10.08.463684 (2021) doi:10.1101/2021.10.08.463684.
-
 1. Ramic, M. et al. [Epigenetic Small Molecules Rescue Nucleocytoplasmic Transport and DNA Damage Phenotypes in C9ORF72 ALS/FTD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616043/). Brain Sciences 11, 1543 (2021).
 
 1. Pablos, I. et al. [Mechanistic insights into COVID-19 by global analysis of the SARS-CoV-2 3CLpro substrate degradome](https://www.sciencedirect.com/science/article/pii/S2211124721013620). Cell Reports 37, 109892 (2021).
