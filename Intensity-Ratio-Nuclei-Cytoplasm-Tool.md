@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Ramic, M. et al. [Epigenetic Small Molecules Rescue Nucleocytoplasmic Transport and DNA Damage Phenotypes in C9ORF72 ALS/FTD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616043/). Brain Sciences 11, 1543 (2021).
+
 1. Pablos, I. et al. [Mechanistic insights into COVID-19 by global analysis of the SARS-CoV-2 3CLpro substrate degradome](https://www.sciencedirect.com/science/article/pii/S2211124721013620). Cell Reports 37, 109892 (2021).
 
 1. Gendrisch, F., Haarhaus, B., Schempp, C. M. & Wölfle, U. [Anti-Psoriatic Effects of Antimony Compounds In Vitro](https://freidok.uni-freiburg.de/data/221644). Molecules 26, 5814 (2021).
