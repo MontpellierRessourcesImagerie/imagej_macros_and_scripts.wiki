@@ -76,7 +76,7 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
-1.Payapilly, A. et al. [TIAM1-RAC1 promote small-cell lung cancer cell survival through antagonizing Nur77-induced BCL2 conformational change](https://www.sciencedirect.com/science/article/pii/S2211124721014583). Cell Reports 37, 109979 (2021).
+1. Payapilly, A. et al. [TIAM1-RAC1 promote small-cell lung cancer cell survival through antagonizing Nur77-induced BCL2 conformational change](https://www.sciencedirect.com/science/article/pii/S2211124721014583). Cell Reports 37, 109979 (2021).
 
 1. Ramic, M. et al. [Epigenetic Small Molecules Rescue Nucleocytoplasmic Transport and DNA Damage Phenotypes in C9ORF72 ALS/FTD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616043/). Brain Sciences 11, 1543 (2021).
 
