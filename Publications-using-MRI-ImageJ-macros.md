@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Gendrisch, F., Haarhaus, B., Schempp, C. M. & Wölfle, U. [Anti-Psoriatic Effects of Antimony Compounds In Vitro](https://freidok.uni-freiburg.de/data/221644). Molecules 26, 5814 (2021).
+
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
 1. Tarasenko, N. et al. (2021) [Valproic Acid Prodrug Affects Selective Markers, Augments Doxorubicin Anticancer Activity and Attenuates Its Toxicity in a Murine Model of Aggressive Breast Cancer](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjatbXHrM_0AhVSzRoKHXeiCec4FBAWegQIBxAB&url=https%3A%2F%2Fwww.mdpi.com%2F1424-8247%2F14%2F12%2F1244%2Fpdf&usg=AOvVaw3FQlxwuQnOttizazw4Til7), Pharmaceuticals, 14(12), p. 1244. doi:10.3390/ph14121244.
