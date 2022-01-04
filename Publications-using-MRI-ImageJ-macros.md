@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Kobayashi, H. et al. [The Balance of Stromal BMP Signaling Mediated by GREM1 and ISLR Drives Colorectal Carcinogenesis](https://booksc.eu/book/84749179/7bfa5e). Gastroenterology 160, 1224-1239.e30 (2021).
+
 1. Hsu, C. G., Fazal, F., Rahman, A., Berk, B. C. & Yan, C. [Phosphodiesterase 10A Is a Key Mediator of Lung Inflammation](https://www.scinapse.io/papers/3169835148). J.I. 206, 3010–3020 (2021).
 
 1. Payapilly, A. et al. [TIAM1-RAC1 promote small-cell lung cancer cell survival through antagonizing Nur77-induced BCL2 conformational change](https://www.sciencedirect.com/science/article/pii/S2211124721014583). Cell Reports 37, 109979 (2021).
