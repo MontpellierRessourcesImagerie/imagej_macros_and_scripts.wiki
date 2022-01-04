@@ -76,8 +76,6 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
-1. Roggero, C. M. et al. Poly-glutamine-dependent self-association as a potential mechanism for regulation of androgen receptor activity. http://biorxiv.org/lookup/doi/10.1101/2021.10.08.463684 (2021) doi:10.1101/2021.10.08.463684.
-
 1. Ramic, M. et al. [Epigenetic Small Molecules Rescue Nucleocytoplasmic Transport and DNA Damage Phenotypes in C9ORF72 ALS/FTD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8616043/). Brain Sciences 11, 1543 (2021).
 
 1. Pablos, I. et al. [Mechanistic insights into COVID-19 by global analysis of the SARS-CoV-2 3CLpro substrate degradome](https://www.sciencedirect.com/science/article/pii/S2211124721013620). Cell Reports 37, 109892 (2021).
@@ -101,6 +99,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 1. Arakaki, A.K.S., Pan, W.-A., Wedegaertner, H., Roca-Mercado, I., Chinn, L., Gujral, T.S., and Trejo, J. (2021). [α-Arrestin ARRDC3 tumor suppressor function is linked to GPCR-induced TAZ activation and breast cancer metastasis](https://pubmed.ncbi.nlm.nih.gov/33722977/). Journal of Cell Science 134, jcs254888.
 
 1. Gendrisch, F., Haarhaus, B., Krieger, N., Quirin, K.-W., Schempp, C.M., and Wölfle, U. (2021). [The Effect of Herbal Medicinal Products on Psoriasis-Like Keratinocytes](https://europepmc.org/article/pmc/pmc8000521). Biomolecules 11, 371.
+
+1. Roggero, C. M. et al. [Poly-glutamine-dependent self-association as a potential mechanism for regulation of androgen receptor activity](https://www.biorxiv.org/content/10.1101/2021.10.08.463684v1.full). http://biorxiv.org/lookup/doi/10.1101/2021.10.08.463684 (2021) doi:10.1101/2021.10.08.463684.
 
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
 
