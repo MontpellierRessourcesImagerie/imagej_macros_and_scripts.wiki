@@ -76,6 +76,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Pablos, I. et al. [Mechanistic insights into COVID-19 by global analysis of the SARS-CoV-2 3CLpro substrate degradome](https://www.sciencedirect.com/science/article/pii/S2211124721013620). Cell Reports 37, 109892 (2021).
+
 1. Gendrisch, F., Haarhaus, B., Schempp, C. M. & Wölfle, U. [Anti-Psoriatic Effects of Antimony Compounds In Vitro](https://freidok.uni-freiburg.de/data/221644). Molecules 26, 5814 (2021).
 
 1. Stanfield, B.A. et al. (2021) [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816993/), PLOS ONE. Edited by P. Mukhopadhyay, 16(1), p. e0245169. doi:10.1371/journal.pone.0245169.
