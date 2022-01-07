@@ -96,6 +96,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Young, E.D., Manley, S.J., Beadnell, T.C., Shearin, A.E., Sasaki, K., Zimmerman, R., Kauffman, E., Vivian, C.J., Parasuram, A., Iwakuma, T., et al. (2021). [Suppression of pancreatic cancer liver metastasis by secretion-deficient ITIH5](https://www.nature.com/articles/s41416-020-01093-z?proof=t+target%3D#citeas). Br J Cancer 124, 166–175.
 
+1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
+
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
 
 1. Victor Sebastian Tapia Olivare (2020). [Understanding the mechanisms of Interleukin-1α processing and secretion](https://www.research.manchester.ac.uk/portal/files/182558986/FULL_TEXT.PDF). University of Manchester.
