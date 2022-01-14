@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Alaoui, F.E., Casuso, I., Sanchez-Fuentes, D., André-Arpin, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas., L., 2021. [Structure and dynamics of FCHo2 docking on membranes (preprint)](https://doi.org/10.1101/2021.04.20.440640). Biophysics. 
 
+1. Elliott Grant Richards, 2021. [The role of decay accelerating factor in the pathogenesis of endometriosis (PhD thesis)] (https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=case1619689609524397&disposition=inline). Case Western Reserve University.
+
 1. Zhou, H., Sun, W. & Zou, J. [Analysis of expression profiles and prognostic value of COP9 signalosome subunits for patients with head and neck squamous cell carcinoma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8477071/). Oncol Lett 22, 803 (2021).
 
 1. Kobayashi, H. et al. [The Balance of Stromal BMP Signaling Mediated by GREM1 and ISLR Drives Colorectal Carcinogenesis](https://booksc.eu/book/84749179/7bfa5e). Gastroenterology 160, 1224-1239.e30 (2021).
