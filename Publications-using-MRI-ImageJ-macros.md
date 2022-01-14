@@ -4,7 +4,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
-1. Alaoui, F.E., Casuso, I., Sanchez-Fuentes, D., André-Arpin, C., Rathar, R., *Baecker, V.*, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas., L., 2021. [Structure and dynamics of FCHo2 docking on membranes (preprint)](https://doi.org/10.1101/2021.04.20.440640). Biophysics. 
+1. Alaoui, F.E., Casuso, I., Sanchez-Fuentes, D., André-Arpin, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas., L., 2021. [Structure and dynamics of FCHo2 docking on membranes (preprint)](https://doi.org/10.1101/2021.04.20.440640). Biophysics. 
 
 1. Zhou, H., Sun, W. & Zou, J. [Analysis of expression profiles and prognostic value of COP9 signalosome subunits for patients with head and neck squamous cell carcinoma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8477071/). Oncol Lett 22, 803 (2021).
 
