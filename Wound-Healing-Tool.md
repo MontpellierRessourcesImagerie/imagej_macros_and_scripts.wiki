@@ -19,7 +19,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ![wound_healing_options.png](http://dev.mri.cnrs.fr/attachments/download/1820/wound_healing_options.png)
 
-* *method:* You can choose between a *variance* based method and a method based on *find edges*. Note that for *find edges* the parameters variance-filter-radius and threshold are not taken into account.
+* *method:* You can choose between a *variance* based method and a method based on *find edges*. Note that for *find edges* the parameters variance-filter-radius and threshold are not taken into account. Use for example the parameters 20, 1, 4 and 999999 on the example image for the variance case.
 * *variance filter radius:* The radius of the variance filter that is applied to separate the zone occupied by tissue from the empty zone. The radius must be big enough so that the variance due to the tissue plays a role compared to the variance of the noise in the image. Note that the calculation time becomes longer with a bigger radius.
 * *threshold* The image resulting from the variance filter is converted to a mask by applying the given threshold. If the input images are 16bit the threshold 1 will probably work. 
 * *radius open* This operation will close holes in the tissue. It must be big enough to close small holes in the tissue and small enough to not close the area of the wound in later images.
