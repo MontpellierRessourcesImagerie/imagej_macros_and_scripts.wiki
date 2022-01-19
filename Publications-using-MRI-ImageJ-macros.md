@@ -102,6 +102,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Young, E.D., Manley, S.J., Beadnell, T.C., Shearin, A.E., Sasaki, K., Zimmerman, R., Kauffman, E., Vivian, C.J., Parasuram, A., Iwakuma, T., et al. (2021). [Suppression of pancreatic cancer liver metastasis by secretion-deficient ITIH5](https://www.nature.com/articles/s41416-020-01093-z?proof=t+target%3D#citeas). Br J Cancer 124, 166–175.
 
+1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
+
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
 
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
@@ -170,8 +172,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
 
 1. Santos, T.E., Schaffran, B., Broguière, N., Meyn, L., Zenobi-Wong, M., and Bradke, F. (2020). [Axon Growth of CNS Neurons in Three Dimensions Is Amoeboid and Independent of Adhesions](https://www.sciencedirect.com/science/article/pii/S2211124720308883). Cell Reports 32, 107907.
-
-1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
 
 1. de Bakker, D.E.M., Dronkers, E., Bouwman, M., Vink, A., Goumans, M.-J., Smits, A.M., and Bakkers, J. (2020). [Prrx1b directs pro-regenerative fibroblasts during zebrafish heart regeneration](https://www.biorxiv.org/content/10.1101/2020.06.13.149013v1). bioRxiv.
 
