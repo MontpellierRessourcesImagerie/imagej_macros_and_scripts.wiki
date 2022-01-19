@@ -53,6 +53,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. https://doi.org/10.1093/cvr/cvw217
+
 1. Elliott Grant Richards, 2021. [The role of decay accelerating factor in the pathogenesis of endometriosis (PhD thesis)](https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=case1619689609524397&disposition=inline). Case Western Reserve University.
 
 1. Bilotta, A.J. et al. (2021) [Propionate Enhances Cell Speed and Persistence to Promote Intestinal Epithelial Turnover and Repair](https://www.cmghjournal.org/article/S2352-345X(20)30190-9/fulltext), Cellular and Molecular Gastroenterology and Hepatology, 11(4), pp. 1023–1044. doi:10.1016/j.jcmgh.2020.11.011.
