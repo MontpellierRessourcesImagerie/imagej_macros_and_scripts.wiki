@@ -8,8 +8,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. https://doi.org/10.1093/cvr/cvw217
 
-1. Fliedner, A., Gregor, A., Ferrazzi, F., Ekici, A.B., Sticht, H., Zweier, C., 2020. [Loss of PHF6 leads to aberrant development of human neuron-like cells](https://www.nature.com/articles/s41598-020-75999-2.pdf?proof=t%29). Sci Rep 10, 19030. https://doi.org/10.1038/s41598-020-75999-2
-
 1. Ngnintedem, A., Gitau Gich, M., Maina Kagi, J., Keambou Ti, C., 2021. [Apparent Digestibility and Gut Integrity of Chicken Fed a Diet Supplemented with African Safou (Dacryodes edulis)](https://scialert.net/fulltext/?doi=ijps.2021.13.26&org=11#98815_con). International J. of Poultry Science 20, 13–26. https://doi.org/10.3923/ijps.2021.13.26
 
 1. Elliott Grant Richards, 2021. [The role of decay accelerating factor in the pathogenesis of endometriosis (PhD thesis)](https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=case1619689609524397&disposition=inline). Case Western Reserve University.
@@ -125,6 +123,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Arildsen, N.S., and Hedenfalk, I. (2020). [Simvastatin is a potential candidate drug in ovarian clear cell carcinomas](https://pubmed.ncbi.nlm.nih.gov/33088426/). Oncotarget 11, 3660–3674.
 
 1. Whittaker, T.E., Nagelkerke, A., Nele, V., Kauscher, U., and Stevens, M.M. (2020). [Experimental artefacts can lead to misattribution of bioactivity from soluble mesenchymal stem cell paracrine factors to extracellular vesicles](https://www.tandfonline.com/doi/full/10.1080/20013078.2020.1807674). Journal of Extracellular Vesicles 9, 1807674.
+
+1. Fliedner, A., Gregor, A., Ferrazzi, F., Ekici, A.B., Sticht, H., Zweier, C., 2020. [Loss of PHF6 leads to aberrant development of human neuron-like cells](https://www.nature.com/articles/s41598-020-75999-2.pdf?proof=t%29). Sci Rep 10, 19030. https://doi.org/10.1038/s41598-020-75999-2
 
 1. Fomicheva, M., and Macara, I.G. (2020). [Genome-wide CRISPR screen identifies noncanonical NF-κB signaling as a regulator of density-dependent proliferation](https://elifesciences.org/articles/63603). ELife 9, e63603.
 
