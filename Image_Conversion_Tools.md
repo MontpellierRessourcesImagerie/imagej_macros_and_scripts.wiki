@@ -43,3 +43,7 @@ colour options
 # History
 
 * 16.11.2011 - Fixed a bug that prevented the projection with all slices to work for lsm and zvi and added the choice of the channels to be used for the rgb-overlay.
+
+# Publications using the tool
+
+1. Schmidbauer, D., Fink, S., Rousset, F., Senn, P., Müller, M., Adel, Y., Glueckert, R., 2021. [ExplantAnalyzer: An advanced automated neurite outgrowth analysis evaluated by means of organotypic auditory neuron explant cultures](https://www.sciencedirect.com/science/article/pii/S0165027021002764?via%3Dihub). Journal of Neuroscience Methods 363, 109341. https://doi.org/10.1016/j.jneumeth.2021.109341
