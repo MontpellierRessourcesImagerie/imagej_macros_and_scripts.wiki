@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Kyriakopoulos, G., Katopodi, V., Skeparnias, I., Kaliatsi, E.G., Grafanaki, K., Stathopoulos, C., 2021. [KRASG12C Can Either Promote or Impair Cap-Dependent Translation in Two Different Lung Adenocarcinoma Cell Lines](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7926983/). IJMS 22, 2222. https://doi.org/10.3390/ijms22042222
+
 1. Schmidbauer, D., Fink, S., Rousset, F., Senn, P., Müller, M., Adel, Y., Glueckert, R., 2021. [ExplantAnalyzer: An advanced automated neurite outgrowth analysis evaluated by means of organotypic auditory neuron explant cultures](https://www.sciencedirect.com/science/article/pii/S0165027021002764?via%3Dihub). Journal of Neuroscience Methods 363, 109341. https://doi.org/10.1016/j.jneumeth.2021.109341
 
 1. Alaoui, F.E., Casuso, I., Sanchez-Fuentes, D., André-Arpin, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas., L., 2021. [Structure and dynamics of FCHo2 docking on membranes (preprint)](https://doi.org/10.1101/2021.04.20.440640). Biophysics. 
