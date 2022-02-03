@@ -3,7 +3,7 @@ The tool stitches images from the Opera Phenix HCS System. It reads the ``Index.
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/opera_exporter).
 # Getting started
 
-To install the tool save the files [opera_export_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.ijm) and [opera_export_tools.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.py) into the folder macros/toolsets of your FIJI installation.
+To install the tool save the files [opera_export_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.ijm) and [opera_export_tools.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/opera_exporter/opera_export_tools.py) into the folder macros/toolsets of your FIJI installation. To use the Pseudo flat-field correction you need to have the [biovoxxel-toolbox](https://imagej.net/plugins/biovoxxel-toolbox) installed.
 
 Select the "opera_export_tools" toolset from the >> button of the ImageJ launcher.
 
