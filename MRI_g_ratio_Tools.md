@@ -69,6 +69,8 @@ An index mask is created from the axon image and combined with the binary mask. 
 
 # Publications using this tool
 
+1. Baudouin, L., Adès, N., Kanté, K., Czarnecki, A., Bachelin, C., Baskaran, A., Langui, D., Millécamps, A., Gurchenkov, B., Velut, Y., Duarte, K., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2021. [Co‐culture of exogenous oligodendrocytes with unmyelinated cerebella: Revisiting ex vivo models and new tools to study myelination](https://onlinelibrary.wiley.com/doi/10.1002/glia.24001). Glia 69, 1916–1931. https://doi.org/10.1002/glia.24001
+
 1. Wolfe, T., Hoffman, K., Hogan, M.K., Salazar, B., Tang, X., Chaboub, L., Quini, C.C., Lu, Z., and Horner, P.J. (2021). [Quantification of Myelinated Nerve Fraction and Degeneration in Spinal Cord Neuropil by SHIFT MRI](https://onlinelibrary.wiley.com/doi/full/10.1002/jmri.27397). J Magn Reson Imaging 53, 1162–1174.
 
 1. Atkinson, R. (2018). [Frontotemporal dementia and amyotrophic lateral sclerosis proteins in neurite health and dysfunction](https://eprints.utas.edu.au/28371/1/Atkinson_whole_thesis.pdf). University of Tasmania.
