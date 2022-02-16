@@ -81,7 +81,7 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 # Notes
 
-This software application allows to visualize the different ROIsets using different color palettes and also using different linear and non-linear sampling mode among others.
+This software application allows to visualize the different ROI-sets using different color palettes and also using different linear and non-linear sampling modes.
 
 
 
