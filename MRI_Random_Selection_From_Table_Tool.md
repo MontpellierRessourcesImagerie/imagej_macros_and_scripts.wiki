@@ -7,7 +7,7 @@ The tool allows to create a sub-population of your data by randomly copying a co
 
 To install the tool save the file [random_selection_from_table_tool.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/random_selection_from_table_tool/random_selection_from_table_tool.ijm) into the folder macros/toolsets of your FIJI installation. 
 
-Select the "andom_selection_from_table_tool.ijm" tool from the >> button of the ImageJ launcher.
+Select the "random_selection_from_table_tool.ijm" tool from the >> button of the ImageJ launcher.
 
 ![tool.png](http://dev.mri.cnrs.fr/attachments/download/2327/tool.png)
 
