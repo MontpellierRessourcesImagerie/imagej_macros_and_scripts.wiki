@@ -171,7 +171,7 @@ or run the macro
 
 from the macro-editor.
 
-If your data is big, it can be good idea to sort the table by the values in the Z-column (Results>Sort...).
+If your data is big, it can be a good idea to sort the table by the values in the Z-column (Results>Sort...).
 
 # Clustering 2D-points
 
