@@ -187,6 +187,10 @@ or run the macro
 
 from the macro-editor.
 
+# History
+
+- 23.02.2022 - fixed a number of incompatibilities with newer ImageJ versions, tested with 1.53o
+
 # Literature
 [1] Ollion, J., Cochennec, J., Loll, F., Escudé, C., and Boudier, T. (2013). TANGO: a generic tool for high-throughput 3D image analysis for studying nuclear organization. Bioinformatics 29, 1840–1841.
 
