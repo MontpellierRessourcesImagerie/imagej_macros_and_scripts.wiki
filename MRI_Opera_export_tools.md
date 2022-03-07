@@ -98,6 +98,10 @@ RGB of max intensity projections of mosaics  will be in the ``projectionMosaicRG
 
 Single channel of max intensity projections of mosaics  will be in the ``projectionMosaicChannel`` folder
 
+# See also
+
+ * [Opera_wellnames_from_CSV](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Opera_wellnames_from_CSV)
+
 # Literature
 
 1. S. Preibisch, S. Saalfeld, P. Tomancak (2009) “Globally optimal stitching of tiled 3D microscopic image acquisitions”, Bioinformatics, 25(11):1463-1465. Webpage PDF
