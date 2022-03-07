@@ -7,27 +7,26 @@ To install the tool save the files [opera_export_tools.ijm](https://raw.githubus
 
 Select the "opera_export_tools" toolset from the >> button of the ImageJ launcher.
 
-![opera_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2485/opera_toolset.png)
+![opera_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2558/opera_toolset.png)
 
 * the first button opens this help page
 * second button allows to select the index-file 
 * the third button allows to select the wells, that will be exported
-* the fourth button allows to rename the wells
+* the fourth button allows to rename the wells (Optional)
 * the fifth button allows to modify the export options
-* the sixth button starts the batch-export
+* the sixth button allows to modify the correction options (Optional)
+* the seventh button starts the batch-export
 
 # Usage
 
 ## Step 1 - Select the index-file
-Press the ``Set index-file``-button and navigate to the folder containing the images. Select the index file ``Index.idx.xml``. 
+Press the ``Set index-file``-button and select the folder containing the images and the index file ``Index.idx.xml``. 
 
 ***
 
 <strong><strong>The path must not contain special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
 
 ***
-
-![opera_index.png](http://dev.mri.cnrs.fr/attachments/download/2423/opera_index.png)
 
 ## Step 2 - Select the wells
 Press the ``Select wells``-button and select the wells you want to export. If ``export all`` is selected, all wells will be exported.
@@ -41,16 +40,19 @@ Press the ``Rename wells``-button and change the names of the wells. Well names 
 
 You can set the names of the wells automatically from a spreadsheet using [Opera_Wellnames_from_CSV](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Opera_Wellnames_from_CSV)
 
-## Step 4 - Modify the export-options
+## Step 4.1 - Modify the export-options
 Press ``Set options``-button.
 
-![opera_options.png](http://dev.mri.cnrs.fr/attachments/download/2490/opera_options.png)
+![opera_options.png](http://dev.mri.cnrs.fr/attachments/download/2557/opera_options.png)
 
 <dl>
 <dt>Base for stitching</dt>
 <dt>Z-Slice / Max Intensity Projection</dt><dd>Select if the stitching is calculated from a z-slice or from a projection of each slices</dd>
 <dt>z-slice for stitching</dt><dd>The z-slice used to calculate the stitching. Enter 0 to use the middle slice. (Not used if Max intensity Projection is selected)</dd>
 <dt>channel for stitching</dt><dd>The channel, that is used to calculate the stitching</dd>
+
+<br>
+<dt>Fusion parameters</dt><dd>The parameters for the <a href='https://imagej.net/plugins/image-stitching#pairwise-stitching'>stitching plugin [1]</a></dd>
 
 <br>
 <dt>Export Options</dt>
@@ -64,18 +66,22 @@ Press ``Set options``-button.
 <dt>Invert and export individual channel</dt><dd>If selected will create a folder containing inverted images of individual channels of the mosaics' projection.</dd>
 
 <br>
-<dt>Image correction/normalization</dt>
-<dt>pseudo flat field radius</dt><dd>The radius for the pseudo flat field correction. Set the radius to 0 if you do not want to apply a pseudo flat field correction. You must have the <a href='https://www.biovoxxel.de/development/'>biovoxxel toolbox [2]</a> installed</dd>
-<dt>rolling ball radius</dt><dd>The radius for the rolling-ball background correction.  Set the radius to 0 if you do not want to apply a  rolling-ball background correction.</dd>
-<dt>normalize</dt><dd>If selected the the intensities of the tiles of a mosaic are normalized.</dd>
-<dt>find background radius</dt><dd>The radius for the <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Find_and_Subtract_Background_Tool'>find and subtract background</a> operation. Set the radius to 0 if you do not want to apply the <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Find_and_Subtract_Background_Tool'>find and subtract background</a> operation.</dd>
-
-<br>
-<dt>Fusion parameters:</dt><dd>The parameters for the <a href='https://imagej.net/plugins/image-stitching#pairwise-stitching'>stitching plugin [1]</a></dd>
-
 <dt>Export Colours</dt><dd>Set the colours for each channels.</dd>
 
 <dt>Export Bounds</dt><dd>Set the bounds for each channels for RGB and individual channel export.</dd>
+</dl>
+
+## Step 4.2 - Modify the correction-options
+Press ``Set correction options``-button.
+
+![opera__corrections_options.png](https://dev.mri.cnrs.fr/attachments/download/2556/opera_corrections_options.png)
+
+<dl>
+<dt>Image correction/normalization</dt>
+<dt>normalize</dt><dd>If selected the the intensities of the tiles of a mosaic are normalized.</dd>
+<dt>pseudo flat field radius</dt><dd>The radius for the pseudo flat field correction. Set the radius to 0 if you do not want to apply a pseudo flat field correction. You must have the <a href='https://www.biovoxxel.de/development/'>biovoxxel toolbox [2]</a> installed</dd>
+<dt>rolling ball radius</dt><dd>The radius for the rolling-ball background correction.  Set the radius to 0 if you do not want to apply a  rolling-ball background correction.</dd>
+<dt>find background radius</dt><dd>The radius for the <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Find_and_Subtract_Background_Tool'>find and subtract background</a> operation. Set the radius to 0 if you do not want to apply the <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Find_and_Subtract_Background_Tool'>find and subtract background</a> operation.</dd>
 </dl>
 
 ## Step 5 - Launch the export
@@ -84,7 +90,7 @@ Press the ``Launch export``-button to start the batch export of the images.
 
 # Results
 
-The result images will be written into subfolders of the folder that contains the index-file.
+The resulting images will be written into the parent folder of the folder containing the index-file.
 
 Z-Stack of fields will be in the ``stack`` folder
 
@@ -97,10 +103,6 @@ Max intensity projection of mosaics will be in the ``projectionMosaic`` folder
 RGB of max intensity projections of mosaics  will be in the ``projectionMosaicRGB`` folder
 
 Single channel of max intensity projections of mosaics  will be in the ``projectionMosaicChannel`` folder
-
-# See also
-
- * [Opera_wellnames_from_CSV](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Opera_wellnames_from_CSV)
 
 # Literature
 
