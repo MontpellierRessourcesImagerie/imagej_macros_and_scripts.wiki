@@ -2,15 +2,15 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. El Alaoui, F., Casuso, I., Sanchez-Fuentes, D., Arpin-Andre, C., Rathar, R., Baecker, V., Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas, L., 2022. [Structural organization and dynamics of FCHo2 docking on membranes]. eLife 11, e73156. https://doi.org/10.7554/eLife.73156
+
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
 1. Baudouin, L., Adès, N., Kanté, K., Czarnecki, A., Bachelin, C., Baskaran, A., Langui, D., Millécamps, A., Gurchenkov, B., Velut, Y., Duarte, K., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2021. [Co‐culture of exogenous oligodendrocytes with unmyelinated cerebella: Revisiting ex vivo models and new tools to study myelination](https://onlinelibrary.wiley.com/doi/10.1002/glia.24001). Glia 69, 1916–1931. doi.org/10.1002/glia.24001
 
 1. Kyriakopoulos, G., Katopodi, V., Skeparnias, I., Kaliatsi, E.G., Grafanaki, K., Stathopoulos, C., 2021. [KRASG12C Can Either Promote or Impair Cap-Dependent Translation in Two Different Lung Adenocarcinoma Cell Lines](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7926983/). IJMS 22, 2222. doi.org/10.3390/ijms22042222
 
-1. Schmidbauer, D., Fink, S., Rousset, F., Senn, P., Müller, M., Adel, Y., Glueckert, R., 2021. [ExplantAnalyzer: An advanced automated neurite outgrowth analysis evaluated by means of organotypic auditory neuron explant cultures](https://www.sciencedirect.com/science/article/pii/S0165027021002764?via%3Dihub). Journal of Neuroscience Methods 363, 109341. https://doi.org/10.1016/j.jneumeth.2021.109341
-
-1. Alaoui, F.E., Casuso, I., Sanchez-Fuentes, D., André-Arpin, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas., L., 2021. [Structure and dynamics of FCHo2 docking on membranes (preprint)](doi.org/10.1101/2021.04.20.440640). Biophysics. 
+1. Schmidbauer, D., Fink, S., Rousset, F., Senn, P., Müller, M., Adel, Y., Glueckert, R., 2021. [ExplantAnalyzer: An advanced automated neurite outgrowth analysis evaluated by means of organotypic auditory neuron explant cultures](https://www.sciencedirect.com/science/article/pii/S0165027021002764?via%3Dihub). Journal of Neuroscience Methods 363, 109341. https://doi.org/10.1016/j.jneumeth.2021.10934
 
 1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. doi.org/10.1093/cvr/cvw217
 
