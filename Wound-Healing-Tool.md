@@ -53,6 +53,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Biyik-Sit, R., Kruer, T., Dougherty, S., Bradley, J.A., Wilkey, D.W., Merchant, M.L., Trent, J.O., Clem, B.F., 2021. [Nuclear Pyruvate Kinase M2 (PKM2) Contributes to Phosphoserine Aminotransferase 1 (PSAT1)-Mediated Cell Migration in EGFR-Activated Lung Cancer Cells](https://mdpi-res.com/d_attachment/cancers/cancers-13-03938/article_deploy/cancers-13-03938-v2.pdf). Cancers 13, 3938. https://doi.org/10.3390/cancers13163938
+
 1. Kyriakopoulos, G., Katopodi, V., Skeparnias, I., Kaliatsi, E.G., Grafanaki, K., Stathopoulos, C., 2021. [KRASG12C Can Either Promote or Impair Cap-Dependent Translation in Two Different Lung Adenocarcinoma Cell Lines](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7926983/). IJMS 22, 2222. https://doi.org/10.3390/ijms22042222
 
 1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. https://doi.org/10.1093/cvr/cvw217
