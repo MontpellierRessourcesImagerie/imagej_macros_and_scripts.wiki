@@ -51,6 +51,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Arencibia, Alberto, Fernando Lanas, and Luis A. Salazar. 2022. [Long Non-Coding RNAs Might Regulate Phenotypic Switch of Vascular Smooth Muscle Cells Acting as ceRNA: Implications for In-Stent Restenosis](https://www.mdpi.com/1422-0067/23/6/3074/htm), International Journal of Molecular Sciences 23, no. 6: 3074. https://doi.org/10.3390/ijms23063074
+
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
 1. Biyik-Sit, R., Kruer, T., Dougherty, S., Bradley, J.A., Wilkey, D.W., Merchant, M.L., Trent, J.O., Clem, B.F., 2021. [Nuclear Pyruvate Kinase M2 (PKM2) Contributes to Phosphoserine Aminotransferase 1 (PSAT1)-Mediated Cell Migration in EGFR-Activated Lung Cancer Cells](https://mdpi-res.com/d_attachment/cancers/cancers-13-03938/article_deploy/cancers-13-03938-v2.pdf). Cancers 13, 3938. https://doi.org/10.3390/cancers13163938
