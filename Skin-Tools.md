@@ -1,5 +1,5 @@
 The *Skin Tools* allow to analyze masks of skin tissue that touch the right and left border of the image. The length of the lower border line is measured. For each extremum on the lower border line of the mask the length of a vertical line across the mask is measured. 
-The advanced analysis allows to measure the interdigitation index (see for example [here](http://www.amputation.research.va.gov/Limb_Loss_Prevention/Histomorphological_Evaluation_of_Diabetic_and_Non-Diabetic_Plantar_Soft_Tissue.asp) and the filaggrin thickness. The filaggrin thickness is calculated using a number of random lines perpendicular to the border across the mask.
+The advanced analysis allows to measure the interdigitation index (see for example [here](http://www.amputation.research.va.gov/Limb_Loss_Prevention/Histomorphological_Evaluation_of_Diabetic_and_Non-Diabetic_Plantar_Soft_Tissue.asp)) and the filaggrin thickness. The filaggrin thickness is calculated using a number of random lines perpendicular to the border across the mask.
 An example image can be found [here](http://dev.mri.cnrs.fr/attachments/258/testSkin01.tif).
 
 ## Getting started
