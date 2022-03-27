@@ -386,7 +386,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Xu, Y.X.Z., Ande, S.R., and Mishra, S. (2018). [Gonadectomy in Mito-Ob mice revealed a sex-dimorphic relationship between prohibitin and sex steroids in adipose tissue biology and glucose homeostasis](https://bsd.biomedcentral.com/articles/10.1186/s13293-018-0196-4). Biology of Sex Differences 9.
 
-1. Alan Lovelace, 2018. The Cellular Growth Analyzer: [A Simpler and More Comprehensive Scratch Assay Analyzing Program](https://ttu-ir.tdl.org/handle/2346/82085) (Master Thesis). Texas Tech University.
+1. Alan Lovelace, 2018. [The Cellular Growth Analyzer: A Simpler and More Comprehensive Scratch Assay Analyzing Program](https://ttu-ir.tdl.org/handle/2346/82085) (Master Thesis). Texas Tech University.
 
 1. Jonathan R Wray (2018). [Hypothalamic mechanisms mediating glucocorticoid-induced metabolic effects](https://www.research.manchester.ac.uk/portal/files/83388204/FULL_TEXT.PDF). University of Manchester.
 
