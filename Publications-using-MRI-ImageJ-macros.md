@@ -269,6 +269,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Fink, A.F., Ciliberti, G., Popp, R., Sirait-Fischer, E., Frank, A.-C., Fleming, I., Sekar, D., Weigert, A., and Brüne, B. (2019). [IL27Rα Deficiency Alters Endothelial Cell Function and Subverts Tumor Angiogenesis in Mammary Carcinoma](https://www.frontiersin.org/articles/10.3389/fonc.2019.01022/full). Front. Oncol. 9, 1022.
 
+1. Íris Cláudia Felisberto Guerreiro, 2019. [Exploring new therapeutic targets and novel therapies for resistant colorectal cancer subtypes](https://run.unl.pt/handle/10362/74793). Universidade Nova de Lisboa.
+
 1. Kim, K.Y., Yoon, M., Cho, Y., Lee, K.-H., Park, S., Lee, S., Choi, S.-Y., Lee, D., Yang, C., Cho, E.H., et al. (2019). [Targeting metastatic breast cancer with peptide epitopes derived from autocatalytic loop of Prss14/ST14 membrane serine protease and with monoclonal antibodies](https://jeccr.biomedcentral.com/articles/10.1186/s13046-019-1373-y). J Exp Clin Cancer Res 38, 363.
 
 1. Fischer, A., Bockstahler, M., Müller, A.-M., Stroikova, V., Leib, C., Pfitzer, G., Katus, H.A., and Kaya, Z. (2019). [FN14 Signaling Plays a Pathogenic Role in a Mouse Model of Experimental Autoimmune Myocarditis](https://www.sciencedirect.com/science/article/abs/pii/S1071916418312387). Journal of Cardiac Failure 25, 674–685.
