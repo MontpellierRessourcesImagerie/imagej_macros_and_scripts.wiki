@@ -280,6 +280,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Stamm, A., Strauß, S., Vogt, P., Scheper, T., and Pepelanova, I. (2018). [Positive in vitro wound healing effects of functional inclusion bodies of a lipoxygenase from the Mexican axolotl](https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-018-0904-0). Microbial Cell Factories 17.
 
+1. Whittaker, T.E., 2018. [Investigating exosomes for regenerative medicine: development of purification techniques and novel analytical strategies for assessment of potency](https://spiral.imperial.ac.uk/handle/10044/1/89473). https://doi.org/10.25560/89473
+
 1. Berning, P., Schaefer, C., Clemens, D., Korsching, E., Dirksen, U., and Potratz, J. (2018). [The CXCR4 antagonist plerixafor (AMD3100) promotes proliferation of Ewing sarcoma cell lines in vitro and activates receptor tyrosine kinase signaling](https://biosignaling.biomedcentral.com/track/pdf/10.1186/s12964-018-0233-2). Cell Communication and Signaling 16.
 
 1. Prestigiacomo, V., and Suter-Dick, L. (2018). [Nrf2 protects stellate cells from Smad-dependent cell activation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054401/). PLOS ONE 13, e0201044.
