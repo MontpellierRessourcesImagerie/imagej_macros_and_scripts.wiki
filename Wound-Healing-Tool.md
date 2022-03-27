@@ -264,6 +264,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Asiri, A., Toss, M.S., Raposo, T.P., Akhlaq, M., Thorpe, H., Alfahed, A., Asiri, A., and Ilyas, M. (2018). [The Cten signalling pathway stabilises Src protein to promote Epithelial-Mesenchymal Transition (EMT) in colorectal cancer](https://www.biorxiv.org/content/early/2018/10/31/458109.full.pdf). BioRxiv.
 
+1. Paul Grevitt, 2018. [Identification of novel regulators of HIFs for use in anti-cancer target development](https://qmro.qmul.ac.uk/xmlui/handle/123456789/56952). Queen Mary University of London.
+
 1. Rogers, S., McCloy, R.A., Parker, B.L., Gallego-Ortega, D., Law, A.M.K., Chin, V.T., Conway, J.R.W., Fey, D., Millar, E.K.A., O’Toole, S., et al. (2018). [MASTL overexpression promotes chromosome instability and metastasis in breast cancer](https://www.semanticscholar.org/paper/MASTL-overexpression-promotes-chromosome-and-in-Rogers-McCloy/e2e49096c39f43cd9b0590f072247f2a1e2aeb4a). Oncogene 37, 4518–4533.
 
 1. Anne Lewis Carlton (2018). [The role of CBFβ in ovarian cancer](https://libraetd.lib.virginia.edu/downloads/9s161667m?filename=1_Carlton_Anne_2018_PHD.pdf). University of Virginia.
