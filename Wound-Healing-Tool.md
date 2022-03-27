@@ -250,6 +250,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104). Science Repository Oü.
 
+1. Erica Hawkins, 2018. [Exploring Plant Stilbenes For Healthy Skin](https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.768449). University of East Anglia.
+
 1. Bhattacharya A., Kumar J., Hermanson K., Sun Y., Qureshi H., Perley D., Scheidegger A., Singh B. B., Dhasarathy A. [The calcium channel proteins ORAI3 and STIM1 mediate TGF-β induced Snai1 expression](https://www.oncotarget.com/article/25672/text/). Oncotarget. 2018; 9: 29468-29483.
 
 1. Brissos, R.F., Clavero, P., Gallen, A., Grabulosa, A., Barrios, L.A., Caballero, A.B., Korrodi-Gregório, L., Pérez-Tomás, R., Muller, G., Soto-Cerrato, V., et al. (2018). [Highly Cytotoxic Ruthenium(II)-Arene Complexes from Bulky 1-Pyrenylphosphane Ligands](https://pubs.acs.org/doi/10.1021/acs.inorgchem.8b02541). Inorg. Chem. 57, 14786–14797.
