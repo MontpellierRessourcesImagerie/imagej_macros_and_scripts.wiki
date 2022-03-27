@@ -210,6 +210,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
 
+1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
+
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
 
 1. Capdevielle, C., Desplat, A., Charpentier, J., Saggliocco, F., Thiebaud, P., Thézé, N., Fédou, S., Hooks, K.B., Silvestri, R., Guyonnet-Duperat, V., et al. (2019). [HDAC inhibition induces expression of scaffolding proteins critical for tumor progression in pediatric glioma: focus on EBP50 and IRSp53](https://academic.oup.com/neuro-oncology/advance-article-abstract/doi/10.1093/neuonc/noz215/5618834?redirectedFrom=fulltext). Neuro-Oncology noz215.
