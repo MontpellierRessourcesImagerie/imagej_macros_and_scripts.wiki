@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610
 
+1. Suchyta, M., Gibreel, W., Bakri, K., Amer, H., Mardini, S., 2020. [Transplanted fat adapts to the environment of the recipient: An animal study using a murine model to investigate the suitability of recipient obesity mismatch in face transplantation](https://www.sciencedirect.com/science/article/abs/pii/S1748681519303006). Journal of Plastic, Reconstructive & Aesthetic Surgery 73, 176–183. https://doi.org/10.1016/j.bjps.2019.06.021
+
 1. Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
 
 1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
