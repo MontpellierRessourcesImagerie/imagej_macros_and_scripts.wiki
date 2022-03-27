@@ -216,6 +216,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Capdevielle, C., Desplat, A., Charpentier, J., Saggliocco, F., Thiebaud, P., Thézé, N., Fédou, S., Hooks, K.B., Silvestri, R., Guyonnet-Duperat, V., et al. (2019). [HDAC inhibition induces expression of scaffolding proteins critical for tumor progression in pediatric glioma: focus on EBP50 and IRSp53](https://academic.oup.com/neuro-oncology/advance-article-abstract/doi/10.1093/neuonc/noz215/5618834?redirectedFrom=fulltext). Neuro-Oncology noz215.
 
+1. Íris Cláudia Felisberto Guerreiro, 2019. [Exploring new therapeutic targets and novel therapies for resistant colorectal cancer subtypes](https://run.unl.pt/handle/10362/74793). Universidade Nova de Lisboa.
+
 1. Lundby, A., Franciosa, G., Emdal, K.B., Refsgaard, J.C., Gnosa, S.P., Bekker-Jensen, D.B., Secher, A., Maurya, S.R., Paul, I., Mendez, B.L., et al. (2019). [Oncogenic Mutations Rewire Signaling Pathways by Switching Protein Recruitment to Phosphotyrosine Sites](https://www.cell.com/cell/fulltext/S0092-8674(19)31014-1?rss=yes). Cell 179, 543-560.e26.
 
 1. Davis, J.B., Krishna, S.S., Abi Jomaa, R., Duong, C.T., Espina, V., Liotta, L.A., and Mueller, C. (2019). [A new model isolates glioblastoma clonal interactions and reveals unexpected modes for regulating motility, proliferation, and drug resistance](https://www.nature.com/articles/s41598-019-53850-7). Sci Rep 9, 17380.
