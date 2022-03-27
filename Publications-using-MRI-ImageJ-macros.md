@@ -229,6 +229,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Lucchetti, D., Colella, F., Perelli, L., Ricciardi-Tenore, C., Calapà, F., Fiori, M.E., Carbone, F., De Maria, R., and Sgambato, A. (2020). [CD147 Promotes Cell Small Extracellular Vesicles Release during Colon Cancer Stem Cells Differentiation and Triggers Cellular Changes in Recipient Cells](https://www.mdpi.com/2072-6694/12/2/260/htm). Cancers 12, 260.
 
+1. Monte, F.A., Melo, P.S., Alves, A., Oliveira Junior, J.V., Alencar, G., Soares, F.C., 2020. [Avaliação do ângulo de Southwick em duzentos quadris de crianças e adolescentes assintomáticos](https://www.scielo.br/j/rbort/a/PTfsfkwhDGxFzp6S7s6SP5N/?lang=en). Rev Bras Ortop (Sao Paulo) 55, 360–366. https://doi.org/10.1055/s-0040-1701289
+
 1. Liu, Z., Dai, X., Zhang, H., Shi, R., Hui, Y., Jin, X., Zhang, W., Wang, L., Wang, Q., Wang, D., et al. (2020). [Gut microbiota mediates intermittent-fasting alleviation of diabetes-induced cognitive impairment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7029019/). Nat Commun 11, 855.
 
 1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
