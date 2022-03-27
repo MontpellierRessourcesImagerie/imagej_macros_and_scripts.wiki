@@ -268,7 +268,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Anne Lewis Carlton (2018). [The role of CBFβ in ovarian cancer](https://libraetd.lib.virginia.edu/downloads/9s161667m?filename=1_Carlton_Anne_2018_PHD.pdf). University of Virginia.
 
-1. Alan Lovelace, 2018. The Cellular Growth Analyzer: [A Simpler and More Comprehensive Scratch Assay Analyzing Program](https://ttu-ir.tdl.org/handle/2346/82085) (Master Thesis). Texas Tech University.
+1. Alan Lovelace, 2018. [The Cellular Growth Analyzer: A Simpler and More Comprehensive Scratch Assay Analyzing Program](https://ttu-ir.tdl.org/handle/2346/82085) (Master Thesis). Texas Tech University.
 
 1. Walerych, D., Pruszko, M., Zyla, L., Wezyk, M., Gaweda-Walerych, K., and Zylicz, A. (2018). [Wild-type p53 oligomerizes more efficiently than p53 hot-spot mutants and overcomes mutant p53 gain-of-function via a &quot;dominant-positive&quot; mechanism](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=25944&path%5B%5D=80970). Oncotarget 9.
 
