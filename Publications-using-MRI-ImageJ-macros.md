@@ -440,6 +440,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rinrada Kietadisorn (2018). [Drainage versus defense: The management of vascular leakage in cardiovascular diseases](https://cris.maastrichtuniversity.nl/portal/files/26669792/c6003_embargo.pdf), Maastricht University.
 
+1. Erica Hawkins, 2018. [Exploring Plant Stilbenes For Healthy Skin](https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.768449). University of East Anglia.
+
 1. Leifheit-Nestler, M., Kirchhoff, F., Nespor, J., Richter, B., Soetje, B., Klintschar, M., Heineke, J., and Haffner, D. (2018). [Fibroblast growth factor 23 is induced by an activated renin–angiotensin–aldosterone system in cardiac myocytes and promotes the pro-fibrotic crosstalk between cardiac myocytes and fibroblasts](https://academic.oup.com/ndt/article-abstract/33/10/1722/4841773). Nephrology Dialysis Transplantation, 33, 1722–1734.
 
 1. Montanari, T., and Colitti, M. (2018). [Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation](https://link.springer.com/article/10.1007/s00418-018-1663-z). Histochemistry and Cell Biology 149, 593–605.
