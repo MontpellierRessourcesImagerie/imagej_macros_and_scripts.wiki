@@ -10,6 +10,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Abuwarwar, M.H., Baker, A.T., Harding, J., Payne, N.L., Nagy, A., Knoblich, K., Fletcher, A.L., 2021. [In Vitro Suppression of T Cell Proliferation Is a Conserved Function of Primary and Immortalized Human Cancer-Associated Fibroblasts](https://www.mdpi.com/1422-0067/22/4/1827/htm). IJMS 22, 1827. https://doi.org/10.3390/ijms22041827
+
 1. Biyik-Sit, R., Kruer, T., Dougherty, S., Bradley, J.A., Wilkey, D.W., Merchant, M.L., Trent, J.O., Clem, B.F., 2021. [Nuclear Pyruvate Kinase M2 (PKM2) Contributes to Phosphoserine Aminotransferase 1 (PSAT1)-Mediated Cell Migration in EGFR-Activated Lung Cancer Cells](https://mdpi-res.com/d_attachment/cancers/cancers-13-03938/article_deploy/cancers-13-03938-v2.pdf). Cancers 13, 3938. https://doi.org/10.3390/cancers13163938
 
 1. Baudouin, L., Adès, N., Kanté, K., Czarnecki, A., Bachelin, C., Baskaran, A., Langui, D., Millécamps, A., Gurchenkov, B., Velut, Y., Duarte, K., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2021. [Co‐culture of exogenous oligodendrocytes with unmyelinated cerebella: Revisiting ex vivo models and new tools to study myelination](https://onlinelibrary.wiley.com/doi/10.1002/glia.24001). Glia 69, 1916–1931. doi.org/10.1002/glia.24001
