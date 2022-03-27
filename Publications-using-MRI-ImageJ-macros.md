@@ -122,6 +122,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
 
+1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
+
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
 
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
