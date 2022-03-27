@@ -66,6 +66,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. [Adiposoft](http://imagej.net/Adiposoft)
 
+1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610
+
 1. Zhi, X., Wang, J., Lu, P., Jia, J., Shen, H.-B., and Ning, G. (2018). [AdipoCount: A New Software for Automatic Adipocyte Counting](https://www.frontiersin.org/articles/10.3389/fphys.2018.00085/full). Frontiers in Physiology 9.
 
 1. [Adipocyte_QuPath](https://github.com/asm0028/Adipocyte_QuPath) - An ImageJ plugin (qupath is used to send regions of the slide containing tissue to ImageJ). See: Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
