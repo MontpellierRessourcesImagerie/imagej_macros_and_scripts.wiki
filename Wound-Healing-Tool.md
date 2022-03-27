@@ -64,8 +64,6 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Kyriakopoulos, G., Katopodi, V., Skeparnias, I., Kaliatsi, E.G., Grafanaki, K., Stathopoulos, C., 2021. [KRASG12C Can Either Promote or Impair Cap-Dependent Translation in Two Different Lung Adenocarcinoma Cell Lines](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7926983/). IJMS 22, 2222. https://doi.org/10.3390/ijms22042222
 
-1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. https://doi.org/10.1093/cvr/cvw217
-
 1. Elliott Grant Richards, 2021. [The role of decay accelerating factor in the pathogenesis of endometriosis (PhD thesis)](https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=case1619689609524397&disposition=inline). Case Western Reserve University.
 
 1. Bilotta, A.J. et al. (2021) [Propionate Enhances Cell Speed and Persistence to Promote Intestinal Epithelial Turnover and Repair](https://www.cmghjournal.org/article/S2352-345X(20)30190-9/fulltext), Cellular and Molecular Gastroenterology and Hepatology, 11(4), pp. 1023–1044. doi:10.1016/j.jcmgh.2020.11.011.
@@ -335,6 +333,8 @@ By right-clicking on the *m* button you can open the options dialog.
 1. Yong, L.-K., Lai, S., Liang, Z., Poteet, E., Chen, F., van Buren, G., Fisher, W., Mo, Q., Chen, C., and Yao, Q. (2016). [Overexpression of Semaphorin-3E enhances pancreatic cancer cell growth and associates with poor patient survival](http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=view&path%5B%5D=13704&path%5B%5D=43554). Oncotarget 7.
 
 1. Urello, M.A., Kiick, K.L., and Sullivan, M.O. (2016). [Integration of growth factor gene delivery with collagen-triggered wound repair cascades using collagen-mimetic peptides](https://pdfs.semanticscholar.org/20ba/97582002bec8688e19ef0560d4ba86f66396.pdf). Urello et al. Bioengineering & Translational Medicine 1, 207–219.
+
+1. Touat-Hamici, Z., Weidmann, H., Blum, Y., Proust, C., Durand, H., Iannacci, F., Codoni, V., Gaignard, P., Thérond, P., Civelek, M., Karabina, S.A., Lusis, A.J., Cambien, F., Ninio, E., 2016. [Role of lipid phosphate phosphatase 3 in human aortic endothelial cell function](https://hal.sorbonne-universite.fr/hal-01484581/document). Cardiovasc Res 112, 702–713. https://doi.org/10.1093/cvr/cvw217
 
 1. Bissonnette, L., Drissennek, L., Antoine, Y., Tiers, L., Hirtz, C., Lehmann, S., Perrochia, H., Bissonnette, F., Kadoch, I.-J., Haouzi, D., et al. (2016). [Human S100A10 plays a crucial role in the acquisition of the endometrial receptivity phenotype](http://www.tandfonline.com/doi/pdf/10.1080/19336918.2015.1128623). Cell Adhesion & Migration 10, 282–298.
 
