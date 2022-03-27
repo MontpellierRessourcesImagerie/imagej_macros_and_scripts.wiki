@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610
+
 1. El Alaoui, F., Casuso, I., Sanchez-Fuentes, D., Arpin-Andre, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas, L., 2022. [Structural organization and dynamics of FCHo2 docking on membranes](https://elifesciences.org/articles/73156). eLife 11, e73156. https://doi.org/10.7554/eLife.73156
 
 1. Arencibia, Alberto, Fernando Lanas, and Luis A. Salazar. 2022. [Long Non-Coding RNAs Might Regulate Phenotypic Switch of Vascular Smooth Muscle Cells Acting as ceRNA: Implications for In-Stent Restenosis](https://www.mdpi.com/1422-0067/23/6/3074/htm), International Journal of Molecular Sciences 23, no. 6: 3074. https://doi.org/10.3390/ijms23063074
