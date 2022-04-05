@@ -34,5 +34,9 @@ If you set a point roi in the image, the distances will be calculated relative t
 
 # Results
 
+![table_part01.png](https://dev.mri.cnrs.fr/attachments/download/2576/table_part01.png)
+![table02.png](https://dev.mri.cnrs.fr/attachments/download/2580/table02.png)
+
+
 
  
