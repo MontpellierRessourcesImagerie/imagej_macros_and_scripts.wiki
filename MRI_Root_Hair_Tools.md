@@ -1,7 +1,7 @@
 The tool allows to measure the diameter of the root and the density of the root hair. Example images can be found [here](http://dev.mri.cnrs.fr/attachments/download/1837/inC2.tif) and [here](http://dev.mri.cnrs.fr/attachments/download/1838/1-Z.tif). 
 
-Use 3, 350, 1000, unselected, unselected, "IsoData", unselected as options for the first example image.
-Use 50, 350, 50000, unselected, unselected, "IsoData", unselected as options for the second example image.
+Use 30, 350, 10000, unselected, unselected, "IsoData", unselected as options for the first example image.
+Use 5, 500, 500, unselected, unselected, "IsoData", unselected as options for the second example image.
 
 You can find the source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/mri_root_hair_tool)
 
