@@ -17,3 +17,7 @@ Click the button and select the input folder. The input folder must contain pair
 # Restrictions 
 
 The tool only exports rectangular regions.
+
+# Publications using the tool
+
+1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
