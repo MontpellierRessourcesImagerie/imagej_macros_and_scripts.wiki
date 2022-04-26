@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
+
 1. Kobayashi, H. et al. [The Balance of Stromal BMP Signaling Mediated by GREM1 and ISLR Drives Colorectal Carcinogenesis](https://booksc.eu/book/84749179/7bfa5e). Gastroenterology 160, 1224-1239.e30 (2021).
 
 1. Tarasenko, N. et al. (2021) [Valproic Acid Prodrug Affects Selective Markers, Augments Doxorubicin Anticancer Activity and Attenuates Its Toxicity in a Murine Model of Aggressive Breast Cancer](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjatbXHrM_0AhVSzRoKHXeiCec4FBAWegQIBxAB&url=https%3A%2F%2Fwww.mdpi.com%2F1424-8247%2F14%2F12%2F1244%2Fpdf&usg=AOvVaw3FQlxwuQnOttizazw4Til7), Pharmaceuticals, 14(12), p. 1244. doi:10.3390/ph14121244.
