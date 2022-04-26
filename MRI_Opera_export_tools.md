@@ -24,7 +24,7 @@ Press the ``Set index-file``-button and select the folder containing the images 
 
 ***
 
-<strong><strong>The path must not contain special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
+<strong><strong>The path must not contain space or special characters such as accents. If necessary rename folders before selecting the index-file!</strong></strong>
 
 ***
 
@@ -103,6 +103,8 @@ Max intensity projection of mosaics will be in the ``projectionMosaic`` folder
 RGB of max intensity projections of mosaics  will be in the ``projectionMosaicRGB`` folder
 
 Single channel of max intensity projections of mosaics  will be in the ``projectionMosaicChannel`` folder
+
+An options file will also be written ``(YYYY-MM-DD_HH_MM_SS_options.txt)`` it contains the informations about your execution.
 
 # Literature
 
