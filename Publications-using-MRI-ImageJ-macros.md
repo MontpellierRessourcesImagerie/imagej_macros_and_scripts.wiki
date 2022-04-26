@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Gasmi, I., Machou, C., Rodrigues, A., Brouillet, A., Nguyen, T.C., Rousseau, B., Guillot, A., Rodriguez, C., Demontant, V., Ait-Ahmed, Y., Calderaro, J., Luciani, A., Pawlotsky, J.-M., Lafdil, F., 2022. [Interleukin-17 programs liver progenitor cell transformation into cancer stem cells through mir-122 downregulation with increased risk of primary liver cancer initiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935237/). Int. J. Biol. Sci. 18, 1944–1960. https://doi.org/10.7150/ijbs.70408
+
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Vidal, J., de Hollanda, A., 2022. [Biological Determinants of Metabolic Syndrome in Visceral and Subcutaneous Adipose Tissue from Severely Obese Women](https://www.mdpi.com/1422-0067/23/4/2394/htm). IJMS 23, 2394. https://doi.org/10.3390/ijms23042394
 
 1. El Alaoui, F., Casuso, I., Sanchez-Fuentes, D., Arpin-Andre, C., Rathar, R., **Baecker, V.**, Castro, A., Lorca, T., Viaud, J., Vassilopoulos, S., Carretero-Genevrier, A., Picas, L., 2022. [Structural organization and dynamics of FCHo2 docking on membranes](https://elifesciences.org/articles/73156). eLife 11, e73156. https://doi.org/10.7554/eLife.73156
