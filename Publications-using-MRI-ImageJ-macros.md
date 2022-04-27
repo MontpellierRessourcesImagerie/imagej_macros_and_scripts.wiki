@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Boissière‑Michot, F., Mollevi, C., *Baecker, V.*, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
+1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
 1. Hurth, Z., Faber, M.-L., Gendrisch, F., Holzer, M., Haarhaus, B., Cawelius, A., Schwabe, K., Schempp, C.M., Wölfle, U., 2022. [The Anti-Inflammatory Effect of Humulus lupulus Extract In Vivo Depends on the Galenic System of the Topical Formulation](https://www.mdpi.com/1424-8247/15/3/350). Pharmaceuticals 15, 350. https://doi.org/10.3390/ph15030350
 
