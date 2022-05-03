@@ -138,6 +138,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
+1. Monte, F.A., Melo, P.S., Alves, A., Oliveira Junior, J.V., Alencar, G., Soares, F.C., 2020. [Avaliação do ângulo de Southwick em duzentos quadris de crianças e adolescentes assintomáticos](https://www.scielo.br/j/rbort/a/PTfsfkwhDGxFzp6S7s6SP5N/?lang=en). Rev Bras Ortop (Sao Paulo) 55, 360–366. https://doi.org/10.1055/s-0040-1701289
+
 1. Suchyta, M., Gibreel, W., Bakri, K., Amer, H., Mardini, S., 2020. [Transplanted fat adapts to the environment of the recipient: An animal study using a murine model to investigate the suitability of recipient obesity mismatch in face transplantation](https://www.sciencedirect.com/science/article/abs/pii/S1748681519303006). Journal of Plastic, Reconstructive & Aesthetic Surgery 73, 176–183. https://doi.org/10.1016/j.bjps.2019.06.021
 
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
