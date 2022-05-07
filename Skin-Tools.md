@@ -87,6 +87,10 @@ A subfolder *control* is created in the input folder. It contains copies of the 
 
 ![control-image.png](https://dev.mri.cnrs.fr/attachments/download/652/control-image.png)
 
+## History
+
+* 07.05.2022 - Removed the source code files from the ``Roi Converter Tools``. ImageJ tries to compile them which leads to lines going beyond the lower border, if the compiler is not available.
+
 ## Publications using the tool
 
 1. Ngnintedem, A., Gitau Gich, M., Maina Kagi, J., Keambou Ti, C., 2021. [Apparent Digestibility and Gut Integrity of Chicken Fed a Diet Supplemented with African Safou (Dacryodes edulis)](https://scialert.net/fulltext/?doi=ijps.2021.13.26&org=11#98815_con). International J. of Poultry Science 20, 13–26. https://doi.org/10.3923/ijps.2021.13.26
