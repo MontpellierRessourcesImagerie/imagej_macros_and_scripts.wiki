@@ -100,6 +100,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Tidu, F. et al. (2021) [NFAT signaling in human mesenchymal stromal cells affects extracellular matrix remodeling and antifungal immune responses](https://pubmed.ncbi.nlm.nih.gov/34195564/), iScience, 24(6), p. 102683. doi:10.1016/j.isci.2021.102683.
 
+1. Slavoff, S., Cao, X., Khitun, A., Harold, C., Bryant, C., Zheng, S.-J., Baserga, S., 2021. [Nascent alt-protein chemoproteomics reveals a repressor of ribosome biogenesis (preprint)](https://www.researchsquare.com/article/rs-871945/v1). In Review. https://doi.org/10.21203/rs.3.rs-871945/v1
+
 1. Tan, Y., and Song, J. (2021). [Independent and Synergistic Modulations of Viscoelasticity and Stiffness of Dynamically Cross-Linked Cell-Encapsulating ClickGels by Covalently Tethered Polymer Brushes](https://pubs.acs.org/doi/pdf/10.1021/acs.biomac.1c00477). Biomacromolecules 22, 3408–3415.
 
 1. Lo Cascio, C., McNamara, J.B., Melendez, E.L., Lewis, E.M., Dufault, M.E., Sanai, N., Plaisier, C.L., and Mehta, S. (2021). [Nonredundant, isoform-specific roles of HDAC1 in glioma stem cells](https://insight.jci.org/articles/view/149232/version/1/pdf/render.pdf). JCI Insight 6, e149232.
