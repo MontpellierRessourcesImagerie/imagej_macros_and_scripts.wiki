@@ -52,6 +52,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Haas, M., Lenz, T., Kadletz-Wanke, L., Heiduschka, G., Jank, B.J., 2022. [The radiosensitizing effect of β-Thujaplicin, a tropolone derivative inducing S-phase cell cycle arrest, in head and neck squamous cell carcinoma-derived cell lines](https://link.springer.com/article/10.1007/s10637-022-01229-3). Invest New Drugs. https://doi.org/10.1007/s10637-022-01229-3
+
 1. Segelle, A., Núñez-Álvarez, Y., Oldfield, A.J., Webb, K.M., Voigt, P., Luco, R.F., 2022. [Histone marks regulate the epithelial-to-mesenchymal transition via alternative splicing](https://www.cell.com/cell-reports/fulltext/S2211-1247(22)00076-6?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2211124722000766%3Fshowall%3Dtrue). Cell Reports 38, 110357. https://doi.org/10.1016/j.celrep.2022.110357
 
 1. Arencibia, Alberto, Fernando Lanas, and Luis A. Salazar. 2022. [Long Non-Coding RNAs Might Regulate Phenotypic Switch of Vascular Smooth Muscle Cells Acting as ceRNA: Implications for In-Stent Restenosis](https://www.mdpi.com/1422-0067/23/6/3074/htm), International Journal of Molecular Sciences 23, no. 6: 3074. https://doi.org/10.3390/ijms23063074
