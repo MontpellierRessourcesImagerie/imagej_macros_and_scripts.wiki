@@ -13,6 +13,9 @@
 * [BIAFLOWS - A Bio Image Analysis workflows benchmarking platform](https://biaflows.neubias.org/#/)
 * [BIAFLOWS Sandbox](https://biaflows-sandbox.neubias.org/#/)
 
+## Online resources
+* [Introduction to Bioimage Analysis](https://bioimagebook.github.io/README.html)
+
 ## Moocs and Videos
 * [Image Processing and Analysis for Life Scientists (EPFL)](https://www.edx.org/course/image-processing-and-analysis-for-life-scientists)
 * [The Life Cycle of an Image Data Set](https://www.ibiology.org/online-biology-courses/bioimage-analysis-course/)
