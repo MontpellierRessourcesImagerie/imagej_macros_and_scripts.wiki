@@ -80,6 +80,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kaur, N., Ruiz-Velasco, A., Raja, R., Howell, G., Miller, J.M., Abouleisa, R.R.E., Ou, Q., Mace, K., Hille, S.S., Frey, N., Binder, P., Smith, C.P., Fachim, H., Soran, H., Swanton, E., Mohamed, T.M.A., Müller, O.J., Wang, X., Chernoff, J., Cartwright, E.J., Liu, W., 2022. [Paracrine signal emanating from stressed cardiomyocytes aggravates inflammatory microenvironment in diabetic cardiomyopathy](https://www.sciencedirect.com/science/article/pii/S2589004222002437). iScience 25, 103973. https://doi.org/10.1016/j.isci.2022.103973
 
+1. Kadiri, M., Charbonneau, M., Lalanne, C., Harper, K., Balg, F., Marotta, A., Dubois, C.M., 2021. [14-3-3η Promotes Invadosome Formation via the FOXO3–Snail Axis in Rheumatoid Arthritis Fibroblast-like Synoviocytes](https://www.proquest.com/docview/2618239347). IJMS 23, 123. https://doi.org/10.3390/ijms23010123
+
 1. Hsu, C. G., Fazal, F., Rahman, A., Berk, B. C. & Yan, C. [Phosphodiesterase 10A Is a Key Mediator of Lung Inflammation](https://www.scinapse.io/papers/3169835148). J.I. 206, 3010–3020 (2021).
 
 1. Payapilly, A. et al. [TIAM1-RAC1 promote small-cell lung cancer cell survival through antagonizing Nur77-induced BCL2 conformational change](https://www.sciencedirect.com/science/article/pii/S2211124721014583). Cell Reports 37, 109979 (2021).
