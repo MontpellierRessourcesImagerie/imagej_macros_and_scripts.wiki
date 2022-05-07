@@ -4,7 +4,7 @@ An example image can be found [here](http://dev.mri.cnrs.fr/attachments/258/test
 
 ## Getting started
 
-Install the "Macro_IO_Settings plugin". Download the file [iosettings.zip](http://dev.mri.cnrs.fr/attachments/download/1788/iosettings.zip) and unzip the archive file in the plugins folder of your ImageJ installation. Install the Roi-Converter plugin from the [Roi Converter Tools](https://dev.mri.cnrs.fr/projects/imagej-macros/wiki/Roi_Converter_Tools). Drag the link [MRI_Skin_Tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/mri-skin-tools/MRI_Skin_Tools.ijm) to the ImageJ launcher window, save it under ``macros/toolsets`` in the ImageJ installation and restart ImageJ.
+Install the "Macro_IO_Settings plugin". Download the file [iosettings.zip](http://dev.mri.cnrs.fr/attachments/download/1788/iosettings.zip) and unzip the archive file in the plugins folder of your ImageJ installation. Install the Roi-Converter plugin from the [Roi Converter Tools](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/releases/download/v1.2/RoiConverter.zip). Drag the link [MRI_Skin_Tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/mri-skin-tools/MRI_Skin_Tools.ijm) to the ImageJ launcher window, save it under ``macros/toolsets`` in the ImageJ installation and restart ImageJ.
 
 
 Select the "MRI Skin Tools" toolset from the >> button of the ImageJ launcher.  
