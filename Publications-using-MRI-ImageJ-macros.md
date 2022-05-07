@@ -22,6 +22,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Marzo, T. et al. (2022) [Oxaliplatin inhibits angiogenin proliferative and cell migration effects in prostate cancer cells](https://www.sciencedirect.com/science/article/pii/S0162013421003044?via%3Dihub), Journal of Inorganic Biochemistry, 226, p. 111657. doi:10.1016/j.jinorgbio.2021.111657.
 
+1. Kadiri, M., Charbonneau, M., Lalanne, C., Harper, K., Balg, F., Marotta, A., Dubois, C.M., 2021. [14-3-3η Promotes Invadosome Formation via the FOXO3–Snail Axis in Rheumatoid Arthritis Fibroblast-like Synoviocytes](https://www.proquest.com/docview/2618239347). IJMS 23, 123. https://doi.org/10.3390/ijms23010123
+
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
 1. Abuwarwar, M.H., Baker, A.T., Harding, J., Payne, N.L., Nagy, A., Knoblich, K., Fletcher, A.L., 2021. [In Vitro Suppression of T Cell Proliferation Is a Conserved Function of Primary and Immortalized Human Cancer-Associated Fibroblasts](https://www.mdpi.com/1422-0067/22/4/1827/htm). IJMS 22, 1827. https://doi.org/10.3390/ijms22041827
