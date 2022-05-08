@@ -30,12 +30,15 @@ By right-clicking on the *m* button you can open the options dialog.
 
 * In ImageJ, select _Analyze>Set Measurements_ to select the features you want to measure. You should at least select _area_ and _Display_ _label_.
 * It can happen that the result at one time-point consists of more then one area. You can recognize it because they have the same number in the column _slice_ of the results table. To get the total area for one time-point you need to add all the surfaces measured for that time-point
-* Make sure that the option *Black background* is set in dialog accesible via the menu Process>Binary>options.... Without this option the tool will not work correctly.
 
 ## Results
 
 ![wound-healing-res01.png](http://dev.mri.cnrs.fr/attachments/download/324/wound-healing-res01.png) ![wound-healing-res02.png](http://dev.mri.cnrs.fr/attachments/download/325/wound-healing-res02.png) 
 ![wound-healing-res03.png](http://dev.mri.cnrs.fr/attachments/download/326/wound-healing-res03.png)
+
+## History
+
+* 09.05.2022 Refactored and fixed the border problem. The tool should now be independent from ImageJ's global settings and the gap now goes to the border of the image instead of stopping at a distance depending on the number of iterations of the morphological ``close``-operation.
 
 ## See also
 
