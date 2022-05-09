@@ -100,6 +100,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Svanström, A., Rosendahl, J., Salerno, S., Leiva, M.C., Gregersson, P., Berglin, M., Bogestål, Y., Lausmaa, J., Oko, A., Chinga-Carrasco, G., et al. (2021). [Optimized alginate-based 3D printed scaffolds as a model of patient derived breast cancer microenvironments in drug discovery](https://iopscience.iop.org/article/10.1088/1748-605X/ac0451/meta). Biomed. Mater. 16, 045046.
 
+1. Messner, C.J., Schmidt, S., Özkul, D., Gaiser, C., Terracciano, L., Krähenbühl, S., Suter-Dick, L., 2021. [Identification of miR-199a-5p, miR-214-3p and miR-99b-5p as Fibrosis-Specific Extracellular Biomarkers and Promoters of HSC Activation](https://www.mdpi.com/1422-0067/22/18/9799/htm). IJMS 22, 9799. https://doi.org/10.3390/ijms22189799
+
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration
  through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
