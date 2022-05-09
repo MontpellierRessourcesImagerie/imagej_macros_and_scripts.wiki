@@ -124,6 +124,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Hundsberger, H., Stierschneider, A., Sarne, V., Ripper, D., Schimon, J., Weitzenböck, H.P., Schild, D., Jacobi, N., Eger, A., Atzler, J., et al. (2021). [Concentration-Dependent Pro- and Antitumor Activities of Quercetin in Human Melanoma Spheroids: Comparative Analysis of 2D and 3D Cell Culture Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866537/). Molecules 26, 717.
 
+1. Messner, C.J., Schmidt, S., Özkul, D., Gaiser, C., Terracciano, L., Krähenbühl, S., Suter-Dick, L., 2021. [Identification of miR-199a-5p, miR-214-3p and miR-99b-5p as Fibrosis-Specific Extracellular Biomarkers and Promoters of HSC Activation](https://www.mdpi.com/1422-0067/22/18/9799/htm). IJMS 22, 9799. https://doi.org/10.3390/ijms22189799
+
 1. Dill, T.L., Carroll, A., Pinheiro, A., Gao, J., and Naya, F.J. (2021). [The long noncoding RNA Meg3 regulates myoblast plasticity and muscle regeneration through epithelial-mesenchymal transition](https://pubmed.ncbi.nlm.nih.gov/33298462/). Development 148, dev194027.
 
 1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 640972.
