@@ -9,7 +9,7 @@ You must have the [ilastik4ij](https://github.com/ilastik/ilastik4ij#installatio
 
 ![toolbar.png](https://dev.mri.cnrs.fr/attachments/download/2602/toolbar.png)
 
-Before using the toolset, please configure the ``ilastik4ij``-plugin. Run ``Plugins>ilastik>configure ilastik executable location`` and set the path to your ilastik-executable. 
+Before using the toolset, please configure the ``ilastik4ij``-plugin. Run ``Plugins>ilastik>configure ilastik executable location`` and set the path to your ilastik-executable. It might also be useful to download the lookup-table [Random.lut](https://dev.mri.cnrs.fr/attachments/download/2610/Random.lut) into the ``luts``-folder of your FIJI installation.
 
   * the first button opens this help page
   * ``n``-button: segment the nuclei in the active image
@@ -60,4 +60,21 @@ The neurites are segmented using a pretrained ilastik-classifier. The execution 
     <dt>classifier</dt>
     <dd>The trained ilastik classifier. The training images must available at the relative paths stored in the classifier</dd>
  </dl>
+
+## Calculate distances options
+
+First nuclei not on a neurite and neurites containing no nuclei are removed. Then the tool calculates the [Geodesic Distance Map](https://imagej.net/plugins/morpholibj#geodesic-distance-transform) using [MorphoLibJ](https://imagej.net/plugins/morpholibj). The masks of the nuclei are dilated and used as the marker image for the Geodesic Distance Map.
+
+![calculate_distances_options.png](https://dev.mri.cnrs.fr/attachments/download/2611/calculate_distances_options.png)
+
+<dl>
+<dt>nuclei channel</dt>
+<dd>The part of the name that identifies the file as the channel containing the nuclei (for example 405, DAPI, ...) </dd>
+<dt>neurite channel</dt>
+<dd>The part of the name that identifies the file as the channel containing the neurites (for example 640, Cy5, ...) </dd>
+<dt>FISH channel</dt>
+<dd>The part of the name that identifies the file as the channel containing the FISH spots (for example 488, Alexa, ...) </dd>
+<dt>Number of dilates on nuclei mask</dt>
+<dd>The number of times the dilate operation is run on the nuclei mask so that nuclei belonging to the same soma become connected</dd>
+</dl>
 
