@@ -24,3 +24,40 @@ Before using the toolset, please configure the ``ilastik4ij``-plugin. Run ``Plug
   * ``bd``-button: batch calculate the distances and the neurite labelling
   * ``bf``-button: batch detect the FISH spots and measure the label and the distance to the soma
   * ``b``-button: run all the batch steps after having segmented the neurites with ilastik, i.e. ``bn``, ``bs``, ``bd`` and ``bf``. 
+
+# Options
+
+## Segment nuclei options
+
+Nuclei are segmented by applying a Gaussian blur filter, followed by an auto-threshold. The particle analyzer is then used to create rois.
+ 
+Right-click the n-button to open the options-dialog:
+
+![segment_nuclei_options.png](https://dev.mri.cnrs.fr/attachments/download/2609/segment_nuclei_options.png)
+
+ <dl>
+  <dt>sigma of Gaussian blur</dt>
+  <dd>The sigma of the Gaussian blur filter. Select a sigma that just makes the inner structures of the nuclei disappear.</dd>
+  <dt>Thresholding method</dt>
+  <dd>The auto-thresholding method used to segment the nuclei</dd>
+ </dl>
+
+## Segment neurites options
+
+The neurites are segmented using a pretrained ilastik-classifier. The execution of this operation may be long. It might be preferable to use ilastik directly for the neurite segmentation. You can use the provided ilastik classifier or create your own.
+
+![segment_neurites_options.png](https://dev.mri.cnrs.fr/attachments/download/2607/segment_neurites_options.png)
+
+ <dl>
+  <dt>equalize histogram</dt>
+  <dd>If selected a histogram equalization is run on the image before the classifier is applied. The equalization should be used consistently between training and application</dd>
+  <dt>/exported_data</dt>
+   <dd>The dataset within the h5-file to be used</dd>
+   <dt>axis order</dt>
+    <dd>The meaning of the different dimensions of the dataset.</dd>
+    <dt>classifier folder</dt>
+    <dd>The path  to the folder containing the classifier (ilp-file)</dd>
+    <dt>classifier</dt>
+    <dd>The trained ilastik classifier. The training images must available at the relative paths stored in the classifier</dd>
+ </dl>
+
