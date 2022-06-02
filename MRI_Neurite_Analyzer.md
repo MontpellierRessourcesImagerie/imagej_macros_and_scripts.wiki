@@ -11,6 +11,7 @@ You must have the [ilastik4ij](https://github.com/ilastik/ilastik4ij#installatio
 
 Before using the toolset, please configure the ``ilastik4ij``-plugin. Run ``Plugins>ilastik>configure ilastik executable location`` and set the path to your ilastik-executable. 
 
+  * the first button opens this help page
   * ``n``-button: segment the nuclei in the active image
   * ``s``-button: segment the neurites in the active image (this might take a while)
   * ``d``-button: calculate for each point on a neurite, the length of the shortest path along the neurites to the closest soma
