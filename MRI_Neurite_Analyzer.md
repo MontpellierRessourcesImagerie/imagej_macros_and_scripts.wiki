@@ -103,3 +103,10 @@ From the dilated nuclei mask a labelled mask is created. In the neurite mask the
 
 # Measure FISH signal on neurites
 
+The spots are detected by applying a LOG-filter with the given scale and then finding minima.
+ 
+## Options
+
+![measure_FISH_options.png](https://dev.mri.cnrs.fr/attachments/download/2616/measure_FISH_options.png)
+
+
