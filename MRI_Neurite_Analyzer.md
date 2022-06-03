@@ -5,7 +5,7 @@ The toolset helps to segment neurites, measure the distances on the neurites to 
 
 # Getting Started
 
-You must have the [ilastik4ij](https://github.com/ilastik/ilastik4ij#installation)-plugin, [morpholibj](https://imagej.net/plugins/morpholibj#installation) and the [Neurite_Labelling_IJ_Plugin](https://github.com/MontpellierRessourcesImagerie/Neurite_Labelling_IJ_Plugin#installation) installed. Save the toolset [neurite_analyzer.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/neurite_analyzer/neurite_analyzer.ijm) into the ``macros/toolsets``-folder of your FIJI installation. Download and unzip the [ilastik classifier and the training images](https://dev.mri.cnrs.fr/attachments/download/2604/neurite_segmentation_ilp.zip). Unzip the archive in the ``macros/toolbars``-folder. Select ``neurite_analyzer`` from the `>>`-button:
+You must have the [ilastik4ij](https://github.com/ilastik/ilastik4ij#installation)-plugin, [morpholibj](https://imagej.net/plugins/morpholibj#installation), [FeatureJ](https://imagej.net/libs/imagescience) and the [Neurite_Labelling_IJ_Plugin](https://github.com/MontpellierRessourcesImagerie/Neurite_Labelling_IJ_Plugin#installation) installed. Save the toolset [neurite_analyzer.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/neurite_analyzer/neurite_analyzer.ijm) into the ``macros/toolsets``-folder of your FIJI installation. Download and unzip the [ilastik classifier and the training images](https://dev.mri.cnrs.fr/attachments/download/2604/neurite_segmentation_ilp.zip). Unzip the archive in the ``macros/toolbars``-folder. Select ``neurite_analyzer`` from the `>>`-button:
 
 ![toolbar.png](https://dev.mri.cnrs.fr/attachments/download/2602/toolbar.png)
 
@@ -86,7 +86,7 @@ First, nuclei not on a neurite and neurites containing no nuclei are removed. Th
 <dd>The number of times the dilate operation is run on the nuclei mask so that nuclei belonging to the same soma become connected</dd>
 </dl>
 
-# Label neurites option
+# Label neurites
 
 <img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2615/labelled_neurites2.png">
 
@@ -100,3 +100,6 @@ From the dilated nuclei mask a labelled mask is created. In the neurite mask the
 <dt>connectivity</dt>
 <dd>The connectivity used for the connected components labeling </dd>
 </dl>
+
+# Measure FISH signal on neurites
+
