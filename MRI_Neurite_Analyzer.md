@@ -127,4 +127,10 @@ For comparison, here the distribution of the distances to the nearest soma for a
 
 ![distdistribution.png](https://dev.mri.cnrs.fr/attachments/download/2620/distdistribution.png)
 
+# Batch processing
 
+Batch-export the images as h5-files using the ``h5``-button. Use Ilastik to batch-segment the neurites and save each mask in the folder of the input image. Press the ``b``-button to batch-execute the remaining steps:
+ * batch-nuclei-segmentation (bn) - saves the rois of the nuclei on the nuclei images
+ * batch-mask-to-selection (bs) - converts the segmentation masks from Ilastik to ImageJ rois
+ * batch-calculate-distances (bd) - creates a hyperstack containing the nuclei and the neurite image and the distances and neurite-ID results
+ * batch-measure FISH signal (bf) - detects the FISH spots and saves a csv-file for each image, containing the coordinates, distances and ids
