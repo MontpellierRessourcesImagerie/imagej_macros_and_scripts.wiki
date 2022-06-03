@@ -25,12 +25,12 @@ Before using the toolset, please configure the ``ilastik4ij``-plugin. Run ``Plug
   * ``bf``-button: batch detect the FISH spots and measure the label and the distance to the soma
   * ``b``-button: run all the batch steps after having segmented the neurites with ilastik, i.e. ``bn``, ``bs``, ``bd`` and ``bf``. 
 
-# Options
-
-## Segment nuclei options
+# Segment nuclei
 
 <img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2614/segmented_nuclei.png">
 Nuclei are segmented by applying a Gaussian blur filter, followed by an auto-threshold. The particle analyzer is then used to create rois.
+
+# Options
 
 Right-click the n-button to open the options-dialog:
 
@@ -43,10 +43,12 @@ Right-click the n-button to open the options-dialog:
   <dd>The auto-thresholding method used to segment the nuclei</dd>
  </dl>
 
-## Segment neurites options
+# Segment neurites
 
 <img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2612/segmented_neurites.png">
 The neurites are segmented using a pretrained ilastik-classifier. The execution of this operation may be long. It might be preferable to use ilastik directly for the neurite segmentation. You can use the provided ilastik classifier or create your own.
+
+## Options
 
 ![segment_neurites_options.png](https://dev.mri.cnrs.fr/attachments/download/2607/segment_neurites_options.png)
 
@@ -63,11 +65,13 @@ The neurites are segmented using a pretrained ilastik-classifier. The execution 
     <dd>The trained ilastik classifier. The training images must available at the relative paths stored in the classifier</dd>
  </dl>
 
-## Calculate distances options
+## Calculate distances
 
 <img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2613/distances.png">
 
 First, nuclei not on a neurite and neurites containing no nuclei are removed. Then, the tool calculates the [Geodesic Distance Map](https://imagej.net/plugins/morpholibj#geodesic-distance-transform) using [MorphoLibJ](https://imagej.net/plugins/morpholibj). The masks of the nuclei are dilated and used as the marker image for the Geodesic Distance Map.
+
+## Options
 
 ![calculate_distances_options.png](https://dev.mri.cnrs.fr/attachments/download/2611/calculate_distances_options.png)
 
@@ -82,11 +86,13 @@ First, nuclei not on a neurite and neurites containing no nuclei are removed. Th
 <dd>The number of times the dilate operation is run on the nuclei mask so that nuclei belonging to the same soma become connected</dd>
 </dl>
 
-## Label neurites options
+# Label neurites option
 
 <img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2615/labelled_neurites2.png">
 
 From the dilated nuclei mask a labelled mask is created. In the neurite mask the value 255 is changed to 65535 and the two images are combined. The [Neurite_Labelling_IJ_Plugin](https://github.com/MontpellierRessourcesImagerie/Neurite_Labelling_IJ_Plugin#installation) is used to label the neurites with the label of the closest soma following a path on the neurites.
+
+# Options
 
 ![label_neurites_options.png](https://dev.mri.cnrs.fr/attachments/download/2608/label_neurites_options.png)
 
