@@ -92,7 +92,7 @@ First, nuclei not on a neurite and neurites containing no nuclei are removed. Th
 
 From the dilated nuclei mask a labelled mask is created. In the neurite mask the value 255 is changed to 65535 and the two images are combined. The [Neurite_Labelling_IJ_Plugin](https://github.com/MontpellierRessourcesImagerie/Neurite_Labelling_IJ_Plugin#installation) is used to label the neurites with the label of the closest soma following a path on the neurites.
 
-# Options
+## Options
 
 ![label_neurites_options.png](https://dev.mri.cnrs.fr/attachments/download/2608/label_neurites_options.png)
 
@@ -103,10 +103,28 @@ From the dilated nuclei mask a labelled mask is created. In the neurite mask the
 
 # Measure FISH signal on neurites
 
-The spots are detected by applying a LOG-filter with the given scale and then finding minima.
+<img align="left" src="https://dev.mri.cnrs.fr/attachments/download/2618/FISH_spots.png">
+
+The spots are detected by applying a LOG-filter with the given scale and then finding minima. 
  
 ## Options
 
 ![measure_FISH_options.png](https://dev.mri.cnrs.fr/attachments/download/2616/measure_FISH_options.png)
+
+<dl>
+<dt>scale</dt><dd>The sigma of the Gaussian used in the LoG filter</dd>
+<dt>proeminence</dt><dd>The maximum must at least stand out by this value from the surroundings to be taken into account</dd>
+</dl>
+
+# Results
+
+For each FISH-spot the distance along the neurites to the nearest soma and the ID of neurite are reported.
+
+![results.png](https://dev.mri.cnrs.fr/attachments/download/2617/results.png)
+![disttosomadist.png](https://dev.mri.cnrs.fr/attachments/download/2619/disttosomadist.png)
+
+For comparison, here the distribution of the distances to the nearest soma for all points on neurites:
+
+![distdistribution.png](https://dev.mri.cnrs.fr/attachments/download/2620/distdistribution.png)
 
 
