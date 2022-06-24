@@ -189,6 +189,7 @@ from the macro-editor.
 
 # History
 
+- 24.06.2022 - the tool now converts the LoG-image to 16-bit before running the 3D maxima finder, otherwise the noise parameter does not seem to work correctly and less nuclei are detected
 - 23.02.2022 - fixed a number of incompatibilities with newer ImageJ versions, tested with 1.53o
 
 # Literature
