@@ -4,7 +4,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
-1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. https://doi.org/10.1126/sciadv.eabn3509.
+1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
 
 1. Haas, M., Lenz, T., Kadletz-Wanke, L., Heiduschka, G., Jank, B.J., 2022. [The radiosensitizing effect of β-Thujaplicin, a tropolone derivative inducing S-phase cell cycle arrest, in head and neck squamous cell carcinoma-derived cell lines](https://link.springer.com/article/10.1007/s10637-022-01229-3). Invest New Drugs. https://doi.org/10.1007/s10637-022-01229-3
 
