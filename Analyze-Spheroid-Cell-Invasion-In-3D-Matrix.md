@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
+
 1. Hundsberger, H., Stierschneider, A., Sarne, V., Ripper, D., Schimon, J., Weitzenböck, H.P., Schild, D., Jacobi, N., Eger, A., Atzler, J., et al. (2021). [Concentration-Dependent Pro- and Antitumor Activities of Quercetin in Human Melanoma Spheroids: Comparative Analysis of 2D and 3D Cell Culture Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866537/). Molecules 26, 717.
 
 1. Nousi, A., Søgaard, M.T., and Jauffred, L. (2020). [Single-cell tracking reveals super-spreading cells with high persistence in invasive brain cancer](https://www.biorxiv.org/content/10.1101/2020.10.06.327676v1) (Biophysics).
