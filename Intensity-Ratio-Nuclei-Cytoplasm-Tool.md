@@ -34,13 +34,16 @@ Open an image and press the *s*-button. The corresponding second channel will be
 
 A right click on the *s*-button (or the *b*-button) opens the options-dialog:
 
-![intensity-ratio-options.png](http://dev.mri.cnrs.fr/attachments/download/1452/intensity-ratio-options.png)
+![intensity-ratio-options.png](https://dev.mri.cnrs.fr/attachments/download/2630/intensity-ratio-options2.png)
 
 * *nuclei channel* - name of the staining for the nuclei channel (must be part of the filename)
 * *cytoplasm channel* - name of the staining of the cytoplasm channel (must be part of the filename and the rest of the filename must be the same as for the nuclei image).
 * *max. % saturation* - maximal percentage of saturated pixels allowed for the image to be taken into account
 * *thresholding method* - the thresholding method used to segment the nuclei
 * *min. nucleus area* - when selecting the nuclei, objects smaller than the min. area will not be taken into account 
+* *use Gaussian-blur filter on nuclei image* - if selected a Gaussian-blur filter is applied to the nuclei image, before the nuclei are segmented
+* *sigma of filter* - the sigma of the Gaussian-blur filter
+* *remove scale* - if selected the spatial calibration of the image (if any) is removed, so that the area measurements are in pixel.
 
 # Intensity ratio batch
 
