@@ -1,7 +1,6 @@
 The tool allows you to draw the path of a dendrite, manually select the spines and count the number of spines in each group.
 
-![count_spines_on_dendrite_large.png](https://dev.mri.cnrs.fr/attachments/download/2633/count_spines_on_dendrite_large.png)
-![count_spines_on_dendrite_zoom.png](https://dev.mri.cnrs.fr/attachments/download/2632/count_spines_on_dendrite_zoom.png)
+![count_spines_on_dendrite_large.png](https://dev.mri.cnrs.fr/attachments/download/2633/count_spines_on_dendrite_large.png)![count_spines_on_dendrite_zoom.png](https://dev.mri.cnrs.fr/attachments/download/2632/count_spines_on_dendrite_zoom.png)
 
 You can find the source code of the tool [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/leo/toolsets/count_spines_on_dendrite).
 
