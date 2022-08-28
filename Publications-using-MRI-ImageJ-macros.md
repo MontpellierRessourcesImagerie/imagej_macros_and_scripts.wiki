@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Balzer, M.S., Doke, T., Yang, Y.-W., Aldridge, D.L., Hu, H., Mai, H., Mukhi, D., Ma, Z., Shrestha, R., Palmer, M.B., et al. (2022). [Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration]( https://doi.org/10.1038/s41467-022-31772-9). Nat Commun 13, 4018.
 
+1. Kirstein, A. (2022). [Characterization of the radiation response of Glioblastoma cells with different radiosensitivities](https://mediatum.ub.tum.de/download/1621494/1621494.pdf). Dissertation. Technische Universität München.
+
 1. Korona, B., Korona, D., Zhao, W., Wotherspoon, A.C., and Du, M.-Q. (2022). [CCR6 activation links innate immune responses to MALT lymphoma development](https://doi.org/10.3324/haematol.2021.280067). Haematol.
 
 1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
