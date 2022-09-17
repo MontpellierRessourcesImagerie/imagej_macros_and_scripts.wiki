@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
+
 1. Balzer, M.S., Doke, T., Yang, Y.-W., Aldridge, D.L., Hu, H., Mai, H., Mukhi, D., Ma, Z., Shrestha, R., Palmer, M.B., et al. (2022). [Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration]( https://doi.org/10.1038/s41467-022-31772-9). Nat Commun 13, 4018.
 
 1. Kirstein, A. (2022). [Characterization of the radiation response of Glioblastoma cells with different radiosensitivities](https://mediatum.ub.tum.de/download/1621494/1621494.pdf). Dissertation. Technische Universität München.
