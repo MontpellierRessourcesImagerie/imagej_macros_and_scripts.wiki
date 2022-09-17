@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
 
+1. Drljača, J., Popović, A., Bulajić, D., Stilinović, N., Vidičević Novaković, S., Sekulić, S., Milenković, I., Ninković, S., Ljubković, M., and Čapo, I. (2022). [Diazepam diminishes temozolomide efficacy in the treatment of U87 glioblastoma cell line](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9344091/). CNS Neurosci Ther 28, 1447–1457. https://doi.org/10.1111/cns.13889.
+
 1. Balzer, M.S., Doke, T., Yang, Y.-W., Aldridge, D.L., Hu, H., Mai, H., Mukhi, D., Ma, Z., Shrestha, R., Palmer, M.B., et al. (2022). [Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration]( https://doi.org/10.1038/s41467-022-31772-9). Nat Commun 13, 4018.
 
 1. Kirstein, A. (2022). [Characterization of the radiation response of Glioblastoma cells with different radiosensitivities](https://mediatum.ub.tum.de/download/1621494/1621494.pdf). Dissertation. Technische Universität München.
