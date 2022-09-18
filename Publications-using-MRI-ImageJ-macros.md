@@ -508,6 +508,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., **Baecker, V.**, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
+1. Verhoeven, J., Lambrecht, A., Verbrugghe, P., Herijgers, P., and Fourneau, I. (2017). [Remnant Epitope Autoimmunity in Human Abdominal Aortic Aneurysm: A Pilot Study with Elastin Peptides](https://www.annalsofvascularsurgery.com/article/S0890-5096(17)30730-6/fulltext#relatedArticles). Annals of Vascular Surgery 44, 408–413. https://doi.org/10.1016/j.avsg.2017.05.036.
+
 1. Hoyle, N.P., Seinkmane, E., Putker, M., Feeney, K.A., Krogager, T.P., Chesham, J.E., Bray, L.K., Thomas, J.M., Dunn, K., Blaikley, J., et al. (2017). [Circadian actin dynamics drive rhythmic fibroblast mobilization during wound healing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837001/). Sci. Transl. Med. 9, eaal2774.
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unauth#!divAbstract). Nanoscale 9, 11222–11230.
