@@ -628,6 +628,8 @@ Endocrinology 157, 220–232 (2016)
 
 1. Cormier, N., Yeo, A., Fiorentino, E., and Paxson, J. (2015). [Optimization of the Wound Scratch Assay to Detect Changes in Murine Mesenchymal Stromal Cell Migration After Damage by Soluble Cigarette Smoke Extract.](https://www.ncbi.nlm.nih.gov/pubmed/26709527) Journal of Visualized Experiments.
 
+1. Hunter, R.L. (2015). [Variation in Cortical Osteocyte Lacunar Density and Distribution: Implications for Bone Quality Assessment](https://www.google.com/url?q=https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send%3Faccession%3Dosu1430664302%26disposition%3Dinline&sa=U&ved=2ahUKEwjh1Pvmq5_6AhWuxYUKHT5WAYIQFnoECAUQAg&usg=AOvVaw0WTlJmN3p4dD1Zp6ytV0kt). Dissertation. Ohio State University.
+
 1. René Boesten (2015). [Functional analysis of two photosynthesis related genes (ASN2 and PAH2) in the response to high light](http://edepot.wur.nl/389528). WAGENINGEN UNIVERSITY.
 
 1. Leach, D.A., Need, E.F., Toivanen, R., Trotta, A.P., Palenthorpe, H.M., Tamblyn, D.J., Kopsaftis, T., England, G.M., Smith, E., Drew, P.A., et al. (2015). [Stromal androgen receptor regulates the composition of the microenvironment to influence prostate cancer outcome](https://digital.library.adelaide.edu.au/dspace/bitstream/2440/91447/2/hdl_91447.pdf). Oncotarget 6, 16135–16150.
