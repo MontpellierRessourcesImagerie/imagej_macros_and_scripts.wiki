@@ -400,6 +400,9 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Edwige Berthelot. [Etude de l’activation de la transmission du Turnip mosaic virus par pucerons](https://tel.archives-ouvertes.fr/tel-02533857/document). Sciences agricoles. Montpellier SupAgro, 2018. Français. ffNNT : 2018NSAM0039ff. fftel-02533857f
 
+1. Berliocchi, L., Chiappini, C., Adornetto, A., Gentile, D., Cerri, S., Russo, R., Bagetta, G., and Corasaniti, M.T. (2018). [Early LC3 lipidation induced by d -limonene does not rely on mTOR inhibition, ERK activation and ROS production and it is associated with reduced clonogenic capacity of SH-SY5Y neuroblastoma cells](https://zh.booksc.eu/book/68532996/fdfbbd). Phytomedicine 40, 98–105. https://doi.org/10.1016/j.phymed.2018.01.005.
+
+
 1. Whittaker, T.E., 2018. [Investigating exosomes for regenerative medicine: development of purification techniques and novel analytical strategies for assessment of potency](https://spiral.imperial.ac.uk/handle/10044/1/89473). https://doi.org/10.25560/89473
 
 1. Rogers, S., McCloy, R.A., Parker, B.L., Gallego-Ortega, D., Law, A.M.K., Chin, V.T., Conway, J.R.W., Fey, D., Millar, E.K.A., O’Toole, S., et al. (2018). [MASTL overexpression promotes chromosome instability and metastasis in breast cancer](https://www.semanticscholar.org/paper/MASTL-overexpression-promotes-chromosome-and-in-Rogers-McCloy/e2e49096c39f43cd9b0590f072247f2a1e2aeb4a). Oncogene 37, 4518–4533.
