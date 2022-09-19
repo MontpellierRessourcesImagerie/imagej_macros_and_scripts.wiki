@@ -64,8 +64,6 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Other solutions (third party) for the problem
 
-1. Osorio-Conles, Ó., Olbeyra, R., Moizé, V., Ibarzabal, A., Giró, O., Viaplana, J., Jiménez, A., Vidal, J., and de Hollanda, A. (2022). [Positive Effects of a Mediterranean Diet Supplemented with Almonds on Female Adipose Tissue Biology in Severe Obesity](https://www.mdpi.com/2072-6643/14/13/2617/pdf?version=1656061305). Nutrients 14, 2617. https://doi.org/10.3390/nu14132617.
-
 1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610 - A method to measure adipocytes using QuPath's pixel classifiers, check this out, especially if you are working on whole slide images.
 
 1. [Adiposoft](http://imagej.net/Adiposoft)
@@ -75,6 +73,8 @@ In this case the whole image should be filled with adipocytes. The background in
 1. [Adipocyte_QuPath](https://github.com/asm0028/Adipocyte_QuPath) - An ImageJ plugin (qupath is used to send regions of the slide containing tissue to ImageJ). See: Maguire, A.S., Woodie, L.N., Judd, R.L., Martin, D.R., Greene, M.W., and Graff, E.C. (2020). [Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification](https://www.tandfonline.com/doi/full/10.1080/21623945.2020.1823139). Adipocyte 9, 567–575.
 
 # Publications using this tool
+
+1. Osorio-Conles, Ó., Olbeyra, R., Moizé, V., Ibarzabal, A., Giró, O., Viaplana, J., Jiménez, A., Vidal, J., and de Hollanda, A. (2022). [Positive Effects of a Mediterranean Diet Supplemented with Almonds on Female Adipose Tissue Biology in Severe Obesity](https://www.mdpi.com/2072-6643/14/13/2617/pdf?version=1656061305). Nutrients 14, 2617. https://doi.org/10.3390/nu14132617.
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Vidal, J., de Hollanda, A., 2022. [Biological Determinants of Metabolic Syndrome in Visceral and Subcutaneous Adipose Tissue from Severely Obese Women](https://www.mdpi.com/1422-0067/23/4/2394/htm). IJMS 23, 2394. https://doi.org/10.3390/ijms23042394
 
