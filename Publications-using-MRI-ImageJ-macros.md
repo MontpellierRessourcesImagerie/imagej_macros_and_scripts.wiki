@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Osorio-Conles, Ó., Olbeyra, R., Moizé, V., Ibarzabal, A., Giró, O., Viaplana, J., Jiménez, A., Vidal, J., and de Hollanda, A. (2022). [Positive Effects of a Mediterranean Diet Supplemented with Almonds on Female Adipose Tissue Biology in Severe Obesity](https://www.mdpi.com/2072-6643/14/13/2617/pdf?version=1656061305). Nutrients 14, 2617. https://doi.org/10.3390/nu14132617.
+
 1. Noura El Habbal (2022). [Early Life Exposures and Milk Composition Affect Offspring Health](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/172738/elhabbal_1.pdf?sequence=1). Dissertation. University of Michigan.
 
 1. Laubach, K.N., Yan, W., Kong, X., Sun, W., Chen, M., Zhang, J., and Chen, X. (2022). [p73α1, a p73 C-terminal isoform, regulates tumor suppression and the inflammatory response via Notch1](https://www.pnas.org/doi/10.1073/pnas.2123202119). Proc. Natl. Acad. Sci. U.S.A. 119, e2123202119. https://doi.org/10.1073/pnas.2123202119.
