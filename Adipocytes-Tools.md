@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Vidal, J., de Hollanda, A., 2022. [Biological Determinants of Metabolic Syndrome in Visceral and Subcutaneous Adipose Tissue from Severely Obese Women](https://www.mdpi.com/1422-0067/23/4/2394/htm). IJMS 23, 2394. https://doi.org/10.3390/ijms23042394
 
+1. Noura El Habbal (2022). [Early Life Exposures and Milk Composition Affect Offspring Health](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/172738/elhabbal_1.pdf?sequence=1). Dissertation. University of Michigan.
+
 1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610
 
 1. Suchyta, M., Gibreel, W., Bakri, K., Amer, H., Mardini, S., 2020. [Transplanted fat adapts to the environment of the recipient: An animal study using a murine model to investigate the suitability of recipient obesity mismatch in face transplantation](https://www.sciencedirect.com/science/article/abs/pii/S1748681519303006). Journal of Plastic, Reconstructive & Aesthetic Surgery 73, 176–183. https://doi.org/10.1016/j.bjps.2019.06.021
