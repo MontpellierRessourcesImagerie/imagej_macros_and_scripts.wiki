@@ -51,6 +51,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Chaiyadet, S., Tangkawattana, S., Smout, M.J., Ittiprasert, W., Mann, V.H., Deenonpoe, R., Arunsan, P., Loukas, A., Brindley, P.J., and Laha, T. (2022). [Knockout of liver fluke granulin, Ov-grn-1, impedes malignant transformation during chronic infection with Opisthorchis viverrini](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010839). PLoS Pathog 18, e1010839. 10.1371/journal.ppat.1010839.
+
 1. Balzer, M.S., Doke, T., Yang, Y.-W., Aldridge, D.L., Hu, H., Mai, H., Mukhi, D., Ma, Z., Shrestha, R., Palmer, M.B., et al. (2022). [Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration](https://doi.org/10.1038/s41467-022-31772-9). Nat Commun 13, 4018.
 
 1. Gasmi, I., Machou, C., Rodrigues, A., Brouillet, A., Nguyen, T.C., Rousseau, B., Guillot, A., Rodriguez, C., Demontant, V., Ait-Ahmed, Y., Calderaro, J., Luciani, A., Pawlotsky, J.-M., Lafdil, F., 2022. [Interleukin-17 programs liver progenitor cell transformation into cancer stem cells through mir-122 downregulation with increased risk of primary liver cancer initiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935237/). Int. J. Biol. Sci. 18, 1944–1960. https://doi.org/10.7150/ijbs.70408
