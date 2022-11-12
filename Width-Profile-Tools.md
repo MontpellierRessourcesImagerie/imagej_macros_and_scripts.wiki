@@ -37,6 +37,9 @@ Press the install/update-button (cloud with an arrow) to install the tools and r
 * the ``install/update``-button installs the tools or updates them to a different version.
 * the ``images``-menu allows to download an example dataset and to open the images from the dataset.
 
+# Width profile using local thickness
+
+
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
