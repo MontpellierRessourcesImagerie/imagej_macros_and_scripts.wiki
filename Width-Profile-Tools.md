@@ -39,7 +39,18 @@ Press the install/update-button (cloud with an arrow) to install the tools and r
 
 # Width profile using local thickness
 
+The local thickness at a point p in a structure is defined in [2] as the diameter of the largest sphere with that contains the point p and that fits entirely into the structure. In the 2D-case we use a circle instead of the sphere.
+
+![thickness_in_a_point.png](https://dev.mri.cnrs.fr/attachments/download/2660/thickness_in_a_point.png) 
+
+To calculate the local thickness, create a binary mask and press the ``t``-button. 
+
+![thickness_result.png](https://dev.mri.cnrs.fr/attachments/download/2661/thickness_result.png)
+
+
 
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
+
+[2] Hildebrand, T., and Rüegsegger, P. (1997). A new method for the model‐independent assessment of thickness in three‐dimensional images. Journal of Microscopy 185, 67–75. 10.1046/j.1365-2818.1997.1340694.x.
