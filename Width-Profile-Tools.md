@@ -47,10 +47,36 @@ To calculate the local thickness, create a binary mask and press the ``t``-butto
 
 ![thickness_result.png](https://dev.mri.cnrs.fr/attachments/download/2661/thickness_result.png)
 
+If the border is not smooth we get some small thickness values for the bumpy regions. In case they are not wanted, we can suppress them as suggested in [2], if their thickness is smaller than the smallest thickness of the main structure. To do this in practice, set a lower threshold on the 32-bit result image, so that the unwanted values become excluded. Apply the threshold and make sure to answer ``Set to NaN`` in the dialog. This way the unwanted values will be eliminated without changing the remaining values. To measure the corrected thickness values (mean, min, max, ...) use the ``Re-Measure Thickness``-tool from the utilities menu of the toolbar. You can also create a new calibration bar for the 32-result image, using ImageJ's ``Analyze › Tools › Calibration Bar...`` command. Before running the command make sure that the contrast limits a reset with the ``Brightness & Contrast``-adjuster.
 
+![thickness_result_corrected.png](https://dev.mri.cnrs.fr/attachments/download/2662/thickness_result_corrected.png)
+
+We can also create a centerline-roi from the input mask image, transfer it to the thickness image and create a profile plot. You can use the ``Select Centerline``-command from the utilities menu to create a centerline-roi. Select the thickness-image and click on the centerline-roi in the roi-manager to activate it on the image. Create the profile plot with the command ``̀Analyze › Plot Profile``.
+
+![thickness_result_plot.png](https://dev.mri.cnrs.fr/attachments/download/2665/thickness_result_plot3.png)
+
+# Width Profile using the Voronoi-Distance
+
+The Voronoi-diagram partitions the plane in a way that all points in the same cell have the same nearest object. See [3] for a list of literature about Voronoi-diagrams.
+
+<img align='center'  src="https://dev.mri.cnrs.fr/attachments/download/2666/Voronoi.png" height='255'/> 
+
+---
+
+By taking two parts of the outline of a structure as objects, we can find the Voronoi-separation-line on which all points have equal distance to both objects and the distance to the two objects on each point of the separation-line. To get the width of the structure we multiply the distance by 2.
+
+You can calculate the width profile with the Voronoi-method by pressing the ``v``-button on the toolset.
+
+![Voronoi-result.png](https://dev.mri.cnrs.fr/attachments/download/2667/Voronoi-result.png)
+
+If the structure touches the edges of the images on both ends, its outline is naturally separated into to parts. If that is not the case the two rois marking the opposite ends of the structure need to be provided. Draw each roi using ImageJ's Rectangle- or Polygon-Selection tool and add it to the overlay of the image (ctrl+b), before running the Voronoi-width-profile tool.
+
+![voronoi_with_caps.png](https://dev.mri.cnrs.fr/attachments/download/2668/voronoi_with_caps.png)
 
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
 
 [2] Hildebrand, T., and Rüegsegger, P. (1997). A new method for the model‐independent assessment of thickness in three‐dimensional images. Journal of Microscopy 185, 67–75. 10.1046/j.1365-2818.1997.1340694.x.
+
+[3] Bernal, Javier. (1993). Bibliographic Notes on Voronoi Diagrams. 
