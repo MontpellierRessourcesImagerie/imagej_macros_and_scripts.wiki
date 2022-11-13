@@ -87,7 +87,7 @@ You can run the width-profile perpendicular to the inertia axis by pressing the 
 
 # Width profile using line segments perpendicular to the centerline
 
-Create a centerline roi using one of the methods from the ``Select Centerline``-tool in the ``Utilities`-menu of the toolset, then press the ``c``-button. 
+Create a centerline roi using one of the methods from the ``Select Centerline``-tool in the ``Utilities``-menu of the toolset, then press the ``c``-button. 
 
 ![perpendicular-centerline-result.png](https://dev.mri.cnrs.fr/attachments/download/2670/perpendicular-centerline-result.png)
 
@@ -101,6 +101,10 @@ A right-click on the ``c``-button allows to modify the options of the tool:
     * The distance from the ends of the structure for the first and last line-segment. Use this to avoid line-segments that are not entirely in the image
  * Radius
     * Each line segment will be calculated perpendicular to a line segment with the start point radius points before the position and the end point radius points ahead of the position. Larger radii will give smoother changes of directions, however with too large radii, the whole rotated line segment might be outside of the structure.
+
+# Macro-recordable commands
+
+All tools and utilities available from the toolset are provided as separate commands and are macro-recordable. Run the commands from ``Plugins › Width-Profile-Tools`` to record the parameters.
 
 # Literature
 
