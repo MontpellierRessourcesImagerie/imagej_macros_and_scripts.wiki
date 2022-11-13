@@ -73,6 +73,35 @@ If the structure touches the edges of the images on both ends, its outline is na
 
 ![voronoi_with_caps.png](https://dev.mri.cnrs.fr/attachments/download/2668/voronoi_with_caps.png)
 
+# Width profile using line segments perpendicular to the inertia axis
+
+If the inertia axis of the structure is approximately straight, we can measure the width profile by using line segments from one border to the other, perpendicular to the inertia axis. Note that these widths do not generally corresponds to shortest distances from one point on one border to a point on the other border. 
+
+![perpendicular_inertia_axis_result.png](https://dev.mri.cnrs.fr/attachments/download/2669/perpendicular_inertia_axis_result.png)
+
+You can run the width-profile perpendicular to the inertia axis by pressing the ``i``-button on the toolset. A right click on the button opens the option dialog. The options are:
+ * Sample Width
+    * The distance between two line segments. 
+ * Left offset / Right offset
+    * The distance from the ends of the structure for the first and last line-segment. Use this to avoid line-segments that are not entirely in the image
+
+# Width profile using line segments perpendicular to the centerline
+
+Create a centerline roi using one of the methods from the ``Select Centerline``-tool in the ``Utilities`-menu of the toolset, then press the ``c``-button. 
+
+![perpendicular-centerline-result.png](https://dev.mri.cnrs.fr/attachments/download/2670/perpendicular-centerline-result.png)
+
+Again we are not measuring shortest distances from one border to the other. The method will not work well if the object has knee or elbow-like forms, leading to sharp-curves in the centerline. 
+
+A right-click on the ``c``-button allows to modify the options of the tool:
+
+ * Sample Width
+    * The distance between two line segments. 
+ * Left offset / Right offset
+    * The distance from the ends of the structure for the first and last line-segment. Use this to avoid line-segments that are not entirely in the image
+ * Radius
+    * Each line segment will be calculated perpendicular to a line segment with the start point radius points before the position and the end point radius points ahead of the position. Larger radii will give smoother changes of directions, however with too large radii, the whole rotated line segment might be outside of the structure.
+
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
