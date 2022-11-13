@@ -69,7 +69,7 @@ You can calculate the width profile with the Voronoi-method by pressing the ``v`
 
 ![Voronoi-result.png](https://dev.mri.cnrs.fr/attachments/download/2667/Voronoi-result.png)
 
-If the structure touches the edges of the images on both ends, its outline is naturally separated into to parts. If that is not the case the two rois marking the opposite ends of the structure need to be provided. Draw each roi using ImageJ's Rectangle- or Polygon-Selection tool and add it to the overlay of the image (ctrl+b), before running the Voronoi-width-profile tool.
+If the structure touches the edges of the images on both ends, its outline is naturally separated into to parts. If that is not the case, two rois marking the opposite ends of the structure need to be provided. Draw each roi using ImageJ's Rectangle- or Polygon-Selection tool and add it to the overlay of the image (ctrl+b), before running the Voronoi-width-profile tool.
 
 ![voronoi_with_caps.png](https://dev.mri.cnrs.fr/attachments/download/2668/voronoi_with_caps.png)
 
