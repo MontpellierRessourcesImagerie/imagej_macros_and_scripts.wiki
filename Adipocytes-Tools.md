@@ -64,6 +64,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Other solutions (third party) for the problem
 
+1. [AdipoQ](https://github.com/hansenjn/AdipoQ) - A simple toolbox of two ImageJ plugins for quantifying adipocyte morphology and function in tissues and in vitro.
+
 1. Palomäki, V.A., Koivukangas, V., Meriläinen, S., Lehenkari, P., Karttunen, T.J., 2022. [A Straightforward Method for Adipocyte Size and Count Analysis Using Open-source Software QuPath](https://www.tandfonline.com/doi/full/10.1080/21623945.2022.2027610). Adipocyte 11, 99–107. https://doi.org/10.1080/21623945.2022.2027610 - A method to measure adipocytes using QuPath's pixel classifiers, check this out, especially if you are working on whole slide images.
 
 1. [Adiposoft](http://imagej.net/Adiposoft)
