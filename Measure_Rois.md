@@ -4,6 +4,6 @@ The macro calls the [Measure Roi plugin](https://www.optinav.info/Measure-Roi.ht
 
 # Getting started
 
-Install the [Measure Roi plugin](https://www.optinav.info/Measure-Roi.htm) if you do not already have it. Download the macro [measure_rois.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/measure-rois/measure_rois.ijm) and save it into the ``plugins``-folder of your ImageJ and restart ImageJ.
+Install the [Measure Roi plugin](https://www.optinav.info/Measure-Roi.htm) if you do not already have it. Download the macro [measure_rois.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/measure-rois/measure_rois.ijm), save it into the ``plugins``-folder of your ImageJ installation and restart ImageJ.
 
 You can run the macro from the ``Plugins``-menu or using the ImageJ search-bar.
