@@ -1,4 +1,4 @@
-The macro calls the [Measure Roi plugin](https://www.optinav.info/Measure-Roi.htm) for each selected ROI in the roi-manager or for all the ROIs in the roi-manager if none are selected. It adds the length and width of each roi to the line of the roi in the Results-table. 
+The macro calls the [Measure Roi plugin](https://www.optinav.info/Measure-Roi.htm) for each selected ROI in the roi-manager or for all the ROIs in the roi-manager, if none are selected. It adds the length and width of each roi to the line of the roi in the Results-table. 
 
 ![results](https://user-images.githubusercontent.com/7602420/207379516-b6d80803-3fe4-45a9-ad89-f56ac1b41d3e.png)
 
