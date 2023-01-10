@@ -119,7 +119,7 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
-1. Ikram MADANI, Thanyakorn Rongsawat, Volker Baecker, Anne-Aliénor Véry, Hervé Sentenac, et al.. [A phenotyping procedure for imaging root hair on whole root systems reveal responses to nutrient availability and inoculation with PGPR-like bacteria](https://hal.science/hal-03812295/document). 11th Symposium of the International Society of Root Research, May 2021, the University of Missouri Columbia, Missouri, US, United States. hal-03812295		
+1. Ikram MADANI, Thanyakorn Rongsawat, **Volker Baecker**, Anne-Aliénor Véry, Hervé Sentenac, et al.. [A phenotyping procedure for imaging root hair on whole root systems reveal responses to nutrient availability and inoculation with PGPR-like bacteria](https://hal.science/hal-03812295/document). 11th Symposium of the International Society of Root Research, May 2021, the University of Missouri Columbia, Missouri, US, United States. hal-03812295		
 
 1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
 
