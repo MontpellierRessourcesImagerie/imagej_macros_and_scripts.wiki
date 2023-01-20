@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Wertheim, B. M. et al. [Proline and glucose metabolic reprogramming supports vascular endothelial and medial biomass in pulmonary arterial hypertension](https://insight.jci.org/articles/view/163932). JCI Insight (2023) doi:10.1172/jci.insight.163932.
+
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
 1. Mondaza-Hernandez, J.L., Moura, D.S., Lopez-Alvarez, M., Sanchez-Bustos, P., Blanco-Alcaina, E., Castilla-Ramirez, C., Collini, P., Merino-Garcia, J., Zamora, J., Carrillo-Garcia, J., et al. (2022). [ISG15 as a prognostic biomarker in solitary fibrous tumour](https://www.ejcancer.com/article/S0959-8049(22)01087-5/fulltext). Cell. Mol. Life Sci. 79, 434. 10.1007/s00018-022-04454-4.
