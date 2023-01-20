@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Wertheim, B. M. et al. [Proline and glucose metabolic reprogramming supports vascular endothelial and medial biomass in pulmonary arterial hypertension](https://insight.jci.org/articles/view/163932). JCI Insight (2023) doi:10.1172/jci.insight.163932.
+
 1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
 1. Chaiyadet, S., Tangkawattana, S., Smout, M.J., Ittiprasert, W., Mann, V.H., Deenonpoe, R., Arunsan, P., Loukas, A., Brindley, P.J., and Laha, T. (2022). [Knockout of liver fluke granulin, Ov-grn-1, impedes malignant transformation during chronic infection with Opisthorchis viverrini](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010839). PLoS Pathog 18, e1010839. 10.1371/journal.ppat.1010839.
