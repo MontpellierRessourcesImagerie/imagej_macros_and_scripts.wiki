@@ -56,6 +56,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Kozhukharova, I., Minkevich, N., Alekseenko, L., Domnina, A. & Lyublinskaya, O. [Paracrine and Autocrine Effects of VEGF Are Enhanced in Human eMSC Spheroids](https://www.mdpi.com/1422-0067/23/22/14324). IJMS 23, 14324 (2022).
+
 1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
 
 1. Laubach, K.N., Yan, W., Kong, X., Sun, W., Chen, M., Zhang, J., and Chen, X. (2022). [p73α1, a p73 C-terminal isoform, regulates tumor suppression and the inflammatory response via Notch1](https://www.pnas.org/doi/10.1073/pnas.2123202119). Proc. Natl. Acad. Sci. U.S.A. 119, e2123202119. https://doi.org/10.1073/pnas.2123202119.
