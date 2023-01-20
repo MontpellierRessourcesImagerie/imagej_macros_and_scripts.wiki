@@ -72,3 +72,6 @@ The rolling ball algorithm of the _subtract background_ command from ImageJ is u
 * Starting from the line outside the of the main root the contour-line is moved step by step to the outside until it hits zero pixel. 
 * In each step the number of pixel and the number of maxima are measured
 
+## Publications using the tool
+
+1. Song, B., Razavi, B. S. & Pena, R. [Contrasting distribution of enzyme activities in the rhizosphere of European beech and Norway spruce](https://www.frontiersin.org/articles/10.3389/fpls.2022.987112/full). Front. Plant Sci. 13, 987112 (2022).
