@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Kozhukharova, I., Minkevich, N., Alekseenko, L., Domnina, A. & Lyublinskaya, O. [Paracrine and Autocrine Effects of VEGF Are Enhanced in Human eMSC Spheroids](https://www.mdpi.com/1422-0067/23/22/14324). IJMS 23, 14324 (2022).
+
 1. Mondaza-Hernandez, J.L., Moura, D.S., Lopez-Alvarez, M., Sanchez-Bustos, P., Blanco-Alcaina, E., Castilla-Ramirez, C., Collini, P., Merino-Garcia, J., Zamora, J., Carrillo-Garcia, J., et al. (2022). [ISG15 as a prognostic biomarker in solitary fibrous tumour](https://www.ejcancer.com/article/S0959-8049(22)01087-5/fulltext). Cell. Mol. Life Sci. 79, 434. 10.1007/s00018-022-04454-4.
 
 1. Chaiyadet, S., Tangkawattana, S., Smout, M.J., Ittiprasert, W., Mann, V.H., Deenonpoe, R., Arunsan, P., Loukas, A., Brindley, P.J., and Laha, T. (2022). [Knockout of liver fluke granulin, Ov-grn-1, impedes malignant transformation during chronic infection with Opisthorchis viverrini](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010839). PLoS Pathog 18, e1010839. 10.1371/journal.ppat.1010839.
