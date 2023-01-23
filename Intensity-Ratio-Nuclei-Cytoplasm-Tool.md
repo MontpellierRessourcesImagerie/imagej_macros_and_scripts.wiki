@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
+
 1. Hurth, Z., Faber, M.-L., Gendrisch, F., Holzer, M., Haarhaus, B., Cawelius, A., Schwabe, K., Schempp, C.M., Wölfle, U., 2022. [The Anti-Inflammatory Effect of Humulus lupulus Extract In Vivo Depends on the Galenic System of the Topical Formulation](https://www.mdpi.com/1424-8247/15/3/350). Pharmaceuticals 15, 350. https://doi.org/10.3390/ph15030350
 
 1. Kaur, N., Ruiz-Velasco, A., Raja, R., Howell, G., Miller, J.M., Abouleisa, R.R.E., Ou, Q., Mace, K., Hille, S.S., Frey, N., Binder, P., Smith, C.P., Fachim, H., Soran, H., Swanton, E., Mohamed, T.M.A., Müller, O.J., Wang, X., Chernoff, J., Cartwright, E.J., Liu, W., 2022. [Paracrine signal emanating from stressed cardiomyocytes aggravates inflammatory microenvironment in diabetic cardiomyopathy](https://www.sciencedirect.com/science/article/pii/S2589004222002437). iScience 25, 103973. https://doi.org/10.1016/j.isci.2022.103973
