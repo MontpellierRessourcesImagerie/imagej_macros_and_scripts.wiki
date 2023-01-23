@@ -8,6 +8,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
 
+1. Daghero, H. et al. [Jejunum-derived NF-κB reporter organoids as 3D models for the study of TNF-alpha-induced inflammation](https://www.nature.com/articles/s41598-022-18556-3). Sci Rep 12, 14425 (2022).
+
 1. Song, B., Razavi, B. S. & Pena, R. [Contrasting distribution of enzyme activities in the rhizosphere of European beech and Norway spruce](https://www.frontiersin.org/articles/10.3389/fpls.2022.987112/full). Front. Plant Sci. 13, 987112 (2022).
 
 1. Kozhukharova, I., Minkevich, N., Alekseenko, L., Domnina, A. & Lyublinskaya, O. [Paracrine and Autocrine Effects of VEGF Are Enhanced in Human eMSC Spheroids](https://www.mdpi.com/1422-0067/23/22/14324). IJMS 23, 14324 (2022).
