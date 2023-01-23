@@ -81,6 +81,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
+1. Liu, Q. et al. [Hypoxia Triggers TAZ Phosphorylation in Basal A Triple Negative Breast Cancer Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiDs-KfjN78AhXJVKQEHdmsAE0QFnoECFQQAQ&url=https%3A%2F%2Fwww.mdpi.com%2F1422-0067%2F23%2F17%2F10119%2Fpdf&usg=AOvVaw0fDCIG0nygSYGWXJicS3Qy). IJMS 23, 10119 (2022).
+
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
 
 1. Hurth, Z., Faber, M.-L., Gendrisch, F., Holzer, M., Haarhaus, B., Cawelius, A., Schwabe, K., Schempp, C.M., Wölfle, U., 2022. [The Anti-Inflammatory Effect of Humulus lupulus Extract In Vivo Depends on the Galenic System of the Topical Formulation](https://www.mdpi.com/1424-8247/15/3/350). Pharmaceuticals 15, 350. https://doi.org/10.3390/ph15030350
