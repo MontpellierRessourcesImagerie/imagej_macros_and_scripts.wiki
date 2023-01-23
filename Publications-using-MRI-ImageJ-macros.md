@@ -8,6 +8,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
+1. Liu, Q. et al. [Hypoxia Triggers TAZ Phosphorylation in Basal A Triple Negative Breast Cancer Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiDs-KfjN78AhXJVKQEHdmsAE0QFnoECFQQAQ&url=https%3A%2F%2Fwww.mdpi.com%2F1422-0067%2F23%2F17%2F10119%2Fpdf&usg=AOvVaw0fDCIG0nygSYGWXJicS3Qy). IJMS 23, 10119 (2022).
+
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
 
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
