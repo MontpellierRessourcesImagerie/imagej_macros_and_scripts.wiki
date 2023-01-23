@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
+
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
 
 1. Daghero, H. et al. [Jejunum-derived NF-κB reporter organoids as 3D models for the study of TNF-alpha-induced inflammation](https://www.nature.com/articles/s41598-022-18556-3). Sci Rep 12, 14425 (2022).
