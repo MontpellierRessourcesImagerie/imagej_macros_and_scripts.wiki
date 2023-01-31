@@ -4,7 +4,7 @@ The source code in git-hub can be found [here](https://github.com/MontpellierRes
 
 # Getting started
 
-You need to have the [HyperStackReg](https://dev.mri.cnrs.fr/attachments/download/2776/HyperStackReg_.jar) plugin installed, see [https://github.com/ved-sharma/HyperStackReg](https://github.com/ved-sharma/HyperStackReg) for details on the plugin. Please install the version from the first link above, by copying the jar-file into the folder plugins of your FIJI installation. This version is compiled for java 1.8. The HyperStackReg-plugin also needs the [TurboReg](https://imagej.net/plugins/turboreg)-plugin which can be installed via the [BIG-EPFL update site](https://imagej.net/update-sites/big-epfl).
+You need to have the [HyperStackReg](https://dev.mri.cnrs.fr/attachments/download/2776/HyperStackReg_.jar) plugin installed, see [https://github.com/ved-sharma/HyperStackReg](https://github.com/ved-sharma/HyperStackReg) for details on the plugin. Please install the version from the first link above, by copying the jar-file into the folder plugins of your FIJI installation. This version is compiled for java 1.8. The HyperStackReg-plugin also needs the [TurboReg](https://imagej.net/plugins/turboreg)-plugin, which can be installed via the [BIG-EPFL update site](https://imagej.net/update-sites/big-epfl).
 
 To install the tool save the file [incucyte_exporter.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/incucyte_exporter/incucyte_exporter.ijm) into the folder ``macros/toolsets`` of your FIJI installation.
 
