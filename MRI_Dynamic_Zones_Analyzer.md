@@ -7,7 +7,7 @@ Find and segment zones in which the intensity changes over time. Classify the zo
 
 If you want to align the frames, you must have [stackreg](https://imagej.net/update-sites/big-epfl) installed. You also need to have [morpholibj (IJPB-plugins)](https://imagej.net/plugins/morpholibj#installation) installed.
 
-To install the tool save the file [analyze_dynamic_zones.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_dynamic_zones/analyze_dynamic_zones.ijm) into the folder ``macros/toolsets`` of your FIJI installation.
+To install the tool save the file [analyze_dynamic_zones.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_dynamic_zones/analyze_dynamic_zones.ijm) into the folder ``macros/toolsets`` of your FIJI installation and the file [cross_correlation.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_dynamic_zones/cross_correlation.py) into the folder ``plugins``of your FIJI installation. Restart FIJI.
 
 Select the "analyze_dynamic_zones" toolset from the >> button of the ImageJ launcher.
 
