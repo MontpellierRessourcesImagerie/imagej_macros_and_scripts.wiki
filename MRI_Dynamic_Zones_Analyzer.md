@@ -5,7 +5,13 @@ Find and segment zones in which the intensity changes over time. Classify the zo
 
 # Getting Started 
 
-If you want to align the frames, you must have [stackreg](https://imagej.net/update-sites/big-epfl) or the [Linear_Stack_Alignment_with_SIFT_MultiChannel plugin](https://github.com/BIOP/ijp-siftalignmultichannel-ij2) from the PTBIOP update site installed. You also need to have [morpholibj (IJPB-plugins)](https://imagej.net/plugins/morpholibj#installation) installed.
+If you want to align the frames, you must have a registration plugin installed. You can either use MultiStackReg or Linear_Stack_Alignment_with_SIFT_MultiChannel. 
+
+See [MultiStackReg](https://github.com/miura/MultiStackRegistration) for installing MultiStackReg and in addition copy the file [multi_stack_reg.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/macros/multi_stack_reg/multi_stack_reg.ijm) into the ``plugins``-folder of FIJI.
+
+You can install [Linear_Stack_Alignment_with_SIFT_MultiChannel plugin](https://github.com/BIOP/ijp-siftalignmultichannel-ij2) from the PTBIOP update site. 
+
+You also need to have [morpholibj (IJPB-plugins)](https://imagej.net/plugins/morpholibj#installation) installed.
 
 To install the tool save the file [analyze_dynamic_zones.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_dynamic_zones/analyze_dynamic_zones.ijm) into the folder ``macros/toolsets`` of your FIJI installation and the file [cross_correlation.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/analyze_dynamic_zones/cross_correlation.py) into the folder ``plugins``of your FIJI installation. Restart FIJI.
 
