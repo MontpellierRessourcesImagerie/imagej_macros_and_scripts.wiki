@@ -141,6 +141,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
 
+1. Issa, R., Thompson, K.L., and Price, B.L. (2022). [Control of Staphylococcal-mediated endogenous protease activity alters wound closure time in a complex wound model](https://www.jdsjournal.com/article/S0923-1811(22)00027-5/pdf). Journal of Dermatological Science 105, 105–112. 10.1016/j.jdermsci.2022.01.005.
+
 1. Zegeye, M.M., Andersson, B., Sirsjö, A., and Ljungberg, L.U. (2020). [IL-6 trans-Signaling Impairs Sprouting Angiogenesis by Inhibiting Migration, Proliferation and Tube Formation of Human Endothelial Cells](http://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-83063
 ). Cells 9, 1414.
 
