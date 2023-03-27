@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Bonnet, M., Roche, F., Fagotto-Kaufmann, C., Gazdagh, G., Truong, I., Comunale, F., Barbosa, S., Bonhomme, M., **Nafati, N.**, Hunt, D., et al. (2023). [Pathogenic TRIO variants associated with neurodevelopmental disorders perturb the molecular regulation of TRIO and axon pathfinding in vivo](https://www.nature.com/articles/s41380-023-01963-x). Mol Psychiatry. 10.1038/s41380-023-01963-x.
 
+1. Kretschmer, M., Mamistvalov, R., Sprinzak, D., Vollmar, A.M., and Zahler, S. (2023). [Matrix stiffness regulates Notch signaling activity in endothelial cells](https://journals.biologists.com/jcs/article/136/2/jcs260442/286810/Matrix-stiffness-regulates-Notch-signaling). Journal of Cell Science 136, jcs260442. 10.1242/jcs.260442.
+
 1. Rojo‐García, A.V., Vanmunster, M., Pacolet, A., and Suhr, F. (2023). [Physical inactivity by tail suspension alters markers of metabolism, structure, and autophagy of the mouse heart](https://europepmc.org/article/MED/36695670). Physiological Reports 11. 10.14814/phy2.15574.
 
 1. Stoletov, K., Sanchez, S., Gorroño, I., Rabano, M., Vivanco, M. d. M., Kypta, R., and Lewis, J.D. (2023). [Intravital imaging of Wnt/β-catenin and ATF2-dependent signalling pathways during tumour cell invasion and metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10022745/). Journal of Cell Science 136, jcs260285. 10.1242/jcs.260285.
