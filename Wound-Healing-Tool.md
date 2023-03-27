@@ -234,6 +234,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
 
+1. Carvajal, F., Duran, C., and Aquea, F. (2020). [Effect of alerce ( Fitzroya cupressoides) cell culture extract on wound healing repair in a human keratinocyte cell line](https://www.researchgate.net/publication/335627420_Effect_of_alerce_Fitzroya_cupressoides_cell_culture_extract_on_wound_healing_repair_in_a_human_keratinocyte_cell_line). J Cosmet Dermatol 19, 1254–1259. 10.1111/jocd.13137.
+
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
 1. Kodani, A., Kenny, C., Lai, A., Gonzalez, D.M., Stronge, E., Sejourne, G.M., Isacco, L., Partlow, J.N., O’Donnell, A., McWalter, K., et al. (2020). [Posterior Neocortex-Specific Regulation of Neuronal Migration by CEP85L Identifies Maternal Centriole-Dependent Activation of CDK5](http://www.walshlab.org/uploads/publications/389/2020neuroncep85lkodanietal.pdf). Neuron 106, 246-255.e6.
