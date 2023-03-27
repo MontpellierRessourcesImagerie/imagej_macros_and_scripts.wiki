@@ -74,8 +74,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Slavoff, S., Cao, X., Khitun, A., Harold, C., Bryant, C., Zheng, S.-J., Baserga, S., 2021. [Nascent alt-protein chemoproteomics reveals a repressor of ribosome biogenesis (preprint)](https://www.researchsquare.com/article/rs-871945/v1). In Review. https://doi.org/10.21203/rs.3.rs-871945/v1
 
-1. Kobayashi, H., Gieniec, K.A., Ng, J.Q., Goyne, J., Lannagan, T.R.M., Thomas, E.M., Radford, G., Wang, T., Suzuki, N., Ichinose, M., et al. (2021). [Portal Vein Injection of Colorectal Cancer Organoids to Study the Liver Metastasis Stroma](https://www.jove.com/fr/t/62630/portal-vein-injection-colorectal-cancer-organoids-to-study-liver). JoVE, 62630. 10.3791/62630.
-
 1. Iwasaki, T., Onda, T., Honda, H., Hayashi, K., Shibahara, T., Nomura, T., and Takano, M. (2021). [Over-expression of PDE5 in Oral Squamous Cell Carcinoma – Effect of Sildenafil Citrate](https://pubmed.ncbi.nlm.nih.gov/33952455/). Anticancer Res 41, 2297–2306. 10.21873/anticanres.15005.
 
 1. Kadiri, M., Charbonneau, M., Lalanne, C., Harper, K., Balg, F., Marotta, A., Dubois, C.M., 2021. [14-3-3η Promotes Invadosome Formation via the FOXO3–Snail Axis in Rheumatoid Arthritis Fibroblast-like Synoviocytes](https://www.proquest.com/docview/2618239347). IJMS 23, 123. https://doi.org/10.3390/ijms23010123
