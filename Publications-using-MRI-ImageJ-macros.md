@@ -197,6 +197,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Deville, S. S. et al. [The Intermediate Filament Synemin Regulates Non-Homologous End Joining in an ATM-Dependent Manner](https://pubmed.ncbi.nlm.nih.gov/32605308/). Cancers 12, 1717 (2020).
 
+1. Saenz de Viteri, M., Hernandez, M., Bilbao-Malavé, V., Fernandez-Robredo, P., González-Zamora, J., Garcia-Garcia, L., Ispizua, N., Recalde, S., and Garcia-Layana, A. (2020). [A Higher Proportion of Eicosapentaenoic Acid (EPA) When Combined with Docosahexaenoic Acid (DHA) in Omega-3 Dietary Supplements Provides Higher Antioxidant Effects in Human Retinal Cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555332/). Antioxidants 9, 828. 10.3390/antiox9090828.
+
 1. Monte, F.A., Melo, P.S., Alves, A., Oliveira Junior, J.V., Alencar, G., Soares, F.C., 2020. [Avaliação do ângulo de Southwick em duzentos quadris de crianças e adolescentes assintomáticos](https://www.scielo.br/j/rbort/a/PTfsfkwhDGxFzp6S7s6SP5N/?lang=en). Rev Bras Ortop (Sao Paulo) 55, 360–366. https://doi.org/10.1055/s-0040-1701289
 
 1. Suchyta, M., Gibreel, W., Bakri, K., Amer, H., Mardini, S., 2020. [Transplanted fat adapts to the environment of the recipient: An animal study using a murine model to investigate the suitability of recipient obesity mismatch in face transplantation](https://www.sciencedirect.com/science/article/abs/pii/S1748681519303006). Journal of Plastic, Reconstructive & Aesthetic Surgery 73, 176–183. https://doi.org/10.1016/j.bjps.2019.06.021
