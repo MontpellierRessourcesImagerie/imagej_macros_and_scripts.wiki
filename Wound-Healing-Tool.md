@@ -92,6 +92,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Machado, S. et al. (2021) [Toxicity in vitro and in Zebrafish Embryonic Development of Gold Nanoparticles Biosynthesized Using Cystoseira Macroalgae Extracts](https://www.dovepress.com/toxicity-in-vitro-and-in-zebrafish-embryonic-development-of-gold-nanop-peer-reviewed-fulltext-article-IJN), International Journal of Nanomedicine, Volume 16, pp. 5017–5036. doi:10.2147/IJN.S300674.
 
+1. Iwasaki, T., Onda, T., Honda, H., Hayashi, K., Shibahara, T., Nomura, T., and Takano, M. (2021). [Over-expression of PDE5 in Oral Squamous Cell Carcinoma – Effect of Sildenafil Citrate](https://pubmed.ncbi.nlm.nih.gov/33952455/). Anticancer Res 41, 2297–2306. 10.21873/anticanres.15005.
+
 1. Paull, E.O. et al. (2021) [A modular master regulator landscape controls cancer transcriptional identity](https://darwinhealth.com/wp-content/uploads/2021/01/cell11762.pdf), Cell, 184(2), pp. 334-351.e20. doi:10.1016/j.cell.2020.11.045.
 
 1. Bownes, L.V. et al. (2021) [EZH2 inhibition decreases neuroblastoma proliferation and in vivo tumor growth](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246244&type=printable), PLOS ONE. Edited by J.W. Ramos, 16(3), p. e0246244. doi:10.1371/journal.pone.0246244.
