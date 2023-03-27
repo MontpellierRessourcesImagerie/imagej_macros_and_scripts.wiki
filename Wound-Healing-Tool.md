@@ -96,6 +96,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Paull, E.O. et al. (2021) [A modular master regulator landscape controls cancer transcriptional identity](https://darwinhealth.com/wp-content/uploads/2021/01/cell11762.pdf), Cell, 184(2), pp. 334-351.e20. doi:10.1016/j.cell.2020.11.045.
 
+1. Manuel Stefan Brugger. (2021). [Sensorik, Aktorik und Stimulation vitaler Zellen unter Verwendung akustischer Oberflächenwellen](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/88688/file/Brugger_Diss.pdf). Dissertation, Universität Augsburg
+
 1. Bownes, L.V. et al. (2021) [EZH2 inhibition decreases neuroblastoma proliferation and in vivo tumor growth](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246244&type=printable), PLOS ONE. Edited by J.W. Ramos, 16(3), p. e0246244. doi:10.1371/journal.pone.0246244.
 
 1. Jain, M. et al. (2021) [Integrin α9 regulates smooth muscle cell phenotype switching and vascular remodeling](https://df6sxcketz7bb.cloudfront.net/manuscripts/147000/147134/cache/147134.1-20210506111951-covered-e0fd13ba177f913fd3156f593ead4cfd.pdf), JCI Insight, 6(10), p. e147134. doi:10.1172/jci.insight.147134.
