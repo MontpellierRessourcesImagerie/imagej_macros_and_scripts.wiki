@@ -14,6 +14,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
+1. Tsai, F.-C., Henderson, J.M., Jarin, Z., Kremneva, E., Senju, Y., Pernier, J., Mikhajlov, O., Manzi, J., Kogan, K., Le Clainche, C., et al. (2022). [Activated I-BAR IRSp53 clustering controls the formation of VASP-actin–based membrane protrusions](https://www.science.org/doi/10.1126/sciadv.abp8677). Sci. Adv. 8, eabp8677. 10.1126/sciadv.abp8677.
+
 1. Liu, Q. et al. [Hypoxia Triggers TAZ Phosphorylation in Basal A Triple Negative Breast Cancer Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiDs-KfjN78AhXJVKQEHdmsAE0QFnoECFQQAQ&url=https%3A%2F%2Fwww.mdpi.com%2F1422-0067%2F23%2F17%2F10119%2Fpdf&usg=AOvVaw0fDCIG0nygSYGWXJicS3Qy). IJMS 23, 10119 (2022).
 
 1. Issa, R., Thompson, K.L., and Price, B.L. (2022). [Control of Staphylococcal-mediated endogenous protease activity alters wound closure time in a complex wound model](https://www.jdsjournal.com/article/S0923-1811(22)00027-5/pdf). Journal of Dermatological Science 105, 105–112. 10.1016/j.jdermsci.2022.01.005.
