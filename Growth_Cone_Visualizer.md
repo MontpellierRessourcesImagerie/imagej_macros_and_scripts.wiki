@@ -83,7 +83,9 @@ By pressing the b-button on the toolset, we obtain the results as indicated belo
 
 This software application allows to visualize the different ROI-sets using different color palettes and also using different linear and non-linear sampling modes.
 
+# Publications using the tool
 
+1. Bonnet, M., Roche, F., Fagotto-Kaufmann, C., Gazdagh, G., Truong, I., Comunale, F., Barbosa, S., Bonhomme, M., Nafati, N., Hunt, D., et al. (2023). [Pathogenic TRIO variants associated with neurodevelopmental disorders perturb the molecular regulation of TRIO and axon pathfinding in vivo](https://www.nature.com/articles/s41380-023-01963-x). Mol Psychiatry. 10.1038/s41380-023-01963-x.
 
 
 
