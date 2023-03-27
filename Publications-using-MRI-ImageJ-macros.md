@@ -304,6 +304,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
 
+1. Carvajal, F., Duran, C., and Aquea, F. (2020). [Effect of alerce ( Fitzroya cupressoides) cell culture extract on wound healing repair in a human keratinocyte cell line](https://www.researchgate.net/publication/335627420_Effect_of_alerce_Fitzroya_cupressoides_cell_culture_extract_on_wound_healing_repair_in_a_human_keratinocyte_cell_line). J Cosmet Dermatol 19, 1254–1259. 10.1111/jocd.13137.
+
 1. Semina, E.V., Rubina, K.A., Shmakova, A.A., Rysenkova, K.D., Klimovich, P.S., Aleksanrushkina, N.A., Sysoeva, V.Y., Karagyaur, M.N., and Tkachuk, V.A. (2020). [Downregulation of uPAR promotes urokinase translocation into the nucleus and epithelial to mesenchymal transition in neuroblastoma](https://onlinelibrary.wiley.com/doi/full/10.1002/jcp.29555). J Cell Physiol 235, 6268–6286.
 
 1. Mahmood, I., Martinez-Hernandez, U., and Dehghani-Sanij, A.A. (2020). [Evaluation of gait transitional phases using neuromechanical outputs and somatosensory inputs in an overground walk](https://www.sciencedirect.com/science/article/pii/S0167945719301708). Human Movement Science 69, 102558.
