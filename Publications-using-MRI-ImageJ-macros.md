@@ -173,7 +173,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
 
 
-1. Ikram MADANI, Thanyakorn Rongsawat, **Volker Baecker**, Anne-Aliénor Véry, Hervé Sentenac, et al.. A phenotyping procedure for imaging root hair on whole root systems reveal responses to nutrient availability and inoculation with PGPR-like bacteria](https://hal.science/hal-03812295/document). 11th Symposium of the International Society of Root Research, May 2021, the University of Missouri Columbia, Missouri, US, United States. hal-03812295		
+1. Ikram MADANI, Thanyakorn Rongsawat, **Volker Baecker**, Anne-Aliénor Véry, Hervé Sentenac, et al.. [A phenotyping procedure for imaging root hair on whole root systems reveal responses to nutrient availability and inoculation with PGPR-like bacteria](https://hal.science/hal-03812295/document). 11th Symposium of the International Society of Root Research, May 2021, the University of Missouri Columbia, Missouri, US, United States. hal-03812295		
 
 1. Arakaki, A.K.S., Pan, W.-A., Wedegaertner, H., Roca-Mercado, I., Chinn, L., Gujral, T.S., and Trejo, J. (2021). [α-Arrestin ARRDC3 tumor suppressor function is linked to GPCR-induced TAZ activation and breast cancer metastasis](https://pubmed.ncbi.nlm.nih.gov/33722977/). Journal of Cell Science 134, jcs254888.
 
