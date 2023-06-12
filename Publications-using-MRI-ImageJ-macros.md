@@ -30,7 +30,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Daghero, H. et al. [Jejunum-derived NF-κB reporter organoids as 3D models for the study of TNF-alpha-induced inflammation](https://www.nature.com/articles/s41598-022-18556-3). Sci Rep 12, 14425 (2022).
 
-1. Kúthy-Sutus, E., Kharrat, B., Gábor, E., Csordás, G., Sinka, R., and Honti, V. (2022). [A Novel Method for Primary Blood Cell Culturing and Selection in Drosophila melanogaster](file:///home/baecker/Downloads/cells-12-00024-v2.pdf). Cells 12, 24. 10.3390/cells12010024.
+1. Kúthy-Sutus, E., Kharrat, B., Gábor, E., Csordás, G., Sinka, R., and Honti, V. (2022). [A Novel Method for Primary Blood Cell Culturing and Selection in Drosophila melanogaster](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjytsS4473_AhW5VaQEHQqrAwEQFnoECCQQAQ&url=https%3A%2F%2Fmdpi-res.com%2Fd_attachment%2Fcells%2Fcells-12-00024%2Farticle_deploy%2Fcells-12-00024-v2.pdf%3Fversion%3D1671778756&usg=AOvVaw1Q97s80s-gKRJRaFqu-k7t). Cells 12, 24. 10.3390/cells12010024.
 
 1. Song, B., Razavi, B. S. & Pena, R. [Contrasting distribution of enzyme activities in the rhizosphere of European beech and Norway spruce](https://www.frontiersin.org/articles/10.3389/fpls.2022.987112/full). Front. Plant Sci. 13, 987112 (2022).
 
