@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Mayor, J., Cuesta, A., Espinosa-Ruíz, C., and Esteban, M.Á. (2023). In vitro effects of astaxanthin on bacterial and cell viability, cell migration and mitochondrial activities in four fish cell lines. Aquaculture Reports 31, 101636. 10.1016/j.aqrep.2023.101636.
+1. Mayor, J., Cuesta, A., Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [In vitro effects of astaxanthin on bacterial and cell viability, cell migration and mitochondrial activities in four fish cell lines](https://www.sciencedirect.com/science/article/pii/S2352513423001758?via=ihub). Aquaculture Reports 31, 101636. 10.1016/j.aqrep.2023.101636.
 
 1. Bonnet, M., Roche, F., Fagotto-Kaufmann, C., Gazdagh, G., Truong, I., Comunale, F., Barbosa, S., Bonhomme, M., **Nafati, N.**, Hunt, D., et al. (2023). [Pathogenic TRIO variants associated with neurodevelopmental disorders perturb the molecular regulation of TRIO and axon pathfinding in vivo](https://www.nature.com/articles/s41380-023-01963-x). Mol Psychiatry. 10.1038/s41380-023-01963-x.
 
