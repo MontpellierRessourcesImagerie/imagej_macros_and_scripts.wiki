@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
+
 1. Mondaza-Hernandez, J.L., Moura, D.S., Lopez-Alvarez, M., Sanchez-Bustos, P., Blanco-Alcaina, E., Castilla-Ramirez, C., Collini, P., Merino-Garcia, J., Zamora, J., Carrillo-Garcia, J., et al. (2022). [ISG15 as a prognostic biomarker in solitary fibrous tumour](https://www.ejcancer.com/article/S0959-8049(22)01087-5/fulltext). Cell. Mol. Life Sci. 79, 434. 10.1007/s00018-022-04454-4.
 
 1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
