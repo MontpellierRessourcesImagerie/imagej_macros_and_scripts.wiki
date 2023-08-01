@@ -51,6 +51,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. Kruppa, P., Gohlke, S., Łapiński, K., Garcia-Carrizo, F., Soultoukis, G.A., Infanger, M., Schulz, T.J., and Ghods, M. (2023). [Lipedema stage affects adipocyte hypertrophy, subcutaneous adipose tissue inflammation and interstitial fibrosis](https://www.frontiersin.org/articles/10.3389/fimmu.2023.1223264/full). Front. Immunol. 14, 1223264. 10.3389/fimmu.2023.1223264.
 
+1. Krehl, K., Hahndorf, J., Stolzenburg, N., Taupitz, M., Braun, J., Sack, I., Schnorr, J., and Guo, J. (2023). [Characterization of renal fibrosis in rats with chronic kidney disease by in vivo tomoelastography](https://pubmed.ncbi.nlm.nih.gov/37455558/). NMR in Biomedicine, e5003. 10.1002/nbm.5003.
+
 1. Rojo‐García, A.V., Vanmunster, M., Pacolet, A., and Suhr, F. (2023). [Physical inactivity by tail suspension alters markers of metabolism, structure, and autophagy of the mouse heart](https://europepmc.org/article/MED/36695670). Physiological Reports 11. 10.14814/phy2.15574.
 
 1. Wertheim, B. M. et al. [Proline and glucose metabolic reprogramming supports vascular endothelial and medial biomass in pulmonary arterial hypertension](https://insight.jci.org/articles/view/163932). JCI Insight (2023) doi:10.1172/jci.insight.163932.
