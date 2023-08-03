@@ -4,7 +4,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
 
-1. Ali, U., Wabitsch, M., Tews, D., and Colitti, M. (2023). [Effects of allicin on human Simpson-Golabi-Behmel syndrome cells in mediating browning phenotype. Front. Endocrinol](https://www.frontiersin.org/articles/10.3389/fendo.2023.1141303/full). 14, 1141303. 10.3389/fendo.2023.1141303.
+1. Ali, U., Wabitsch, M., Tews, D., and Colitti, M. (2023). [Effects of allicin on human Simpson-Golabi-Behmel syndrome cells in mediating browning phenotype]((https://www.frontiersin.org/articles/10.3389/fendo.2023.1141303/full)). Front. Endocrinol. 14, 1141303. 10.3389/fendo.2023.1141303.
 
 1. Palomäki, V.A., Lehenkari, P., Meriläinen, S., Karttunen, T.J., and Koivukangas, V. (2023). [Dynamics of adipose tissue macrophage populations after gastric bypass surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10107220/#oby23602-bib-0031). Obesity 31, 184–191. 10.1002/oby.23602.
 
