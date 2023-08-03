@@ -142,6 +142,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 64097
 
+1. Wezel, F., Lustig, J., Azoitei, A., Liu, J., Meessen, S., Najjar, G., Zehe, V., Faustmann, P., Zengerling, F., John, A., et al. (2021). [Grainyhead-Like 3 Influences Migration and Invasion of Urothelial Carcinoma Cells](https://www.mdpi.com/1422-0067/22/6/2959). IJMS 22, 2959. 10.3390/ijms22062959.
+
 1. Brugger, M.S., Schnitzler, L.G., Nieberle, T., Wixforth, A., and Westerhausen, C. (2021). [Shear-horizontal surface acoustic wave sensor for non-invasive monitoring of dynamic cell spreading and attachment in wound healing assays](https://www.sciencedirect.com/science/article/abs/pii/S0956566320307946?dgcid=rss_sd_all). Biosensors and Bioelectronics 173, 112807.
 
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
