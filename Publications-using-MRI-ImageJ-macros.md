@@ -32,6 +32,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Liu, Q. et al. [Hypoxia Triggers TAZ Phosphorylation in Basal A Triple Negative Breast Cancer Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiDs-KfjN78AhXJVKQEHdmsAE0QFnoECFQQAQ&url=https%3A%2F%2Fwww.mdpi.com%2F1422-0067%2F23%2F17%2F10119%2Fpdf&usg=AOvVaw0fDCIG0nygSYGWXJicS3Qy). IJMS 23, 10119 (2022).
 
+1. Miriam González González (2022). [Host cell response to polymicrobial biofilms: implications in aspiration pneumonia](https://rozprawy-doktorskie.bip.uj.edu.pl/ruj_item/309980/gonzalez_gonzalez_host_cell_response_to_polymicrobial_biofilms_2022.pdf)., Jagiellonian University Krakow, Krakow, 2022
+
 1. Issa, R., Thompson, K.L., and Price, B.L. (2022). [Control of Staphylococcal-mediated endogenous protease activity alters wound closure time in a complex wound model](https://www.jdsjournal.com/article/S0923-1811(22)00027-5/pdf). Journal of Dermatological Science 105, 105–112. 10.1016/j.jdermsci.2022.01.005.
 
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
