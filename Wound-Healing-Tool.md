@@ -56,6 +56,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Dardis, G.J., Wang, J., Simon, J.M., Wang, G.G., and Baldwin, A.S. (2023). [An EZH2-NF-κB regulatory axis drives expression of pro-oncogenic gene signatures in triple negative breast cancer](https://www.cell.com/iscience/pdf/S2589-0042(23)01192-6.pdf). iScience 26, 107115. 10.1016/j.isci.2023.107115.
+
 1. Mayor, J., Cuesta, A., Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [In vitro effects of astaxanthin on bacterial and cell viability, cell migration and mitochondrial activities in four fish cell lines](https://www.sciencedirect.com/science/article/pii/S2352513423001758?via=ihub). Aquaculture Reports 31, 101636. 10.1016/j.aqrep.2023.101636.
 
 1. Stoletov, K., Sanchez, S., Gorroño, I., Rabano, M., Vivanco, M. d. M., Kypta, R., and Lewis, J.D. (2023). [Intravital imaging of Wnt/β-catenin and ATF2-dependent signalling pathways during tumour cell invasion and metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10022745/). Journal of Cell Science 136, jcs260285. 10.1242/jcs.260285.
