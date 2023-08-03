@@ -46,6 +46,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Issa, R., Thompson, K.L., and Price, B.L. (2022). [Control of Staphylococcal-mediated endogenous protease activity alters wound closure time in a complex wound model](https://www.jdsjournal.com/article/S0923-1811(22)00027-5/pdf). Journal of Dermatological Science 105, 105–112. 10.1016/j.jdermsci.2022.01.005.
 
+1. García-Jiménez, I., Cervantes-Villagrana, R.D., del-Río-Robles, J.E., Castillo-Kauil, A., Beltrán-Navarro, Y.M., García-Román, J., Reyes-Cruz, G., and Vázquez-Prado, J. (2022). [Gβγ mediates activation of Rho guanine nucleotide exchange factor ARHGEF17 that promotes metastatic lung cancer progression](https://www.jbc.org/article/S0021-9258(21)01249-7/fulltext). Journal of Biological Chemistry 298, 101440. 10.1016/j.jbc.2021.101440.
+
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
 
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
