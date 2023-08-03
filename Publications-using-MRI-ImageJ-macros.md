@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Krehl, K., Hahndorf, J., Stolzenburg, N., Taupitz, M., Braun, J., Sack, I., Schnorr, J., and Guo, J. (2023). [Characterization of renal fibrosis in rats with chronic kidney disease by in vivo tomoelastography](https://pubmed.ncbi.nlm.nih.gov/37455558/). NMR in Biomedicine, e5003. 10.1002/nbm.5003.
 
+1. Dardis, G.J., Wang, J., Simon, J.M., Wang, G.G., and Baldwin, A.S. (2023). [An EZH2-NF-κB regulatory axis drives expression of pro-oncogenic gene signatures in triple negative breast cancer](https://www.cell.com/iscience/pdf/S2589-0042(23)01192-6.pdf). iScience 26, 107115. 10.1016/j.isci.2023.107115.
+
 1. Kruppa, P., Gohlke, S., Łapiński, K., Garcia-Carrizo, F., Soultoukis, G.A., Infanger, M., Schulz, T.J., and Ghods, M. (2023). [Lipedema stage affects adipocyte hypertrophy, subcutaneous adipose tissue inflammation and interstitial fibrosis](https://www.frontiersin.org/articles/10.3389/fimmu.2023.1223264/full). Front. Immunol. 14, 1223264. 10.3389/fimmu.2023.1223264.
 
 1. Mayor, J., Cuesta, A., Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [In vitro effects of astaxanthin on bacterial and cell viability, cell migration and mitochondrial activities in four fish cell lines](https://www.sciencedirect.com/science/article/pii/S2352513423001758?via=ihub). Aquaculture Reports 31, 101636. 10.1016/j.aqrep.2023.101636.
