@@ -223,6 +223,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
+1. Ali, M.F., Fatema, U., Peng, X., Hacker, S.W., Maruyama, D., Sun, M.-X., and Kawashima, T. (2020). [ARP2/3-independent WAVE/SCAR pathway and class XI myosin control sperm nuclear migration in flowering plants](https://www.pnas.org/doi/full/10.1073/pnas.2015550117). Proc. Natl. Acad. Sci. U.S.A. 117, 32757–32763. 10.1073/pnas.2015550117.
+
 1. Deville, S. S. et al. [The Intermediate Filament Synemin Regulates Non-Homologous End Joining in an ATM-Dependent Manner](https://pubmed.ncbi.nlm.nih.gov/32605308/). Cancers 12, 1717 (2020).
 
 1. Saenz de Viteri, M., Hernandez, M., Bilbao-Malavé, V., Fernandez-Robredo, P., González-Zamora, J., Garcia-Garcia, L., Ispizua, N., Recalde, S., and Garcia-Layana, A. (2020). [A Higher Proportion of Eicosapentaenoic Acid (EPA) When Combined with Docosahexaenoic Acid (DHA) in Omega-3 Dietary Supplements Provides Higher Antioxidant Effects in Human Retinal Cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555332/). Antioxidants 9, 828. 10.3390/antiox9090828.
