@@ -255,6 +255,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Alexandre Segelle. [The role of histone modifications in the regulation of alternative splicing during epithelial-to-mesenchymal transition](https://tel.archives-ouvertes.fr/tel-03137009). Agricultural sciences. Université Montpellier, 2020. English. ⟨NNT : 2020MONTT017⟩. ⟨tel-03137009⟩
 
+1. Goels, T., Eichenauer, E., Langeder, J., Hoeller, F., Sykora, C., Tahir, A., Urban, E., Heiss, E.H., Saukel, J., and Glasl, S. (2020). [Norway Spruce Balm: Phytochemical Composition and Ability to Enhance Re-epithelialization In Vitro](https://pubmed.ncbi.nlm.nih.gov/32316044/). Planta Med 86, 1080–1088. 10.1055/a-1141-0921.
+
 1. Villatoro, A.J., Alcoholado, C., Martín-Astorga, M. del C., Rico, G., Fernández, V., and Becerra, J. (2020). [Characterization of the secretory profile and exosomes of limbal stem cells in the canine species](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244327). PLoS ONE 15, e0244327.
 
 1. Carvajal, F., Duran, C., and Aquea, F. (2020). [Effect of alerce ( Fitzroya cupressoides) cell culture extract on wound healing repair in a human keratinocyte cell line](https://www.researchgate.net/publication/335627420_Effect_of_alerce_Fitzroya_cupressoides_cell_culture_extract_on_wound_healing_repair_in_a_human_keratinocyte_cell_line). J Cosmet Dermatol 19, 1254–1259. 10.1111/jocd.13137.
