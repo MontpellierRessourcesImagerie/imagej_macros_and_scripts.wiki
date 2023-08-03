@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
 
+1. Palomäki, V.A., Lehenkari, P., Meriläinen, S., Karttunen, T.J., and Koivukangas, V. (2023). [Dynamics of adipose tissue macrophage populations after gastric bypass surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10107220/#oby23602-bib-0031). Obesity 31, 184–191. 10.1002/oby.23602.
+
 1. Skelin, J., Đukić, A., Filić, V., Hufbauer, M., Akgül, B., Thomas, M., Banks, L., and Tomaić, V. (2023). [MAML1‐induced HPV E6 oncoprotein stability is required for cellular proliferation and migration of cervical tumor‐derived cells](https://onlinelibrary.wiley.com/doi/abs/10.1002/jmv.28624). Journal of Medical Virology 95, e28624. 10.1002/jmv.28624.
 
 1. Krehl, K., Hahndorf, J., Stolzenburg, N., Taupitz, M., Braun, J., Sack, I., Schnorr, J., and Guo, J. (2023). [Characterization of renal fibrosis in rats with chronic kidney disease by in vivo tomoelastography](https://pubmed.ncbi.nlm.nih.gov/37455558/). NMR in Biomedicine, e5003. 10.1002/nbm.5003.
