@@ -62,6 +62,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Stoletov, K., Sanchez, S., Gorroño, I., Rabano, M., Vivanco, M. d. M., Kypta, R., and Lewis, J.D. (2023). [Intravital imaging of Wnt/β-catenin and ATF2-dependent signalling pathways during tumour cell invasion and metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10022745/). Journal of Cell Science 136, jcs260285. 10.1242/jcs.260285.
 
+1. Skelin, J., Đukić, A., Filić, V., Hufbauer, M., Akgül, B., Thomas, M., Banks, L., and Tomaić, V. (2023). [MAML1‐induced HPV E6 oncoprotein stability is required for cellular proliferation and migration of cervical tumor‐derived cells](https://onlinelibrary.wiley.com/doi/abs/10.1002/jmv.28624). Journal of Medical Virology 95, e28624. 10.1002/jmv.28624.
+
 1. Kozhukharova, I., Minkevich, N., Alekseenko, L., Domnina, A. & Lyublinskaya, O. [Paracrine and Autocrine Effects of VEGF Are Enhanced in Human eMSC Spheroids](https://www.mdpi.com/1422-0067/23/22/14324). IJMS 23, 14324 (2022).
 
 1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
