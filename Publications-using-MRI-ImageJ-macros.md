@@ -318,6 +318,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Hammel, J.H., and Bellas, E. (2020). [Endothelial cell crosstalk improves browning but hinders white adipocyte maturation in 3D engineered adipose tissue](https://www.tropicalmedandhygienejrnl.net/ib/article-abstract/12/4/81/5812325). Integrative Biology 12, 81–89.
 
+1. Goels, T., Eichenauer, E., Langeder, J., Hoeller, F., Sykora, C., Tahir, A., Urban, E., Heiss, E.H., Saukel, J., and Glasl, S. (2020). [Norway Spruce Balm: Phytochemical Composition and Ability to Enhance Re-epithelialization In Vitro](https://pubmed.ncbi.nlm.nih.gov/32316044/). Planta Med 86, 1080–1088. 10.1055/a-1141-0921.
+
 1. Wierzbicki, M., Hotowy, A., Kutwin, M., Jaworski, S., Bałaban, J., Sosnowska, M., Wójcik, B., Wędzińska, A., Chwalibog, A., and Sawosz, E. (2020). [Graphene Oxide Scaffold Stimulates Differentiation and Proangiogenic Activities of Myogenic Progenitor Cells](https://www.mdpi.com/1422-0067/21/11/4173/htm). IJMS 21, 4173.
 
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
