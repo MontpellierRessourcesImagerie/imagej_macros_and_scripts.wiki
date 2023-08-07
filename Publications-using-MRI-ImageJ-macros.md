@@ -406,7 +406,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Torrens-Mas, M., Hernández-López, R., Pons, D.-G., Roca, P., Oliver, J., and Sastre-Serra, J. (2019). [Sirtuin 3 silencing impairs mitochondrial biogenesis and metabolism in colon cancer cells](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00112.2019%40apsselect.2019.6.issue-8?journalCode=apsselect). American Journal of Physiology-Cell Physiology 317, C398–C404.
 
-1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.theses.fr/s191777) (2019), Montpellier, SupAgro.
+1. Rongsawat, Thanyakorn. [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development.](https://www.supagro.fr/theses/extranet/19-0046_Rongsawat.pdf) (2019), Montpellier, SupAgro.
 
 1. Sonia Rodriguez Fernandez (2019). [Characterization of new regulatory mechanisms and metabolic roles for VAV proteins](https://gredos.usal.es/bitstream/handle/10366/141005/REDUCIDA_Characterization%20of%20new%20regulatory%20mechanisms.pdf?sequence=1&isAllowed=y). PhD thesis. Universidad de Salamanca.
 
