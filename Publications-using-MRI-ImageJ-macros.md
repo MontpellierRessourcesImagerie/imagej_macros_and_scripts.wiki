@@ -90,6 +90,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
 
+1. Matthew T. Sacco, [Cytoplasmic N6-Methyladenosine Deposition on Hepatitis C Viral RNA](https://dukespace.lib.duke.edu/dspace/bitstream/handle/10161/26790/Sacco_duke_0066D_16987.pdf?sequence=1), Duke University, Durham, 2022.
+
 1. Haas, M., Lenz, T., Kadletz-Wanke, L., Heiduschka, G., Jank, B.J., 2022. [The radiosensitizing effect of β-Thujaplicin, a tropolone derivative inducing S-phase cell cycle arrest, in head and neck squamous cell carcinoma-derived cell lines](https://link.springer.com/article/10.1007/s10637-022-01229-3). Invest New Drugs. https://doi.org/10.1007/s10637-022-01229-3
 
 1. Segelle, A., Núñez-Álvarez, Y., Oldfield, A.J., Webb, K.M., Voigt, P., Luco, R.F., 2022. [Histone marks regulate the epithelial-to-mesenchymal transition via alternative splicing](https://www.cell.com/cell-reports/fulltext/S2211-1247(22)00076-6?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2211124722000766%3Fshowall%3Dtrue). Cell Reports 38, 110357. https://doi.org/10.1016/j.celrep.2022.110357
