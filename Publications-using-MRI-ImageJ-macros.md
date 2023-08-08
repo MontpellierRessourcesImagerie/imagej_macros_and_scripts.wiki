@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Messelodi, D., Strocchi, S., Bertuccio, S.N., Baden, P., Indio, V., Giorgi, F.M., Taddia, A., Serravalle, S., Valente, S., Di Fonzo, A., et al. (2023). [Neuronopathic Gaucher disease models reveal defects in cell growth promoted by Hippo pathway activation](https://europepmc.org/article/pmc/pmc10115838). Commun Biol 6, 431. 10.1038/s42003-023-04813-2.
+
 1. Gordon, E.R., Wright, C.A., James, M., and Cooper, S.J. (2023). [Transcriptomic and functional analysis of ANGPTL4 overexpression in pancreatic cancer nominates targets that reverse chemoresistance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10251551/#CR25). BMC Cancer 23, 524. 10.1186/s12885-023-11010-1.
 
 1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
