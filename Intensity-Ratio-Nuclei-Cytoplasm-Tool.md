@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Messelodi, D., Strocchi, S., Bertuccio, S.N., Baden, P., Indio, V., Giorgi, F.M., Taddia, A., Serravalle, S., Valente, S., Di Fonzo, A., et al. (2023). [Neuronopathic Gaucher disease models reveal defects in cell growth promoted by Hippo pathway activation](https://europepmc.org/article/pmc/pmc10115838). Commun Biol 6, 431. 10.1038/s42003-023-04813-2.
+
 1. Kretschmer, M., Mamistvalov, R., Sprinzak, D., Vollmar, A.M., and Zahler, S. (2023). [Matrix stiffness regulates Notch signaling activity in endothelial cells](https://journals.biologists.com/jcs/article/136/2/jcs260442/286810/Matrix-stiffness-regulates-Notch-signaling). Journal of Cell Science 136, jcs260442. 10.1242/jcs.260442.
 
 1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9683008/). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
