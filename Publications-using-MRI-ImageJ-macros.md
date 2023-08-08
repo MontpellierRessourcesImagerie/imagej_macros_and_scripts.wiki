@@ -64,6 +64,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Kúthy-Sutus, E., Kharrat, B., Gábor, E., Csordás, G., Sinka, R., and Honti, V. (2022). [A Novel Method for Primary Blood Cell Culturing and Selection in Drosophila melanogaster](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjytsS4473_AhW5VaQEHQqrAwEQFnoECCQQAQ&url=https%3A%2F%2Fmdpi-res.com%2Fd_attachment%2Fcells%2Fcells-12-00024%2Farticle_deploy%2Fcells-12-00024-v2.pdf%3Fversion%3D1671778756&usg=AOvVaw1Q97s80s-gKRJRaFqu-k7t). Cells 12, 24. 10.3390/cells12010024.
 
+1. Tak, Y.J., and Kang, S. (2022). [The E2 ubiquitin-conjugating enzyme HIP2 is a crucial regulator of quality control against mutant SOD1 proteotoxicity](https://www.sciencedirect.com/science/article/pii/S0925443921002490). Biochimica et Biophysica Acta (BBA) - Molecular Basis of Disease 1868, 166316. 10.1016/j.bbadis.2021.166316.
+
 1. Fort, L., Gama, V., and Macara, I.G. (2022). [Stem cell conversion to the cardiac lineage requires nucleotide signalling from apoptosing cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054036/). Nat Cell Biol 24, 434–447. 10.1038/s41556-022-00888-x.
 
 1. Song, B., Razavi, B. S. & Pena, R. [Contrasting distribution of enzyme activities in the rhizosphere of European beech and Norway spruce](https://www.frontiersin.org/articles/10.3389/fpls.2022.987112/full). Front. Plant Sci. 13, 987112 (2022).
