@@ -81,6 +81,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kretschmer, M., Mamistvalov, R., Sprinzak, D., Vollmar, A.M., and Zahler, S. (2023). [Matrix stiffness regulates Notch signaling activity in endothelial cells](https://journals.biologists.com/jcs/article/136/2/jcs260442/286810/Matrix-stiffness-regulates-Notch-signaling). Journal of Cell Science 136, jcs260442. 10.1242/jcs.260442.
 
+1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9683008/). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
+
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
 1. Liu, Q. et al. [Hypoxia Triggers TAZ Phosphorylation in Basal A Triple Negative Breast Cancer Cells](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiDs-KfjN78AhXJVKQEHdmsAE0QFnoECFQQAQ&url=https%3A%2F%2Fwww.mdpi.com%2F1422-0067%2F23%2F17%2F10119%2Fpdf&usg=AOvVaw0fDCIG0nygSYGWXJicS3Qy). IJMS 23, 10119 (2022).
