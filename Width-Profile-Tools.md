@@ -18,7 +18,7 @@ The source code in github can be found [here](https://github.com/MontpellierRess
 
 You must have the [MorphoLibJ-plugin](https://imagej.net/plugins/morpholibj#installation) [1] installed. 
 
-To install the tool save the file [width_profile_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/v1.5/volker/toolsets/width_profile_tools/width_profile_tools.ijm) into the folder ``macros/toolsets`` of your FIJI installation. Start FIJI and select the ``width_profile_tools``-toolset from the ``>>``-button.
+To install the tool save the file [width_profile_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/width_profile_tools/width_profile_tools.ijm) into the folder ``macros/toolsets`` of your FIJI installation. Start FIJI and select the ``width_profile_tools``-toolset from the ``>>``-button.
 
 ![toolset.png](https://dev.mri.cnrs.fr/attachments/download/2658/toolset.png)
 
