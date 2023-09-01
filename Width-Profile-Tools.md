@@ -106,6 +106,14 @@ A right-click on the ``c``-button allows to modify the options of the tool:
 
 All tools and utilities available from the toolset are provided as separate commands and are macro-recordable. Run the commands from ``Plugins › Width-Profile-Tools`` to record the parameters.
 
+# History
+
+<dl>
+<dt>01.09.2023 Wrote a new installer/updater</dt>
+<di>The old version stopped working due to changes of github. The new one is implemented in jython. If you do not have jython installed, the first time you run the installer/updater, jython will be installed. You then have to restart Fiji and run the updater again.
+</di>
+</dl>
+
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
