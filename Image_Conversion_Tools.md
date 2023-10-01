@@ -46,4 +46,6 @@ colour options
 
 # Publications using the tool
 
+1. Ewerling, A., Maissl, V., Wickstead, B., and May-Simera, H.L. (2023). [Neofunctionalization of ciliary BBS proteins to nuclear roles is likely a frequent innovation across eukaryotes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10074162/). iScience 26, 106410. 10.1016/j.isci.2023.106410.
+
 1. Schmidbauer, D., Fink, S., Rousset, F., Senn, P., Müller, M., Adel, Y., Glueckert, R., 2021. [ExplantAnalyzer: An advanced automated neurite outgrowth analysis evaluated by means of organotypic auditory neuron explant cultures](https://www.sciencedirect.com/science/article/pii/S0165027021002764?via%3Dihub). Journal of Neuroscience Methods 363, 109341. https://doi.org/10.1016/j.jneumeth.2021.109341
