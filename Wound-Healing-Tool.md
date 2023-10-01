@@ -56,6 +56,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Papadaki, V., Erpapazoglou, Z., Kokkori, M., Rogalska, M.E., Potiri, M., Birladeanu, A., Tsakiri, E.N., Ashktorab, H., Smoot, D.T., Papanikolopoulou, K., et al. (2023). [IQGAP1 mediates the communication between the nucleus and the mitochondria via NDUFS4 alternative splicing](https://academic.oup.com/narcancer/article/5/3/zcad046/7249923). NAR Cancer 5, zcad046. 10.1093/narcan/zcad046.
+
 1. Gordon, E.R., Wright, C.A., James, M., and Cooper, S.J. (2023). [Transcriptomic and functional analysis of ANGPTL4 overexpression in pancreatic cancer nominates targets that reverse chemoresistance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10251551/#CR25). BMC Cancer 23, 524. 10.1186/s12885-023-11010-1.
 
 1. Dardis, G.J., Wang, J., Simon, J.M., Wang, G.G., and Baldwin, A.S. (2023). [An EZH2-NF-κB regulatory axis drives expression of pro-oncogenic gene signatures in triple negative breast cancer](https://www.cell.com/iscience/pdf/S2589-0042(23)01192-6.pdf). iScience 26, 107115. 10.1016/j.isci.2023.107115.
