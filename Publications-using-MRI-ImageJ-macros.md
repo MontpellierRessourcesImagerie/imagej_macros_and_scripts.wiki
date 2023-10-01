@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Papadaki, V., Erpapazoglou, Z., Kokkori, M., Rogalska, M.E., Potiri, M., Birladeanu, A., Tsakiri, E.N., Ashktorab, H., Smoot, D.T., Papanikolopoulou, K., et al. (2023). [IQGAP1 mediates the communication between the nucleus and the mitochondria via NDUFS4 alternative splicing](https://academic.oup.com/narcancer/article/5/3/zcad046/7249923). NAR Cancer 5, zcad046. 10.1093/narcan/zcad046.
 
+1. Ewerling, A., Maissl, V., Wickstead, B., and May-Simera, H.L. (2023). [Neofunctionalization of ciliary BBS proteins to nuclear roles is likely a frequent innovation across eukaryotes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10074162/). iScience 26, 106410. 10.1016/j.isci.2023.106410.
+
 1. Messelodi, D., Strocchi, S., Bertuccio, S.N., Baden, P., Indio, V., Giorgi, F.M., Taddia, A., Serravalle, S., Valente, S., Di Fonzo, A., et al. (2023). [Neuronopathic Gaucher disease models reveal defects in cell growth promoted by Hippo pathway activation](https://europepmc.org/article/pmc/pmc10115838). Commun Biol 6, 431. 10.1038/s42003-023-04813-2.
 
 1. Richard Kondwani Maganga, [An investigation of the mechanisms underlying the developmental origins of health and disease and their impact on telomeres](https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/237593790/THESIS_DOCTOR_OF_PHILOSOPHY_MAGANGA_Richard_2023.pdf), University of Western Australia, Perth, 2023.
