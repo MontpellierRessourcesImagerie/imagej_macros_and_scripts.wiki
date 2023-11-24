@@ -91,8 +91,6 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Mehak Passi, [CDK5 interacts with STK3- A consequence to the Hippo Signaling](https://edoc.ub.uni-muenchen.de/31662/2/Passi_Mehak.pdf), Ludwig-Maximilians-Universität, München, 2023.
 
-1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9683008/). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
-
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
 1. Tak, Y.J., and Kang, S. (2022). [The E2 ubiquitin-conjugating enzyme HIP2 is a crucial regulator of quality control against mutant SOD1 proteotoxicity](https://www.sciencedirect.com/science/article/pii/S0925443921002490). Biochimica et Biophysica Acta (BBA) - Molecular Basis of Disease 1868, 166316. 10.1016/j.bbadis.2021.166316.
