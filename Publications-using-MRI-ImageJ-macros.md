@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Huang, C.-J., Pu, C.-M., Su, S.-Y., Lo, S.-L., Lee, C.H., and Yen, Y.-H. (2023). [Improvement of wound healing by capsaicin through suppression of the inflammatory response and amelioration of the repair process](https://www.spandidos-publications.com/10.3892/mmr.2023.13042). Mol Med Rep 28, 155. 10.3892/mmr.2023.13042.
+
 1. Kadunc Polajnar, L., Lainšček, D., Gašperšič, R., Sušjan-Leite, P., Kovačič, U., Butinar, M., Turk, B., Jerala, R., and Hafner-Bratkovič, I. (2023). [Engineered combinatorial cell device for wound healing and bone regeneration](https://www.frontiersin.org/articles/10.3389/fbioe.2023.1168330/full). Front. Bioeng. Biotechnol. 11, 1168330. 10.3389/fbioe.2023.1168330.
 
 1. Mathai, C., Jourd’heuil, F., Pham, L.G.C., Gilliard, K., Howard, D., Balnis, J., Jaitovich, A., Chittur, S.V., Rilley, M., Peredo-Wende, R., et al. (2023). [Regulation of DNA damage and transcriptional output in the vasculature through a cytoglobin-HMGB2 axis](https://www.sciencedirect.com/science/article/pii/S2213231723002392). Redox Biology 65, 102838. 10.1016/j.redox.2023.102838.
