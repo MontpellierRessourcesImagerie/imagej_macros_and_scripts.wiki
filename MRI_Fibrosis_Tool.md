@@ -49,6 +49,7 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
 1. Kruppa, P., Gohlke, S., Łapiński, K., Garcia-Carrizo, F., Soultoukis, G.A., Infanger, M., Schulz, T.J., and Ghods, M. (2023). [Lipedema stage affects adipocyte hypertrophy, subcutaneous adipose tissue inflammation and interstitial fibrosis](https://www.frontiersin.org/articles/10.3389/fimmu.2023.1223264/full). Front. Immunol. 14, 1223264. 10.3389/fimmu.2023.1223264.
 
 1. Krehl, K., Hahndorf, J., Stolzenburg, N., Taupitz, M., Braun, J., Sack, I., Schnorr, J., and Guo, J. (2023). [Characterization of renal fibrosis in rats with chronic kidney disease by in vivo tomoelastography](https://pubmed.ncbi.nlm.nih.gov/37455558/). NMR in Biomedicine, e5003. 10.1002/nbm.5003.
