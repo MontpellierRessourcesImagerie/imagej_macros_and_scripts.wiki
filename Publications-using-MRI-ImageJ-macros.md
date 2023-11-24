@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
+
 1. Soler-Vázquez, M.C., Romero, M.D.M., Todorcevic, M., Delgado, K., Calatayud, C., Benitez -Amaro, A., La Chica Lhoëst, M.T., Mera, P., Zagmutt, S., Bastías-Pérez, M., et al. (2023). [Implantation of CPT1AM-expressing adipocytes reduces obesity and glucose intolerance in mice](https://www.sciencedirect.com/science/article/pii/S1096717623000630). Metabolic Engineering 77, 256–272. 10.1016/j.ymben.2023.04.010.
 
 1. Acosta, A.C., Joud, H., Sun, M., Avila, M.Y., Margo, C.E., and Espana, E.M. (2023). [Keratocyte-Derived Myofibroblasts: Functional Differences With Their Fibroblast Precursors](https://iovs.arvojournals.org/article.aspx?articleid=2792901). Invest. Ophthalmol. Vis. Sci. 64, 9. 10.1167/iovs.64.13.9.
