@@ -109,6 +109,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
 
+1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://journals.asm.org/doi/10.1128/jvi.00997-22). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
+
 1. Fort, L., Gama, V., and Macara, I.G. (2022). [Stem cell conversion to the cardiac lineage requires nucleotide signalling from apoptosing cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054036/). Nat Cell Biol 24, 434–447. 10.1038/s41556-022-00888-x.
 
 1. Kaur, N., Ruiz-Velasco, A., Raja, R., Howell, G., Miller, J.M., Abouleisa, R.R.E., Ou, Q., Mace, K., Hille, S.S., Frey, N., Binder, P., Smith, C.P., Fachim, H., Soran, H., Swanton, E., Mohamed, T.M.A., Müller, O.J., Wang, X., Chernoff, J., Cartwright, E.J., Liu, W., 2022. [Paracrine signal emanating from stressed cardiomyocytes aggravates inflammatory microenvironment in diabetic cardiomyopathy](https://www.sciencedirect.com/science/article/pii/S2589004222002437). iScience 25, 103973. https://doi.org/10.1016/j.isci.2022.103973
