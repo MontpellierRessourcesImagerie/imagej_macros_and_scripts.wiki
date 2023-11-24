@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Mathai, C., Jourd’heuil, F., Pham, L.G.C., Gilliard, K., Howard, D., Balnis, J., Jaitovich, A., Chittur, S.V., Rilley, M., Peredo-Wende, R., et al. (2023). [Regulation of DNA damage and transcriptional output in the vasculature through a cytoglobin-HMGB2 axis](https://www.sciencedirect.com/science/article/pii/S2213231723002392). Redox Biology 65, 102838. 10.1016/j.redox.2023.102838.
+
 1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
 
 1. Soler-Vázquez, M.C., Romero, M.D.M., Todorcevic, M., Delgado, K., Calatayud, C., Benitez -Amaro, A., La Chica Lhoëst, M.T., Mera, P., Zagmutt, S., Bastías-Pérez, M., et al. (2023). [Implantation of CPT1AM-expressing adipocytes reduces obesity and glucose intolerance in mice](https://www.sciencedirect.com/science/article/pii/S1096717623000630). Metabolic Engineering 77, 256–272. 10.1016/j.ymben.2023.04.010.
