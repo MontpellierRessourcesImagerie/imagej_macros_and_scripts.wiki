@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). [Chaperone-mediated autophagy protects against hyperglycemic stress](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwin9MOat9uCAxVFVKQEHUlLAMk4ChAWegQIDRAB&url=https%3A%2F%2Fhal.inrae.fr%2Fhal-04231578v1%2Fdocument&usg=AOvVaw1RxyI_Dunm6YHZE9Mw2UCq&opi=89978449). Autophagy, 1–17. 10.1080/15548627.2023.2267415.
+
 1. Messelodi, D., Strocchi, S., Bertuccio, S.N., Baden, P., Indio, V., Giorgi, F.M., Taddia, A., Serravalle, S., Valente, S., Di Fonzo, A., et al. (2023). [Neuronopathic Gaucher disease models reveal defects in cell growth promoted by Hippo pathway activation](https://europepmc.org/article/pmc/pmc10115838). Commun Biol 6, 431. 10.1038/s42003-023-04813-2.
 
 1. Richard Kondwani Maganga, [An investigation of the mechanisms underlying the developmental origins of health and disease and their impact on telomeres](https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/237593790/THESIS_DOCTOR_OF_PHILOSOPHY_MAGANGA_Richard_2023.pdf), University of Western Australia, Perth, 2023.
