@@ -56,6 +56,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Kadunc Polajnar, L., Lainšček, D., Gašperšič, R., Sušjan-Leite, P., Kovačič, U., Butinar, M., Turk, B., Jerala, R., and Hafner-Bratkovič, I. (2023). [Engineered combinatorial cell device for wound healing and bone regeneration](https://www.frontiersin.org/articles/10.3389/fbioe.2023.1168330/full). Front. Bioeng. Biotechnol. 11, 1168330. 10.3389/fbioe.2023.1168330.
+
 1. Acosta, A.C., Joud, H., Sun, M., Avila, M.Y., Margo, C.E., and Espana, E.M. (2023). [Keratocyte-Derived Myofibroblasts: Functional Differences With Their Fibroblast Precursors](https://iovs.arvojournals.org/article.aspx?articleid=2792901). Invest. Ophthalmol. Vis. Sci. 64, 9. 10.1167/iovs.64.13.9.
 
 1. Schnoell, J., Sparr, C., Al-Gboore, S., Haas, M., Brkic, F.F., Kadletz-Wanke, L., Heiduschka, G., and Jank, B.J. (2023). [The ATR inhibitor berzosertib acts as a radio- and chemosensitizer in head and neck squamous cell carcinoma cell lines](https://link.springer.com/article/10.1007/s10637-023-01408-w). Invest New Drugs 41, 842–850. 10.1007/s10637-023-01408-w.
