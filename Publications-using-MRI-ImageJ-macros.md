@@ -120,6 +120,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Kaur, N., Ruiz-Velasco, A., Raja, R., Howell, G., Miller, J.M., Abouleisa, R.R.E., Ou, Q., Mace, K., Hille, S.S., Frey, N., Binder, P., Smith, C.P., Fachim, H., Soran, H., Swanton, E., Mohamed, T.M.A., Müller, O.J., Wang, X., Chernoff, J., Cartwright, E.J., Liu, W., 2022. [Paracrine signal emanating from stressed cardiomyocytes aggravates inflammatory microenvironment in diabetic cardiomyopathy](https://www.sciencedirect.com/science/article/pii/S2589004222002437). iScience 25, 103973. https://doi.org/10.1016/j.isci.2022.103973
 
+1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://journals.asm.org/doi/10.1128/jvi.00997-22). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
+
 1. Gasmi, I., Machou, C., Rodrigues, A., Brouillet, A., Nguyen, T.C., Rousseau, B., Guillot, A., Rodriguez, C., Demontant, V., Ait-Ahmed, Y., Calderaro, J., Luciani, A., Pawlotsky, J.-M., Lafdil, F., 2022. [Interleukin-17 programs liver progenitor cell transformation into cancer stem cells through mir-122 downregulation with increased risk of primary liver cancer initiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935237/). Int. J. Biol. Sci. 18, 1944–1960. https://doi.org/10.7150/ijbs.70408
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Vidal, J., de Hollanda, A., 2022. [Biological Determinants of Metabolic Syndrome in Visceral and Subcutaneous Adipose Tissue from Severely Obese Women](https://www.mdpi.com/1422-0067/23/4/2394/htm). IJMS 23, 2394. https://doi.org/10.3390/ijms23042394
