@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Soler-Vázquez, M.C., Romero, M.D.M., Todorcevic, M., Delgado, K., Calatayud, C., Benitez -Amaro, A., La Chica Lhoëst, M.T., Mera, P., Zagmutt, S., Bastías-Pérez, M., et al. (2023). [Implantation of CPT1AM-expressing adipocytes reduces obesity and glucose intolerance in mice](https://www.sciencedirect.com/science/article/pii/S1096717623000630). Metabolic Engineering 77, 256–272. 10.1016/j.ymben.2023.04.010.
+
 1. Palomäki, V.A., Lehenkari, P., Meriläinen, S., Karttunen, T.J., and Koivukangas, V. (2023). [Dynamics of adipose tissue macrophage populations after gastric bypass surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10107220/#oby23602-bib-0031). Obesity 31, 184–191. 10.1002/oby.23602.
 
 1. Osorio-Conles, Ó., Olbeyra, R., Moizé, V., Ibarzabal, A., Giró, O., Viaplana, J., Jiménez, A., Vidal, J., and de Hollanda, A. (2022). [Positive Effects of a Mediterranean Diet Supplemented with Almonds on Female Adipose Tissue Biology in Severe Obesity](https://www.mdpi.com/2072-6643/14/13/2617/pdf?version=1656061305). Nutrients 14, 2617. https://doi.org/10.3390/nu14132617.
