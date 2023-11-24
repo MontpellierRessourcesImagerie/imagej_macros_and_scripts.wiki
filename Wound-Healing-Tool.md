@@ -56,6 +56,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Huang, C.-J., Pu, C.-M., Su, S.-Y., Lo, S.-L., Lee, C.H., and Yen, Y.-H. (2023). [Improvement of wound healing by capsaicin through suppression of the inflammatory response and amelioration of the repair process](https://www.spandidos-publications.com/10.3892/mmr.2023.13042). Mol Med Rep 28, 155. 10.3892/mmr.2023.13042.
+
 1. Kadunc Polajnar, L., Lainšček, D., Gašperšič, R., Sušjan-Leite, P., Kovačič, U., Butinar, M., Turk, B., Jerala, R., and Hafner-Bratkovič, I. (2023). [Engineered combinatorial cell device for wound healing and bone regeneration](https://www.frontiersin.org/articles/10.3389/fbioe.2023.1168330/full). Front. Bioeng. Biotechnol. 11, 1168330. 10.3389/fbioe.2023.1168330.
 
 1. Acosta, A.C., Joud, H., Sun, M., Avila, M.Y., Margo, C.E., and Espana, E.M. (2023). [Keratocyte-Derived Myofibroblasts: Functional Differences With Their Fibroblast Precursors](https://iovs.arvojournals.org/article.aspx?articleid=2792901). Invest. Ophthalmol. Vis. Sci. 64, 9. 10.1167/iovs.64.13.9.
