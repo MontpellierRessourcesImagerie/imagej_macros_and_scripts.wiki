@@ -2,7 +2,7 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). Chaperone-mediated autophagy protects against hyperglycemic stress. Autophagy, 1–17. 10.1080/15548627.2023.2267415.
+1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). [Chaperone-mediated autophagy protects against hyperglycemic stress]. Autophagy, 1–17. 10.1080/15548627.2023.2267415.
 
 1. Papadaki, V., Erpapazoglou, Z., Kokkori, M., Rogalska, M.E., Potiri, M., Birladeanu, A., Tsakiri, E.N., Ashktorab, H., Smoot, D.T., Papanikolopoulou, K., et al. (2023). [IQGAP1 mediates the communication between the nucleus and the mitochondria via NDUFS4 alternative splicing](https://academic.oup.com/narcancer/article/5/3/zcad046/7249923). NAR Cancer 5, zcad046. 10.1093/narcan/zcad046.
 
