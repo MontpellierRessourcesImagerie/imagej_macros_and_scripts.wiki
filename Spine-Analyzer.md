@@ -29,6 +29,16 @@ After the installation finished, restart FIJI. Select the ``spine_analyzer``-too
 
 # Usage
 
+The first step is to add dendrites and to track them in the different frames. Once that is done, you can segment spines, track them over time and attach them to the closest dendrite. The last step is to measure the volume and intensity of the spines in different channels over time.
+
+## Adding dendrites
+
+Make a polyline selection on the center of a dendrite, then press the ``Add Dendrite`- button ``[F6]``. 
+
+![polyline](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/074269d2-4dab-40f0-a456-8594b734b02b)
+![dendrite](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/11a896b7-4d51-4036-bd89-0f17b492fa1d)
+
+
 
 
 
