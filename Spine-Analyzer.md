@@ -16,4 +16,12 @@ After the installation finished, restart FIJI. Select the ``spine_analyzer``-too
 
 ![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/62818937-1f02-4069-b93f-580ac58d6c67)
 
+ * the first button opens this help page
+ * the ``s``-button runs segmentation of a spine within a region of interest (ROI)
+ * the pipette-tool allows to select the label of a spine for the usage with the bucket-tool
+ * the bucket-tool replaces the label of a spine in a frame with the selected label (select the background to remove a spine in a frame)
+ * the next button adds a dendrite, on a frame, defined by a polyline-roi
+ * the first tacking-button tracks the dendrites
+ * the second tracking-button tracks the spines and gives the same label to a spine in different frames
+ * the paper-clip button attaches spines to the closest dendrite
 
