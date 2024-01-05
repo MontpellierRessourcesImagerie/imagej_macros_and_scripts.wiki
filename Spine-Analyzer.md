@@ -52,7 +52,12 @@ Hint: If you want to copy a dendrite from one frame to another, choose the recta
 
 ## Segmentation of Spines
 
-Use the freehand selection tool to make a selection around a spine, then press the ``s``-button to segment the spine in 3D on the current frame. Repeat the procedure for the next frame. Do the same for all other spines on the selected dendrites. Then press the ``Track Spines``-button and finally the ``Attach Spines``-button to attach each spine to its closest dendrite.
+Use the freehand selection tool to make a selection around a spine. Make sure the spine is completely inside of the selection on all slices.  Then press the ``s``-button to segment the spine in 3D on the current frame. 
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/0ba39e60-e3dd-4662-8ddc-17495a316fcc)
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/8cc5f5d5-b833-4f18-8fa1-32b47c48d0a9)
+
+Repeat the procedure for the next frame. Do the same for all other spines on the selected dendrites. Then press the ``Track Spines``-button and finally the ``Attach Spines``-button to attach each spine to its closest dendrite.
 
 
 
