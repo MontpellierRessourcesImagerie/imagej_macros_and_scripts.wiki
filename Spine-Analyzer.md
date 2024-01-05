@@ -31,12 +31,26 @@ After the installation finished, restart FIJI. Select the ``spine_analyzer``-too
 
 The first step is to add dendrites and to track them in the different frames. Once that is done, you can segment spines, track them over time and attach them to the closest dendrite. The last step is to measure the volume and intensity of the spines in different channels over time.
 
-## Adding dendrites
+## Adding and tracking dendrites
 
-Make a polyline selection on the center of a dendrite, then press the ``Add Dendrite`- button ``[F6]``. 
+Make a polyline selection on the center of a dendrite, then press the ``Add Dendrite`- button ``[F6]``. The first time you do this, the operation will take longer than usual, because the image will be initialized for the tool. Subsequent operations will be faster.
 
-![polyline](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/074269d2-4dab-40f0-a456-8594b734b02b)
-![dendrite](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/11a896b7-4d51-4036-bd89-0f17b492fa1d)
+<img src="https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/074269d2-4dab-40f0-a456-8594b734b02b" height='300'/>
+<img src="https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/11a896b7-4d51-4036-bd89-0f17b492fa1d" height='300'/>
+
+Go to the next frame and repeat the procedure. Then repeat for the next dendrite. Once you added all incarnations of all dendrites you're interested in, press the ``Track Dendrites``-button. The same dendrite on different frames should be displayed in the same color after the tracking.
+
+Hint: If you want to copy a dendrite from one frame to another, choose the rectangle roi tool and click on the roi of the dendrite in the source frame. Change to the target frame. Press ``ctrl+a`` followed ``ctrl+e``. You now have a new selection corresponding to the original one on the new frame. You can move it around as a whole using the ``arrow-keys``of your keyboard and you can modify the individual points using the handles. Once done modifying, press the ``Add Dendrite``-button.
+
+<img src="https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/2795e5ae-baed-487f-b94b-028b037d904d" height='300'/>
+
+### Options
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/d35cf37f-a01c-4714-aeea-b348963de547)
+
+ * the maximum distance a dendrite can move between two frames in physical units
+
+## Segmentation of Spines
 
 
 
