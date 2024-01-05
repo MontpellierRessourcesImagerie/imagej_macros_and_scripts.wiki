@@ -24,4 +24,13 @@ After the installation finished, restart FIJI. Select the ``spine_analyzer``-too
  * the first tacking-button tracks the dendrites
  * the second tracking-button tracks the spines and gives the same label to a spine in different frames
  * the paper-clip button attaches spines to the closest dendrite
+ * the next button allows to measure the spines in the image
+ * the last button allows to install or update the spine-analyzer
+
+# Usage
+
+
+
+
+
 
