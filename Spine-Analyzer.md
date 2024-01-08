@@ -59,6 +59,46 @@ Use the freehand selection tool to make a selection around a spine. Make sure th
 
 Repeat the procedure for the next frame. Do the same for all other spines on the selected dendrites. Then press the ``Track Spines``-button and finally the ``Attach Spines``-button to attach each spine to its closest dendrite.
 
+If necessary you can restrict the segmentation of a spine to a sub-stack between a first and last slice. You can set the first slice to the current slice using the keyboard-shortcut <code>1</code>. To set the last slice to the current slice, use the keyboard-shortcut <code>2</code>. The sub-stack remains active, until you reset it using the keyboard-short <code>0</code>.
+
+### Options
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/f03131f4-2729-4860-a73f-6bf33b6e8259)
+
+<dl>
+ <dt>
+     Spine Segmentation Channel (0 for active)
+ </dt> 
+ <dd>
+     the channel used for the segmentation of the spines
+ </dd>
+ <dt>
+     Auto-Thresholding Method
+ </dt> 
+ <dd>
+     the auto-thresholding method used to segment the spines within the roi given by the user
+ </dd>
+ <dt>
+     Lookup Table
+ </dt>
+ <dd>
+     the lookup table used to display the labels of the segmented spines
+ </dd>
+ <dt>
+     Start Slice (0 for first)
+ </dt>
+ <dd>
+     If different from zero, the segmentation of the spines is restricted to the slices between start-slice and end-slice. The keyboard shortcut for this is <code>1</code>. <code>2</code> sets the end-slice and <code>0</code> resets both options to 0.
+ </dd>
+ <dt>
+     End Slice (0 for last)
+ </dt>
+ <dd>
+    If different from zero, the segmentation of the spines is restricted to the slices between start-slice and end-slice. The keyboard shortcut for this is <code>1</code>. <code>2</code> sets the end-slice and <code>0</code> resets both options to 0.
+ </dd>    
+</dl>
+ 
+## Editing the segmentation of the spines
 
 
 
