@@ -118,6 +118,14 @@ By selecting the background, i.e. the label zero, as the new label, you can dele
 
  * in "selected label"-mode the bucket-tool will replace a label by the currently selected label while in "next label"-mode it will replace a label by the next unused label, i.e. the maximum of the existing labels plus one.
 
+# Results
+
+Before pressing the ``Measure`` button, make sure that you attached the spines to the dendrites by pressing the ``Attach Spines`` button. Two results tables will be shown. One containing the length of each dendrite in each frame, its number of spines and the spine density. The other one showing the measurements (volume and intensity in each channel) for each spine per frame.
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/3ef43bcf-d1be-45b5-90c1-42f3496b2dd8)
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/27b2bd3d-4034-43a4-8240-a8a806d25284)
+
 
 
 
