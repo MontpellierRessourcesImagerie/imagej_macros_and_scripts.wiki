@@ -97,8 +97,26 @@ If necessary you can restrict the segmentation of a spine to a sub-stack between
     If different from zero, the segmentation of the spines is restricted to the slices between start-slice and end-slice. The keyboard shortcut for this is <code>1</code>. <code>2</code> sets the end-slice and <code>0</code> resets both options to 0.
  </dd>    
 </dl>
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/534e4da4-0eb1-4c07-b451-5593fbe1a7e7)
+
+ * the maximal distance between the centers of a spine in two different frames
  
 ## Editing the segmentation of the spines
+
+You can manually change the label of a spine in a frame. To do so, first select the new label for spine. To select the new label use the pipette-tool. You can either set the new label in the options of the tool or with the pipette-tool activated click on an existing label. Then activate the bucket tool and click on the label you want to replace. 
+
+By selecting the background, i.e. the label zero, as the new label, you can delete a label in a frame.
+
+### Options
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/83d64fac-f665-46b8-bc2e-412dd38d7c62)
+
+ * the selected label, it will be used as the new value by the bucket-tool
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/af2404a9-b840-47c9-810d-f6bfe350a0c3)
+
+ * in "selected label"-mode the bucket-tool will replace a label by the currently selected label while in "next label"-mode it will replace a label by the next unused label, i.e. the maximum of the existing labels plus one.
 
 
 
