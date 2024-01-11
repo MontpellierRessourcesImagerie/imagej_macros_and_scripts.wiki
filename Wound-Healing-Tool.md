@@ -91,6 +91,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Miriam González González (2022). [Host cell response to polymicrobial biofilms: implications in aspiration pneumonia](https://rozprawy-doktorskie.bip.uj.edu.pl/ruj_item/309980/gonzalez_gonzalez_host_cell_response_to_polymicrobial_biofilms_2022.pdf)., Jagiellonian University Krakow, Krakow
 
+1. Anderson, S., Prateeksha, P., and Das, H. (2022). [Dental Pulp-Derived Stem Cells Reduce Inflammation, Accelerate Wound Healing and Mediate M2 Polarization of Myeloid Cells](https://www.mdpi.com/2227-9059/10/8/1999). Biomedicines 10, 1999. 10.3390/biomedicines10081999.
+
 1. Drljača, J., Popović, A., Bulajić, D., Stilinović, N., Vidičević Novaković, S., Sekulić, S., Milenković, I., Ninković, S., Ljubković, M., and Čapo, I. (2022). [Diazepam diminishes temozolomide efficacy in the treatment of U87 glioblastoma cell line](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9344091/). CNS Neurosci Ther 28, 1447–1457. https://doi.org/10.1111/cns.13889.
 
 1. Korona, B., Korona, D., Zhao, W., Wotherspoon, A.C., and Du, M.-Q. (2022). [CCR6 activation links innate immune responses to MALT lymphoma development](https://doi.org/10.3324/haematol.2021.280067). Haematol.
