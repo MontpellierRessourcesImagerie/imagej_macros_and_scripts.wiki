@@ -85,6 +85,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. Hegemann, N., Primessnig, U., Bode, D., Wakula, P., Beindorff, N., Klopfleisch, R., Michalick, L., Grune, J., Hohendanner, F., Messroghli, D., et al. (2021). [Right‐ventricular dysfunction in HFpEF is linked to altered cardiomyocyte Ca 2+ homeostasis and myofilament sensitivity](https://europepmc.org/article/pmc/pmc8318431). ESC Heart Failure 8, 3130–3144.
 
+1. Robert Peter Wiegmann (2021). [Dominant Negative Gαs mutant to block detrimental β-AR induced pathological hypertrophy in the heart](https://ediss.sub.uni-hamburg.de/bitstream/ediss/9405/1/Dissertation.pdf). Universität Hamburg.
+
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Graupera, I., Rimola, J., Vidal, J., and de Hollanda, A. de (2021). [A Distinctive NAFLD Signature in Adipose Tissue from Women with Severe Obesity](https://www.mdpi.com/1422-0067/22/19/10541). IJMS 22, 10541.
 
 1. Kobayashi, H., Gieniec, K.A., Ng, J.Q., Goyne, J., Lannagan, T.R.M., Thomas, E.M., Radford, G., Wang, T., Suzuki, N., Ichinose, M., et al. (2021). [Portal Vein Injection of Colorectal Cancer Organoids to Study the Liver Metastasis Stroma](https://www.jove.com/t/62630/portal-vein-injection-colorectal-cancer-organoids-to-study-liver). JoVE 62630.
