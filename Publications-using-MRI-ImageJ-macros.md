@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Bidan, N., Dunsmore, G., Ugrinic, M., Bied, M., Moreira, M., Deloménie, C., Ginhoux, F., Blériot, C., De La Fuente, M., and Mura, S. (2023). [Multicellular tumor spheroid model to study the multifaceted role of tumor-associated macrophages in PDAC](https://link.springer.com/article/10.1007/s13346-023-01479-5). Drug Deliv. and Transl. Res. 10.1007/s13346-023-01479-5.
+
 1. Huang, C.-J., Pu, C.-M., Su, S.-Y., Lo, S.-L., Lee, C.H., and Yen, Y.-H. (2023). [Improvement of wound healing by capsaicin through suppression of the inflammatory response and amelioration of the repair process](https://www.spandidos-publications.com/10.3892/mmr.2023.13042). Mol Med Rep 28, 155. 10.3892/mmr.2023.13042.
 
 1. Kadunc Polajnar, L., Lainšček, D., Gašperšič, R., Sušjan-Leite, P., Kovačič, U., Butinar, M., Turk, B., Jerala, R., and Hafner-Bratkovič, I. (2023). [Engineered combinatorial cell device for wound healing and bone regeneration](https://www.frontiersin.org/articles/10.3389/fbioe.2023.1168330/full). Front. Bioeng. Biotechnol. 11, 1168330. 10.3389/fbioe.2023.1168330.
