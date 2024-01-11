@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
+
 1. Mathai, C., Jourd’heuil, F., Pham, L.G.C., Gilliard, K., Howard, D., Balnis, J., Jaitovich, A., Chittur, S.V., Rilley, M., Peredo-Wende, R., et al. (2023). [Regulation of DNA damage and transcriptional output in the vasculature through a cytoglobin-HMGB2 axis](https://www.sciencedirect.com/science/article/pii/S2213231723002392). Redox Biology 65, 102838. 10.1016/j.redox.2023.102838.
 
 1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). [Chaperone-mediated autophagy protects against hyperglycemic stress](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwin9MOat9uCAxVFVKQEHUlLAMk4ChAWegQIDRAB&url=https%3A%2F%2Fhal.inrae.fr%2Fhal-04231578v1%2Fdocument&usg=AOvVaw1RxyI_Dunm6YHZE9Mw2UCq&opi=89978449). Autophagy, 1–17. 10.1080/15548627.2023.2267415.
