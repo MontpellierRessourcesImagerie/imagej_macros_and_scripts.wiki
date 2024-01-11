@@ -215,6 +215,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J.C., and Muñoz-Camargo, C. (2020). [An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7386569/). PLoS ONE 15, e0232565.
 
+1. Lorelai L. Castro, Chinah Noelle, D. Torres, and Romeric F. Pobre (2020). [Effects of Schumann’s Resonant Frequencies on In-Vitro Normal Human Dermal Fibroblast (NHDF) Cells Using Pulsed Electromagnetic Field (PEMF)](https://www.dlsu.edu.ph/wp-content/uploads/pdf/conferences/research-congress-proceedings/2020/FNH-09.pdf). DLSU Research Congress 2020 Building Resilient, Innovative, and Sustainable Societies.
+
 1. Gomez-Auli, A., Hillebrand, L.E., Christen, D., Günther, S.C., Biniossek, M.L., Peters, C., Schilling, O., and Reinheckel, T. (2020). [The secreted inhibitor of invasive cell growth CREG1 is negatively regulated by cathepsin proteases](https://link.springer.com/article/10.1007/s00018-020-03528-5). Cell. Mol. Life Sci.
 
 1. Tam, S.Y., Wu, V.W.C., and Law, H.K.W. (2020). [JNK Pathway Mediates Low Oxygen Level Induced Epithelial–Mesenchymal Transition and Stemness Maintenance in Colorectal Cancer Cells](https://www.mdpi.com/2072-6694/12/1/224/htm). Cancers 12, 224.
