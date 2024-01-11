@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
+
 1. Matias, G.S.S., Carreira, A.C.O., Batista, V.F., Barreto, R.S.N., Miglino, M.A., and Fratini, P. (2023). [Ionic Detergent Under Pressure-Vacuum as an Innovative Strategy to Generate Canine Tracheal Scaffold for Organ Engineering](https://karger.com/cto/article-abstract/212/6/535/836430/Ionic-Detergent-Under-Pressure-Vacuum-as-an?redirectedFrom=fulltext). Cells Tissues Organs 212, 535–545. 10.1159/000525273.
 
 1. Bidan, N., Dunsmore, G., Ugrinic, M., Bied, M., Moreira, M., Deloménie, C., Ginhoux, F., Blériot, C., De La Fuente, M., and Mura, S. (2023). [Multicellular tumor spheroid model to study the multifaceted role of tumor-associated macrophages in PDAC](https://link.springer.com/article/10.1007/s13346-023-01479-5). Drug Deliv. and Transl. Res. 10.1007/s13346-023-01479-5.
