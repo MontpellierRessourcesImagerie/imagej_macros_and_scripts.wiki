@@ -71,6 +71,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. Balzer, M.S., Doke, T., Yang, Y.-W., Aldridge, D.L., Hu, H., Mai, H., Mukhi, D., Ma, Z., Shrestha, R., Palmer, M.B., et al. (2022). [Single-cell analysis highlights differences in druggable pathways underlying adaptive or fibrotic kidney regeneration](https://doi.org/10.1038/s41467-022-31772-9). Nat Commun 13, 4018.
 
+1. Nguyen, A.V., Bagood, M.D., Wang, M., Caryotakis, S.E., Smith, G., Yee, S., Shen, H., Isseroff, R.R., and Soulika, A.M. (2022). [Montelukast, an Antagonist of Cysteinyl Leukotriene Signaling, Impairs Burn Wound Healing](https://escholarship.org/uc/item/16r0t4bm). Plastic & Reconstructive Surgery 150, 92e–104e. 10.1097/PRS.0000000000009228.
+
 1. Gasmi, I., Machou, C., Rodrigues, A., Brouillet, A., Nguyen, T.C., Rousseau, B., Guillot, A., Rodriguez, C., Demontant, V., Ait-Ahmed, Y., Calderaro, J., Luciani, A., Pawlotsky, J.-M., Lafdil, F., 2022. [Interleukin-17 programs liver progenitor cell transformation into cancer stem cells through mir-122 downregulation with increased risk of primary liver cancer initiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935237/). Int. J. Biol. Sci. 18, 1944–1960. https://doi.org/10.7150/ijbs.70408
 
 1. Osorio-Conles, Ó., Vega-Beyhart, A., Ibarzabal, A., Balibrea, J.M., Vidal, J., de Hollanda, A., 2022. [Biological Determinants of Metabolic Syndrome in Visceral and Subcutaneous Adipose Tissue from Severely Obese Women](https://www.mdpi.com/1422-0067/23/4/2394/htm). IJMS 23, 2394. https://doi.org/10.3390/ijms23042394
