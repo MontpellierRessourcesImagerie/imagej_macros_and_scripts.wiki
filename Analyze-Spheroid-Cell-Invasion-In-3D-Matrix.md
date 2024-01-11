@@ -83,7 +83,7 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Hundsberger, H., Stierschneider, A., Sarne, V., Ripper, D., Schimon, J., Weitzenböck, H.P., Schild, D., Jacobi, N., Eger, A., Atzler, J., et al. (2021). [Concentration-Dependent Pro- and Antitumor Activities of Quercetin in Human Melanoma Spheroids: Comparative Analysis of 2D and 3D Cell Culture Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866537/). Molecules 26, 717.
 
-1. Nousi, A., Søgaard, M.T., and Jauffred, L. (2020). [Single-cell tracking reveals super-spreading cells with high persistence in invasive brain cancer](https://www.biorxiv.org/content/10.1101/2020.10.06.327676v1) (Biophysics).
+1. Nousi, A., Søgaard, M.T., Audoin, M., and Jauffred, L. (2021). [Single-cell tracking reveals super-spreading brain cancer cells with high persistence](https://www.sciencedirect.com/science/article/pii/S2405580821002144). Biochemistry and Biophysics Reports 28, 101120. 10.1016/j.bbrep.2021.101120.
 
 1. Van Treuren, T., and Vishwanatha, J.K. (2018). [CRISPR deletion of MIEN1 in breast cancer cells](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204976). PLoS ONE 13, e0204976.
 
