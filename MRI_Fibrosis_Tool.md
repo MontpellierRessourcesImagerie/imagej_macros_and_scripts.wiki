@@ -50,6 +50,7 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 ## Publications using the tool
 
 1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
+
 1. Kruppa, P., Gohlke, S., Łapiński, K., Garcia-Carrizo, F., Soultoukis, G.A., Infanger, M., Schulz, T.J., and Ghods, M. (2023). [Lipedema stage affects adipocyte hypertrophy, subcutaneous adipose tissue inflammation and interstitial fibrosis](https://www.frontiersin.org/articles/10.3389/fimmu.2023.1223264/full). Front. Immunol. 14, 1223264. 10.3389/fimmu.2023.1223264.
 
 1. Krehl, K., Hahndorf, J., Stolzenburg, N., Taupitz, M., Braun, J., Sack, I., Schnorr, J., and Guo, J. (2023). [Characterization of renal fibrosis in rats with chronic kidney disease by in vivo tomoelastography](https://pubmed.ncbi.nlm.nih.gov/37455558/). NMR in Biomedicine, e5003. 10.1002/nbm.5003.
@@ -59,6 +60,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 1. Wertheim, B. M. et al. [Proline and glucose metabolic reprogramming supports vascular endothelial and medial biomass in pulmonary arterial hypertension](https://insight.jci.org/articles/view/163932). JCI Insight (2023) doi:10.1172/jci.insight.163932.
 
 1. Boissière‑Michot, F., Mollevi, C., Baecker, V., Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
+
+1. Benjamin Englert (2022). [The Role of Stromal Hedgehog Signaling in Intestinal Fibrosis of Mice](https://refubium.fu-berlin.de/bitstream/handle/fub188/35704/diss_b.englert.pdf?sequence=3&isAllowed=y). Universitätsmedizin Berlin.
 
 1. Alle, Q., Le Borgne, E., Bensadoun, P., Lemey, C., Béchir, N., Gabanou, M., Estermann, F., Bertrand‐Gaday, C., Pessemesse, L., Toupet, K., et al. (2022). [A single short reprogramming early in life initiates and propagates an epigenetically related mechanism improving fitness and promoting an increased healthy lifespan](https://onlinelibrary.wiley.com/doi/10.1111/acel.13714). Aging Cell 21. 10.1111/acel.13714.
 
