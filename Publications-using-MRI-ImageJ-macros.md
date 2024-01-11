@@ -116,6 +116,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Korona, B., Korona, D., Zhao, W., Wotherspoon, A.C., and Du, M.-Q. (2022). [CCR6 activation links innate immune responses to MALT lymphoma development](https://doi.org/10.3324/haematol.2021.280067). Haematol.
 
+1. Nguyen, A.V., Bagood, M.D., Wang, M., Caryotakis, S.E., Smith, G., Yee, S., Shen, H., Isseroff, R.R., and Soulika, A.M. (2022). [Montelukast, an Antagonist of Cysteinyl Leukotriene Signaling, Impairs Burn Wound Healing](https://escholarship.org/uc/item/16r0t4bm). Plastic & Reconstructive Surgery 150, 92e–104e. 10.1097/PRS.0000000000009228.
+
 1. Yang, H., Ting, X., Geng, Y.-H., Xie, Y., Nierenberg, J.L., Huo, Y.-F., Zhou, Y.-T., Huang, Y., Yu, Y.-Q., Yu, X.-Y., et al. (2022). [The risk variant rs11836367 contributes to breast cancer onset and metastasis by attenuating Wnt signaling via regulating NTN4 expression](https://www.science.org/doi/10.1126/sciadv.abn3509). Sci. Adv. 8, eabn3509. 
 
 1. Matthew T. Sacco, [Cytoplasmic N6-Methyladenosine Deposition on Hepatitis C Viral RNA](https://dukespace.lib.duke.edu/dspace/bitstream/handle/10161/26790/Sacco_duke_0066D_16987.pdf?sequence=1), Duke University, Durham, 2022.
