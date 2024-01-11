@@ -96,6 +96,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Mondaza-Hernandez, J.L., Moura, D.S., Lopez-Alvarez, M., Sanchez-Bustos, P., Blanco-Alcaina, E., Castilla-Ramirez, C., Collini, P., Merino-Garcia, J., Zamora, J., Carrillo-Garcia, J., et al. (2022). [ISG15 as a prognostic biomarker in solitary fibrous tumour](https://www.ejcancer.com/article/S0959-8049(22)01087-5/fulltext). Cell. Mol. Life Sci. 79, 434. 10.1007/s00018-022-04454-4.
 
+1. Ghosh, S., Leng, W., Wilsch-Bräuninger, M., Barrera-Velázquez, M., Léopold, P., and Eaton, S. (2022). [A local insulin reservoir in Drosophila alpha cell homologs ensures developmental progression under nutrient shortage](https://www.cell.com/current-biology/pdfExtended/S0960-9822%2822%2900338-4). Current Biology 32, 1788-1797.e5. 10.1016/j.cub.2022.02.068.
+
 1. Chaiyadet, S., Tangkawattana, S., Smout, M.J., Ittiprasert, W., Mann, V.H., Deenonpoe, R., Arunsan, P., Loukas, A., Brindley, P.J., and Laha, T. (2022). [Knockout of liver fluke granulin, Ov-grn-1, impedes malignant transformation during chronic infection with Opisthorchis viverrini](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010839). PLoS Pathog 18, e1010839. 10.1371/journal.ppat.1010839.
 
 1. Osorio-Conles, Ó., Olbeyra, R., Moizé, V., Ibarzabal, A., Giró, O., Viaplana, J., Jiménez, A., Vidal, J., and de Hollanda, A. (2022). [Positive Effects of a Mediterranean Diet Supplemented with Almonds on Female Adipose Tissue Biology in Severe Obesity](https://www.mdpi.com/2072-6643/14/13/2617/pdf?version=1656061305). Nutrients 14, 2617. https://doi.org/10.3390/nu14132617.
