@@ -75,3 +75,5 @@ The rolling ball algorithm of the _subtract background_ command from ImageJ is u
 ## Publications using the tool
 
 1. Song, B., Razavi, B. S. & Pena, R. [Contrasting distribution of enzyme activities in the rhizosphere of European beech and Norway spruce](https://www.frontiersin.org/articles/10.3389/fpls.2022.987112/full). Front. Plant Sci. 13, 987112 (2022).
+
+1. Thanyakorn RONGSAWAT (2019). [Root developmental responses to nutrient shortage and biotic conditions in wheat: identification of beneficial bacteria from wheat rhizosphere and new procedures for phenotyping root and root hair development](https://theses.hal.science/tel-04337496v1/document). MONTPELLIER SUPAGRO
