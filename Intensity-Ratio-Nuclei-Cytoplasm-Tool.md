@@ -99,6 +99,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
 
+1. Ghosh, S., Leng, W., Wilsch-Bräuninger, M., Barrera-Velázquez, M., Léopold, P., and Eaton, S. (2022). [A local insulin reservoir in Drosophila alpha cell homologs ensures developmental progression under nutrient shortage](https://www.cell.com/current-biology/pdfExtended/S0960-9822%2822%2900338-4). Current Biology 32, 1788-1797.e5. 10.1016/j.cub.2022.02.068.
+
 1. Hurth, Z., Faber, M.-L., Gendrisch, F., Holzer, M., Haarhaus, B., Cawelius, A., Schwabe, K., Schempp, C.M., Wölfle, U., 2022. [The Anti-Inflammatory Effect of Humulus lupulus Extract In Vivo Depends on the Galenic System of the Topical Formulation](https://www.mdpi.com/1424-8247/15/3/350). Pharmaceuticals 15, 350. https://doi.org/10.3390/ph15030350
 
 1. Daghero, H. et al. [Jejunum-derived NF-κB reporter organoids as 3D models for the study of TNF-alpha-induced inflammation](https://www.nature.com/articles/s41598-022-18556-3). Sci Rep 12, 14425 (2022).
