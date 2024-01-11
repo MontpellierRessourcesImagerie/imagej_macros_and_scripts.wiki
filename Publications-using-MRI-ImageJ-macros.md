@@ -342,6 +342,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Ng, A.H.M., Khoshakhlagh, P., Rojo Arias, J.E., Pasquini, G., Wang, K., Swiersy, A., Shipman, S.L., Appleton, E., Kiaee, K., Kohman, R.E., et al. (2021). [A comprehensive library of human transcription factors for cell fate engineering](https://europepmc.org/article/pmc/pmc7610615). Nat Biotechnol 39, 510–519. 10.1038/s41587-020-0742-6.
 
+1. Lorelai L. Castro, Chinah Noelle, D. Torres, and Romeric F. Pobre (2020). [Effects of Schumann’s Resonant Frequencies on In-Vitro Normal Human Dermal Fibroblast (NHDF) Cells Using Pulsed Electromagnetic Field (PEMF)](https://www.dlsu.edu.ph/wp-content/uploads/pdf/conferences/research-congress-proceedings/2020/FNH-09.pdf). DLSU Research Congress 2020 Building Resilient, Innovative, and Sustainable Societies.
+
 1. Dashdulam, D., Kim, I.-D., Lee, H., Lee, H.-K., Kim, S.-W., and Lee, J.-K. (2020). [Osteopontin heptamer peptide containing the RGD motif enhances the phagocytic function of microglia](https://www.sciencedirect.com/science/article/abs/pii/S0006291X20301753?via%3Dihub). Biochemical and Biophysical Research Communications 524, 371–377.
 
 1. Wallace, R.G., Kenealy, M.-R., Brady, A.J., Twomey, L., Duffy, E., Degryse, B., Caballero-Lima, D., Moyna, N.M., Custaud, M.-A., Meade-Murphy, G., et al. (2020). [Development of dynamic cell and organotypic skin models, for the investigation of a novel visco-elastic burns treatment using molecular and cellular approaches](https://www.sciencedirect.com/science/article/pii/S0305417920303478). Burns S0305417920303478.
