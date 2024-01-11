@@ -100,6 +100,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Noura El Habbal (2022). [Early Life Exposures and Milk Composition Affect Offspring Health](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/172738/elhabbal_1.pdf?sequence=1). Dissertation. University of Michigan.
 
+1. Benjamin Englert (2022). [The Role of Stromal Hedgehog Signaling in Intestinal Fibrosis of Mice](https://refubium.fu-berlin.de/bitstream/handle/fub188/35704/diss_b.englert.pdf?sequence=3&isAllowed=y). Universitätsmedizin Berlin.
+
 1. Laubach, K.N., Yan, W., Kong, X., Sun, W., Chen, M., Zhang, J., and Chen, X. (2022). [p73α1, a p73 C-terminal isoform, regulates tumor suppression and the inflammatory response via Notch1](https://www.pnas.org/doi/10.1073/pnas.2123202119). Proc. Natl. Acad. Sci. U.S.A. 119, e2123202119. https://doi.org/10.1073/pnas.2123202119.
 
 1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
