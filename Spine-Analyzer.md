@@ -138,6 +138,28 @@ Before pressing the ``Measure`` button, make sure that you attached the spines t
 
 ![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/27b2bd3d-4034-43a4-8240-a8a806d25284)
 
+## Options
 
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/951bff22-d9a1-4287-b109-0b570c2ae4f6)
 
+<dl>
+ <dt>
+    Show Dendrite Measurements
+ </dt>
+ <dd>
+    If selected the features of the dendrites, like length and spine density are measured. The dendrites must have been tracked and the spines must have been attached to the dendrites.
+ </dd>
+<dt>
+  Show Spine Measurements
+</dt>
+<dd>
+   If selected the spines attached to a dendrite a measured. The dendrites must have been tracked and the spines must have been attached to the dendrites.
+</dd>
+<dt>
+  Show All Spine Measurements
+</dt>
+<dd>
+  If selected all spines are measured, independent of their attachment to a dendrite. It is enough to have the spines tracked or created with consistent labels across the frames for this to work. 
+</dd>
+</dl>
 
