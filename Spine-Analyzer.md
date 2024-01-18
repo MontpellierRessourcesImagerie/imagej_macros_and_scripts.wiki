@@ -63,7 +63,7 @@ If necessary you can restrict the segmentation of a spine to a sub-stack between
 
 ### Options
 
-![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/f03131f4-2729-4860-a73f-6bf33b6e8259)
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/8fb34881-654a-4a84-b53e-5675bb710256)
 
 <dl>
  <dt>
