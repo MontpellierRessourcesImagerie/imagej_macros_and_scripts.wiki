@@ -73,6 +73,12 @@ If necessary you can restrict the segmentation of a spine to a sub-stack between
      the channel used for the segmentation of the spines
  </dd>
  <dt>
+     Threshold
+ </dt>
+ <dd>
+    the threshold value used for the segmentation of the spine, if the value is 0 an auto-thresholding method is used
+ </dd>
+ <dt>
      Auto-Thresholding Method
  </dt> 
  <dd>
@@ -96,6 +102,12 @@ If necessary you can restrict the segmentation of a spine to a sub-stack between
  <dd>
     If different from zero, the segmentation of the spines is restricted to the slices between start-slice and end-slice. The keyboard shortcut for this is <code>1</code>. <code>2</code> sets the end-slice and <code>0</code> resets both options to 0.
  </dd>    
+  <dt>
+    Label for next spine segmentation
+  </dt>
+  <dd>
+    The label that will be used for the next spine segmentation.
+  </dd>
 </dl>
 
 ![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/534e4da4-0eb1-4c07-b451-5593fbe1a7e7)
