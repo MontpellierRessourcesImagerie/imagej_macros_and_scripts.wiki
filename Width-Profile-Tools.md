@@ -75,7 +75,7 @@ If the structure touches the edges of the images on both ends, its outline is na
 
 # Width profile using line segments perpendicular to the inertia axis
 
-If the inertia axis of the structure is approximately straight, we can measure the width profile by using line segments from one border to the other, perpendicular to the inertia axis. Note that these widths do not generally corresponds to shortest distances from one point on one border to a point on the other border. 
+If the inertia axis of the structure is approximately straight, we can measure the width profile by using line segments from one border to the other, perpendicular to the inertia axis. Note that these widths do not generally correspond to shortest distances from one point on one border to a point on the other border. 
 
 ![perpendicular_inertia_axis_result.png](https://dev.mri.cnrs.fr/attachments/download/2669/perpendicular_inertia_axis_result.png)
 
