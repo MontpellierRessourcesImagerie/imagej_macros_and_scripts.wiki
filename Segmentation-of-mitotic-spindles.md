@@ -2,7 +2,7 @@
 
 ## User manual
 
-Download the script as a `.py` file.
+[Download the script as a `.py` file](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/clement/macros/mitotic-spindle-segmentation/script-fuseaux-evo.py)
 
 Open an image where a unique spindle is visible on each frame. Multiple spindles can be bundled in an image if they are assembled as a time sequence.
 
