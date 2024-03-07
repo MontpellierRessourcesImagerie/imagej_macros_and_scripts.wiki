@@ -62,6 +62,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Ruta, V., Naro, C., Pieraccioli, M., Leccese, A., Archibugi, L., Cesari, E., Panzeri, V., Allgöwer, C., Arcidiacono, P.G., Falconi, M., et al. (2024). [An alternative splicing signature defines the basal-like phenotype and predicts worse clinical outcome in pancreatic cancer](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(24)00034-X>). Cell Reports Medicine 5, 101411. 10.1016/j.xcrm.2024.101411.
 
+1. Gurri, S., Siegenthaler, B., Cangkrama, M., Restivo, G., Huber, M., Saliba, J., Dummer, R., Blank, V., Hohl, D., and Werner, S. (2023). [NRF3 suppresses squamous carcinogenesis, involving the unfolded protein response regulator HSPA5](https://www.embopress.org/doi/full/10.15252/emmm.202317761). EMBO Mol Med 15, e17761. 10.15252/emmm.202317761.
+
 1. Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [Modulation of cell migration and cell tracking of the gilthead seabream (Sparus aurata) SAF-1 cells by probiotics](https://www.sciencedirect.com/science/article/pii/S1050464823006356?via=ihub). Fish & Shellfish Immunology 142, 109149. 10.1016/j.fsi.2023.109149.
 
 1. Huang, C.-J., Pu, C.-M., Su, S.-Y., Lo, S.-L., Lee, C.H., and Yen, Y.-H. (2023). [Improvement of wound healing by capsaicin through suppression of the inflammatory response and amelioration of the repair process](https://www.spandidos-publications.com/10.3892/mmr.2023.13042). Mol Med Rep 28, 155. 10.3892/mmr.2023.13042.
