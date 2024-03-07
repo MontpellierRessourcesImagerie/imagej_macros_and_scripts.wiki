@@ -4,6 +4,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Ruta, V., Naro, C., Pieraccioli, M., Leccese, A., Archibugi, L., Cesari, E., Panzeri, V., Allgöwer, C., Arcidiacono, P.G., Falconi, M., et al. (2024). [An alternative splicing signature defines the basal-like phenotype and predicts worse clinical outcome in pancreatic cancer](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(24)00034-X>). Cell Reports Medicine 5, 101411. 10.1016/j.xcrm.2024.101411.
 
+1. Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [Modulation of cell migration and cell tracking of the gilthead seabream (Sparus aurata) SAF-1 cells by probiotics](https://www.sciencedirect.com/science/article/pii/S1050464823006356?via=ihub). Fish & Shellfish Immunology 142, 109149. 10.1016/j.fsi.2023.109149.
+
 1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
 
 1. Matias, G.S.S., Carreira, A.C.O., Batista, V.F., Barreto, R.S.N., Miglino, M.A., and Fratini, P. (2023). [Ionic Detergent Under Pressure-Vacuum as an Innovative Strategy to Generate Canine Tracheal Scaffold for Organ Engineering](https://karger.com/cto/article-abstract/212/6/535/836430/Ionic-Detergent-Under-Pressure-Vacuum-as-an?redirectedFrom=fulltext). Cells Tissues Organs 212, 535–545. 10.1159/000525273.
