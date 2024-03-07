@@ -245,6 +245,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Jain, M., Dhanesha, N., Doddapattar, P., Chorawala, M.R., Nayak, M.K., Cornelissen, A., Guo, L., Finn, A.V., Lentz, S.R., and Chauhan, A.K. (2019). [Smooth muscle cell–specific fibronectin-EDA mediates phenotypic switching and neointimal hyperplasia](https://dm5migu4zj3pb.cloudfront.net/manuscripts/124000/124708/JCI124708.v2.pdf). Journal of Clinical Investigation 130, 295–314.
 
+1. Li, L., Ma, L., Wang, D., Jia, H., Yu, M., Gu, Y., Shang, H., and Zou, Z. (2019). [Design and Synthesis of Matrine Derivatives as Novel Anti-Pulmonary Fibrotic Agents via Repression of the TGFβ/Smad Pathway](https://www.mdpi.com/1420-3049/24/6/1108). Molecules 24, 1108. 10.3390/molecules24061108.
+
 1. Saidu, N.E.B., Filić, V., Thomas, M., Sarabia-Vega, V., Đukić, A., Miljković, F., Banks, L., and Tomaić, V. (2019). [PDZ Domain-Containing Protein NHERF-2 Is a Novel Target of Human Papillomavirus 16 (HPV-16) and HPV-18](https://jvi.asm.org/content/jvi/early/2019/10/03/JVI.00663-19.full.pdf). J Virol 94, e00663-19, /jvi/94/1/JVI.00663-19.atom.
 
 1. Caseiro, A.R., Santos Pedrosa, S., Ivanova, G., Vieira Branquinho, M., Almeida, A., Faria, F., Amorim, I., Pereira, T., and Maurício, A.C. (2019). [Mesenchymal Stem/ Stromal Cells metabolomic and bioactive factors profiles: A comparative analysis on the umbilical cord and dental pulp derived Stem/ Stromal Cells secretome](https://paperity.org/p/212513752/mesenchymal-stem-stromal-cells-metabolomic-and-bioactive-factors-profiles-a-comparative). PLoS ONE 14, e0221378.
