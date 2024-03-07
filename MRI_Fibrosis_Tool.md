@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Grillet, P.-E., Desplanche, E., Wynands, Q., Gouzi, F., Bideaux, P., Fort, A., Scheuermann, V., Lacampagne, A., Virsolvy, A., Thireau, J., et al. (2023). [Diastolic Cardiomyopathy Secondary to Experimentally Induced Exacerbated Emphysema](https://hal.science/hal-04094438/document). Am J Respir Cell Mol Biol 69, 230–241. 10.1165/rcmb.2022-0382OC.
+
 1. Matias, G.S.S., Carreira, A.C.O., Batista, V.F., Barreto, R.S.N., Miglino, M.A., and Fratini, P. (2023). [Ionic Detergent Under Pressure-Vacuum as an Innovative Strategy to Generate Canine Tracheal Scaffold for Organ Engineering](https://karger.com/cto/article-abstract/212/6/535/836430/Ionic-Detergent-Under-Pressure-Vacuum-as-an?redirectedFrom=fulltext). Cells Tissues Organs 212, 535–545. 10.1159/000525273.
 
 1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
