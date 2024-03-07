@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Li, Y., Shah, R.B., Sarti, S., Belcher, A.L., Lee, B.J., Gorbatenko, A., Nemati, F., Yu, H., Stanley, Z., Rahman, M., et al. (2023). [A noncanonical IRAK4-IRAK1 pathway counters DNA damage–induced apoptosis independently of TLR/IL-1R signaling](https://www.science.org/doi/10.1126/scisignal.adh3449). Sci. Signal. 16, eadh3449. 10.1126/scisignal.adh3449.
+
 1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
 
 1. Mathai, C., Jourd’heuil, F., Pham, L.G.C., Gilliard, K., Howard, D., Balnis, J., Jaitovich, A., Chittur, S.V., Rilley, M., Peredo-Wende, R., et al. (2023). [Regulation of DNA damage and transcriptional output in the vasculature through a cytoglobin-HMGB2 axis](https://www.sciencedirect.com/science/article/pii/S2213231723002392). Redox Biology 65, 102838. 10.1016/j.redox.2023.102838.
