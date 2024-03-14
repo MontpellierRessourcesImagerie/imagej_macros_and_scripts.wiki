@@ -1,4 +1,4 @@
-![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/57807075/530b6958-8b2b-42f5-aed8-2e3e19f2306e)
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/9c5ea779-de39-49dd-96b2-c919a130b9bd)
 
 ## User manual
 
