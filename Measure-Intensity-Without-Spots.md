@@ -28,3 +28,12 @@ After the installation finished, restart FIJI. Select the ``measure_intensity_wi
 
 # Options
 
+## Remove Background
+
+Right-click the "r"-button to open the options-dialog:
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/adfe7fb5-2245-4541-81f7-1c27b09f9c52)
+
+ * Nuclei Channel: The number of the channel containing the nuclei
+ * Signal Channel: The number of the channel in which the measurements will be made
+ * Lambda Flat:
