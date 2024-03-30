@@ -8,10 +8,23 @@ The source code in git-hub can be found [here](https://github.com/MontpellierRes
 
 # Getting started
 
-You must have [MorphoLibJ](https://imagej.net/plugins/morpholibj) installed. 
+You must have [MorphoLibJ](https://imagej.net/plugins/morpholibj) and [BaSiC](https://github.com/marrlab/BaSiC?tab=readme-ov-file#imagejfiji-plugin) installed. 
 
 To install the tool download the file [measure_intensity_without_spots.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/measure_intensity_without_spots/measure_intensity_without_spots.ijm) and put it into the folder ``macros/toolsets`` of your FIJI installation. In FIJI, select the ``measure_intensity_without_spots``-toolset from the more tools button ``>>``. On the toolset, click on the ``Install or Update Tool`` (the rightmost tool of the toolset). 
 
 Note: In case you do not have ``jython installed`` the first time you run the installation, only jython will be installed. You then have to retsart FIJI and click on the ``Install or Update Tool`` again.
 
 After the installation finished, restart FIJI. Select the ``measure_intensity_without_spots``-toolset from the ``>>``-button of the ImageJ launcher.
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/c2cb0c98-185d-4829-8478-4649fbc3bbb4)
+
+ * The first button (the one with the image) opens this help page
+ * The c-button exports the images from a .htd-file to a tif-series with each well as a stack
+ * The r-button runs the BaSiC-plugin on the tif-stacks, to correct the background
+ * The m-button measures the signal in the active image
+ * The j-button positions the image around the label whose line is selected in the results table.
+ * The br-button run the export and background correction on a batch of htd-images
+ * The b-button runs the processing and measuring for a batch of htd-images
+
+# Options
+
