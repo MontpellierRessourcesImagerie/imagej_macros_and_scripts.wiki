@@ -36,4 +36,5 @@ Right-click the "r"-button to open the options-dialog:
 
  * Nuclei Channel: The number of the channel containing the nuclei
  * Signal Channel: The number of the channel in which the measurements will be made
- * Lambda Flat:
+ * Lambda Flat: Regularization parameter for the flat-field estimation (augment when images are correlated)
+ * Lambda Dark: Regularization parameter for the dark-field estimation (augment when images are correlated)
