@@ -38,3 +38,25 @@ Right-click the "r"-button to open the options-dialog:
  * Signal Channel: The number of the channel in which the measurements will be made
  * Lambda Flat: Regularization parameter for the flat-field estimation (augment when images are correlated)
  * Lambda Dark: Regularization parameter for the dark-field estimation (augment when images are correlated)
+
+## Measure Without Spots
+
+Right-click the "m"-button to open the options-dialog:
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/4835a14c-8fbc-4a5d-b580-888dc9b10f5c)
+
+ * Nuclei Channel: The number of the channel containing the nuclei
+ * Signal Channel: The number of the channel in which the measurements will be made
+ * Min. area nucleus: Smaller objects will be removed from the analysis
+ * Method: The method used to segment the nuclei.
+ * sigma: The sigma of the Gaussian-blur filter used in the nuclei segmentation method.
+
+## Jump To Label
+
+Right-click the "j"-button to open the options-dialog:
+
+![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/96e0904c-bd58-4e52-b8be-0dee4fd159c0)
+
+ * Label; The label to which the display will be centered, if a line in the results table is selected the corresponding label will be used instead
+ * Zoom out: The number of zoom-outs after the zoom has been set to the label. 
+
