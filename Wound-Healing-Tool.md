@@ -97,6 +97,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Laubach, K.N., Yan, W., Kong, X., Sun, W., Chen, M., Zhang, J., and Chen, X. (2022). [p73α1, a p73 C-terminal isoform, regulates tumor suppression and the inflammatory response via Notch1](https://www.pnas.org/doi/10.1073/pnas.2123202119). Proc. Natl. Acad. Sci. U.S.A. 119, e2123202119. https://doi.org/10.1073/pnas.2123202119.
 
+1. Solís-Fernández, G., Montero-Calle, A., Sánchez-Martínez, M., Peláez-García, A., Fernández-Aceñero, M.J., Pallarés, P., Alonso-Navarro, M., Mendiola, M., Hendrix, J., Hardisson, D., et al. (2022). [Aryl-hydrocarbon receptor-interacting protein regulates tumorigenic and metastatic properties of colorectal cancer cells driving liver metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130499/). Br J Cancer 126, 1604–1615. 10.1038/s41416-022-01762-1.
 
 1. Miriam González González (2022). [Host cell response to polymicrobial biofilms: implications in aspiration pneumonia](https://rozprawy-doktorskie.bip.uj.edu.pl/ruj_item/309980/gonzalez_gonzalez_host_cell_response_to_polymicrobial_biofilms_2022.pdf)., Jagiellonian University Krakow, Krakow
 
