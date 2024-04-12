@@ -170,6 +170,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Emma R Biglin (2021). [DEVELOPMENT OF A BIO LOGICALLY- RELEVANT PRECLINICAL RADIOTHERAPY DOSIMETRY PHANTOM](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.manchester.ac.uk/files/261210296/FULL_TEXT.PDF&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIAhAB&usg=AOvVaw3vFiByQibVMrqYsdrJY96D).
 
+1. THERESA RAUSCHENDORFER (2021). [MECHANISTIC ASSESSMENT OF FIBROBLAST GROWTH FACTOR RECEPTOR SIGNALING AND FUNCTION IN KERATINOCYTES](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/489080/3/2021-06-10CompleteThesiswithoutCV.pdf&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIChAB&usg=AOvVaw0hXwrcCC7q-dvHxvtvCsdK).
+
 1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 64097
 
 1. Wezel, F., Lustig, J., Azoitei, A., Liu, J., Meessen, S., Najjar, G., Zehe, V., Faustmann, P., Zengerling, F., John, A., et al. (2021). [Grainyhead-Like 3 Influences Migration and Invasion of Urothelial Carcinoma Cells](https://www.mdpi.com/1422-0067/22/6/2959). IJMS 22, 2959. 10.3390/ijms22062959.
