@@ -180,6 +180,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Slavoff, S., Cao, X., Khitun, A., Harold, C., Bryant, C., Zheng, S.-J., Baserga, S., 2021. [Nascent alt-protein chemoproteomics reveals a repressor of ribosome biogenesis (preprint)](https://www.researchsquare.com/article/rs-871945/v1). In Review. https://doi.org/10.21203/rs.3.rs-871945/v1
 
+1. Daria Messelodi (2021). [Study of pathway alterations in Gaucher disease by induced pluripotent stem cell models](http://amsdottorato.unibo.it/9592/1/PhD_Thesis_DariaMesselodi.pdf).
+
 1. Wang, H., Li, B., Asha, K., Pangilinan, R.L., Thuraisamy, A., Chopra, H., Rokudai, S., Yu, Y., Prives, C.L., and Zhu, Y. (2021). [The ion channel TRPM7 regulates zinc-depletion-induced MDMX degradation](https://www.jbc.org/article/S0021-9258(21)01097-8/fulltext). Journal of Biological Chemistry 297, 101292. 10.1016/j.jbc.2021.101292.
 
 1. Iwasaki, T., Onda, T., Honda, H., Hayashi, K., Shibahara, T., Nomura, T., and Takano, M. (2021). [Over-expression of PDE5 in Oral Squamous Cell Carcinoma – Effect of Sildenafil Citrate](https://pubmed.ncbi.nlm.nih.gov/33952455/). Anticancer Res 41, 2297–2306. 10.21873/anticanres.15005.
