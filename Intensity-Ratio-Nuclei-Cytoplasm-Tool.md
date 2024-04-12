@@ -93,6 +93,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Messelodi, D., Strocchi, S., Bertuccio, S.N., Baden, P., Indio, V., Giorgi, F.M., Taddia, A., Serravalle, S., Valente, S., Di Fonzo, A., et al. (2023). [Neuronopathic Gaucher disease models reveal defects in cell growth promoted by Hippo pathway activation](https://europepmc.org/article/pmc/pmc10115838). Commun Biol 6, 431. 10.1038/s42003-023-04813-2.
 
+1. Mehak Passi (2023). [CDK5 interacts with STK3- A consequence to the Hippo Signaling](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://edoc.ub.uni-muenchen.de/31662/2/Passi_Mehak.pdf&ved=2ahUKEwjY0Mz06byFAxW9V6QEHbMeACE4HhAWegQIBhAB&usg=AOvVaw3eAnBL1OKwisM-awoeh3u_).
+
 1. Richard Kondwani Maganga, [An investigation of the mechanisms underlying the developmental origins of health and disease and their impact on telomeres](https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/237593790/THESIS_DOCTOR_OF_PHILOSOPHY_MAGANGA_Richard_2023.pdf), University of Western Australia, Perth, 2023.
 
 1. Kretschmer, M., Mamistvalov, R., Sprinzak, D., Vollmar, A.M., and Zahler, S. (2023). [Matrix stiffness regulates Notch signaling activity in endothelial cells](https://journals.biologists.com/jcs/article/136/2/jcs260442/286810/Matrix-stiffness-regulates-Notch-signaling). Journal of Cell Science 136, jcs260442. 10.1242/jcs.260442.
