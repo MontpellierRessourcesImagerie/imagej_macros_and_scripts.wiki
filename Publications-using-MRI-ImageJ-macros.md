@@ -306,6 +306,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Guarnaccia, A.D., Rose, K.L., Wang, J., Zhao, B., Popay, T.M., Wang, C.E., Guerrazzi, K., Hill, S., Woodley, C.M., Hansen, T.J., et al. (2021). [Impact of WIN site inhibitor on the WDR5 interactome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7871196/). Cell Reports 34, 108636.
 
+1. THERESA RAUSCHENDORFER (2021). [MECHANISTIC ASSESSMENT OF FIBROBLAST GROWTH FACTOR RECEPTOR SIGNALING AND FUNCTION IN KERATINOCYTES](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/489080/3/2021-06-10CompleteThesiswithoutCV.pdf&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIChAB&usg=AOvVaw0hXwrcCC7q-dvHxvtvCsdK).
+
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
 1. Ali, M.F., Fatema, U., Peng, X., Hacker, S.W., Maruyama, D., Sun, M.-X., and Kawashima, T. (2020). [ARP2/3-independent WAVE/SCAR pathway and class XI myosin control sperm nuclear migration in flowering plants](https://www.pnas.org/doi/full/10.1073/pnas.2015550117). Proc. Natl. Acad. Sci. U.S.A. 117, 32757–32763. 10.1073/pnas.2015550117.
