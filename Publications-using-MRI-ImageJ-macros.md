@@ -405,6 +405,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Lavau, C.P., Aumann, W.K., Sze, S.-G.K., Gupta, V., Ripple, K., Port, S.A., Kehlenbach, R.H., and Wechsler, D.S. (2020). [The SQSTM1-NUP214 fusion protein interacts with Crm1, activates Hoxa and Meis1 genes, and drives leukemogenesis in mice](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7188244/). PLoS ONE 15, e0232036.
 
+1. Federico Tidu (2020). [PRR SIGNALLING IN MESENCHYMAL STROMAL CELL RESPONSE TO FUNGAL INFECTION](https://is.muni.cz/th/p8oj0/NON_public_thesis.pdf).
+
 1. Wang, Y., Liu, Y., Nham, A., Sherbaf, A., Quach, D., Yahya, E., Ranburger, D., Bi, X., and Baudry, M. (2020). [Calpain-2 as a therapeutic target in repeated concussion–induced neuropathy and behavioral impairment](https://advances.sciencemag.org/content/6/27/eaba5547). Sci. Adv. 6, eaba5547.
 
 1. Zhao, Y., Tang, S., Lin, R., Zheng, T., Li, D., Chen, X., Zhu, J., Wen, J., and Deng, Y. (2020). [Deoxynivalenol Exposure Suppresses Adipogenesis by Inhibiting the Expression of Peroxisome Proliferator-Activated Receptor Gamma 2 (PPARγ2) in 3T3-L1 Cells](https://www.mdpi.com/1422-0067/21/17/6300/htm). IJMS 21, 6300.
