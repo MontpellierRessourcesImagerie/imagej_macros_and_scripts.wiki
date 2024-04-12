@@ -117,6 +117,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Matthew T. Sacco, [Cytoplasmic N6-Methyladenosine Deposition on Hepatitis C Viral RNA](https://dukespace.lib.duke.edu/dspace/bitstream/handle/10161/26790/Sacco_duke_0066D_16987.pdf?sequence=1), Duke University, Durham, 2022.
 
+1. Cai, W., Srivastava, P., Feng, D., Lin, Y., Vanderburg, C.R., Xu, Y., Mclean, P., Frosch, M.P., Fisher, D.E., Schwarzschild, M.A., et al. (2022). [Melanocortin 1 receptor activation protects against alpha-synuclein pathologies in models of Parkinson’s disease](https://molecularneurodegeneration.biomedcentral.com/articles/10.1186/s13024-022-00520-4). Mol Neurodegeneration 17, 16. 10.1186/s13024-022-00520-4.
+
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
 
 1. Sacco, M.T., Bland, K.M., and Horner, S.M. (2022). [WTAP Targets the METTL3 m 6 A-Methyltransferase Complex to Cytoplasmic Hepatitis C Virus RNA to Regulate Infection](https://journals.asm.org/doi/10.1128/jvi.00997-22). J Virol 96, e00997-22. 10.1128/jvi.00997-22.
