@@ -117,6 +117,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 1. [Mondor Biomedical Research Institute](https://www.imrb.inserm.fr/en/news/imaging-platform-is-enriched-once-again-with-new-equipment/)
 
+1. [Fibrosis (bio-protocol exchange)](https://bio-protocol.org/exchange/minidetail?id=7961256&type=30&searchid=EM1705968000021453&sort=6&pos=b)
+
 ## Other (third party) tools for the same problem
 
 1. [Medindo fibrose com ImageJ/Measuring fibrosis with ImageJ](https://www.youtube.com/watch?v=beggMFwJqCk) (Portuguese)
