@@ -171,6 +171,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Deville, S. S. et al. [The Intermediate Filament Synemin Regulates Non-Homologous End Joining in an ATM-Dependent Manner](https://pubmed.ncbi.nlm.nih.gov/32605308/). Cancers 12, 1717 (2020).
 
+1. Caroline Stoten (2020). [CHMP7 regulation during nuclear envelope reformation](https://kclpure.kcl.ac.uk/ws/portalfiles/portal/154833740/2021_Stoten_Caroline_1520674_ethesis.pdf).
+
 1. Victor Sebastian Tapia Olivare (2020). [Understanding the mechanisms of Interleukin-1αprocessing and secretion](https://www.research.manchester.ac.uk/portal/files/182558986/FULL_TEXT.PDF). University of Manchester.
 
 1. Fomicheva, M., and Macara, I.G. (2020). [Genome-wide CRISPR screen identifies noncanonical NF-κB signaling as a regulator of density-dependent proliferation](https://elifesciences.org/articles/63603). ELife 9, e63603.
