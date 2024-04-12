@@ -294,6 +294,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Jiang, X., Maruyama, J., Iwasa, H., Arimoto-Matsuzaki, K., Nishina, H., and Hata, Y. (2021). [Heat shock induces the nuclear accumulation of YAP1 via SRC](https://www.sciencedirect.com/science/article/pii/S0014482720306923). Experimental Cell Research 399, 112439.
 
+1. Emma R Biglin (2021). [DEVELOPMENT OF A BIO LOGICALLY- RELEVANT PRECLINICAL RADIOTHERAPY DOSIMETRY PHANTOM](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.manchester.ac.uk/files/261210296/FULL_TEXT.PDF&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIAhAB&usg=AOvVaw3vFiByQibVMrqYsdrJY96D).
+
 1. Roggero, C. M. et al. [Poly-glutamine-dependent self-association as a potential mechanism for regulation of androgen receptor activity](https://www.biorxiv.org/content/10.1101/2021.10.08.463684v1.full). http://biorxiv.org/lookup/doi/10.1101/2021.10.08.463684 (2021) doi:10.1101/2021.10.08.463684.
 
 1. Stanfield, B.A., Purves, T., Palmer, S., Sullenger, B., Welty-Wolf, K., Haines, K., Agarwal, S., and Kasotakis, G. (2021). [IL-10 and class 1 histone deacetylases act synergistically and independently on the secretion of proinflammatory mediators in alveolar macrophages](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245169). PLoS ONE 16, e0245169.
