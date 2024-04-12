@@ -193,6 +193,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Wang, Y., Liu, Y., Nham, A., Sherbaf, A., Quach, D., Yahya, E., Ranburger, D., Bi, X., and Baudry, M. (2020). [Calpain-2 as a therapeutic target in repeated concussion–induced neuropathy and behavioral impairment](https://advances.sciencemag.org/content/6/27/eaba5547). Sci. Adv. 6, eaba5547.
 
+1. Federico Tidu (2020). [PRR SIGNALLING IN MESENCHYMAL STROMAL CELL RESPONSE TO FUNGAL INFECTION](https://is.muni.cz/th/p8oj0/NON_public_thesis.pdf).
+
 1. Endo, M., Tanaka, Y., Otsuka, M., and Minami, Y. (2020). [E2F1‐Ror2 signaling mediates coordinated transcriptional regulation to promote G1/S phase transition in bFGF‐stimulated NIH/3T3 fibroblasts](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.201902849R). FASEB J. 34, 3413–3428.
 
 1. Lucchetti, D., Colella, F., Perelli, L., Ricciardi-Tenore, C., Calapà, F., Fiori, M.E., Carbone, F., De Maria, R., and Sgambato, A. (2020). [CD147 Promotes Cell Small Extracellular Vesicles Release during Colon Cancer Stem Cells Differentiation and Triggers Cellular Changes in Recipient Cells](https://www.mdpi.com/2072-6694/12/2/260/htm). Cancers 12, 260.
