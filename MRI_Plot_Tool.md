@@ -31,4 +31,4 @@ Select a plot-window and press the ``f``-button to create a plot of the first de
 
 # References to the tool
 
- * [http://www2.sci.u-szeged.hu/physchem/indexh_html_files/GYTK_sztochiometria_eng.pdf](GYTK_sztochiometria_eng.pdf)
+ * [GYTK_sztochiometria_eng.pdf](http://www2.sci.u-szeged.hu/physchem/indexh_html_files/GYTK_sztochiometria_eng.pdf)
