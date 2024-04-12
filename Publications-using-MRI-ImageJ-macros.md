@@ -6,6 +6,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Serwe, G., Kachaner, D., Gagnon, J., Plutoni, C., Lajoie, D., Duramé, E., Sahmi, M., Garrido, D., Lefrançois, M., Arseneault, G., et al. (2023). [CNK2 promotes cancer cell motility by mediating ARF6 activation downstream of AXL signalling](https://www.nature.com/articles/s41467-023-39281-z). Nat Commun 14, 3560. 10.1038/s41467-023-39281-z.
 
+1. Prekovic, S., Chalkiadakis, T., Roest, M., Roden, D., Lutz, C., Schuurman, K., Opdam, M., Hoekman, L., Abbott, N., Tesselaar, T., et al. (2023). [Luminal breast cancer identity is determined by loss of glucocorticoid receptor activity](https://www.embopress.org/doi/full/10.15252/emmm.202317737). EMBO Mol Med 15, e17737. 10.15252/emmm.202317737.
+
 1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
 
 1. Grillet, P.-E., Desplanche, E., Wynands, Q., Gouzi, F., Bideaux, P., Fort, A., Scheuermann, V., Lacampagne, A., Virsolvy, A., Thireau, J., et al. (2023). [Diastolic Cardiomyopathy Secondary to Experimentally Induced Exacerbated Emphysema](https://hal.science/hal-04094438/document). Am J Respir Cell Mol Biol 69, 230–241. 10.1165/rcmb.2022-0382OC.
