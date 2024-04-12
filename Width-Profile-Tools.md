@@ -114,6 +114,10 @@ All tools and utilities available from the toolset are provided as separate comm
 </di>
 </dl>
 
+# Other (third party) width-profile software 
+
+ * [InteredgeDistance macro](https://sourceforge.net/projects/interedgedistance/)
+
 # Literature
 
 [1] Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
