@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Prekovic, S., Chalkiadakis, T., Roest, M., Roden, D., Lutz, C., Schuurman, K., Opdam, M., Hoekman, L., Abbott, N., Tesselaar, T., et al. (2023). [Luminal breast cancer identity is determined by loss of glucocorticoid receptor activity](https://www.embopress.org/doi/full/10.15252/emmm.202317737). EMBO Mol Med 15, e17737. 10.15252/emmm.202317737.
+
 1. Li, Y., Shah, R.B., Sarti, S., Belcher, A.L., Lee, B.J., Gorbatenko, A., Nemati, F., Yu, H., Stanley, Z., Rahman, M., et al. (2023). [A noncanonical IRAK4-IRAK1 pathway counters DNA damage–induced apoptosis independently of TLR/IL-1R signaling](https://www.science.org/doi/10.1126/scisignal.adh3449). Sci. Signal. 16, eadh3449. 10.1126/scisignal.adh3449.
 
 1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
