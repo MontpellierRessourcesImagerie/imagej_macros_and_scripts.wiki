@@ -114,7 +114,7 @@ All tools and utilities available from the toolset are provided as separate comm
 </di>
 </dl>
 
-# Other (third party) width-profile software 
+# Other (third party) width-profile software 
 
  * [InteredgeDistance macro](https://sourceforge.net/projects/interedgedistance/)
 
