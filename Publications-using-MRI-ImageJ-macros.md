@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Papadimitriou, L., Karagiannaki, A., Stratakis, E., and Ranella, A. (2024). [Substrate topography affects PC12 cell differentiation through mechanotransduction mechanisms](https://www.sciencedirect.com/science/article/pii/S2949907024000020). Mechanobiology in Medicine 2, 100039. 10.1016/j.mbm.2024.100039.
+
 1. Ruta, V., Naro, C., Pieraccioli, M., Leccese, A., Archibugi, L., Cesari, E., Panzeri, V., Allgöwer, C., Arcidiacono, P.G., Falconi, M., et al. (2024). [An alternative splicing signature defines the basal-like phenotype and predicts worse clinical outcome in pancreatic cancer](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(24)00034-X>). Cell Reports Medicine 5, 101411. 10.1016/j.xcrm.2024.101411.
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
