@@ -88,6 +88,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Cai, W., Srivastava, P., Feng, D., Lin, Y., Vanderburg, C.R., Xu, Y., Mclean, P., Frosch, M.P., Fisher, D.E., Schwarzschild, M.A., et al. (2022). [Melanocortin 1 receptor activation protects against alpha-synuclein pathologies in models of Parkinson’s disease](https://molecularneurodegeneration.biomedcentral.com/articles/10.1186/s13024-022-00520-4). Mol Neurodegeneration 17, 16. 10.1186/s13024-022-00520-4.
+
 1. Solís-Fernández, G., Montero-Calle, A., Sánchez-Martínez, M., Peláez-García, A., Fernández-Aceñero, M.J., Pallarés, P., Alonso-Navarro, M., Mendiola, M., Hendrix, J., Hardisson, D., et al. (2022). [Aryl-hydrocarbon receptor-interacting protein regulates tumorigenic and metastatic properties of colorectal cancer cells driving liver metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130499/). Br J Cancer 126, 1604–1615. 10.1038/s41416-022-01762-1.
 
 1. Alle, Q., Le Borgne, E., Bensadoun, P., Lemey, C., Béchir, N., Gabanou, M., Estermann, F., Bertrand‐Gaday, C., Pessemesse, L., Toupet, K., et al. (2022). [A single short reprogramming early in life initiates and propagates an epigenetically related mechanism improving fitness and promoting an increased healthy lifespan](https://onlinelibrary.wiley.com/doi/10.1111/acel.13714). Aging Cell 21. 10.1111/acel.13714.
