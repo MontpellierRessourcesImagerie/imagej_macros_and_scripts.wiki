@@ -316,6 +316,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
+1. Krystyna Anna Gieniec (2020). [Investigating the Contribution of Specific Cancer-Associated Fibroblast Subsets to Colorectal Tumourigenesis](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital.library.adelaide.edu.au/dspace/bitstream/2440/130896/1/Gieniec2021_PhD.pdf&ved=2ahUKEwjLrNeD5byFAxWGRqQEHeM3Do84MhAWegQIBBAB&usg=AOvVaw3h1qHP5PLZ7MB7rq8ULKm-)
+
 1. Ali, M.F., Fatema, U., Peng, X., Hacker, S.W., Maruyama, D., Sun, M.-X., and Kawashima, T. (2020). [ARP2/3-independent WAVE/SCAR pathway and class XI myosin control sperm nuclear migration in flowering plants](https://www.pnas.org/doi/full/10.1073/pnas.2015550117). Proc. Natl. Acad. Sci. U.S.A. 117, 32757–32763. 10.1073/pnas.2015550117.
 
 1. Deville, S. S. et al. [The Intermediate Filament Synemin Regulates Non-Homologous End Joining in an ATM-Dependent Manner](https://pubmed.ncbi.nlm.nih.gov/32605308/). Cancers 12, 1717 (2020).
