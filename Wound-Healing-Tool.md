@@ -168,6 +168,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Wang, H., Li, B., Asha, K., Pangilinan, R.L., Thuraisamy, A., Chopra, H., Rokudai, S., Yu, Y., Prives, C.L., and Zhu, Y. (2021). [The ion channel TRPM7 regulates zinc-depletion-induced MDMX degradation](https://www.jbc.org/article/S0021-9258(21)01097-8/fulltext). Journal of Biological Chemistry 297, 101292. 10.1016/j.jbc.2021.101292.
 
+1. Emma R Biglin (2021). [DEVELOPMENT OF A BIO LOGICALLY- RELEVANT PRECLINICAL RADIOTHERAPY DOSIMETRY PHANTOM](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.manchester.ac.uk/files/261210296/FULL_TEXT.PDF&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIAhAB&usg=AOvVaw3vFiByQibVMrqYsdrJY96D).
+
 1. Kauanova, S., Urazbayev, A., and Vorobjev, I. (2021). [The Frequent Sampling of Wound Scratch Assay Reveals the “Opportunity” Window for Quantitative Evaluation of Cell Motility-Impeding Drugs](https://www.frontiersin.org/articles/10.3389/fcell.2021.640972/full#B1). Front. Cell Dev. Biol. 9, 64097
 
 1. Wezel, F., Lustig, J., Azoitei, A., Liu, J., Meessen, S., Najjar, G., Zehe, V., Faustmann, P., Zengerling, F., John, A., et al. (2021). [Grainyhead-Like 3 Influences Migration and Invasion of Urothelial Carcinoma Cells](https://www.mdpi.com/1422-0067/22/6/2959). IJMS 22, 2959. 10.3390/ijms22062959.
