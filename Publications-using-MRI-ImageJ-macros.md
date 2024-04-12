@@ -38,7 +38,7 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Acosta, A.C., Joud, H., Sun, M., Avila, M.Y., Margo, C.E., and Espana, E.M. (2023). [Keratocyte-Derived Myofibroblasts: Functional Differences With Their Fibroblast Precursors](https://iovs.arvojournals.org/article.aspx?articleid=2792901). Invest. Ophthalmol. Vis. Sci. 64, 9. 10.1167/iovs.64.13.9.
 
-1. Schnoell, J., Sparr, C., Al-Gboore, S., Haas, M., Brkic, F.F., Kadletz-Wanke, L., Heiduschka, G., and Jank, B.J. (2023). [The ATR inhibitor berzosertib acts as a radio- and chemosensitizer in head and neck squamous cell carcinoma cell lines](https://link.springer.com/article/10.1007/s10637-023-01408-w). Invest New Drugs 41, 842–850. 10.1007/s10637-023-01408-w.
+1. Schnoell, J., Sparr, C., Al-Gboore, S., Haas, M., Brkic, F.F., Kadletz-Wanke, L., Heiduschka, G., and Jank, B.J. (2023). [The ATR inhibitor berzosertib acts as a radio- and chemosensitizer in head and neck squamous cell carcinoma cell lines](https://link.springer.com/article/10.1007/s10637-023-01408-w). Invest New Drugs 41, 842–850. 10.1007/s10637-023-01408-w.1. Enora LE BORGNE (2022). [Reprogrammation cellulaire pour améliorer la régénération tissulaire altérée dans les pathologies du vieillissement](https://theses.hal.science/tel-04033816v1/file/2021_LE_BORGNE_archivage.pdf).
 
 1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). [Chaperone-mediated autophagy protects against hyperglycemic stress](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwin9MOat9uCAxVFVKQEHUlLAMk4ChAWegQIDRAB&url=https%3A%2F%2Fhal.inrae.fr%2Fhal-04231578v1%2Fdocument&usg=AOvVaw1RxyI_Dunm6YHZE9Mw2UCq&opi=89978449). Autophagy, 1–17. 10.1080/15548627.2023.2267415.
 
@@ -105,6 +105,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 1. Han P, Guo T, Jayasree A, et al. [Tunable Nano-engineered Anisotropic Surface for Enhanced Mechanotransduction and Soft-Tissue Integration](https://www.sciopen.com/article/10.1007/s12274-023-5379-y). Nano Research, 2022, https://doi.org/10.1007/s12274-023-5379-y
 
 1. Guillon, A. et al. [Host succinate inhibits influenza virus infection through succinylation and nuclear retention of the viral nucleoprotein](https://www.embopress.org/doi/full/10.15252/embj.2021108306). The EMBO Journal 41, (2022).
+
+1. Enora LE BORGNE (2022). [Reprogrammation cellulaire pour améliorer la régénération tissulaire altérée dans les pathologies du vieillissement](https://theses.hal.science/tel-04033816v1/file/2021_LE_BORGNE_archivage.pdf).
 
 1. Daghero, H. et al. [Jejunum-derived NF-κB reporter organoids as 3D models for the study of TNF-alpha-induced inflammation](https://www.nature.com/articles/s41598-022-18556-3). Sci Rep 12, 14425 (2022).
 
