@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
+
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
 
 1. Grillet, P.-E., Desplanche, E., Wynands, Q., Gouzi, F., Bideaux, P., Fort, A., Scheuermann, V., Lacampagne, A., Virsolvy, A., Thireau, J., et al. (2023). [Diastolic Cardiomyopathy Secondary to Experimentally Induced Exacerbated Emphysema](https://hal.science/hal-04094438/document). Am J Respir Cell Mol Biol 69, 230–241. 10.1165/rcmb.2022-0382OC.
