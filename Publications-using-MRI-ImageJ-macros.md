@@ -88,6 +88,8 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Alle, Q., Le Borgne, E., Bensadoun, P., Lemey, C., Béchir, N., Gabanou, M., Estermann, F., Bertrand‐Gaday, C., Pessemesse, L., Toupet, K., et al. (2022). [A single short reprogramming early in life initiates and propagates an epigenetically related mechanism improving fitness and promoting an increased healthy lifespan](https://onlinelibrary.wiley.com/doi/10.1111/acel.13714). Aging Cell 21. 10.1111/acel.13714.
 
+1. Abend, A., Steele, C., Schmidt, S., Frank, R., Jahnke, H.-G., and Zink, M. (2022). [Neuronal and glial cell co-culture organization and impedance spectroscopy on nanocolumnar TiN films for lab-on-a-chip devices](https://www.researchgate.net/publication/363097784_Neuronal_and_glial_cell_co-culture_organization_and_impedance_spectroscopy_on_nanocolumnar_TiN_films_for_lab-on-a-chip_devices). Biomater. Sci. 10, 5719–5730. 10.1039/D2BM01066F.
+
 1. Dincã, D. M. et al. [Myotonic dystrophy RNA toxicity alters morphology, adhesion and migration of mouse and human astrocytes](https://www.nature.com/articles/s41467-022-31594-9). Nat Commun 13, 3841 (2022).
 
 1. Tsai, F.-C., Henderson, J.M., Jarin, Z., Kremneva, E., Senju, Y., Pernier, J., Mikhajlov, O., Manzi, J., Kogan, K., Le Clainche, C., et al. (2022). [Activated I-BAR IRSp53 clustering controls the formation of VASP-actin–based membrane protrusions](https://www.science.org/doi/10.1126/sciadv.abp8677). Sci. Adv. 8, eabp8677. 10.1126/sciadv.abp8677.
