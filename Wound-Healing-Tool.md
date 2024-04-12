@@ -28,6 +28,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Hints
 
+* If you have the frames of a timeseries of a closing scratch as individual image-files, open them as a stack in FIJI/ImageJ, before running the analysis. This way you will get all measurements in one table, instead of having one table per image. You can use the command ``File>Import>Image Sequence`` to open a series of images as a stack. 
 * In ImageJ, select _Analyze>Set Measurements_ to select the features you want to measure. You should at least select _area_ and _Display_ _label_.
 * It can happen that the result at one time-point consists of more then one area. You can recognize it because they have the same number in the column _slice_ of the results table. To get the total area for one time-point you need to add all the surfaces measured for that time-point
 
