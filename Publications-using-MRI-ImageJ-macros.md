@@ -40,8 +40,6 @@ If you published a work in which you used a macro written at Montpellier Ressour
 
 1. Schnoell, J., Sparr, C., Al-Gboore, S., Haas, M., Brkic, F.F., Kadletz-Wanke, L., Heiduschka, G., and Jank, B.J. (2023). [The ATR inhibitor berzosertib acts as a radio- and chemosensitizer in head and neck squamous cell carcinoma cell lines](https://link.springer.com/article/10.1007/s10637-023-01408-w). Invest New Drugs 41, 842–850. 10.1007/s10637-023-01408-w.
 
-1. Enora LE BORGNE (2022). [Reprogrammation cellulaire pour améliorer la régénération tissulaire altérée dans les pathologies du vieillissement](https://theses.hal.science/tel-04033816v1/file/2021_LE_BORGNE_archivage.pdf).
-
 1. Vélez, E.J., Schnebert, S., Goguet, M., Balbuena-Pecino, S., Dias, K., Beauclair, L., Fontagné-Dicharry, S., Véron, V., Depincé, A., Beaumatin, F., et al. (2023). [Chaperone-mediated autophagy protects against hyperglycemic stress](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwin9MOat9uCAxVFVKQEHUlLAMk4ChAWegQIDRAB&url=https%3A%2F%2Fhal.inrae.fr%2Fhal-04231578v1%2Fdocument&usg=AOvVaw1RxyI_Dunm6YHZE9Mw2UCq&opi=89978449). Autophagy, 1–17. 10.1080/15548627.2023.2267415.
 
 1. Papadaki, V., Erpapazoglou, Z., Kokkori, M., Rogalska, M.E., Potiri, M., Birladeanu, A., Tsakiri, E.N., Ashktorab, H., Smoot, D.T., Papanikolopoulou, K., et al. (2023). [IQGAP1 mediates the communication between the nucleus and the mitochondria via NDUFS4 alternative splicing](https://academic.oup.com/narcancer/article/5/3/zcad046/7249923). NAR Cancer 5, zcad046. 10.1093/narcan/zcad046.
