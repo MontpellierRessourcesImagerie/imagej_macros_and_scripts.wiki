@@ -52,3 +52,7 @@ After the clustering, the nearest neighbor relations of the clustered nuclei are
 |![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) | ![2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg](http://dev.mri.cnrs.fr/attachments/download/1970/2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg)  |
 
 ![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1973/measurements.png)
+
+# Publications using the tool
+
+1. Abend, A., Steele, C., Schmidt, S., Frank, R., Jahnke, H.-G., and Zink, M. (2022). [Neuronal and glial cell co-culture organization and impedance spectroscopy on nanocolumnar TiN films for lab-on-a-chip devices](https://www.researchgate.net/publication/363097784_Neuronal_and_glial_cell_co-culture_organization_and_impedance_spectroscopy_on_nanocolumnar_TiN_films_for_lab-on-a-chip_devices). Biomater. Sci. 10, 5719–5730. 10.1039/D2BM01066F.
