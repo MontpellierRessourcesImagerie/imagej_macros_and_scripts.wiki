@@ -425,7 +425,7 @@ By right-clicking on the *m* button you can open the options dialog.
 
 1. Ottosson, M., Jakobsson, A., and Johansson, F. (2017). [Accelerated Wound Closure - Differently Organized Nanofibers Affect Cell Migration and Hence the Closure of Artificial Wounds in a Cell Based In Vitro Model.](http://dx.doi.org/10.1371/journal.pone.0169419). PLOS ONE 12, e0169419.
 
-1. Buesch, S., Schaepermeier, S., D’Souza, T., Ortmann, B., Schwartz, C., and Schroeder, J. (2017). [Abstract 822: Simple and easy monitoring of tube formation and migration assays with the CytoSMART TM Live Cell Imaging System.](http://cancerres.aacrjournals.org/content/77/13_Supplement/8221.page).  Cancer Research 77, 822–822. See also this [poster](http://bio.lonza.com/uploads/tx_mwaxmarketingmaterial/Lonza_Posters_Simple_and_Easy_Monitoring_of_Tube_Formation_and_Migration_Assays_with_the_CytoSMART_Live_Cell_Imaging_System.pdf)
+1. Buesch, S., Schaepermeier, S., D’Souza, T., Ortmann, B., Schwartz, C., and Schroeder, J. (2017). [Abstract 822: Simple and easy monitoring of tube formation and migration assays with the CytoSMART TM Live Cell Imaging System.](http://cancerres.aacrjournals.org/content/77/13_Supplement/8221.page).  Cancer Research 77, 822–822. See also this [poster](https://bioscience.lonza.com/lonza_bs/FR/en/download/product/asset/28279)
 
 1. Walter, Thomas M. & Merish, S. (2016). [In-Vitro wound healing activity of Herbal topical formulation on H9C2 Heart cells](http://www.academia.edu/24899145/In-Vitro_wound_healing_activity_of_Herbal_topical_formulation_on_H9C2_Heart_cells). Siddha Papers 0974-2522. 2016(1). 1-11. 
 
