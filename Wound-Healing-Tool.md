@@ -61,6 +61,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Heydari, P., Zargar Kharazi, A., and Shariati, L. (2024). [Enhanced wound regeneration by PGS/PLA fiber dressing containing platelet-rich plasma: an in vitro study.](https://www.nature.com/articles/s41598-024-62855-w) Sci Rep 14, 12019.
+
 1. Ruta, V., Naro, C., Pieraccioli, M., Leccese, A., Archibugi, L., Cesari, E., Panzeri, V., Allgöwer, C., Arcidiacono, P.G., Falconi, M., et al. (2024). [An alternative splicing signature defines the basal-like phenotype and predicts worse clinical outcome in pancreatic cancer](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(24)00034-X>). Cell Reports Medicine 5, 101411. 10.1016/j.xcrm.2024.101411.
 
 1. Serwe, G., Kachaner, D., Gagnon, J., Plutoni, C., Lajoie, D., Duramé, E., Sahmi, M., Garrido, D., Lefrançois, M., Arseneault, G., et al. (2023). [CNK2 promotes cancer cell motility by mediating ARF6 activation downstream of AXL signalling](https://www.nature.com/articles/s41467-023-39281-z). Nat Commun 14, 3560. 10.1038/s41467-023-39281-z.
