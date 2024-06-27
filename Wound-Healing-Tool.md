@@ -61,6 +61,8 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Publications using this tool
 
+1. Rojas, L., Tobar, N., Espinoza, J., Ríos, S., Martínez, C., Martínez, J., Graves, D.T., and Smith, P.C. (2024).[ FOXO1 regulates wound‐healing responses in human gingival fibroblasts.](https://onlinelibrary.wiley.com/doi/10.1111/jre.13257) J of Periodontal Research 59, 611–621.
+
 1. Heydari, P., Zargar Kharazi, A., and Shariati, L. (2024). [Enhanced wound regeneration by PGS/PLA fiber dressing containing platelet-rich plasma: an in vitro study.](https://www.nature.com/articles/s41598-024-62855-w) Sci Rep 14, 12019.
 
 1. Ruta, V., Naro, C., Pieraccioli, M., Leccese, A., Archibugi, L., Cesari, E., Panzeri, V., Allgöwer, C., Arcidiacono, P.G., Falconi, M., et al. (2024). [An alternative splicing signature defines the basal-like phenotype and predicts worse clinical outcome in pancreatic cancer](<https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(24)00034-X>). Cell Reports Medicine 5, 101411. 10.1016/j.xcrm.2024.101411.
