@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Kesidou, D., Bennett, M., Monteiro, J.P., McCracken, I.R., Klimi, E., Rodor, J., Condie, A., Cowan, S., Caporali, A., Wit, J.B.M., et al. (2024). [Extracellular vesicles from differentiated stem cells contain novel proangiogenic miRNAs and induce angiogenic responses at low doses.](https://www.cell.com/molecular-therapy-family/molecular-therapy/pdf/S1525-0016%2823%2900624-X.pdf)  .Molecular Therapy 32, 185–203.
+
 1. Rojas, L., Tobar, N., Espinoza, J., Ríos, S., Martínez, C., Martínez, J., Graves, D.T., and Smith, P.C. (2024).[ FOXO1 regulates wound‐healing responses in human gingival fibroblasts.](https://onlinelibrary.wiley.com/doi/10.1111/jre.13257) J of Periodontal Research 59, 611–621.
 
 1. Heydari, P., Zargar Kharazi, A., and Shariati, L. (2024). [Enhanced wound regeneration by PGS/PLA fiber dressing containing platelet-rich plasma: an in vitro study.](https://www.nature.com/articles/s41598-024-62855-w) Sci Rep 14, 12019.
