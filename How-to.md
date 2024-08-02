@@ -9,3 +9,7 @@ Install the [Image, Stack and Timelapse Arrow Labelling toolset](https://imagej.
 ## 3. How to get a stack from side to side instead of top-down?
 
 Use the command from the menu `Image›Stacks›Reslice [/]...`. Read the [documentation](https://imagej.nih.gov/ij/docs/menus/image.html#reslice) of the command. 
+
+## 4. How to make "Rotated Rectangle" rois without changing the length while rotating?
+
+Make a rotated rectangle with the desired size and any angle with the x-axis, then use the ``Selection Rotator`` to rotate the rectangle to the desired angle while keeping its length and width constant.
