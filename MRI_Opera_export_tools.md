@@ -20,7 +20,7 @@ Select the "opera_export_tools" toolset from the >> button of the ImageJ launche
 # Usage
 
 ## Step 1 - Select the index-file
-Press the ``Set index-file``-button and select the folder containing the images and the index file ``Index.idx.xml``. 
+Press the ``Set index-file``-button and select the folder containing the images and the index file ``Index.idx.xml`` or ``Index.xml``. 
 
 ***
 
