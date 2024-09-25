@@ -1,6 +1,6 @@
 ## Publications using MRI-ImageJ-macros
 
-If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
+If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
 1. Baudouin, L., Adès, N., Kanté, K., Bachelin, C., Hmidan, H., Deboux, C., Panic, R., Ben Messaoud, R., Velut, Y., Hamada, S., Pionneau, C., Duarte, K., Poëa‐Guyon, S., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2024. [Antagonistic actions of PAK1 and NF2 /Merlin drive myelin membrane expansion in oligodendrocytes](https://onlinelibrary.wiley.com/doi/10.1002/glia.24570). Glia 72, 1518–1540. 
 
