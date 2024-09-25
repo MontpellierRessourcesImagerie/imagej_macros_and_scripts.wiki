@@ -2,6 +2,8 @@
 
 If you published a work in which you used a macro written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Baudouin, L., Adès, N., Kanté, K., Bachelin, C., Hmidan, H., Deboux, C., Panic, R., Ben Messaoud, R., Velut, Y., Hamada, S., Pionneau, C., Duarte, K., Poëa‐Guyon, S., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2024. [Antagonistic actions of PAK1 and NF2 /Merlin drive myelin membrane expansion in oligodendrocytes](https://onlinelibrary.wiley.com/doi/10.1002/glia.24570). Glia 72, 1518–1540. 
+
 1. Widjaja, A.A., Lim, W.-W., Viswanathan, S., Chothani, S., Corden, B., Dasan, C.M., Goh, J.W.T., Lim, R., Singh, B.K., Tan, J., et al. (2024). [Inhibition of IL-11 signalling extends mammalian healthspan and lifespan.](https://www.nature.com/articles/s41586-024-07701-9) Nature. 10.1038/s41586-024-07701-9.
 
 1. Mojahedi, M., Zargar Kharazi, A., and Poorazizi, E. (2024). [Preparation and characterization of carboxymethyl cellulose/polyethylene glycol films containing bromelain/curcumin: In vitro evaluation of wound healing activity.](https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.26665?af=R) Polymer Engineering & Sci 64, 1993–2005.
