@@ -39,7 +39,7 @@ Press the install/update-button (cloud with an arrow) to install the tools and r
 
 # Width profile using local thickness
 
-The local thickness at a point p in a structure is defined in [2] as the diameter of the largest sphere with that contains the point p and that fits entirely into the structure. In the 2D-case we use a circle instead of the sphere.
+The local thickness at a point p in a structure is defined in [2] as the diameter of the largest sphere, that contains the point p and that fits entirely into the structure. In the 2D-case we use a circle instead of the sphere.
 
 ![thickness_in_a_point.png](https://dev.mri.cnrs.fr/attachments/download/2660/thickness_in_a_point.png) 
 
