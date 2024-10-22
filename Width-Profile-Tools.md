@@ -114,6 +114,10 @@ All tools and utilities available from the toolset are provided as separate comm
 </di>
 </dl>
 
+# Slides of the I2K 2024 workshop
+
+ * [i2k2024-width-profile-tools.pdf](https://github.com/user-attachments/files/17482261/i2k2024-width-profile-tools.pdf)
+
 # Other (third party) width-profile software 
 
  * [InteredgeDistance macro](https://sourceforge.net/projects/interedgedistance/)
