@@ -79,7 +79,7 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
-1 Bougon, J., Kadijk, E., Gallot-Lavallee, L., Curtis, B.A., Landers, M., Archibald, J.M., Khaperskyy, D.A., 2024. [Influenza A virus NS1 effector domain is required for PA-X-mediated host shutoff in infected cells](https://journals.asm.org/doi/10.1128/jvi.01901-23). J Virol 98, e01901-23. 10.1128/jvi.01901-23
+1. Bougon, J., Kadijk, E., Gallot-Lavallee, L., Curtis, B.A., Landers, M., Archibald, J.M., Khaperskyy, D.A., 2024. [Influenza A virus NS1 effector domain is required for PA-X-mediated host shutoff in infected cells](https://journals.asm.org/doi/10.1128/jvi.01901-23). J Virol 98, e01901-23. 10.1128/jvi.01901-23
 
 1. Papadimitriou, L., Karagiannaki, A., Stratakis, E., and Ranella, A. (2024). [Substrate topography affects PC12 cell differentiation through mechanotransduction mechanisms](https://www.sciencedirect.com/science/article/pii/S2949907024000020). Mechanobiology in Medicine 2, 100039. 10.1016/j.mbm.2024.100039.
 
