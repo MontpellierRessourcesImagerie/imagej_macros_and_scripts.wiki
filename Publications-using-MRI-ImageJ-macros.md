@@ -642,7 +642,7 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Edwige Berthelot. [Etude de l’activation de la transmission du Turnip mosaic virus par pucerons](https://tel.archives-ouvertes.fr/tel-02533857/document). Sciences agricoles. Montpellier SupAgro, 2018. Français. ffNNT : 2018NSAM0039ff. fftel-02533857f
 
-1 Chai, C., Wu, H., Wang, B., Eisenstat, D.D., Leng, R.P., 2018. [MicroRNA-498 promotes proliferation and migration by targeting the tumor suppressor PTEN in breast cancer cells](https://academic.oup.com/carcin/article/39/9/1185/5050474). Carcinogenesis 39, 1185–1196. 10.1093/carcin/bgy092
+1. Chai, C., Wu, H., Wang, B., Eisenstat, D.D., Leng, R.P., 2018. [MicroRNA-498 promotes proliferation and migration by targeting the tumor suppressor PTEN in breast cancer cells](https://academic.oup.com/carcin/article/39/9/1185/5050474). Carcinogenesis 39, 1185–1196. 10.1093/carcin/bgy092
 
 1. Berliocchi, L., Chiappini, C., Adornetto, A., Gentile, D., Cerri, S., Russo, R., Bagetta, G., and Corasaniti, M.T. (2018). [Early LC3 lipidation induced by d -limonene does not rely on mTOR inhibition, ERK activation and ROS production and it is associated with reduced clonogenic capacity of SH-SY5Y neuroblastoma cells](https://zh.booksc.eu/book/68532996/fdfbbd). Phytomedicine 40, 98–105. https://doi.org/10.1016/j.phymed.2018.01.005.
 
