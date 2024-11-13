@@ -67,6 +67,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Akinlalu, A., Flaten, Z., Rasuleva, K., Mia, M.S., Bauer, A., Elamurugan, S., Ejjigu, N., Maity, S., Arshad, A., Wu, M., Xia, W., Fan, J., Guo, A., Mathew, S., Sun, D., 2024. [Integrated proteomic profiling identifies amino acids selectively cytotoxic to pancreatic cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063643/). The Innovation 5, 100626. 10.1016/j.xinn.2024.100626
+
 1. Abdallah, S., Abu-Reidah, I., Mousa, A., 2024. [Phytochemical Components, Hindering Abilities on Cell Proliferation, Cell Migration and Three-Dimensional Spheroids’ Formation Capacity of Micromeria fruticosa Infusion](https://staff.najah.edu/media/published_research/2024/10/24/abdallah-et-al-2024-phytochemical-components-hindering-abilities-on-cell-proliferation-cell-migration-and-three.pdf). Natural Product Communications 19, 1934578X241275363. 10.1177/1934578X241275363
 
 1. Mojahedi, M., Zargar Kharazi, A., and Poorazizi, E. (2024). [Preparation and characterization of carboxymethyl cellulose/polyethylene glycol films containing bromelain/curcumin: In vitro evaluation of wound healing activity.](https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.26665?af=R) Polymer Engineering & Sci 64, 1993–2005.
