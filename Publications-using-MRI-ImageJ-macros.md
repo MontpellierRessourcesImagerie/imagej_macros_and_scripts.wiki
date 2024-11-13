@@ -755,6 +755,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Jagodzinska, J., Sarzi, E., Cavalier, M., Seveno, M., **Baecker, V.**, Hamel, C., Péquignot, M., and Delettre, C. (2017). [Optical Coherence Tomography: Imaging Mouse Retinal Ganglion Cells In Vivo](https://www.jove.com/video/55865/optical-coherence-tomography-imaging-mouse-retinal-ganglion-cells). Journal of Visualized Experiments.
 
+1. Barhanpurkar-Naik, A., Mhaske, S.T., Pote, S.T., Singh, K., Wani, M.R., 2017. [Interleukin-3 enhances the migration of human mesenchymal stem cells by regulating expression of CXCR4](https://stemcellres.biomedcentral.com/articles/10.1186/s13287-017-0618-y#citeas). Stem Cell Res Ther 8, 168. 10.1186/s13287-017-0618-y
+
 1. Verhoeven, J., Lambrecht, A., Verbrugghe, P., Herijgers, P., and Fourneau, I. (2017). [Remnant Epitope Autoimmunity in Human Abdominal Aortic Aneurysm: A Pilot Study with Elastin Peptides](https://www.annalsofvascularsurgery.com/article/S0890-5096(17)30730-6/fulltext#relatedArticles). Annals of Vascular Surgery 44, 408–413. https://doi.org/10.1016/j.avsg.2017.05.036.
 
 1. Hoyle, N.P., Seinkmane, E., Putker, M., Feeney, K.A., Krogager, T.P., Chesham, J.E., Bray, L.K., Thomas, J.M., Dunn, K., Blaikley, J., et al. (2017). [Circadian actin dynamics drive rhythmic fibroblast mobilization during wound healing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837001/). Sci. Transl. Med. 9, eaal2774.
