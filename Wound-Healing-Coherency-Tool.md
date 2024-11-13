@@ -40,6 +40,8 @@ By right-clicking on the m button you can open the options dialog.
 
 # Publications using the tool
 
+1. Zhu, M., Deng, X., Zhang, N., Zhang, P., Lai, C., Cai, S., Huang, J., Chen, X., Liu, Y., Zeng, W., Ke, M., 2024. [Dexamethasone induces trabecular meshwork cell myofibroblast transdifferentiation through ARHGEF26](https://faseb.onlinelibrary.wiley.com/doi/abs/10.1096/fj.202400400RR). The FASEB Journal 38, e23848. 10.1096/fj.202400400RR
+
 1. Zhou, H., Sun, W. & Zou, J. [Analysis of expression profiles and prognostic value of COP9 signalosome subunits for patients with head and neck squamous cell carcinoma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8477071/). Oncol Lett 22, 803 (2021).
 
 1. Ye, X., Wei, X., Liao, J., Chen, P., Li, X., Chen, Y., Yang, Y., Zhao, Q., Sun, H., Pan, L., et al. (2021). [4-Hydroxyphenylpyruvate Dioxygenase-Like Protein Promotes Pancreatic Cancer Cell Progression and Is Associated With Glutamine-Mediated Redox Balance](https://www.frontiersin.org/articles/10.3389/fonc.2020.617190/full). Front. Oncol. 10, 617190.
