@@ -212,6 +212,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Slavoff, S., Cao, X., Khitun, A., Harold, C., Bryant, C., Zheng, S.-J., Baserga, S., 2021. [Nascent alt-protein chemoproteomics reveals a repressor of ribosome biogenesis (preprint)](https://www.researchsquare.com/article/rs-871945/v1). In Review. https://doi.org/10.21203/rs.3.rs-871945/v1
 
+1. Zhu, C., Kim, S.-J., Mooradian, A., Wang, F., Li, Z., Holohan, S., Collins, P.L., Wang, K., Guo, Z., Hoog, J., Ma, C.X., Oltz, E.M., Held, J.M., Shao, J., 2021. [Cancer-associated exportin-6 upregulation inhibits the transcriptionally repressive and anticancer effects of nuclear profilin-1](https://pubmed.ncbi.nlm.nih.gov/33596420/). Cell Reports 34, 108749. 10.1016/j.celrep.2021.108749
+
 1. Daria Messelodi (2021). [Study of pathway alterations in Gaucher disease by induced pluripotent stem cell models](http://amsdottorato.unibo.it/9592/1/PhD_Thesis_DariaMesselodi.pdf).
 
 1. Wang, H., Li, B., Asha, K., Pangilinan, R.L., Thuraisamy, A., Chopra, H., Rokudai, S., Yu, Y., Prives, C.L., and Zhu, Y. (2021). [The ion channel TRPM7 regulates zinc-depletion-induced MDMX degradation](https://www.jbc.org/article/S0021-9258(21)01097-8/fulltext). Journal of Biological Chemistry 297, 101292. 10.1016/j.jbc.2021.101292.
