@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Schulz, A., Schellinger, I.N., Backhaus, S.J., Adler, A.S., Lange, T., Evertz, R., Kowallick, J.T., Hoffmann, A., Matek, C., Tsao, P.S., Hasenfuß, G., Raaz, U., Schuster, A., 2024. [Association of Cardiac MRI–derived Aortic Stiffness with Early Stages and Progression of Heart Failure with Preserved Ejection Fraction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369653/). Radiology: Cardiothoracic Imaging 6, e230344. https://doi.org/10.1148/ryct.230344
+
 1. Quinteira, R., Gimondi, S., Monteiro, N.O., Sobreiro-Almeida, R., Lasagni, L., Romagnani, P., Neves, N.M., 2024. [Decellularized kidney extracellular matrix-based hydrogels for renal tissue engineering](https://www.sciencedirect.com/science/article/pii/S1742706124002083). Acta Biomaterialia 180, 295–307. 10.1016/j.actbio.2024.04.026
 
 1. Menshikh, K., Reddy, A.K., Cochis, A., Fraulini, F., Zambon, A., Lusvardi, G., Rimondini, L., 2024. [Bifunctional mesoporous glasses for bone tissue engineering: Biological effects of doping with cerium and polyphenols in 2D and 3D in vitro models](https://www.sciencedirect.com/science/article/pii/S2666534424000084?via%3Dihub). Biomaterials and Biosystems 14, 100095. 10.1016/j.bbiosy.2024.100095
