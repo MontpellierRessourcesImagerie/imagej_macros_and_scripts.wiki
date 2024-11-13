@@ -234,6 +234,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
 
+1. Gaba, R.C., Elkhadragy, L., Boas, F.E., Chaki, S., Chen, H.H., El-Kebir, M., Garcia, K.D., Giurini, E.F., Guzman, G., LoBianco, F.V., Neto, M.F., Newson, J.L., Qazi, A., Regan, M., Rund, L.A., Schwind, R.M., Stewart, M.C., Thomas, F.M., Whiteley, H.E., Wu, J., Schook, L.B., Schachtschneider, K.M., 2020. [Development and comprehensive characterization of porcine hepatocellular carcinoma for translational liver cancer investigation](https://www.oncotarget.com/article/27647/text/#R33). Oncotarget 11, 2686–2701. https://doi.org/10.18632/oncotarget.27647
+
 1. Stope, M.B., Benouahi, R., Sander, C., Haralambiev, L., Nitsch, A., Egger, E., Mustea, A., 2020. [Protherapeutic Effects and Inactivation of Mammary Carcinoma Cells by a Medical Argon Plasma Device](https://ar.iiarjournals.org/content/40/11/6205). Anticancer Res 40, 6205–6212. 10.21873/anticanres.14640
 
 1. Azar, W.J., Christie, E.L., Mitchell, C., Liu, D.S., Au-Yeung, G., Bowtell, D.D.L., 2020. [Noncanonical IL6 Signaling-Mediated Activation of YAP Regulates Cell Migration and Invasion in Ovarian Clear Cell Cancer](https://aacrjournals.org/cancerres/article/80/22/4960/645823/Noncanonical-IL6-Signaling-Mediated-Activation-of). Cancer Research 80, 4960–4971. https://doi.org/10.1158/0008-5472.CAN-19-3044
