@@ -169,6 +169,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
+1. Koczurkiewicz-Adamczyk, P., Klaś, K., Gunia-Krzyżak, A., Piska, K., Andrysiak, K., Stępniewski, J., Lasota, S., Wójcik-Pszczoła, K., Dulak, J., Madeja, Z., Pękala, E., 2021. [Cinnamic Acid Derivatives as Cardioprotective Agents against Oxidative and Structural Damage Induced by Doxorubicin](https://www.mdpi.com/1422-0067/22/12/6217). IJMS 22, 6217. 10.3390/ijms22126217
+
 1. Reyner, C.L., Winter, R.L., Maneval, K.L., Boone, L.H., Wooldridge, A.A., 2021. [Effect of recombinant equine interleukin-1β on function of equine endothelial colony-forming cells in vitro](https://avmajournals.avma.org/view/journals/ajvr/82/4/ajvr.82.4.318.xml). ajvr 82, 318–325. https://doi.org/10.2460/ajvr.82.4.318
 
 1. Karabicici, M., Azbazdar, Y., Ozhan, G., Senturk, S., Firtina Karagonlar, Z., Erdal, E., 2021. [Changes in Wnt and TGF-β Signaling Mediate the Development of Regorafenib Resistance in Hepatocellular Carcinoma Cell Line HuH7](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8386122&blobtype=pdf). Front. Cell Dev. Biol. 9, 639779. 10.3389/fcell.2021.639779
