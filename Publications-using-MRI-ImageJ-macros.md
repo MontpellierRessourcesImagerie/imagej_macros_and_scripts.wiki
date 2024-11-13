@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lothstein, K.E., Chen, F., Mishra, P., Smyth, D.J., Wu, W., Lemenze, A., Kumamoto, Y., Maizels, R.M., Gause, W.C., 2024. [Helminth protein enhances wound healing by inhibiting fibrosis and promoting tissue regeneration](https://www.life-science-alliance.org/content/7/11/e202302249#ref-70). Life Sci. Alliance 7, e202302249. 10.26508/lsa.202302249
+
 1. Schulz, A., Schellinger, I.N., Backhaus, S.J., Adler, A.S., Lange, T., Evertz, R., Kowallick, J.T., Hoffmann, A., Matek, C., Tsao, P.S., Hasenfuß, G., Raaz, U., Schuster, A., 2024. [Association of Cardiac MRI–derived Aortic Stiffness with Early Stages and Progression of Heart Failure with Preserved Ejection Fraction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369653/). Radiology: Cardiothoracic Imaging 6, e230344. https://doi.org/10.1148/ryct.230344
 
 1. Quinteira, R., Gimondi, S., Monteiro, N.O., Sobreiro-Almeida, R., Lasagni, L., Romagnani, P., Neves, N.M., 2024. [Decellularized kidney extracellular matrix-based hydrogels for renal tissue engineering](https://www.sciencedirect.com/science/article/pii/S1742706124002083). Acta Biomaterialia 180, 295–307. 10.1016/j.actbio.2024.04.026
