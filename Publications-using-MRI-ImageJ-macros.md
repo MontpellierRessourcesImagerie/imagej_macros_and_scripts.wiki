@@ -250,6 +250,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Slavoff, S., Cao, X., Khitun, A., Harold, C., Bryant, C., Zheng, S.-J., Baserga, S., 2021. [Nascent alt-protein chemoproteomics reveals a repressor of ribosome biogenesis (preprint)](https://www.researchsquare.com/article/rs-871945/v1). In Review. https://doi.org/10.21203/rs.3.rs-871945/v1
 
+1. Koczurkiewicz-Adamczyk, P., Klaś, K., Gunia-Krzyżak, A., Piska, K., Andrysiak, K., Stępniewski, J., Lasota, S., Wójcik-Pszczoła, K., Dulak, J., Madeja, Z., Pękala, E., 2021. [Cinnamic Acid Derivatives as Cardioprotective Agents against Oxidative and Structural Damage Induced by Doxorubicin](https://www.mdpi.com/1422-0067/22/12/6217). IJMS 22, 6217. 10.3390/ijms22126217
+
 1. Reyner, C.L., Winter, R.L., Maneval, K.L., Boone, L.H., Wooldridge, A.A., 2021. [Effect of recombinant equine interleukin-1β on function of equine endothelial colony-forming cells in vitro](https://avmajournals.avma.org/view/journals/ajvr/82/4/ajvr.82.4.318.xml). ajvr 82, 318–325. https://doi.org/10.2460/ajvr.82.4.318
 
 1. Cheng, H.P., Huang, C.-J., Tsai, M.-L., Ong, H.T., Cheong, S.K., Choo, K.B., Chiou, S.-H., 2021. [MicroRNA-362 negatively and positively regulates SMAD4 expression in TGF-β/SMAD signaling to suppress cell migration and invasion](https://www.medsci.org/v18p1798.htm). Int. J. Med. Sci. 18, 1798–1809. 10.7150/ijms.50871
