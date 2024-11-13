@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Zhu, M., Deng, X., Zhang, N., Zhang, P., Lai, C., Cai, S., Huang, J., Chen, X., Liu, Y., Zeng, W., Ke, M., 2024. [Dexamethasone induces trabecular meshwork cell myofibroblast transdifferentiation through ARHGEF26](https://faseb.onlinelibrary.wiley.com/doi/abs/10.1096/fj.202400400RR). The FASEB Journal 38, e23848. 10.1096/fj.202400400RR
+
 1. Iwanski, J.B., Pappas, C.T., Mayfield, R.M., Farman, G.P., Ahrens-Nicklas, R., Churko, J.M., Gregorio, C.C., 2024. [Leiomodin 2 neonatal dilated cardiomyopathy mutation results in altered actin gene signatures and cardiomyocyte dysfunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405699/). npj Regen Med 9, 21. 10.1038/s41536-024-00366-y
 
 1. Marugán, C., Sanz‐Gómez, N., Ortigosa, B., Monfort‐Vengut, A., Bertinetti, C., Teijo, A., González, M., Alonso De La Vega, A., Lallena, M.J., Moreno‐Bueno, G., De Cárcer, G., 2024. [TPX2 overexpression promotes sensitivity to dasatinib in breast cancer by activating YAP transcriptional signaling](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/1878-0261.13602). Molecular Oncology 18, 1531–1551. 10.1002/1878-0261.13602
