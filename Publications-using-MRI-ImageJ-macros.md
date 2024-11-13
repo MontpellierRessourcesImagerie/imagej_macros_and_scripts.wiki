@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Rossini, S., Ambrosino, S., Volpi, C., Belladonna, M.L., Pallotta, M.T., Panfili, E., Suvieri, C., Macchiarulo, A., Mondanelli, G., Orabona, C., 2024. [Epacadostat stabilizes the apo-form of IDO1 and signals a pro-tumorigenic pathway in human ovarian cancer cells](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1346686/full). Front. Immunol. 15, 1346686. 10.3389/fimmu.2024.1346686
+
 1. Acebes-Huerta, A., Martínez-Botía, P., Carbajo-Argüelles, G., Fernández-Fuertes, J., Muñoz-Turrillas, M.C., Ojea-Pérez, A.M., López-Vázquez, A., Eble, J.A., Gutiérrez, L., 2024. [Characterization of the molecular composition and in vitro regenerative capacity of platelet-based bioproducts and related subfractions](https://www.sciencedirect.com/science/article/pii/S1742706124000412?via%3Dihub). Acta Biomaterialia 177, 132–147. 10.1016/j.actbio.2024.01.029
 
 1. Tran, S., Sipila, P., Thakur, S., Zhang, C., Narendran, A., 2024. [Identification and In Vivo Validation of Unique Anti-Oncogenic Mechanisms Involving Protein Kinase Signaling and Autophagy Mediated by the Investigational Agent PV-10](https://www.e-helvetica.nb.admin.ch/api/download/urn%3Anbn%3Ach%3Abel-5282585%3Acancers-16-01520.pdf/cancers-16-01520.pdf). Cancers 16, 1520. 10.3390/cancers16081520
