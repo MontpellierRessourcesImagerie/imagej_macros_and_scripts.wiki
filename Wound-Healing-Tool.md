@@ -99,6 +99,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Gordon, E.R., Wright, C.A., James, M., and Cooper, S.J. (2023). [Transcriptomic and functional analysis of ANGPTL4 overexpression in pancreatic cancer nominates targets that reverse chemoresistance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10251551/#CR25). BMC Cancer 23, 524. 10.1186/s12885-023-11010-1.
 
+1. Afshar, A., Khoradmehr, A., Nowzari, F., Baghban, N., Zare, M., Najafi, M., Keshavarzi, S.Z., Zendehboudi, F., Mohebbi, G., Barmak, A., Mohajer, F., Basouli, N., Keshtkar, M., Iraji, A., Sari Aslani, F., Irajie, C., Nabipour, I., Mahmudpour, M., Tanideh, N., Tamadon, A., 2023. [Tissue Extract from Brittle Star Undergoing Arm Regeneration Promotes Wound Healing in Rat](https://www.mdpi.com/1660-3397/21/7/381). Marine Drugs 21, 381. 10.3390/md21070381
+
 1. Dardis, G.J., Wang, J., Simon, J.M., Wang, G.G., and Baldwin, A.S. (2023). [An EZH2-NF-κB regulatory axis drives expression of pro-oncogenic gene signatures in triple negative breast cancer](https://www.cell.com/iscience/pdf/S2589-0042(23)01192-6.pdf). iScience 26, 107115. 10.1016/j.isci.2023.107115.
 
 1. Mayor, J., Cuesta, A., Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [In vitro effects of astaxanthin on bacterial and cell viability, cell migration and mitochondrial activities in four fish cell lines](https://www.sciencedirect.com/science/article/pii/S2352513423001758?via=ihub). Aquaculture Reports 31, 101636. 10.1016/j.aqrep.2023.101636.
