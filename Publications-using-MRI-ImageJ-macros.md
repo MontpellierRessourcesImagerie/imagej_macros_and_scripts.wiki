@@ -386,6 +386,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Krystyna Anna Gieniec (2020). [Investigating the Contribution of Specific Cancer-Associated Fibroblast Subsets to Colorectal Tumourigenesis](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital.library.adelaide.edu.au/dspace/bitstream/2440/130896/1/Gieniec2021_PhD.pdf&ved=2ahUKEwjLrNeD5byFAxWGRqQEHeM3Do84MhAWegQIBBAB&usg=AOvVaw3h1qHP5PLZ7MB7rq8ULKm-)
 
+1. Zhou, Y., Chen, D., Xue, G., Yu, S., Yuan, C., Huang, M., Jiang, L., 2020. [Improved therapeutic efficacy of quercetin-loaded polymeric nanoparticles on triple-negative breast cancer by inhibiting uPA](https://pubs.rsc.org/en/content/articlepdf/2020/ra/d0ra04231e). RSC Adv. 10, 34517–34526. 10.1039/D0RA04231E
+
 1. Ali, M.F., Fatema, U., Peng, X., Hacker, S.W., Maruyama, D., Sun, M.-X., and Kawashima, T. (2020). [ARP2/3-independent WAVE/SCAR pathway and class XI myosin control sperm nuclear migration in flowering plants](https://www.pnas.org/doi/full/10.1073/pnas.2015550117). Proc. Natl. Acad. Sci. U.S.A. 117, 32757–32763. 10.1073/pnas.2015550117.
 
 1. Deville, S. S. et al. [The Intermediate Filament Synemin Regulates Non-Homologous End Joining in an ATM-Dependent Manner](https://pubmed.ncbi.nlm.nih.gov/32605308/). Cancers 12, 1717 (2020).
