@@ -154,6 +154,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Schnoell, J., Stanisz, I., Jank, B.J., Stanek, V., Schmid, R., Brunner, M., Heiduschka, G., Kotowski, U., 2022. [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993726/). Invest New Drugs 40, 224–231. 10.1007/s10637-021-01190-7
 
+1. Gerson, R., Tu, W., Abreu-Gomez, J., Udare, A., McPhedran, R., Ramsay, T., Schieda, N., 2022. [Evaluation of the T2-weighted (T2W) adrenal MRI calculator to differentiate adrenal pheochromocytoma from lipid-poor adrenal adenoma](https://link.springer.com/article/10.1007/s00330-022-08867-4). Eur Radiol 32, 8247–8255. 10.1007/s00330-022-08867-4
+
 1. Greene, C.J., Anderson, S., Barthels, D., Howlader, M.S.I., Kanji, S., Sarkar, J., Das, H., 2022. [DPSC Products Accelerate Wound Healing in Diabetic Mice through Induction of SMAD Molecules](https://pmc.ncbi.nlm.nih.gov/articles/PMC9368341/). Cells 11, 2409. https://doi.org/10.3390/cells11152409
 
 1. Cai, W., Srivastava, P., Feng, D., Lin, Y., Vanderburg, C.R., Xu, Y., Mclean, P., Frosch, M.P., Fisher, D.E., Schwarzschild, M.A., et al. (2022). [Melanocortin 1 receptor activation protects against alpha-synuclein pathologies in models of Parkinson’s disease](https://molecularneurodegeneration.biomedcentral.com/articles/10.1186/s13024-022-00520-4). Mol Neurodegeneration 17, 16. 10.1186/s13024-022-00520-4.
