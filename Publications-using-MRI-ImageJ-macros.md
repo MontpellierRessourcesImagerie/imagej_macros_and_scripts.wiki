@@ -56,6 +56,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
 
+1. Novohradsky, V., Marco, A., Markova, L., Cutillas, N., Ruiz, J., Brabec, V., 2023. [Ir(III) Compounds Containing a Terdentate Ligand Are Potent Inhibitors of Proliferation and Effective Antimetastatic Agents in Aggressive Triple-Negative Breast Cancer Cells](https://www.sciencedirect.com/org/science/article/pii/S152048042300950X) . J. Med. Chem. 66, 9766–9783. 10.1021/acs.jmedchem.3c00586
+
 1. Um, H., Jeong, H., Lee, B., Kim, Y., Lee, J., Roh, J.S., Lee, S.-G., Park, H.R., Robinson, W.H., Sohn, D.H., 2023. [FAT10 Induces cancer cell migration by stabilizing phosphorylated ABI3/NESH](https://www.tandfonline.com/doi/full/10.1080/19768354.2023.2186486#abstract). Animal Cells and Systems 27, 53–60. 10.1080/19768354.2023.2186486
 
 1. Wu, C., Zhu, X., Dai, Q., Chu, Z., Yang, S., Dong, Z., 2023. [SUMOylation of SMAD4 by PIAS1 in Conjunction with Vimentin Upregulation Promotes Migration Potential in Non-Small Cell Lung Cancer](https://www.imrpress.com/journal/FBL/28/8/10.31083/j.fbl2808192/htm). Front. Biosci. (Landmark Ed) 28, 192. 10.31083/j.fbl2808192
