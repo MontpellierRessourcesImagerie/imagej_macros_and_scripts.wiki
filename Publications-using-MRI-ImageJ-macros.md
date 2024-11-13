@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Kukulage, Dhanushika S.K. et al. 2024, [Protein phosphatase PP2Cα S-glutathionylation regulates cell migration](https://www.jbc.org/article/S0021-9258(24)02285-3/fulltext?uuid=uuid%3A225bc5a6-76ab-45d6-99e7-dc632956613e). Journal of Biological Chemistry, Volume 300, Issue 10, 107784
+
 1. Akinlalu, A., Flaten, Z., Rasuleva, K., Mia, M.S., Bauer, A., Elamurugan, S., Ejjigu, N., Maity, S., Arshad, A., Wu, M., Xia, W., Fan, J., Guo, A., Mathew, S., Sun, D., 2024. [Integrated proteomic profiling identifies amino acids selectively cytotoxic to pancreatic cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063643/). The Innovation 5, 100626. 10.1016/j.xinn.2024.100626
 
 1. Abdallah, S., Abu-Reidah, I., Mousa, A., 2024. [Phytochemical Components, Hindering Abilities on Cell Proliferation, Cell Migration and Three-Dimensional Spheroids’ Formation Capacity of Micromeria fruticosa Infusion](https://staff.najah.edu/media/published_research/2024/10/24/abdallah-et-al-2024-phytochemical-components-hindering-abilities-on-cell-proliferation-cell-migration-and-three.pdf). Natural Product Communications 19, 1934578X241275363. 10.1177/1934578X241275363
