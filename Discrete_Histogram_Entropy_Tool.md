@@ -29,3 +29,7 @@ Left-click the button to run the tool on the current image. Right-click the butt
  * ``bin column`` - the column containing the bin-starts when running on a table
  * ``count column`` - the column containing the counts when running on a table
  * ``auto`` - when auto is selected the bin- and count columns are found automatically (either ``bin start`` or ``index`` and ``count``)
+
+# Publications citing the tool
+
+1. Gerson, R., Tu, W., Abreu-Gomez, J., Udare, A., McPhedran, R., Ramsay, T., Schieda, N., 2022. [Evaluation of the T2-weighted (T2W) adrenal MRI calculator to differentiate adrenal pheochromocytoma from lipid-poor adrenal adenoma](https://link.springer.com/article/10.1007/s00330-022-08867-4). Eur Radiol 32, 8247–8255. 10.1007/s00330-022-08867-4
