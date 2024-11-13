@@ -90,6 +90,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Richard Kondwani Maganga, [An investigation of the mechanisms underlying the developmental origins of health and disease and their impact on telomeres](https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/237593790/THESIS_DOCTOR_OF_PHILOSOPHY_MAGANGA_Richard_2023.pdf), University of Western Australia, Perth, 2023.
 
+1. Prosenz, K., Morice, S., Aguirre, J., Surdez, D., Votta-Velis, G., Borgeat, A., 2023. [EP200 Impact of local anesthetics on bone sarcoma: an in vitro study](https://rapm.bmj.com/content/rapm/48/Suppl_1/A149.full.pdf), in: ePoster Session 6 – Station 4. Presented at the ESRA Abstracts, 40th Annual ESRA Congress, 6–9 September 2023, BMJ Publishing Group Ltd, pp. A149–A150. 10.1136/rapm-2023-ESRA.261
+
 1. Mehak Passi, [CDK5 interacts with STK3- A consequence to the Hippo Signaling](https://edoc.ub.uni-muenchen.de/31662/2/Passi_Mehak.pdf), Ludwig-Maximilians-Universität, München, 2023.
 
 1. Gordon, E.R., Wright, C.A., James, M., and Cooper, S.J. (2023). [Transcriptomic and functional analysis of ANGPTL4 overexpression in pancreatic cancer nominates targets that reverse chemoresistance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10251551/#CR25). BMC Cancer 23, 524. 10.1186/s12885-023-11010-1.
