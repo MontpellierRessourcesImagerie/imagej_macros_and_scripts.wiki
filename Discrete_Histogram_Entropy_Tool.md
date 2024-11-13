@@ -33,3 +33,5 @@ Left-click the button to run the tool on the current image. Right-click the butt
 # Publications citing the tool
 
 1. Gerson, R., Tu, W., Abreu-Gomez, J., Udare, A., McPhedran, R., Ramsay, T., Schieda, N., 2022. [Evaluation of the T2-weighted (T2W) adrenal MRI calculator to differentiate adrenal pheochromocytoma from lipid-poor adrenal adenoma](https://link.springer.com/article/10.1007/s00330-022-08867-4). Eur Radiol 32, 8247–8255. 10.1007/s00330-022-08867-4
+
+1. McPhedran, R., Gerson, R., Alfaleh, H., Sathiadoss, P., Schieda, N., 2022. [Inter-individual comparison of diagnostic accuracy of adrenal washout CT compared to chemical shift MRI plus the T2-weighted (T2W) adrenal MRI calculator in indeterminate adrenal masses: a retrospective non-inferiority study](https://pubmed.ncbi.nlm.nih.gov/35536326/). Abdom Radiol 47, 2453–2461. 
