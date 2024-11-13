@@ -149,6 +149,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
+1. Cheng, H.P., Huang, C.-J., Tsai, M.-L., Ong, H.T., Cheong, S.K., Choo, K.B., Chiou, S.-H., 2021. [MicroRNA-362 negatively and positively regulates SMAD4 expression in TGF-β/SMAD signaling to suppress cell migration and invasion](https://www.medsci.org/v18p1798.htm). Int. J. Med. Sci. 18, 1798–1809. 10.7150/ijms.50871
+
 1. Rabbani, A., Haghniaz, R., Khan, T., Khan, R., Khalid, A., Naz, S.S., Ul-Islam, M., Vajhadin, F., Wahid, F., 2021. [Development of bactericidal spinel ferrite nanoparticles with effective biocompatibility for potential wound healing applications](https://pubs.rsc.org/en/content/articlelanding/2021/ra/d0ra08417d). RSC Adv. 11, 1773–1782. 10.1039/D0RA08417D
 
 1. Abuwarwar, M.H., Baker, A.T., Harding, J., Payne, N.L., Nagy, A., Knoblich, K., Fletcher, A.L., 2021. [In Vitro Suppression of T Cell Proliferation Is a Conserved Function of Primary and Immortalized Human Cancer-Associated Fibroblasts](https://www.mdpi.com/1422-0067/22/4/1827/htm). IJMS 22, 1827. https://doi.org/10.3390/ijms22041827
