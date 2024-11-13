@@ -117,6 +117,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Greene, C.J., Anderson, S., Barthels, D., Howlader, M.S.I., Kanji, S., Sarkar, J., Das, H., 2022. [DPSC Products Accelerate Wound Healing in Diabetic Mice through Induction of SMAD Molecules](https://pmc.ncbi.nlm.nih.gov/articles/PMC9368341/). Cells 11, 2409. https://doi.org/10.3390/cells11152409
 
+1. Schnoell, J., Stanisz, I., Jank, B.J., Stanek, V., Schmid, R., Brunner, M., Heiduschka, G., Kotowski, U., 2022. [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993726/). Invest New Drugs 40, 224–231. 10.1007/s10637-021-01190-7
+
 1. Louro, A.F., Paiva, M.A., Oliveira, M.R., Kasper, K.A., Alves, P.M., Gomes‐Alves, P., and Serra, M. (2022). [Bioactivity and miRNome Profiling of Native Extracellular Vesicles in Human Induced Pluripotent Stem Cell‐Cardiomyocyte Differentiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130911/). Advanced Science 9, 2104296. https://doi.org/10.1002/advs.202104296.
 
 1. Laubach, K.N., Yan, W., Kong, X., Sun, W., Chen, M., Zhang, J., and Chen, X. (2022). [p73α1, a p73 C-terminal isoform, regulates tumor suppression and the inflammatory response via Notch1](https://www.pnas.org/doi/10.1073/pnas.2123202119). Proc. Natl. Acad. Sci. U.S.A. 119, e2123202119. https://doi.org/10.1073/pnas.2123202119.
