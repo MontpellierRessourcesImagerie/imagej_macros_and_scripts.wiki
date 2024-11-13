@@ -2,8 +2,6 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Stope, M.B., Benouahi, R., Sander, C., Haralambiev, L., Nitsch, A., Egger, E., Mustea, A., 2020. [Protherapeutic Effects and Inactivation of Mammary Carcinoma Cells by a Medical Argon Plasma Device](https://ar.iiarjournals.org/content/40/11/6205). Anticancer Res 40, 6205–6212. 10.21873/anticanres.14640
-
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
 
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
@@ -399,6 +397,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 1. THERESA RAUSCHENDORFER (2021). [MECHANISTIC ASSESSMENT OF FIBROBLAST GROWTH FACTOR RECEPTOR SIGNALING AND FUNCTION IN KERATINOCYTES](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/489080/3/2021-06-10CompleteThesiswithoutCV.pdf&ved=2ahUKEwjSsJewxryFAxVVUaQEHaNjCQQ4WhAWegQIChAB&usg=AOvVaw0hXwrcCC7q-dvHxvtvCsdK).
 
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
+
+1. Stope, M.B., Benouahi, R., Sander, C., Haralambiev, L., Nitsch, A., Egger, E., Mustea, A., 2020. [Protherapeutic Effects and Inactivation of Mammary Carcinoma Cells by a Medical Argon Plasma Device](https://ar.iiarjournals.org/content/40/11/6205). Anticancer Res 40, 6205–6212. 10.21873/anticanres.14640
 
 1. Krystyna Anna Gieniec (2020). [Investigating the Contribution of Specific Cancer-Associated Fibroblast Subsets to Colorectal Tumourigenesis](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital.library.adelaide.edu.au/dspace/bitstream/2440/130896/1/Gieniec2021_PhD.pdf&ved=2ahUKEwjLrNeD5byFAxWGRqQEHeM3Do84MhAWegQIBBAB&usg=AOvVaw3h1qHP5PLZ7MB7rq8ULKm-)
 
