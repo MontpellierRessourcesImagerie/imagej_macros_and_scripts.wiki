@@ -37,6 +37,12 @@ By right-clicking on the *m* button you can open the options dialog.
 ![wound-healing-res01.png](http://dev.mri.cnrs.fr/attachments/download/324/wound-healing-res01.png) ![wound-healing-res02.png](http://dev.mri.cnrs.fr/attachments/download/325/wound-healing-res02.png) 
 ![wound-healing-res03.png](http://dev.mri.cnrs.fr/attachments/download/326/wound-healing-res03.png)
 
+## How to cite the tool
+
+You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/)):
+
+(Wound Healing Tool, [RRID:SCR_025260](https://scicrunch.org/resolver/SCR_025260))
+
 ## History
 
 * 09.05.2022 Refactored and fixed the border problem. The tool should now be independent from ImageJ's global settings and the gap now goes to the border of the image instead of stopping at a distance depending on the number of iterations of the morphological ``close``-operation.
