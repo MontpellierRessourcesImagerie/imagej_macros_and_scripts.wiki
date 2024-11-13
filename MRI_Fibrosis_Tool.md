@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Schulz, A., Schellinger, I.N., Backhaus, S.J., Adler, A.S., Lange, T., Evertz, R., Kowallick, J.T., Hoffmann, A., Matek, C., Tsao, P.S., Hasenfuß, G., Raaz, U., Schuster, A., 2024. [Association of Cardiac MRI–derived Aortic Stiffness with Early Stages and Progression of Heart Failure with Preserved Ejection Fraction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369653/). Radiology: Cardiothoracic Imaging 6, e230344. 10.1148/ryct.230344
+
 1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
