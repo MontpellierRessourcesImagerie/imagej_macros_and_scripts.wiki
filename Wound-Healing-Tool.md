@@ -377,6 +377,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Botelho, C.M., Gonçalves, O., Marques, R., Thiagarajan, V., Vorum, H., Gomes, A.C., and Neves-Petersen, M.T. (2018). [Photonic modulation of epidermal growth factor receptor halts receptor activation and cancer cell migration](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjFtrTL94fsAhVNRBoKHTUeAoU4MhAWMAB6BAgCEAE&url=http%3A%2F%2Frepositorium.sdum.uminho.pt%2Fbitstream%2F1822%2F56359%2F1%2Fdocument_47482_1.pdf&usg=AOvVaw1ZDyjJBZcGzZLs79IgUfAZ). J. Biophotonics 11, e201700323.
 
+1 Chai, C., Wu, H., Wang, B., Eisenstat, D.D., Leng, R.P., 2018. [MicroRNA-498 promotes proliferation and migration by targeting the tumor suppressor PTEN in breast cancer cells](https://academic.oup.com/carcin/article/39/9/1185/5050474). Carcinogenesis 39, 1185–1196. 10.1093/carcin/bgy092
+
 1. Islam, M.R. (2018). [Is it all just an Akt - you’d be SMAD to believe it! Role of TGFβ1 in oral cancer metastasis](https://www.sciencerepository.org/is-it-all-just-an-Akt-youd-be-SMAD-to-believe-it-role-of-TGFB1-in-oral-cancer-metastasis_DOBCR-3-104). Science Repository Oü.
 
 1. Erica Hawkins, 2018. [Exploring Plant Stilbenes For Healthy Skin](https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.768449). University of East Anglia.
