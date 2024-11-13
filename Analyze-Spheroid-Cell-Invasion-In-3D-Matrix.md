@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Rodrigues, D.B., Moreira, H.R., Jarnalo, M., Horta, R., Marques, A.P., Reis, R.L., Pirraco, R.P., 2024. [Generation of 3D melanoma models using an assembloid-based approach](https://www.sciencedirect.com/science/article/pii/S1742706124000916). Acta Biomaterialia 178, 93–110. https://doi.org/10.1016/j.actbio.2024.02.023
+
 1. Bidan, N., Dunsmore, G., Ugrinic, M., Bied, M., Moreira, M., Deloménie, C., Ginhoux, F., Blériot, C., De La Fuente, M., and Mura, S. (2023). [Multicellular tumor spheroid model to study the multifaceted role of tumor-associated macrophages in PDAC](https://link.springer.com/article/10.1007/s13346-023-01479-5). Drug Deliv. and Transl. Res. 10.1007/s13346-023-01479-5.
 
 1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
