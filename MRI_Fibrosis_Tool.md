@@ -49,6 +49,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Publications using the tool
 
+1. Lothstein, K.E., Chen, F., Mishra, P., Smyth, D.J., Wu, W., Lemenze, A., Kumamoto, Y., Maizels, R.M., Gause, W.C., 2024. [Helminth protein enhances wound healing by inhibiting fibrosis and promoting tissue regeneration](https://www.life-science-alliance.org/content/7/11/e202302249#ref-70). Life Sci. Alliance 7, e202302249. 10.26508/lsa.202302249
+
 1. Schulz, A., Schellinger, I.N., Backhaus, S.J., Adler, A.S., Lange, T., Evertz, R., Kowallick, J.T., Hoffmann, A., Matek, C., Tsao, P.S., Hasenfuß, G., Raaz, U., Schuster, A., 2024. [Association of Cardiac MRI–derived Aortic Stiffness with Early Stages and Progression of Heart Failure with Preserved Ejection Fraction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369653/). Radiology: Cardiothoracic Imaging 6, e230344. 10.1148/ryct.230344
 
 1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
