@@ -67,6 +67,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Tran, S., Sipila, P., Thakur, S., Zhang, C., Narendran, A., 2024. [Identification and In Vivo Validation of Unique Anti-Oncogenic Mechanisms Involving Protein Kinase Signaling and Autophagy Mediated by the Investigational Agent PV-10](https://www.e-helvetica.nb.admin.ch/api/download/urn%3Anbn%3Ach%3Abel-5282585%3Acancers-16-01520.pdf/cancers-16-01520.pdf). Cancers 16, 1520. 10.3390/cancers16081520
+
 1. Kukulage, Dhanushika S.K. et al. 2024, [Protein phosphatase PP2Cα S-glutathionylation regulates cell migration](https://www.jbc.org/article/S0021-9258(24)02285-3/fulltext?uuid=uuid%3A225bc5a6-76ab-45d6-99e7-dc632956613e). Journal of Biological Chemistry, Volume 300, Issue 10, 107784
 
 1. Akinlalu, A., Flaten, Z., Rasuleva, K., Mia, M.S., Bauer, A., Elamurugan, S., Ejjigu, N., Maity, S., Arshad, A., Wu, M., Xia, W., Fan, J., Guo, A., Mathew, S., Sun, D., 2024. [Integrated proteomic profiling identifies amino acids selectively cytotoxic to pancreatic cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063643/). The Innovation 5, 100626. 10.1016/j.xinn.2024.100626
