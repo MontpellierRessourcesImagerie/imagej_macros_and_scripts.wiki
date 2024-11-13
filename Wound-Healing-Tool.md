@@ -155,6 +155,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
+1. Reyner, C.L., Winter, R.L., Maneval, K.L., Boone, L.H., Wooldridge, A.A., 2021. [Effect of recombinant equine interleukin-1β on function of equine endothelial colony-forming cells in vitro](https://avmajournals.avma.org/view/journals/ajvr/82/4/ajvr.82.4.318.xml). ajvr 82, 318–325. https://doi.org/10.2460/ajvr.82.4.318
+
 1. Karabicici, M., Azbazdar, Y., Ozhan, G., Senturk, S., Firtina Karagonlar, Z., Erdal, E., 2021. [Changes in Wnt and TGF-β Signaling Mediate the Development of Regorafenib Resistance in Hepatocellular Carcinoma Cell Line HuH7](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8386122&blobtype=pdf). Front. Cell Dev. Biol. 9, 639779. 10.3389/fcell.2021.639779
 
 1. Cheng, H.P., Huang, C.-J., Tsai, M.-L., Ong, H.T., Cheong, S.K., Choo, K.B., Chiou, S.-H., 2021. [MicroRNA-362 negatively and positively regulates SMAD4 expression in TGF-β/SMAD signaling to suppress cell migration and invasion](https://www.medsci.org/v18p1798.htm). Int. J. Med. Sci. 18, 1798–1809. 10.7150/ijms.50871
