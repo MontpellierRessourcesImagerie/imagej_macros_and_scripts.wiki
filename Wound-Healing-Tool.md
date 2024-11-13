@@ -435,6 +435,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Rianna, C., and Radmacher, M. (2017). [Influence of microenvironment topography and stiffness on the mechanics and motility of normal and cancer renal cells](https://pubs.rsc.org/en/content/articlelanding/2017/nr/c7nr02940c/unaut#!divAbstract). Nanoscale 9, 11222–11230.
 
+1. Fernandez-Gutierrez, M.M., Roosjen, P.P.J., Ultee, E., Agelink, M., Vervoort, J.J.M., Keijser, B., Wells, J.M., Kleerebezem, M., 2017. [Streptococcus salivarius MS-oral-D6 promotes gingival re-epithelialization in vitro through a secreted serine protease](https://www.nature.com/articles/s41598-017-11446-z#citeas). Sci Rep 7, 11100. 10.1038/s41598-017-11446-z
+
 1. Barhanpurkar-Naik, A., Mhaske, S.T., Pote, S.T., Singh, K., Wani, M.R., 2017. [Interleukin-3 enhances the migration of human mesenchymal stem cells by regulating expression of CXCR4](https://stemcellres.biomedcentral.com/articles/10.1186/s13287-017-0618-y#citeas). Stem Cell Res Ther 8, 168. 10.1186/s13287-017-0618-y
 
 1. Hauck, P.M., Wolf, E.R., Olivos, D.J., Batuello, C.N., McElyea, K.C., McAtarsney, C.P., Cournoyer, R.M., Sandusky, G.E., and Mayo, L.D. (2017). [Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function](http://mcr.aacrjournals.org/content/15/11/1598). Molecular Cancer Research 15, 1598–1607.
