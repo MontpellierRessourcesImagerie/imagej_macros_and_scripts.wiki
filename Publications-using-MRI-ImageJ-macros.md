@@ -2,6 +2,9 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+
+1. Rodrigues, D.B., Moreira, H.R., Jarnalo, M., Horta, R., Marques, A.P., Reis, R.L., Pirraco, R.P., 2024. [Generation of 3D melanoma models using an assembloid-based approach](https://www.sciencedirect.com/science/article/pii/S1742706124000916). Acta Biomaterialia 178, 93–110. 10.1016/j.actbio.2024.02.023
+
 1. Simon, L., Constanzo, J., Terraza-Aguirre, C., Ibn Elfekih, Z., Berthelot, J., Benkhaled, B.T., Haute, T., Pednekar, K., Clark, K., Emerson, S.J., Atis, S., **Benedetti, C.**, Langlois, S., Marquant, A., Prakash, J., Wang, A., Devoisselle, J.M., Montier, T., Djouad, F., Pouget, J.P., Lapinte, V., Morille, M., 2025. [Surface modification of extracellular vesicles with polyoxazolines to enhance their plasma stability and tumor accumulation](https://doi.org/10.1016/j.biomaterials.2024.122748). Biomaterials 313, 122748. 
 
 1. Baudouin, L., Adès, N., Kanté, K., Bachelin, C., Hmidan, H., Deboux, C., Panic, R., Ben Messaoud, R., Velut, Y., Hamada, S., Pionneau, C., Duarte, K., Poëa‐Guyon, S., Barnier, J., Nait Oumesmar, B., Bouslama‐Oueghlani, L., 2024. [Antagonistic actions of PAK1 and NF2 /Merlin drive myelin membrane expansion in oligodendrocytes](https://onlinelibrary.wiley.com/doi/10.1002/glia.24570). Glia 72, 1518–1540. 
