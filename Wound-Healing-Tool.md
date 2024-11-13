@@ -222,6 +222,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Feiner, R. C. et al. [EGFR-Binding Peptides: From Computational Design towards Tumor-Targeting of Adeno-Associated Virus Capsids](https://www.mdpi.com/1422-0067/21/24/9535/htm). IJMS 21, 9535 (2020).
 
+1. Azar, W.J., Christie, E.L., Mitchell, C., Liu, D.S., Au-Yeung, G., Bowtell, D.D.L., 2020. [Noncanonical IL6 Signaling-Mediated Activation of YAP Regulates Cell Migration and Invasion in Ovarian Clear Cell Cancer](https://aacrjournals.org/cancerres/article/80/22/4960/645823/Noncanonical-IL6-Signaling-Mediated-Activation-of). Cancer Research 80, 4960–4971. https://doi.org/10.1158/0008-5472.CAN-19-3044
+
 1. Pavlović, N., Calitz, C., Thanapirom, K., Mazza, G., Rombouts, K., Gerwins, P., and Heindryckx, F. (2020). [Inhibiting IRE1α-endonuclease activity decreases tumor burden in a mouse model for hepatocellular carcinoma](https://elifesciences.org/articles/55865). ELife 9, e55865.
 
 1. Bolf, E.L., Gillis, N.E., Davidson, C.D., Rodriguez, P.D., Cozzens, L., Tomczak, J.A., Frietze, S., and Carr, F.E. (2020). [Thyroid Hormone Receptor Beta Induces a Tumor-Suppressive Program in Anaplastic Thyroid Cancer](https://mcr.aacrjournals.org/content/18/10/1443). Mol Cancer Res 18, 1443–1452.
