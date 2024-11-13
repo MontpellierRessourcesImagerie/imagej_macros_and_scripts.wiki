@@ -151,6 +151,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
+1. Karabicici, M., Azbazdar, Y., Ozhan, G., Senturk, S., Firtina Karagonlar, Z., Erdal, E., 2021. [Changes in Wnt and TGF-β Signaling Mediate the Development of Regorafenib Resistance in Hepatocellular Carcinoma Cell Line HuH7](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8386122&blobtype=pdf). Front. Cell Dev. Biol. 9, 639779. 10.3389/fcell.2021.639779
+
 1. Cheng, H.P., Huang, C.-J., Tsai, M.-L., Ong, H.T., Cheong, S.K., Choo, K.B., Chiou, S.-H., 2021. [MicroRNA-362 negatively and positively regulates SMAD4 expression in TGF-β/SMAD signaling to suppress cell migration and invasion](https://www.medsci.org/v18p1798.htm). Int. J. Med. Sci. 18, 1798–1809. 10.7150/ijms.50871
 
 1. Rabbani, A., Haghniaz, R., Khan, T., Khan, R., Khalid, A., Naz, S.S., Ul-Islam, M., Vajhadin, F., Wahid, F., 2021. [Development of bactericidal spinel ferrite nanoparticles with effective biocompatibility for potential wound healing applications](https://pubs.rsc.org/en/content/articlelanding/2021/ra/d0ra08417d). RSC Adv. 11, 1773–1782. 10.1039/D0RA08417D
