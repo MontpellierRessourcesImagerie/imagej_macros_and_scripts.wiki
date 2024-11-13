@@ -400,6 +400,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Rocha, M.I., Dias, F., Resende, M., Sousa, M., Duarte, M., Tomás, A.M., Castro, H., 2020. [Leishmania infantum Enhances Migration of Macrophages via a Phosphoinositide 3-Kinase γ-Dependent Pathway](https://pubs.acs.org/doi/pdf/10.1021/acsinfecdis.0c00080). ACS Infect. Dis. 6, 1643–1649. https://doi.org/10.1021/acsinfecdis.0c00080
 
+1. Gaba, R.C., Elkhadragy, L., Boas, F.E., Chaki, S., Chen, H.H., El-Kebir, M., Garcia, K.D., Giurini, E.F., Guzman, G., LoBianco, F.V., Neto, M.F., Newson, J.L., Qazi, A., Regan, M., Rund, L.A., Schwind, R.M., Stewart, M.C., Thomas, F.M., Whiteley, H.E., Wu, J., Schook, L.B., Schachtschneider, K.M., 2020. [Development and comprehensive characterization of porcine hepatocellular carcinoma for translational liver cancer investigation](https://www.oncotarget.com/article/27647/text/#R33). Oncotarget 11, 2686–2701. https://doi.org/10.18632/oncotarget.27647
+
 1. Stope, M.B., Benouahi, R., Sander, C., Haralambiev, L., Nitsch, A., Egger, E., Mustea, A., 2020. [Protherapeutic Effects and Inactivation of Mammary Carcinoma Cells by a Medical Argon Plasma Device](https://ar.iiarjournals.org/content/40/11/6205). Anticancer Res 40, 6205–6212. 10.21873/anticanres.14640
 
 1. Krystyna Anna Gieniec (2020). [Investigating the Contribution of Specific Cancer-Associated Fibroblast Subsets to Colorectal Tumourigenesis](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital.library.adelaide.edu.au/dspace/bitstream/2440/130896/1/Gieniec2021_PhD.pdf&ved=2ahUKEwjLrNeD5byFAxWGRqQEHeM3Do84MhAWegQIBBAB&usg=AOvVaw3h1qHP5PLZ7MB7rq8ULKm-)
