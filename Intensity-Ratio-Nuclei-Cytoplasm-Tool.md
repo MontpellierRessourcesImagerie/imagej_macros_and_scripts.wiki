@@ -133,6 +133,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kadiri, M., Charbonneau, M., Lalanne, C., Harper, K., Balg, F., Marotta, A., Dubois, C.M., 2021. [14-3-3η Promotes Invadosome Formation via the FOXO3–Snail Axis in Rheumatoid Arthritis Fibroblast-like Synoviocytes](https://www.proquest.com/docview/2618239347). IJMS 23, 123. https://doi.org/10.3390/ijms23010123
 
+1. Zhu, C., Kim, S.-J., Mooradian, A., Wang, F., Li, Z., Holohan, S., Collins, P.L., Wang, K., Guo, Z., Hoog, J., Ma, C.X., Oltz, E.M., Held, J.M., Shao, J., 2021. [Cancer-associated exportin-6 upregulation inhibits the transcriptionally repressive and anticancer effects of nuclear profilin-1](https://pubmed.ncbi.nlm.nih.gov/33596420/). Cell Reports 34, 108749. 10.1016/j.celrep.2021.108749
+
 1. Hsu, C. G., Fazal, F., Rahman, A., Berk, B. C. & Yan, C. [Phosphodiesterase 10A Is a Key Mediator of Lung Inflammation](https://www.scinapse.io/papers/3169835148). J.I. 206, 3010–3020 (2021).
 
 1. Payapilly, A. et al. [TIAM1-RAC1 promote small-cell lung cancer cell survival through antagonizing Nur77-induced BCL2 conformational change](https://www.sciencedirect.com/science/article/pii/S2211124721014583). Cell Reports 37, 109979 (2021).
