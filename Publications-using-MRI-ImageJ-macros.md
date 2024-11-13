@@ -236,6 +236,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Rabbani, A., Haghniaz, R., Khan, T., Khan, R., Khalid, A., Naz, S.S., Ul-Islam, M., Vajhadin, F., Wahid, F., 2021. [Development of bactericidal spinel ferrite nanoparticles with effective biocompatibility for potential wound healing applications](https://pubs.rsc.org/en/content/articlelanding/2021/ra/d0ra08417d). RSC Adv. 11, 1773–1782. 10.1039/D0RA08417D
 
+1. Karabicici, M., Azbazdar, Y., Ozhan, G., Senturk, S., Firtina Karagonlar, Z., Erdal, E., 2021. [Changes in Wnt and TGF-β Signaling Mediate the Development of Regorafenib Resistance in Hepatocellular Carcinoma Cell Line HuH7](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC8386122&blobtype=pdf). Front. Cell Dev. Biol. 9, 639779. 10.3389/fcell.2021.639779
+
 1. Zhu, C., Kim, S.-J., Mooradian, A., Wang, F., Li, Z., Holohan, S., Collins, P.L., Wang, K., Guo, Z., Hoog, J., Ma, C.X., Oltz, E.M., Held, J.M., Shao, J., 2021. [Cancer-associated exportin-6 upregulation inhibits the transcriptionally repressive and anticancer effects of nuclear profilin-1](https://pubmed.ncbi.nlm.nih.gov/33596420/). Cell Reports 34, 108749. 10.1016/j.celrep.2021.108749
 
 1. Daria Messelodi (2021). [Study of pathway alterations in Gaucher disease by induced pluripotent stem cell models](http://amsdottorato.unibo.it/9592/1/PhD_Thesis_DariaMesselodi.pdf).
