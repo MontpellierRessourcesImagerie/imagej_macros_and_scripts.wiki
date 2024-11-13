@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Moura, D.S., Mondaza-Hernandez, J.L., Sanchez-Bustos, P., Peña-Chilet, M., Cordero-Varela, J.A., Lopez-Alvarez, M., Carrillo-Garcia, J., Martin-Ruiz, M., Romero-Gonzalez, P., Renshaw-Calderon, M., Ramos, R., Marcilla, D., Alvarez-Alegret, R., Agra-Pujol, C., Izquierdo, F., Ortega-Medina, L., Martin-Davila, F., Hernandez-Leon, C.N., Romagosa, C., Salgado, M.A.V., Lavernia, J., Bagué, S., Mayodormo-Aranda, E., Alvarez, R., Valverde, C., Martinez-Trufero, J., Castilla-Ramirez, C., Gutierrez, A., Dopazo, J., Hindi, N., Garcia-Foncillas, J., Martin-Broto, J., 2024. [HMGA1 regulates trabectedin sensitivity in advanced soft-tissue sarcoma (STS): A Spanish Group for Research on Sarcomas (GEIS) study](https://via.hypothes.is/https://pmc.ncbi.nlm.nih.gov/articles/PMC11101398/). Cell. Mol. Life Sci. 81, 219. 10.1007/s00018-024-05250-y
+
 1. Rodrigues, D.B., Moreira, H.R., Jarnalo, M., Horta, R., Marques, A.P., Reis, R.L., Pirraco, R.P., 2024. [Generation of 3D melanoma models using an assembloid-based approach](https://www.sciencedirect.com/science/article/pii/S1742706124000916). Acta Biomaterialia 178, 93–110. 10.1016/j.actbio.2024.02.023
 
 1. Bidan, N., Dunsmore, G., Ugrinic, M., Bied, M., Moreira, M., Deloménie, C., Ginhoux, F., Blériot, C., De La Fuente, M., and Mura, S. (2023). [Multicellular tumor spheroid model to study the multifaceted role of tumor-associated macrophages in PDAC](https://link.springer.com/article/10.1007/s13346-023-01479-5). Drug Deliv. and Transl. Res. 10.1007/s13346-023-01479-5.
