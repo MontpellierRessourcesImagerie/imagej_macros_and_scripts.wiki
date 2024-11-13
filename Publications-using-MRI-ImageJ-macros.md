@@ -2,6 +2,7 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Moura, D.S., Mondaza-Hernandez, J.L., Sanchez-Bustos, P., Peña-Chilet, M., Cordero-Varela, J.A., Lopez-Alvarez, M., Carrillo-Garcia, J., Martin-Ruiz, M., Romero-Gonzalez, P., Renshaw-Calderon, M., Ramos, R., Marcilla, D., Alvarez-Alegret, R., Agra-Pujol, C., Izquierdo, F., Ortega-Medina, L., Martin-Davila, F., Hernandez-Leon, C.N., Romagosa, C., Salgado, M.A.V., Lavernia, J., Bagué, S., Mayodormo-Aranda, E., Alvarez, R., Valverde, C., Martinez-Trufero, J., Castilla-Ramirez, C., Gutierrez, A., Dopazo, J., Hindi, N., Garcia-Foncillas, J., Martin-Broto, J., 2024. [HMGA1 regulates trabectedin sensitivity in advanced soft-tissue sarcoma (STS): A Spanish Group for Research on Sarcomas (GEIS) study](https://via.hypothes.is/https://pmc.ncbi.nlm.nih.gov/articles/PMC11101398/). Cell. Mol. Life Sci. 81, 219. 10.1007/s00018-024-05250-y
 
 1. Rodrigues, D.B., Moreira, H.R., Jarnalo, M., Horta, R., Marques, A.P., Reis, R.L., Pirraco, R.P., 2024. [Generation of 3D melanoma models using an assembloid-based approach](https://www.sciencedirect.com/science/article/pii/S1742706124000916). Acta Biomaterialia 178, 93–110. 10.1016/j.actbio.2024.02.023
 
