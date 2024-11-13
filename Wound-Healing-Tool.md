@@ -145,6 +145,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Anna Fliedner, 2021. [Roles of transcriptional regulator PHF6 and transcriptional terminator SCAF4 in neurodevelopmental disorders](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/17087). Friedrich-Alexander-Universität Erlangen-Nürnberg.
 
+1. Rabbani, A., Haghniaz, R., Khan, T., Khan, R., Khalid, A., Naz, S.S., Ul-Islam, M., Vajhadin, F., Wahid, F., 2021. [Development of bactericidal spinel ferrite nanoparticles with effective biocompatibility for potential wound healing applications](https://pubs.rsc.org/en/content/articlelanding/2021/ra/d0ra08417d). RSC Adv. 11, 1773–1782. 10.1039/D0RA08417D
+
 1. Abuwarwar, M.H., Baker, A.T., Harding, J., Payne, N.L., Nagy, A., Knoblich, K., Fletcher, A.L., 2021. [In Vitro Suppression of T Cell Proliferation Is a Conserved Function of Primary and Immortalized Human Cancer-Associated Fibroblasts](https://www.mdpi.com/1422-0067/22/4/1827/htm). IJMS 22, 1827. https://doi.org/10.3390/ijms22041827
 
 1. Biyik-Sit, R., Kruer, T., Dougherty, S., Bradley, J.A., Wilkey, D.W., Merchant, M.L., Trent, J.O., Clem, B.F., 2021. [Nuclear Pyruvate Kinase M2 (PKM2) Contributes to Phosphoserine Aminotransferase 1 (PSAT1)-Mediated Cell Migration in EGFR-Activated Lung Cancer Cells](https://mdpi-res.com/d_attachment/cancers/cancers-13-03938/article_deploy/cancers-13-03938-v2.pdf). Cancers 13, 3938. https://doi.org/10.3390/cancers13163938
