@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Iwanski, J.B., Pappas, C.T., Mayfield, R.M., Farman, G.P., Ahrens-Nicklas, R., Churko, J.M., Gregorio, C.C., 2024. [Leiomodin 2 neonatal dilated cardiomyopathy mutation results in altered actin gene signatures and cardiomyocyte dysfunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405699/). npj Regen Med 9, 21. 10.1038/s41536-024-00366-y
+
 1. Marugán, C., Sanz‐Gómez, N., Ortigosa, B., Monfort‐Vengut, A., Bertinetti, C., Teijo, A., González, M., Alonso De La Vega, A., Lallena, M.J., Moreno‐Bueno, G., De Cárcer, G., 2024. [TPX2 overexpression promotes sensitivity to dasatinib in breast cancer by activating YAP transcriptional signaling](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/1878-0261.13602). Molecular Oncology 18, 1531–1551. 10.1002/1878-0261.13602
 
 1. Bougon, J., Kadijk, E., Gallot-Lavallee, L., Curtis, B.A., Landers, M., Archibald, J.M., Khaperskyy, D.A., 2024. [Influenza A virus NS1 effector domain is required for PA-X-mediated host shutoff in infected cells](https://journals.asm.org/doi/10.1128/jvi.01901-23). J Virol 98, e01901-23. 10.1128/jvi.01901-23
