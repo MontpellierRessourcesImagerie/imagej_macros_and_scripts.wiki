@@ -93,6 +93,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Serwe, G., Kachaner, D., Gagnon, J., Plutoni, C., Lajoie, D., Duramé, E., Sahmi, M., Garrido, D., Lefrançois, M., Arseneault, G., et al. (2023). [CNK2 promotes cancer cell motility by mediating ARF6 activation downstream of AXL signalling](https://www.nature.com/articles/s41467-023-39281-z). Nat Commun 14, 3560. 10.1038/s41467-023-39281-z.
 
+1. Novohradsky, V., Marco, A., Markova, L., Cutillas, N., Ruiz, J., Brabec, V., 2023. [Ir(III) Compounds Containing a Terdentate Ligand Are Potent Inhibitors of Proliferation and Effective Antimetastatic Agents in Aggressive Triple-Negative Breast Cancer Cells](https://www.sciencedirect.com/org/science/article/pii/S152048042300950X) . J. Med. Chem. 66, 9766–9783. 10.1021/acs.jmedchem.3c00586
+
 1. Um, H., Jeong, H., Lee, B., Kim, Y., Lee, J., Roh, J.S., Lee, S.-G., Park, H.R., Robinson, W.H., Sohn, D.H., 2023. [FAT10 Induces cancer cell migration by stabilizing phosphorylated ABI3/NESH](https://www.tandfonline.com/doi/full/10.1080/19768354.2023.2186486#abstract). Animal Cells and Systems 27, 53–60. 10.1080/19768354.2023.2186486
 
 1. Gurri, S., Siegenthaler, B., Cangkrama, M., Restivo, G., Huber, M., Saliba, J., Dummer, R., Blank, V., Hohl, D., and Werner, S. (2023). [NRF3 suppresses squamous carcinogenesis, involving the unfolded protein response regulator HSPA5](https://www.embopress.org/doi/full/10.15252/emmm.202317761). EMBO Mol Med 15, e17761. 10.15252/emmm.202317761.
