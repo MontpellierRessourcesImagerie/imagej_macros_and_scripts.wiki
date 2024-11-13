@@ -2,7 +2,7 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
-1. Abdallah, S., Abu-Reidah, I., Mousa, A., 2024. [Phytochemical Components, Hindering Abilities on Cell Proliferation, Cell Migration and Three-Dimensional Spheroids’ Formation Capacity of Micromeria fruticosa Infusion](https://staff.najah.edu/media/published_research/2024/10/24/abdallah-et-al-2024-phytochemical-components-hindering-abilities-on-cell-proliferation-cell-migration-and-three.pdf). Natural Product Communications 19,
+1. Abdallah, S., Abu-Reidah, I., Mousa, A., 2024. [Phytochemical Components, Hindering Abilities on Cell Proliferation, Cell Migration and Three-Dimensional Spheroids’ Formation Capacity of Micromeria fruticosa Infusion](https://staff.najah.edu/media/published_research/2024/10/24/abdallah-et-al-2024-phytochemical-components-hindering-abilities-on-cell-proliferation-cell-migration-and-three.pdf). Natural Product Communications 19, 1934578X241275363. 10.1177/1934578X241275363
 
 1. Zhu, M., Deng, X., Zhang, N., Zhang, P., Lai, C., Cai, S., Huang, J., Chen, X., Liu, Y., Zeng, W., Ke, M., 2024. [Dexamethasone induces trabecular meshwork cell myofibroblast transdifferentiation through ARHGEF26](https://faseb.onlinelibrary.wiley.com/doi/abs/10.1096/fj.202400400RR). The FASEB Journal 38, e23848. 10.1096/fj.202400400RR
 
