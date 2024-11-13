@@ -67,6 +67,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
+
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
 
 1. Rossini, S., Ambrosino, S., Volpi, C., Belladonna, M.L., Pallotta, M.T., Panfili, E., Suvieri, C., Macchiarulo, A., Mondanelli, G., Orabona, C., 2024. [Epacadostat stabilizes the apo-form of IDO1 and signals a pro-tumorigenic pathway in human ovarian cancer cells](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1346686/full). Front. Immunol. 15, 1346686. 10.3389/fimmu.2024.1346686
