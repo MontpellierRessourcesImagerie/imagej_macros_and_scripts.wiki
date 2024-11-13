@@ -103,6 +103,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Stoletov, K., Sanchez, S., Gorroño, I., Rabano, M., Vivanco, M. d. M., Kypta, R., and Lewis, J.D. (2023). [Intravital imaging of Wnt/β-catenin and ATF2-dependent signalling pathways during tumour cell invasion and metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10022745/). Journal of Cell Science 136, jcs260285. 10.1242/jcs.260285.
 
+1. Prosenz, K., Morice, S., Aguirre, J., Surdez, D., Votta-Velis, G., Borgeat, A., 2023. [EP200 Impact of local anesthetics on bone sarcoma: an in vitro study](https://rapm.bmj.com/content/rapm/48/Suppl_1/A149.full.pdf), in: ePoster Session 6 – Station 4. Presented at the ESRA Abstracts, 40th Annual ESRA Congress, 6–9 September 2023, BMJ Publishing Group Ltd, pp. A149–A150. 10.1136/rapm-2023-ESRA.261
+
 1. De Lima, J.M., Macedo, C.C.S., Barbosa, G.V., Castellano, L.R.C., Hier, M.P., Alaoui-Jamali, M.A., and Da Silva, S.D. (2023). [E-liquid alters oral epithelial cell function to promote epithelial to mesenchymal transition and invasiveness in preclinical oral squamous cell carcinoma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9971414/). Sci Rep 13, 3330. 10.1038/s41598-023-30016-0.
 
 1. Skelin, J., Đukić, A., Filić, V., Hufbauer, M., Akgül, B., Thomas, M., Banks, L., and Tomaić, V. (2023). [MAML1‐induced HPV E6 oncoprotein stability is required for cellular proliferation and migration of cervical tumor‐derived cells](https://onlinelibrary.wiley.com/doi/abs/10.1002/jmv.28624). Journal of Medical Virology 95, e28624. 10.1002/jmv.28624.
