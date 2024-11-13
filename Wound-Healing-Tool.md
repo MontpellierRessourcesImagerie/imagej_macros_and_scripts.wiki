@@ -313,6 +313,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Jain, M., Dhanesha, N., Doddapattar, P., Chorawala, M.R., Nayak, M.K., Cornelissen, A., Guo, L., Finn, A.V., Lentz, S.R., and Chauhan, A.K. (2019). [Smooth muscle cell–specific fibronectin-EDA mediates phenotypic switching and neointimal hyperplasia](https://dm5migu4zj3pb.cloudfront.net/manuscripts/124000/124708/JCI124708.v2.pdf). Journal of Clinical Investigation 130, 295–314.
 
+1. Barson, E., 2019. [Differential expression of the tight junction proteins occludin, ZO1 and ZO2 with respects to the progression of liver diseases](https://pure.coventry.ac.uk/ws/portalfiles/portal/31103525/Eliot_Barson_PhD_3118739_Redacted.pdf) (phD). Coventry University, Coventry.
+
 1. Li, L., Ma, L., Wang, D., Jia, H., Yu, M., Gu, Y., Shang, H., and Zou, Z. (2019). [Design and Synthesis of Matrine Derivatives as Novel Anti-Pulmonary Fibrotic Agents via Repression of the TGFβ/Smad Pathway](https://www.mdpi.com/1420-3049/24/6/1108). Molecules 24, 1108. 10.3390/molecules24061108.
 
 1. Saidu, N.E.B., Filić, V., Thomas, M., Sarabia-Vega, V., Đukić, A., Miljković, F., Banks, L., and Tomaić, V. (2019). [PDZ Domain-Containing Protein NHERF-2 Is a Novel Target of Human Papillomavirus 16 (HPV-16) and HPV-18](https://jvi.asm.org/content/jvi/early/2019/10/03/JVI.00663-19.full.pdf). J Virol 94, e00663-19, /jvi/94/1/JVI.00663-19.atom.
