@@ -50,6 +50,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Prekovic, S., Chalkiadakis, T., Roest, M., Roden, D., Lutz, C., Schuurman, K., Opdam, M., Hoekman, L., Abbott, N., Tesselaar, T., et al. (2023). [Luminal breast cancer identity is determined by loss of glucocorticoid receptor activity](https://www.embopress.org/doi/full/10.15252/emmm.202317737). EMBO Mol Med 15, e17737. 10.15252/emmm.202317737.
 
+1. Afshar, A., Khoradmehr, A., Nowzari, F., Baghban, N., Zare, M., Najafi, M., Keshavarzi, S.Z., Zendehboudi, F., Mohebbi, G., Barmak, A., Mohajer, F., Basouli, N., Keshtkar, M., Iraji, A., Sari Aslani, F., Irajie, C., Nabipour, I., Mahmudpour, M., Tanideh, N., Tamadon, A., 2023. [Tissue Extract from Brittle Star Undergoing Arm Regeneration Promotes Wound Healing in Rat](https://www.mdpi.com/1660-3397/21/7/381). Marine Drugs 21, 381. 10.3390/md21070381
+
 1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
 
 1. Grillet, P.-E., Desplanche, E., Wynands, Q., Gouzi, F., Bideaux, P., Fort, A., Scheuermann, V., Lacampagne, A., Virsolvy, A., Thireau, J., et al. (2023). [Diastolic Cardiomyopathy Secondary to Experimentally Induced Exacerbated Emphysema](https://hal.science/hal-04094438/document). Am J Respir Cell Mol Biol 69, 230–241. 10.1165/rcmb.2022-0382OC.
