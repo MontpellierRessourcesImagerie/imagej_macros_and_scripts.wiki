@@ -58,6 +58,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
 
+1. Rizzo, S., Sikorski, E., Park, S., Im, W., Vasquez‐Montes, V., Ladokhin, A.S., Thévenin, D., 2023. [Promoting the activity of a receptor tyrosine phosphatase with a novel pH ‐responsive transmembrane agonist inhibits cancer‐associated phenotypes](https://preserve.lehigh.edu/_flysystem/fedora/2024-03/31166650f607d46b10c307de4ba2634b.pdf). Protein Science 32, e4742. 10.1002/pro.4742
+
 1. Wongviriya, A., Shelton, R.M., Cooper, P.R., Milward, M.R., Landini, G., 2023. [The relationship between sphingosine-1-phosphate receptor 2 and epidermal growth factor in migration and invasion of oral squamous cell carcinoma](https://cancerci.biomedcentral.com/articles/10.1186/s12935-023-02906-w). Cancer Cell Int 23, 65. 10.1186/s12935-023-02906-w
 
 1. Novohradsky, V., Marco, A., Markova, L., Cutillas, N., Ruiz, J., Brabec, V., 2023. [Ir(III) Compounds Containing a Terdentate Ligand Are Potent Inhibitors of Proliferation and Effective Antimetastatic Agents in Aggressive Triple-Negative Breast Cancer Cells](https://www.sciencedirect.com/org/science/article/pii/S152048042300950X) . J. Med. Chem. 66, 9766–9783. 10.1021/acs.jmedchem.3c00586
