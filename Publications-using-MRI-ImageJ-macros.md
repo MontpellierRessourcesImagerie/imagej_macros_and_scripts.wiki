@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Stope, M.B., Benouahi, R., Sander, C., Haralambiev, L., Nitsch, A., Egger, E., Mustea, A., 2020. [Protherapeutic Effects and Inactivation of Mammary Carcinoma Cells by a Medical Argon Plasma Device](https://ar.iiarjournals.org/content/40/11/6205). Anticancer Res 40, 6205–6212. 10.21873/anticanres.14640
+
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
 
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
