@@ -48,6 +48,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
 
+1. Wu, C., Zhu, X., Dai, Q., Chu, Z., Yang, S., Dong, Z., 2023. [SUMOylation of SMAD4 by PIAS1 in Conjunction with Vimentin Upregulation Promotes Migration Potential in Non-Small Cell Lung Cancer](https://www.imrpress.com/journal/FBL/28/8/10.31083/j.fbl2808192/htm). Front. Biosci. (Landmark Ed) 28, 192. 10.31083/j.fbl2808192
+
 1. Serwe, G., Kachaner, D., Gagnon, J., Plutoni, C., Lajoie, D., Duramé, E., Sahmi, M., Garrido, D., Lefrançois, M., Arseneault, G., et al. (2023). [CNK2 promotes cancer cell motility by mediating ARF6 activation downstream of AXL signalling](https://www.nature.com/articles/s41467-023-39281-z). Nat Commun 14, 3560. 10.1038/s41467-023-39281-z.
 
 1. Prekovic, S., Chalkiadakis, T., Roest, M., Roden, D., Lutz, C., Schuurman, K., Opdam, M., Hoekman, L., Abbott, N., Tesselaar, T., et al. (2023). [Luminal breast cancer identity is determined by loss of glucocorticoid receptor activity](https://www.embopress.org/doi/full/10.15252/emmm.202317737). EMBO Mol Med 15, e17737. 10.15252/emmm.202317737.
