@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [A programmable, open-source robot that scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://www.sciencedirect.com/science/article/pii/S2667237524003059). Cell Reports Methods 4, 100915.
+
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
 
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
