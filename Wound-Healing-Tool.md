@@ -67,6 +67,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Krishnamoorthy, V.K., Hamdani, F., Shukla, P., Rao, R.A., Anaitullah, S., Biligiri, K.K., Kadumuri, R.V., Pothula, P.R., Chavali, S., Rampalli, S., 2025. [NSD3 protein methylation and stabilization transforms human ES cells into variant state](https://www.life-science-alliance.org/content/8/3/e202402871). Life Sci. Alliance 8, e202402871. 
+
 1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [A programmable, open-source robot that scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://www.sciencedirect.com/science/article/pii/S2667237524003059). Cell Reports Methods 4, 100915.
 
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
