@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Sztachera, M., Wendlandt-Stanek, W., Serwa, R.A., Stanaszek, L., Smuszkiewicz, M., Wronka, D., Piwecka, M., 2025. [Interrogation of RNA-bound proteome with XRNAX illuminates molecular alterations in the mouse brain affected with dysmyelination](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01446-3). Cell Reports 44, 115095. https://doi.org/10.1016/j.celrep.2024.115095
+
 1. Iwanski, J.B., Pappas, C.T., Mayfield, R.M., Farman, G.P., Ahrens-Nicklas, R., Churko, J.M., Gregorio, C.C., 2024. [Leiomodin 2 neonatal dilated cardiomyopathy mutation results in altered actin gene signatures and cardiomyocyte dysfunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405699/). npj Regen Med 9, 21. 10.1038/s41536-024-00366-y
 
 1. Marugán, C., Sanz‐Gómez, N., Ortigosa, B., Monfort‐Vengut, A., Bertinetti, C., Teijo, A., González, M., Alonso De La Vega, A., Lallena, M.J., Moreno‐Bueno, G., De Cárcer, G., 2024. [TPX2 overexpression promotes sensitivity to dasatinib in breast cancer by activating YAP transcriptional signaling](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/1878-0261.13602). Molecular Oncology 18, 1531–1551. 10.1002/1878-0261.13602
