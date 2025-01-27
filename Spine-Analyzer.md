@@ -163,3 +163,6 @@ Before pressing the ``Measure`` button, make sure that you attached the spines t
 </dd>
 </dl>
 
+# Other (3rd party) software
+
+ * [spot-spine](https://imagej.net/plugins/spot-spine)
