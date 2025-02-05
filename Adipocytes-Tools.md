@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Aboy-Pardal, M.C.M., Guadamillas, M.C., Guerrero, C.R., Català-Montoro, M., Toledano-Donado, M., Terrés-Domínguez, S., Pavón, D.M., Jiménez-Jiménez, V., Jimenez-Carretero, D., Zamai, M., Folgueira, C., Cerezo, A., Lolo, F.-N., Nogueiras, R., Sabio, G., Sánchez-Álvarez, M., Echarri, A., Garcia, R., Del Pozo, M.A., 2024. [Plasma membrane remodeling determines adipocyte expansion and mechanical adaptability](https://www.nature.com/articles/s41467-024-54224-y). Nat Commun 15, 10102. 
+
 1. Widjaja, A.A., Lim, W.-W., Viswanathan, S., Chothani, S., Corden, B., Dasan, C.M., Goh, J.W.T., Lim, R., Singh, B.K., Tan, J., et al. (2024). [Inhibition of IL-11 signalling extends mammalian healthspan and lifespan.](https://www.nature.com/articles/s41586-024-07701-9) Nature. 10.1038/s41586-024-07701-9.
 
 1. Osorio-Conles, Ó., Ibarzabal, A., Balibrea, J.M., Vidal, J., Ortega, E., and De Hollanda, A. (2023). [FABP4 Expression in Subcutaneous Adipose Tissue Is Independently Associated with Circulating Triglycerides in Obesity](https://www.mdpi.com/2077-0383/12/3/1013). JCM 12, 1013. 10.3390/jcm12031013.
