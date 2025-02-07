@@ -6,6 +6,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Krishnamoorthy, V.K., Hamdani, F., Shukla, P., Rao, R.A., Anaitullah, S., Biligiri, K.K., Kadumuri, R.V., Pothula, P.R., Chavali, S., Rampalli, S., 2025. [NSD3 protein methylation and stabilization transforms human ES cells into variant state](https://www.life-science-alliance.org/content/8/3/e202402871). Life Sci. Alliance 8, e202402871. 
 
+1. Passi, M., Stöckl, J.B., Fröhlich, T., Moser, S., Vollmar, A.M., Zahler, S., 2024. [CDK5 interacts with MST2 and modulates the Hippo signalling pathway](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211-5463.13962). FEBS Open Bio 2211-5463.13962.
+
 1. Aboy-Pardal, M.C.M., Guadamillas, M.C., Guerrero, C.R., Català-Montoro, M., Toledano-Donado, M., Terrés-Domínguez, S., Pavón, D.M., Jiménez-Jiménez, V., Jimenez-Carretero, D., Zamai, M., Folgueira, C., Cerezo, A., Lolo, F.-N., Nogueiras, R., Sabio, G., Sánchez-Álvarez, M., Echarri, A., Garcia, R., Del Pozo, M.A., 2024. [Plasma membrane remodeling determines adipocyte expansion and mechanical adaptability](https://www.nature.com/articles/s41467-024-54224-y). Nat Commun 15, 10102. 
 
 1. Park, J.Y., Kim, H.-S., Hyung, H., Jang, Soyeon, Ko, J., Lee, J.H., Kim, S.-Y., Park, Song, Yi, J., Park, Sijun, Lim, S.-G., Kim, S., Lee, S., Kim, M.O., Jang, Soyoung, Ryoo, Z.Y., 2024. [TASL mediates keratinocyte differentiation by regulating intracellular calcium levels and lysosomal function](https://www.nature.com/articles/s41598-024-61674-3). Sci Rep 14, 10978.
