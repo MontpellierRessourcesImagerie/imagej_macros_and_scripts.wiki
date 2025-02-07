@@ -164,6 +164,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Li, H., Duann, P., Li, Z., Zhou, X., Ma, J., Rovin, B.H., Lin, P.-H., 2022. [The cell membrane repair protein MG53 modulates transcription factor NF-κB signaling to control kidney fibrosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741748/). Kidney Int 101, 119–130.
+
 1. Schnoell, J., Stanisz, I., Jank, B.J., Stanek, V., Schmid, R., Brunner, M., Heiduschka, G., Kotowski, U., 2022. [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993726/). Invest New Drugs 40, 224–231. 10.1007/s10637-021-01190-7
 
 1. McPhedran, R., Gerson, R., Alfaleh, H., Sathiadoss, P., Schieda, N., 2022. [Inter-individual comparison of diagnostic accuracy of adrenal washout CT compared to chemical shift MRI plus the T2-weighted (T2W) adrenal MRI calculator in indeterminate adrenal masses: a retrospective non-inferiority study](https://pubmed.ncbi.nlm.nih.gov/35536326/). Abdom Radiol 47, 2453–2461. 
