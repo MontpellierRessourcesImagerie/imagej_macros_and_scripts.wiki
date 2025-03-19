@@ -1,8 +1,8 @@
 The tool detects spots and measures the nearest neighbour distances between the spots in the image.
 
-![example_image.png](https://dev.mri.cnrs.fr/attachments/download/2447/example_image.png)
-![details.png](https://dev.mri.cnrs.fr/attachments/download/2446/details.png)
-![summary.png](https://dev.mri.cnrs.fr/attachments/download/2445/summary.png)
+![image](https://github.com/user-attachments/assets/6d2d8c3d-1366-4328-9137-c01aaa4d445d)
+![image](https://github.com/user-attachments/assets/7918f358-b7a5-42b5-9b18-81f35fb84f00)
+![image](https://github.com/user-attachments/assets/5fdb1d8b-094c-47aa-8cb9-122dd235ffed)
 
 You can download an example image here: [spots.tif](http://dev.mri.cnrs.fr/attachments/download/2448/spots.tif)
 
