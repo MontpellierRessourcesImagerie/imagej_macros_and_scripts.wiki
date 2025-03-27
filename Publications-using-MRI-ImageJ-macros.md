@@ -108,6 +108,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Mehak Passi (2023). [CDK5 interacts with STK3- A consequence to the Hippo Signaling](https://www.google.fr/url?sa=t&source=web&rct=j&opi=89978449&url=https://edoc.ub.uni-muenchen.de/31662/2/Passi_Mehak.pdf&ved=2ahUKEwjY0Mz06byFAxW9V6QEHbMeACE4HhAWegQIBhAB&usg=AOvVaw3eAnBL1OKwisM-awoeh3u_).
 
+1. Islam Khan, M.Z., Law, H.K.W., 2023. [Suppression of small nucleolar RNA host gene 8 (SNHG8) inhibits the progression of colorectal cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC9969251/). Non-coding RNA Research 8, 224–232.
+
 1. Espinosa-Ruíz, C., and Esteban, M.Á. (2023). [Modulation of cell migration and cell tracking of the gilthead seabream (Sparus aurata) SAF-1 cells by probiotics](https://www.sciencedirect.com/science/article/pii/S1050464823006356?via=ihub). Fish & Shellfish Immunology 142, 109149. 10.1016/j.fsi.2023.109149.
 
 1. Claude-Taupin, A., Isnard, P., Bagattin, A., Kuperwasser, N., Roccio, F., Ruscica, B., Goudin, N., Garfa-Traoré, M., Regnier, A., Turinsky, L., et al. (2023). [The AMPK-Sirtuin 1-YAP axis is regulated by fluid flow intensity and controls autophagy flux in kidney epithelial cells](https://www.nature.com/articles/s41467-023-43775-1). Nat Commun 14, 8056. 10.1038/s41467-023-43775-1.
