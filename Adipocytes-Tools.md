@@ -1,4 +1,4 @@
-The **Adipocytes Tools** help to analyze fat cells in images from histological sections such as this one: [example image](http://dev.mri.cnrs.fr/attachments/190/0178_x5_3.tif). 
+The **Adipocytes Tools** help to analyze fat cells in images from histological sections such as this one: [example image](https://dev.mri.cnrs.fr/attachments/download/190/0178_x5_3.tif). 
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/adipocyte_tools).
 
