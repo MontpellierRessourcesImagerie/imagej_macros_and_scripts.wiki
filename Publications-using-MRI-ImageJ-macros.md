@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Park, J.Y., Kim, H.-S., Hyung, H., Jang, Soyeon, Ko, J., Lee, J.H., Kim, S.-Y., Park, Song, Yi, J., Park, Sijun, Lim, S.-G., Kim, S., Lee, S., Kim, M.O., Jang, Soyoung, Ryoo, Z.Y., 2024. [TASL mediates keratinocyte differentiation by regulating intracellular calcium levels and lysosomal function](https://www.nature.com/articles/s41598-024-61674-3). Sci Rep 14, 10978.
 
+1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://doi.org/10.1002/cam4.7059). Cancer Medicine 13, e7059. 
+
 1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [A programmable, open-source robot that scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://www.sciencedirect.com/science/article/pii/S2667237524003059). Cell Reports Methods 4, 100915.
 
 1. Crespo, B., Illera, J.C., Silvan, G., Lopez-Plaza, P., Herrera De La Muela, M., De La Puente Yague, M., Diaz Del Arco, C., De Andrés, P.J., Illera, M.J., Caceres, S., 2024. [Bicalutamide Enhances Conventional Chemotherapy in In Vitro and In Vivo Assays Using Human and Canine Inflammatory Mammary Cancer Cell Lines](https://pdfs.semanticscholar.org/d2f3/6d37ab36772882d8738d018307de9b63b058.pdf). IJMS 25, 7923.
