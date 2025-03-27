@@ -95,6 +95,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kesidou, D., Bennett, M., Monteiro, J.P., McCracken, I.R., Klimi, E., Rodor, J., Condie, A., Cowan, S., Caporali, A., Wit, J.B.M., et al. (2024). [Extracellular vesicles from differentiated stem cells contain novel proangiogenic miRNAs and induce angiogenic responses at low doses.](https://www.cell.com/molecular-therapy-family/molecular-therapy/pdf/S1525-0016%2823%2900624-X.pdf)  .Molecular Therapy 32, 185–203.
 
+1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [SCRATCH: A programmable, open-hardware, benchtop robot that automatically scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://pmc.ncbi.nlm.nih.gov/articles/PMC11418959/). 
+
 1. Rojas, L., Tobar, N., Espinoza, J., Ríos, S., Martínez, C., Martínez, J., Graves, D.T., and Smith, P.C. (2024).[ FOXO1 regulates wound‐healing responses in human gingival fibroblasts.](https://onlinelibrary.wiley.com/doi/10.1111/jre.13257) J of Periodontal Research 59, 611–621.
 
 1. Heydari, P., Zargar Kharazi, A., and Shariati, L. (2024). [Enhanced wound regeneration by PGS/PLA fiber dressing containing platelet-rich plasma: an in vitro study.](https://www.nature.com/articles/s41598-024-62855-w) Sci Rep 14, 12019.
