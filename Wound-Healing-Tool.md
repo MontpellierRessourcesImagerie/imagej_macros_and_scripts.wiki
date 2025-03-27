@@ -85,6 +85,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Acebes-Huerta, A., Martínez-Botía, P., Carbajo-Argüelles, G., Fernández-Fuertes, J., Muñoz-Turrillas, M.C., Ojea-Pérez, A.M., López-Vázquez, A., Eble, J.A., Gutiérrez, L., 2024. [Characterization of the molecular composition and in vitro regenerative capacity of platelet-based bioproducts and related subfractions](https://www.sciencedirect.com/science/article/pii/S1742706124000412?via%3Dihub). Acta Biomaterialia 177, 132–147. 10.1016/j.actbio.2024.01.029
 
+1. Cano, I., Wild, M., Gupta, U., Chaudhary, S., Ng, Y.S.E., Saint-Geniez, M., D’Amore, P.A., Hu, Z., 2024. [Endomucin selectively regulates vascular endothelial growth factor receptor-2 endocytosis through its interaction with AP2](https://biosignaling.biomedcentral.com/articles/10.1186/s12964-024-01606-w). Cell Commun Signal 22, 225. 
+
 1. Tran, S., Sipila, P., Thakur, S., Zhang, C., Narendran, A., 2024. [Identification and In Vivo Validation of Unique Anti-Oncogenic Mechanisms Involving Protein Kinase Signaling and Autophagy Mediated by the Investigational Agent PV-10](https://www.e-helvetica.nb.admin.ch/api/download/urn%3Anbn%3Ach%3Abel-5282585%3Acancers-16-01520.pdf/cancers-16-01520.pdf). Cancers 16, 1520. 10.3390/cancers16081520
 
 1. Parrella, P., Barbano, R., Jonas, K., Fontana, A., Barile, S., Rendina, M., Lo Mele, A., Prencipe, G., Ciuffreda, L., Morritti, M.G., Valori, V.M., Graziano, P., Maiello, E., Copetti, M., Pichler, M., Pasculli, B., 2024. [Tumor Suppressor miR-27a-5p and Its Significance for Breast Cancer](https://www.mdpi.com/2227-9059/12/11/2625). Biomedicines 12, 2625.
