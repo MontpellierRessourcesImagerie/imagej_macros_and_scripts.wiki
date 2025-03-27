@@ -83,6 +83,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://doi.org/10.1002/cam4.7059). Cancer Medicine 13, e7059. 
 
+1. Lovatt, C., Williams, M., Gibbs, A., Mukhtar, A., Morgan, H.J., Lanfredini, S., Olivero, C., Spurlock, G., Davies, S., Philpott, C., Tovell, H., Turnpenny, P., Baban, D., Knight, S., Brems, H., Sampson, J.R., Legius, E., Upadhyaya, M., Patel, G.K., 2024. [Pigment Epithelium Derived Factor Drives Melanocyte Proliferation and Migration in Neurofibromatosis Café Au Lait Macules](https://doi.org/10.1002/ski2.394). Skin Health and Disease 4, ski2.394.
+
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
 
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
