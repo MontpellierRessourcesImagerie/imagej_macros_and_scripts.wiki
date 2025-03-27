@@ -28,6 +28,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Rossini, S., Ambrosino, S., Volpi, C., Belladonna, M.L., Pallotta, M.T., Panfili, E., Suvieri, C., Macchiarulo, A., Mondanelli, G., Orabona, C., 2024. [Epacadostat stabilizes the apo-form of IDO1 and signals a pro-tumorigenic pathway in human ovarian cancer cells](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1346686/full). Front. Immunol. 15, 1346686. 10.3389/fimmu.2024.1346686
 
+1. Cano, I., Wild, M., Gupta, U., Chaudhary, S., Ng, Y.S.E., Saint-Geniez, M., D’Amore, P.A., Hu, Z., 2024. [Endomucin selectively regulates vascular endothelial growth factor receptor-2 endocytosis through its interaction with AP2](https://biosignaling.biomedcentral.com/articles/10.1186/s12964-024-01606-w). Cell Commun Signal 22, 225. 
+
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
 
 1. Crnkovic, S., Puthenparampil, H.T., Mulch, S., Biasin, V., Wilhelm, J., Bartkuhn, M., Rad, E.B., Wawrzen, A., Matzer, I., Mitra, A., Leib, R., Nagy, B.M., Sahu-Osen, A., Valzano, F., Bordag, N., Evermann, M., Hoetzenecker, K., Olschewski, A., Ljubojevic-Holzer, S., Wygrecka, M., Stenmark, K., Marsh, L.M., De Jesus Perez, V., Kwapiszewska, G., 2024. [Adventitial fibroblasts direct smooth muscle cell-state transition in pulmonary vascular disease](https://elifesciences.org/reviewed-preprints/98558).
