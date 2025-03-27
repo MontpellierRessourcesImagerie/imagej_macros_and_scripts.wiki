@@ -4,6 +4,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Sztachera, M., Wendlandt-Stanek, W., Serwa, R.A., Stanaszek, L., Smuszkiewicz, M., Wronka, D., Piwecka, M., 2025. [Interrogation of RNA-bound proteome with XRNAX illuminates molecular alterations in the mouse brain affected with dysmyelination](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01446-3). Cell Reports 44, 115095.
 
+1. Syama, H.P., Unnikrishnan, B.S., Sreekutty, J., Archana, M.G., Preethi, G.U., Reshma, P.L., Sreelekha, T.T., 2025. [Polysaccharide-capped silver nanoparticles impregnated cream for the efficient management of wound healing](https://pubs.rsc.org/en/content/articlepdf/2025/pm/d4pm00274a). RSC Pharm. 10.1039.D4PM00274A. 
+
 1. Krishnamoorthy, V.K., Hamdani, F., Shukla, P., Rao, R.A., Anaitullah, S., Biligiri, K.K., Kadumuri, R.V., Pothula, P.R., Chavali, S., Rampalli, S., 2025. [NSD3 protein methylation and stabilization transforms human ES cells into variant state](https://www.life-science-alliance.org/content/8/3/e202402871). Life Sci. Alliance 8, e202402871. 
 
 1. Passi, M., Stöckl, J.B., Fröhlich, T., Moser, S., Vollmar, A.M., Zahler, S., 2024. [CDK5 interacts with MST2 and modulates the Hippo signalling pathway](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211-5463.13962). FEBS Open Bio 2211-5463.13962.
