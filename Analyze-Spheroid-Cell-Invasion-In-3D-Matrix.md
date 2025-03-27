@@ -103,4 +103,6 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Other solutions for the problem (3rd party)
 
+1. [SpheroidJ](https://github.com/joheras/SpheroidJ)
+
 1. [INSIDIA: A FIJI Macro Delivering High-Throughput and High-Content Spheroid Invasion Analysis](https://pubmed.ncbi.nlm.nih.gov/28786556/)
