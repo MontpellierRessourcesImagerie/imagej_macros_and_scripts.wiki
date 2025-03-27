@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Krishnamoorthy, V.K., Hamdani, F., Shukla, P., Rao, R.A., Anaitullah, S., Biligiri, K.K., Kadumuri, R.V., Pothula, P.R., Chavali, S., Rampalli, S., 2025. [NSD3 protein methylation and stabilization transforms human ES cells into variant state](https://www.life-science-alliance.org/content/8/3/e202402871). Life Sci. Alliance 8, e202402871. 
 
+1. Santhosh, S.K., Sarojini, S., 2025. [Antibiofilm and anti-quorum properties of ethanolic leaf extracts of Syzygium jambos and Psidium guajava and their gel formulation for wound healing applications](https://horizonepublishing.com/journals/index.php/PST/article/view/6365). Plant Sci. Today.
+
 1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [A programmable, open-source robot that scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://www.sciencedirect.com/science/article/pii/S2667237524003059). Cell Reports Methods 4, 100915.
 
 1. Pessa, J.C., Paavolainen, O., Puustinen, M.C., Hästbacka, H.S.E., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2024. [Dynamic HSF2 regulation drives breast cancer progression by steering the balance between proliferation and invasion](https://www.biorxiv.org/content/10.1101/2024.06.24.600354v1.full). 
