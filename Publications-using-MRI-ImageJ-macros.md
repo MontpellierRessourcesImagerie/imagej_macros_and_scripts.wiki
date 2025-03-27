@@ -30,6 +30,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
 
+1. Crnkovic, S., Puthenparampil, H.T., Mulch, S., Biasin, V., Wilhelm, J., Bartkuhn, M., Rad, E.B., Wawrzen, A., Matzer, I., Mitra, A., Leib, R., Nagy, B.M., Sahu-Osen, A., Valzano, F., Bordag, N., Evermann, M., Hoetzenecker, K., Olschewski, A., Ljubojevic-Holzer, S., Wygrecka, M., Stenmark, K., Marsh, L.M., De Jesus Perez, V., Kwapiszewska, G., 2024. [Adventitial fibroblasts direct smooth muscle cell-state transition in pulmonary vascular disease](https://elifesciences.org/reviewed-preprints/98558).
+
 1. Pessa, J.C., Paavolainen, O., Puustinen, M.C., Hästbacka, H.S.E., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2024. [Dynamic HSF2 regulation drives breast cancer progression by steering the balance between proliferation and invasion](https://www.biorxiv.org/content/10.1101/2024.06.24.600354v1.full). 
 
 1. Acebes-Huerta, A., Martínez-Botía, P., Carbajo-Argüelles, G., Fernández-Fuertes, J., Muñoz-Turrillas, M.C., Ojea-Pérez, A.M., López-Vázquez, A., Eble, J.A., Gutiérrez, L., 2024. [Characterization of the molecular composition and in vitro regenerative capacity of platelet-based bioproducts and related subfractions](https://www.sciencedirect.com/science/article/pii/S1742706124000412?via%3Dihub). Acta Biomaterialia 177, 132–147. 10.1016/j.actbio.2024.01.029
