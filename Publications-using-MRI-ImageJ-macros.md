@@ -16,6 +16,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Aboy-Pardal, M.C.M., Guadamillas, M.C., Guerrero, C.R., Català-Montoro, M., Toledano-Donado, M., Terrés-Domínguez, S., Pavón, D.M., Jiménez-Jiménez, V., Jimenez-Carretero, D., Zamai, M., Folgueira, C., Cerezo, A., Lolo, F.-N., Nogueiras, R., Sabio, G., Sánchez-Álvarez, M., Echarri, A., Garcia, R., Del Pozo, M.A., 2024. [Plasma membrane remodeling determines adipocyte expansion and mechanical adaptability](https://www.nature.com/articles/s41467-024-54224-y). Nat Commun 15, 10102. 
 
+1. Liedtke, V., 2024. [Lens epithelium-derived growth factor (LEDGF) as an aid in the diagnosis of benign prostatic hyperplasia (BPH) and the molecular principles of LEDGF in human cancer cells](https://doi.org/10.26127/BTUOPEN-6698). BTU  Cottbus - Senftenberg. 
+
 1. Park, J.Y., Kim, H.-S., Hyung, H., Jang, Soyeon, Ko, J., Lee, J.H., Kim, S.-Y., Park, Song, Yi, J., Park, Sijun, Lim, S.-G., Kim, S., Lee, S., Kim, M.O., Jang, Soyoung, Ryoo, Z.Y., 2024. [TASL mediates keratinocyte differentiation by regulating intracellular calcium levels and lysosomal function](https://www.nature.com/articles/s41598-024-61674-3). Sci Rep 14, 10978.
 
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://doi.org/10.1002/cam4.7059). Cancer Medicine 13, e7059. 
