@@ -20,6 +20,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
 
+1. Waters, E., Pucci, P., Rahman, R., Yatsyshyna, A.P., Porter, H., Hirst, M., Gromnicova, R., Kraev, I., Mongiardini, V., Grimaldi, B., Golding, J., Fillmore, H.L., Győrffy, B., Gangadharannambiar, P., Velanis, C.N., Heath, C.J., Crea, F., 2024. [REST-dependent glioma progression occurs independently of the repression of the long non-coding RNA HAR1A](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312237). PLoS ONE 19, e0312237.
+
 1. Rossini, S., Ambrosino, S., Volpi, C., Belladonna, M.L., Pallotta, M.T., Panfili, E., Suvieri, C., Macchiarulo, A., Mondanelli, G., Orabona, C., 2024. [Epacadostat stabilizes the apo-form of IDO1 and signals a pro-tumorigenic pathway in human ovarian cancer cells](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1346686/full). Front. Immunol. 15, 1346686. 10.3389/fimmu.2024.1346686
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
