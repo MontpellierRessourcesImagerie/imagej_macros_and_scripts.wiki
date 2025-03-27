@@ -109,6 +109,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Gurri, S., Siegenthaler, B., Cangkrama, M., Restivo, G., Huber, M., Saliba, J., Dummer, R., Blank, V., Hohl, D., and Werner, S. (2023). [NRF3 suppresses squamous carcinogenesis, involving the unfolded protein response regulator HSPA5](https://www.embopress.org/doi/full/10.15252/emmm.202317761). EMBO Mol Med 15, e17761. 10.15252/emmm.202317761.
 
+1. Kukulage, D.S.K., Yapa Abeywardana, M., Matarage Don, N.N.J., Hu, R.-M., Shishikura, K., Matthews, M.L., Ahn, Y.-H., 2023. [Chemoproteomic strategy identified p120-catenin glutathionylation regulates E-cadherin degradation and cell migration](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840712/#R74). Cell Chemical Biology 30, 1542-1556.e9.
+
 1. Rizzo, S., Sikorski, E., Park, S., Im, W., Vasquez‐Montes, V., Ladokhin, A.S., Thévenin, D., 2023. [Promoting the activity of a receptor tyrosine phosphatase with a novel pH ‐responsive transmembrane agonist inhibits cancer‐associated phenotypes](https://preserve.lehigh.edu/_flysystem/fedora/2024-03/31166650f607d46b10c307de4ba2634b.pdf). Protein Science 32, e4742. 10.1002/pro.4742
 
 1. Wu, C., Zhu, X., Dai, Q., Chu, Z., Yang, S., Dong, Z., 2023. [SUMOylation of SMAD4 by PIAS1 in Conjunction with Vimentin Upregulation Promotes Migration Potential in Non-Small Cell Lung Cancer](https://www.imrpress.com/journal/FBL/28/8/10.31083/j.fbl2808192/htm). Front. Biosci. (Landmark Ed) 28, 192. 10.31083/j.fbl2808192
