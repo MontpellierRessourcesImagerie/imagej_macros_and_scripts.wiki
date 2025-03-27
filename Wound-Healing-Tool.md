@@ -121,6 +121,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kukulage, D.S.K., Yapa Abeywardana, M., Matarage Don, N.N.J., Hu, R.-M., Shishikura, K., Matthews, M.L., Ahn, Y.-H., 2023. [Chemoproteomic strategy identified p120-catenin glutathionylation regulates E-cadherin degradation and cell migration](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840712/#R74). Cell Chemical Biology 30, 1542-1556.e9.
 
+1. Islam Khan, M.Z., Law, H.K.W., 2023. [Suppression of small nucleolar RNA host gene 8 (SNHG8) inhibits the progression of colorectal cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC9969251/). Non-coding RNA Research 8, 224–232.
+
 1. Rizzo, S., Sikorski, E., Park, S., Im, W., Vasquez‐Montes, V., Ladokhin, A.S., Thévenin, D., 2023. [Promoting the activity of a receptor tyrosine phosphatase with a novel pH ‐responsive transmembrane agonist inhibits cancer‐associated phenotypes](https://preserve.lehigh.edu/_flysystem/fedora/2024-03/31166650f607d46b10c307de4ba2634b.pdf). Protein Science 32, e4742. 10.1002/pro.4742
 
 1. Wu, C., Zhu, X., Dai, Q., Chu, Z., Yang, S., Dong, Z., 2023. [SUMOylation of SMAD4 by PIAS1 in Conjunction with Vimentin Upregulation Promotes Migration Potential in Non-Small Cell Lung Cancer](https://www.imrpress.com/journal/FBL/28/8/10.31083/j.fbl2808192/htm). Front. Biosci. (Landmark Ed) 28, 192. 10.31083/j.fbl2808192
