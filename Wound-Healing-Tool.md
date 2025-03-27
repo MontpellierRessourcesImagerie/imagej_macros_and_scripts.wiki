@@ -101,6 +101,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Akinlalu, A., Flaten, Z., Rasuleva, K., Mia, M.S., Bauer, A., Elamurugan, S., Ejjigu, N., Maity, S., Arshad, A., Wu, M., Xia, W., Fan, J., Guo, A., Mathew, S., Sun, D., 2024. [Integrated proteomic profiling identifies amino acids selectively cytotoxic to pancreatic cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063643/). The Innovation 5, 100626. 10.1016/j.xinn.2024.100626
 
+1. Crespo, B., Illera, J.C., Silvan, G., Lopez-Plaza, P., Herrera De La Muela, M., De La Puente Yague, M., Diaz Del Arco, C., De Andrés, P.J., Illera, M.J., Caceres, S., 2024. [Bicalutamide Enhances Conventional Chemotherapy in In Vitro and In Vivo Assays Using Human and Canine Inflammatory Mammary Cancer Cell Lines](https://pdfs.semanticscholar.org/d2f3/6d37ab36772882d8738d018307de9b63b058.pdf). IJMS 25, 7923.
+
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
 
 1. Abdallah, S., Abu-Reidah, I., Mousa, A., 2024. [Phytochemical Components, Hindering Abilities on Cell Proliferation, Cell Migration and Three-Dimensional Spheroids’ Formation Capacity of Micromeria fruticosa Infusion](https://staff.najah.edu/media/published_research/2024/10/24/abdallah-et-al-2024-phytochemical-components-hindering-abilities-on-cell-proliferation-cell-migration-and-three.pdf). Natural Product Communications 19, 1934578X241275363. 10.1177/1934578X241275363
