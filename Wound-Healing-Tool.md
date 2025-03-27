@@ -167,6 +167,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Solís-Fernández, G., Montero-Calle, A., Sánchez-Martínez, M., Peláez-García, A., Fernández-Aceñero, M.J., Pallarés, P., Alonso-Navarro, M., Mendiola, M., Hendrix, J., Hardisson, D., et al. (2022). [Aryl-hydrocarbon receptor-interacting protein regulates tumorigenic and metastatic properties of colorectal cancer cells driving liver metastasis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130499/). Br J Cancer 126, 1604–1615. 10.1038/s41416-022-01762-1.
 
+1. Gaertner, K., Tapanainen, R., Saari, S., Fekete, Z., Goffart, S., Pohjoismäki, J.L.O., Dufour, E., 2024. [Exploring mitonuclear interactions in the regulation of cell physiology: insights from interspecies cybrids](https://www.biorxiv.org/content/10.1101/2024.12.03.626354v1).
+
 1. Miriam González González (2022). [Host cell response to polymicrobial biofilms: implications in aspiration pneumonia](https://rozprawy-doktorskie.bip.uj.edu.pl/ruj_item/309980/gonzalez_gonzalez_host_cell_response_to_polymicrobial_biofilms_2022.pdf)., Jagiellonian University Krakow, Krakow
 
 1. Anderson, S., Prateeksha, P., and Das, H. (2022). [Dental Pulp-Derived Stem Cells Reduce Inflammation, Accelerate Wound Healing and Mediate M2 Polarization of Myeloid Cells](https://www.mdpi.com/2227-9059/10/8/1999). Biomedicines 10, 1999. 10.3390/biomedicines10081999.
