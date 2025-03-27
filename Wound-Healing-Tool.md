@@ -165,6 +165,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kozhukharova, I., Minkevich, N., Alekseenko, L., Domnina, A. & Lyublinskaya, O. [Paracrine and Autocrine Effects of VEGF Are Enhanced in Human eMSC Spheroids](https://www.mdpi.com/1422-0067/23/22/14324). IJMS 23, 14324 (2022).
 
+1. Otręba, M., Stojko, J., Kabała‑Dzik, A., Rzepecka‑Stojko, A., 2022. [Perphenazine and prochlorperazine decrease glioblastoma U‑87 MG cell migration and invasion: Analysis of the ABCB1 and ABCG2 transporters, E‑cadherin, α‑tubulin and integrins (α3, α5, and β1) levels](https://www.spandidos-publications.com/10.3892/ol.2022.13302?text=fulltext). Oncol Lett 23, 182. 
+
 1. Greene, C.J., Anderson, S., Barthels, D., Howlader, M.S.I., Kanji, S., Sarkar, J., Das, H., 2022. [DPSC Products Accelerate Wound Healing in Diabetic Mice through Induction of SMAD Molecules](https://pmc.ncbi.nlm.nih.gov/articles/PMC9368341/). Cells 11, 2409. https://doi.org/10.3390/cells11152409
 
 1. Schnoell, J., Stanisz, I., Jank, B.J., Stanek, V., Schmid, R., Brunner, M., Heiduschka, G., Kotowski, U., 2022. [Zerumbone acts as a radiosensitizer in head and neck squamous cell carcinoma](https://pmc.ncbi.nlm.nih.gov/articles/PMC8993726/). Invest New Drugs 40, 224–231. 10.1007/s10637-021-01190-7
