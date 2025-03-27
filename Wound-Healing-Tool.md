@@ -91,6 +91,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Kukulage, Dhanushika S.K. et al. 2024, [Protein phosphatase PP2Cα S-glutathionylation regulates cell migration](https://www.jbc.org/article/S0021-9258(24)02285-3/fulltext?uuid=uuid%3A225bc5a6-76ab-45d6-99e7-dc632956613e). Journal of Biological Chemistry, Volume 300, Issue 10, 107784
 
+1. Crnkovic, S., Puthenparampil, H.T., Mulch, S., Biasin, V., Wilhelm, J., Bartkuhn, M., Rad, E.B., Wawrzen, A., Matzer, I., Mitra, A., Leib, R., Nagy, B.M., Sahu-Osen, A., Valzano, F., Bordag, N., Evermann, M., Hoetzenecker, K., Olschewski, A., Ljubojevic-Holzer, S., Wygrecka, M., Stenmark, K., Marsh, L.M., De Jesus Perez, V., Kwapiszewska, G., 2024. [Adventitial fibroblasts direct smooth muscle cell-state transition in pulmonary vascular disease](https://elifesciences.org/reviewed-preprints/98558).
+
 1. Akinlalu, A., Flaten, Z., Rasuleva, K., Mia, M.S., Bauer, A., Elamurugan, S., Ejjigu, N., Maity, S., Arshad, A., Wu, M., Xia, W., Fan, J., Guo, A., Mathew, S., Sun, D., 2024. [Integrated proteomic profiling identifies amino acids selectively cytotoxic to pancreatic cancer cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063643/). The Innovation 5, 100626. 10.1016/j.xinn.2024.100626
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
