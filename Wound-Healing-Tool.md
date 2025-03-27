@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Lin, Y., Silverman-Dultz, A., Bailey, M., Cohen, D.J., 2024. [A programmable, open-source robot that scratches cultured tissues to investigate cell migration, healing, and tissue sculpting](https://www.sciencedirect.com/science/article/pii/S2667237524003059). Cell Reports Methods 4, 100915.
 
+1. Pessa, J.C., Paavolainen, O., Puustinen, M.C., Hästbacka, H.S.E., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2024. [Dynamic HSF2 regulation drives breast cancer progression by steering the balance between proliferation and invasion](https://www.biorxiv.org/content/10.1101/2024.06.24.600354v1.full). 
+
 1. Park, J.Y., Kim, H.-S., Hyung, H., Jang, Soyeon, Ko, J., Lee, J.H., Kim, S.-Y., Park, Song, Yi, J., Park, Sijun, Lim, S.-G., Kim, S., Lee, S., Kim, M.O., Jang, Soyoung, Ryoo, Z.Y., 2024. [TASL mediates keratinocyte differentiation by regulating intracellular calcium levels and lysosomal function](https://www.nature.com/articles/s41598-024-61674-3). Sci Rep 14, 10978.
 
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
