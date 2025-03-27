@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Jiang, J., Lin, Chi‐Hung, Chang, T., Lo, L., Lin, Chien‐Ping, Lu, R., Yang, C., 2024. [Decreased interleukin‐ 17RA expression is associated with good prognosis in patients with colorectal cancer and inhibits tumor growth and vascularity in mice](https://onlinelibrary.wiley.com/doi/10.1002/cam4.7059). Cancer Medicine 13, e7059. 10.1002/cam4.7059
 
+1. Parrella, P., Barbano, R., Jonas, K., Fontana, A., Barile, S., Rendina, M., Lo Mele, A., Prencipe, G., Ciuffreda, L., Morritti, M.G., Valori, V.M., Graziano, P., Maiello, E., Copetti, M., Pichler, M., Pasculli, B., 2024. [Tumor Suppressor miR-27a-5p and Its Significance for Breast Cancer](https://www.mdpi.com/2227-9059/12/11/2625). Biomedicines 12, 2625.
+
 1. Enxian, Shi, 2024, [Functional characterization of effectors of EGFR-mediated local invasion in head and neck carcinomas](https://edoc.ub.uni-muenchen.de/33966/1/Shi_Enxian.pdf). Universität München
 
 1. Waters, E., Pucci, P., Rahman, R., Yatsyshyna, A.P., Porter, H., Hirst, M., Gromnicova, R., Kraev, I., Mongiardini, V., Grimaldi, B., Golding, J., Fillmore, H.L., Győrffy, B., Gangadharannambiar, P., Velanis, C.N., Heath, C.J., Crea, F., 2024. [REST-dependent glioma progression occurs independently of the repression of the long non-coding RNA HAR1A](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312237). PLoS ONE 19, e0312237.
