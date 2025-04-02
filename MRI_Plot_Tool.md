@@ -1,6 +1,8 @@
 Calculate the first derivative of a plot and the zero-crossings of the derivate. 
 
-![Plot%20of%20blobs_HiRes-1.png](http://dev.mri.cnrs.fr/attachments/download/2138/Plot%20of%20blobs_HiRes-1.png)
+
+![Plot%20of%20blobs_HiRes-1.png](https://github.com/user-attachments/assets/6d5efc0e-ce38-4af3-bf02-fb41b2c8dd3c)
+
 
 The image shows  
  * the original plot in black
