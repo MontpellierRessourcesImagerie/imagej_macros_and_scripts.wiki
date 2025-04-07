@@ -1,3 +1,5 @@
+The macro exports the images of a selected series from multi-series image files. 
+
 Run the [macro](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/macros/export_czi_channels.ijm) from the script editor of FIJI. Change the value of the variable ``SERIES`` to choose the series you want to export. Change the value of ``EXT`` if your image files have a different file extension.
 
 ```java
