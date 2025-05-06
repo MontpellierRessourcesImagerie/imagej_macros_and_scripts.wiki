@@ -106,6 +106,10 @@ Single channel of max intensity projections of mosaics  will be in the ``project
 
 An options file will also be written ``(YYYY-MM-DD_HH_MM_SS_options.txt)`` it contains the informations about your execution.
 
+# Other (third party) solutions
+
+ * [ijp-operetta-importer](https://github.com/BIOP/ijp-operetta-importer?tab=readme-ov-file#perkinelmerrevvity-operetta-importer-command-and-api)
+
 # Version History
 
  * 03.09.2024 - The tool now handles both formats, the format of harmony 5 and the format of harmony 6.
