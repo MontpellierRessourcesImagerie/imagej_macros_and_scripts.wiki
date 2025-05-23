@@ -6,9 +6,9 @@ Calculate the width profile of the object
  * perpendicular to the axis of inertia
  * at regular distances using rays perpendicular to a centerline segment 
 
-<img align='top'  src="https://dev.mri.cnrs.fr/attachments/download/2650/mainMontage.png" height='400'/> 
-<img align='top'  src="https://dev.mri.cnrs.fr/attachments/download/2651/plotMontage.png" height='350'/> 
-<img align='top'  src="https://dev.mri.cnrs.fr/attachments/download/2652/results-table_all.png" height='200'/> 
+<img align='top'  src="https://github.com/user-attachments/assets/c8bfc9df-282a-41cc-be3d-acc505d6e03f" height='400'/> 
+<img align='top'  src="https://github.com/user-attachments/assets/e5c3be81-a493-4194-8c89-ca7e20043e70" height='350'/> 
+<img align='top'  src="https://github.com/user-attachments/assets/9b5921d6-c2df-435a-b354-ee279c8c3757" height='200'/> 
 
 ---
 
@@ -20,7 +20,7 @@ You must have the [MorphoLibJ-plugin](https://imagej.net/plugins/morpholibj#inst
 
 To install the tool save the file [width_profile_tools.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/width_profile_tools/width_profile_tools.ijm) into the folder ``macros/toolsets`` of your FIJI installation. Start FIJI and select the ``width_profile_tools``-toolset from the ``>>``-button.
 
-![toolset.png](https://dev.mri.cnrs.fr/attachments/download/2658/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/7ffc9678-f731-47ac-be36-84496c617c8b)
 
 Press the install/update-button (cloud with an arrow) to install the tools and restart FIJI after the installation finished.
 
@@ -41,25 +41,25 @@ Press the install/update-button (cloud with an arrow) to install the tools and r
 
 The local thickness at a point p in a structure is defined in [2] as the diameter of the largest sphere, that contains the point p and that fits entirely into the structure. In the 2D-case we use a circle instead of the sphere.
 
-![thickness_in_a_point.png](https://dev.mri.cnrs.fr/attachments/download/2660/thickness_in_a_point.png) 
+![thickness_in_a_point.png](https://github.com/user-attachments/assets/bf85bc29-7057-4544-8d39-0887cdf68aaa) 
 
 To calculate the local thickness, create a binary mask and press the ``t``-button. 
 
-![thickness_result.png](https://dev.mri.cnrs.fr/attachments/download/2661/thickness_result.png)
+![thickness_result.png](https://github.com/user-attachments/assets/87c553b7-569a-4d5e-9e99-c7b3f54291d7)
 
 If the border is not smooth we get some small thickness values for the bumpy regions. In case they are not wanted, we can suppress them as suggested in [2], if their thickness is smaller than the smallest thickness of the main structure. To do this in practice, set a lower threshold on the 32-bit result image, so that the unwanted values become excluded. Apply the threshold and make sure to answer ``Set to NaN`` in the dialog. This way the unwanted values will be eliminated without changing the remaining values. To measure the corrected thickness values (mean, min, max, ...) use the ``Re-Measure Thickness``-tool from the utilities menu of the toolbar. You can also create a new calibration bar for the 32-result image, using ImageJ's ``Analyze › Tools › Calibration Bar...`` command. Before running the command make sure that the contrast limits a reset with the ``Brightness & Contrast``-adjuster.
 
-![thickness_result_corrected.png](https://dev.mri.cnrs.fr/attachments/download/2662/thickness_result_corrected.png)
+![thickness_result_corrected](https://github.com/user-attachments/assets/e77f22e3-f997-4cb0-ab34-aa9f129dafa6)
 
 We can also create a centerline-roi from the input mask image, transfer it to the thickness image and create a profile plot. You can use the ``Select Centerline``-command from the utilities menu to create a centerline-roi. Select the thickness-image and click on the centerline-roi in the roi-manager to activate it on the image. Create the profile plot with the command ``̀Analyze › Plot Profile``.
 
-![thickness_result_plot.png](https://dev.mri.cnrs.fr/attachments/download/2665/thickness_result_plot3.png)
+![thickness_result_plot.png](https://github.com/user-attachments/assets/73af8393-1d49-4cb3-8b50-982742e866d6)
 
 # Width Profile using the Voronoi-Distance
 
 The Voronoi-diagram partitions the plane in a way that all points in the same cell have the same nearest object. See [3] for a list of literature about Voronoi-diagrams.
 
-<img align='center'  src="https://dev.mri.cnrs.fr/attachments/download/2666/Voronoi.png" height='255'/> 
+<img align='center'  src="https://github.com/user-attachments/assets/c234a599-5860-4928-ac84-0b76c559f471" height='255'/> 
 
 ---
 
@@ -67,17 +67,17 @@ By taking two parts of the outline of a structure as objects, we can find the Vo
 
 You can calculate the width profile with the Voronoi-method by pressing the ``v``-button on the toolset.
 
-![Voronoi-result.png](https://dev.mri.cnrs.fr/attachments/download/2667/Voronoi-result.png)
+![Voronoi-result.png](https://github.com/user-attachments/assets/f7b76a4f-16d9-43de-84b6-9aa338dc3d53)
 
 If the structure touches the edges of the images on both ends, its outline is naturally separated into to parts. If that is not the case, two rois marking the opposite ends of the structure need to be provided. Draw each roi using ImageJ's Rectangle- or Polygon-Selection tool and add it to the overlay of the image (ctrl+b), before running the Voronoi-width-profile tool.
 
-![voronoi_with_caps.png](https://dev.mri.cnrs.fr/attachments/download/2668/voronoi_with_caps.png)
+![voronoi_with_caps.png](https://github.com/user-attachments/assets/35cb884f-eb97-4506-b982-5e5d892ad0e0)
 
 # Width profile using line segments perpendicular to the inertia axis
 
 If the inertia axis of the structure is approximately straight, we can measure the width profile by using line segments from one border to the other, perpendicular to the inertia axis. Note that these widths do not generally correspond to shortest distances from one point on one border to a point on the other border. 
 
-![perpendicular_inertia_axis_result.png](https://dev.mri.cnrs.fr/attachments/download/2669/perpendicular_inertia_axis_result.png)
+![perpendicular_inertia_axis_result.png](https://github.com/user-attachments/assets/33bf9174-0f1a-4dea-8633-4c72a43edd45)
 
 You can run the width-profile perpendicular to the inertia axis by pressing the ``i``-button on the toolset. A right click on the button opens the option dialog. The options are:
  * Sample Width
@@ -89,7 +89,7 @@ You can run the width-profile perpendicular to the inertia axis by pressing the 
 
 Create a centerline roi using one of the methods from the ``Select Centerline``-tool in the ``Utilities``-menu of the toolset, then press the ``c``-button. 
 
-![perpendicular-centerline-result.png](https://dev.mri.cnrs.fr/attachments/download/2670/perpendicular-centerline-result.png)
+![perpendicular-centerline-result.png](https://github.com/user-attachments/assets/3c06a0c1-917b-40d3-a85e-92716d88f8a4)
 
 Again we are not measuring shortest distances from one border to the other. The method will not work well if the object has knee or elbow-like forms, leading to sharp-curves in the centerline. 
 
