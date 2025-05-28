@@ -20,7 +20,7 @@ Select the "MRI Adipocytes Tools" toolset from the >> button of the ImageJ launc
 
 Open an image and press the **p** button. After a moment of calculation the background should become black. This preprocessing is used in the two segmentation methods when "watershed" is used. Without it the watershed-algorithm would split the background into objects as well. A right click on the **p** button opens the options dialog.
 
-![options](http://dev.mri.cnrs.fr/attachments/download/193/preprocessing-options.jpeg)
+![options](https://github.com/user-attachments/assets/3246288a-c92a-4c49-ae12-d8ef743f2afe)
 
 * **min. size** is the minimum size a cell must have to be taken into account
 * **max. size** is the maximum size a cell can have to be taken into account
@@ -60,7 +60,7 @@ A greyscale watershed algorithm is used to separate touching cells. Before the a
 In this case the whole image should be filled with adipocytes. The background intensity across the image risks to be not homogene (i.e. higher in the middle and lower at the borders). Therefore the *Fit Polynomial* plugin is used to homogenize it. After thresholding the image is eroded to connect the cell membranes. Fill holes is used to get rid of the spots created in this process.
 
 # Results
-![result](http://dev.mri.cnrs.fr/attachments/download/195/result.png)
+![result](https://github.com/user-attachments/assets/410dcde2-5f01-4cd1-bcbf-a0e4f99ff0a4)
 
 # Other solutions (third party) for the problem
 
