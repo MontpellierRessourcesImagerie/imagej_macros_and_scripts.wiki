@@ -146,6 +146,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Osorio-Conles, Ó., Olbeyra, R., Vidal, J., Ibarzabal, A., Balibrea, J.M., and De Hollanda, A. (2023). [Expression of Adipose Tissue Extracellular Matrix-Related Genes Predicts Weight Loss after Bariatric Surgery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177079/). Cells 12, 1262. 10.3390/cells12091262.
 
+1. Fatima EL ALAOUI BELGHITI, 2023. [Mechanisms of membrane organization and remodeling by septins and F -BAR domain](https://theses.hal.science/tel-04974946v1/file/VERSION%20FINALE.pdf). University of Montpellier, Montpellier.
+
 1. Soler-Vázquez, M.C., Romero, M.D.M., Todorcevic, M., Delgado, K., Calatayud, C., Benitez -Amaro, A., La Chica Lhoëst, M.T., Mera, P., Zagmutt, S., Bastías-Pérez, M., et al. (2023). [Implantation of CPT1AM-expressing adipocytes reduces obesity and glucose intolerance in mice](https://www.sciencedirect.com/science/article/pii/S1096717623000630). Metabolic Engineering 77, 256–272. 10.1016/j.ymben.2023.04.010.
 
 1. Acosta, A.C., Joud, H., Sun, M., Avila, M.Y., Margo, C.E., and Espana, E.M. (2023). [Keratocyte-Derived Myofibroblasts: Functional Differences With Their Fibroblast Precursors](https://iovs.arvojournals.org/article.aspx?articleid=2792901). Invest. Ophthalmol. Vis. Sci. 64, 9. 10.1167/iovs.64.13.9.
