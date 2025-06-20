@@ -206,6 +206,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Boissière‑Michot, F., Mollevi, C., **Baecker, V.**, Crapez, E., Jacot, W., 2022. [In situ hybridization for the assessment of urokinase plasminogen activator and plasminogen activator inhibitor type‑1 in formalin‑fixed paraffin‑embedded breast cancer specimens](https://www.spandidos-publications.com/10.3892/ijmm.2022.5138). Int J Mol Med 49, 82. https://doi.org/10.3892/ijmm.2022.5138
 
+1. Florian Juszczak, 2022. [New insights into therapeutic strategies for obesity-induced chronic kidney disease Is there a central role for AMP-activated protein kinase?](https://pure.unamur.be/ws/portalfiles/portal/62327161/2022_JuszcakF_these.pdf) (phD). University of Namur, Université de Mons.
+
 1. Otręba, M., Stojko, J., Kabała‑Dzik, A., Rzepecka‑Stojko, A., 2022. [Perphenazine and prochlorperazine decrease glioblastoma U‑87 MG cell migration and invasion: Analysis of the ABCB1 and ABCG2 transporters, E‑cadherin, α‑tubulin and integrins (α3, α5, and β1) levels](https://www.spandidos-publications.com/10.3892/ol.2022.13302?text=fulltext). Oncol Lett 23, 182. 
 
 1. Li, H., Duann, P., Li, Z., Zhou, X., Ma, J., Rovin, B.H., Lin, P.-H., 2022. [The cell membrane repair protein MG53 modulates transcription factor NF-κB signaling to control kidney fibrosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741748/). Kidney Int 101, 119–130.
