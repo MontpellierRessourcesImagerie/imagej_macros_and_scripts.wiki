@@ -33,6 +33,8 @@ A bandpass filter is applied to the input image by using a Gaussian filter and t
 
 # Publications using this tool
 
+1. Morishige, J., Yoshioka, K., Nakata, H., Ishimaru, K., Nagata, N., Tanaka, T., Takuwa, Y., Ando, H., 2023. [Sphingosine kinase 1 is involved in triglyceride breakdown by maintaining lysosomal integrity in brown adipocytes](https://pmc.ncbi.nlm.nih.gov/articles/PMC10630120/). Journal of Lipid Research 64, 100450. 
+
 1. Ali, U., Wabitsch, M., Tews, D., and Colitti, M. (2023). [Effects of allicin on human Simpson-Golabi-Behmel syndrome cells in mediating browning phenotype](https://www.frontiersin.org/articles/10.3389/fendo.2023.1141303/full). Front. Endocrinol. 14, 1141303. 10.3389/fendo.2023.1141303.
 
 1. Hammel, J.H., and Bellas, E. (2020). [Endothelial cell crosstalk improves browning but hinders white adipocyte maturation in 3D engineered adipose tissue](https://www.tropicalmedandhygienejrnl.net/ib/article-abstract/12/4/81/5812325). Integrative Biology 12, 81–89.
