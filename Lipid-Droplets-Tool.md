@@ -37,6 +37,8 @@ A bandpass filter is applied to the input image by using a Gaussian filter and t
 
 1. Ali, U., Wabitsch, M., Tews, D., and Colitti, M. (2023). [Effects of allicin on human Simpson-Golabi-Behmel syndrome cells in mediating browning phenotype](https://www.frontiersin.org/articles/10.3389/fendo.2023.1141303/full). Front. Endocrinol. 14, 1141303. 10.3389/fendo.2023.1141303.
 
+1. Pessoa Rodrigues, C., Chatterjee, A., Wiese, M., Stehle, T., Szymanski, W., Shvedunova, M., Akhtar, A., 2021. [Histone H4 lysine 16 acetylation controls central carbon metabolism and diet-induced obesity in mice](https://www.nature.com/articles/s41467-021-26277-w). Nat Commun 12, 6212. 
+
 1. Hammel, J.H., and Bellas, E. (2020). [Endothelial cell crosstalk improves browning but hinders white adipocyte maturation in 3D engineered adipose tissue](https://www.tropicalmedandhygienejrnl.net/ib/article-abstract/12/4/81/5812325). Integrative Biology 12, 81–89.
 
 1. Montanari, T., Boschi, F., and Colitti, M. (2019). [Comparison of the Effects of Browning-Inducing Capsaicin on Two Murine Adipocyte Models](https://www.frontiersin.org/articles/10.3389/fphys.2019.01380/full). Front. Physiol. 10, 1380.
