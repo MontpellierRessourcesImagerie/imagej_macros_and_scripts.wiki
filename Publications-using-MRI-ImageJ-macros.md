@@ -6,6 +6,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Simon, L., Constanzo, J., Terraza-Aguirre, C., Ibn Elfekih, Z., Berthelot, J., Benkhaled, B.T., Haute, T., Pednekar, K., Clark, K., Emerson, S.J., Atis, S., **Benedetti, C.**, Langlois, S., Marquant, A., Prakash, J., Wang, A., Devoisselle, J.M., Montier, T., Djouad, F., Pouget, J.P., Lapinte, V., Morille, M., 2025. [Surface modification of extracellular vesicles with polyoxazolines to enhance their plasma stability and tumor accumulation](https://doi.org/10.1016/j.biomaterials.2024.122748). Biomaterials 313, 122748. 
 
+1. Pierre, L., Juszczak, F., Delmotte, V., Decarnoncle, M., Ledoux, B., Bultot, L., Bertrand, L., Boonen, M., Renard, P., Arnould, T., Declèves, A.-E., 2025. [AMPK protects proximal tubular epithelial cells from lysosomal dysfunction and dedifferentiation induced by lipotoxicity](https://doi.org/10.1080/15548627.2024.2435238). Autophagy 21, 860–880.
+
 1. Pandey, P., Arya, D.K., Kumar, A., Kaushik, A., Mishra, Y.K., Rajinikanth, P.S., 2025. [Dual ligand functionalized pH-sensitive liposomes for metastatic breast cancer treatment: in vitro and in vivo assessment](https://pubs.rsc.org/en/content/articlelanding/2025/tb/d4tb02570a). J. Mater. Chem. B 13, 2682–2694.
 
 1. Sztachera, M., Wendlandt-Stanek, W., Serwa, R.A., Stanaszek, L., Smuszkiewicz, M., Wronka, D., Piwecka, M., 2025. [Interrogation of RNA-bound proteome with XRNAX illuminates molecular alterations in the mouse brain affected with dysmyelination](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01446-3). Cell Reports 44, 115095.
