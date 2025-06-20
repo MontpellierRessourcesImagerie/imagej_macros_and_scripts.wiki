@@ -40,6 +40,6 @@ A bandpass filter is applied to the input image by using a Gaussian filter and t
 1. Montanari, T., Boschi, F., and Colitti, M. (2019). [Comparison of the Effects of Browning-Inducing Capsaicin on Two Murine Adipocyte Models](https://www.frontiersin.org/articles/10.3389/fphys.2019.01380/full). Front. Physiol. 10, 1380.
 
 1. Colitti, M., Boschi, F., and Montanari, T. (2018). [Dynamic of lipid droplets and gene expression in response to β-aminoisobutyric acid treatment on 3T3-L1 cells](https://www.ejh.it/index.php/ejh/article/download/2984/2846). European Journal of Histochemistry 62.
--
+
 1. Montanari, T., and Colitti, M. (2018). [Simpson–Golabi–Behmel syndrome human adipocytes reveal a changing phenotype throughout differentiation](https://www.ncbi.nlm.nih.gov/pubmed/29574488). Histochemistry and Cell Biology, 149, 593–605.
 
