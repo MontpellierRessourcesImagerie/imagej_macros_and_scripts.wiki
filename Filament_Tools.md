@@ -9,7 +9,7 @@ To install the tool save the file [filament_tools.ijm](https://raw.githubusercon
 
 Select the "filament tools" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2330/toolset.png)
+<img width="89" height="30" alt="toolset" src="https://github.com/user-attachments/assets/05781995-0d28-4d19-9a9d-42c1c689f4e3" />
 
 * press the *a*-button to analyze the active image
 * press the *b*-button to analyze the images in a folder in batch-mode.
