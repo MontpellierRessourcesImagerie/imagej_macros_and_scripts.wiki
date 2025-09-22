@@ -18,9 +18,10 @@ Select the "filament tools" toolset from the >> button of the ImageJ launcher.
 
 Right-click the *a*-button to open the options dialog.
 
-![options1.png](http://dev.mri.cnrs.fr/attachments/download/2328/options1.png)
+<img width="198" height="203" alt="options1" src="https://github.com/user-attachments/assets/a4b50666-9005-4e58-8721-755cd754eacf" />
 
 * filament channel - the number of the channel containing the filament image.
 * min. area - the minimal area an object must have to be considered a filament.
 * max. circularity - allows to remove objects too round to be filaments
+
 
