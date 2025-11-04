@@ -79,6 +79,14 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 # Publications using the tool
 
+1. Tran, S.K., Lichtenberg, J.Y., Leonard, C.E., Williamson, J.R., Sterling, H.R., Panek, G.K., Pearson, A.H., Lopez, S., Lemmon, C.A., Conway, D.E., Hwang, P.Y., 2025. [P-cadherin-dependent adhesions are required for single lumen formation and HGF-mediated cell protrusions during epithelial morphogenesis](https://doi.org/10.1016/j.isci.2025.111844). iScience 28, 111844. 
+
+1. Schuhknecht, L., Ortmayr, K., Jänes, J., Bläsi, M., Panoussis, E., Bors, S., Dorčáková, T., Fuhrer, T., Beltrao, P., Zampieri, M., 2025. [A human metabolic map of pharmacological perturbations reveals drug modes of action](https://doi.org/10.1038/s41587-024-02524-5). Nat Biotechnol. 
+
+1. Friedman, R.M., Truong, H.D., Aronson, M.R., Brown, E.A., Angelozzi, M., Chen, J.F., Zur, K.B., Lefebvre, V., Gottardi, R., 2025. [Inhibition of the MRTF-A/SRF signaling axis alleviates vocal fold scarring](https://doi.org/10.1016/j.matbio.2025.02.004). Matrix Biol 137, 1–11. 
+
+1. Gerardo, H., Lourenço, T., Torres, J., Ferreira, M., Aveleira, C., Simões, S., Ferreira, L., Cavadas, C., Oliveira, P.J., Teixeira, J., Grãos, M., 2025. [Extracellular matrix mechanical cues (dys)regulate metabolic redox homeostasis due to impaired autophagic flux](https://doi.org/10.1111/eci.70051). Eur J Clin Invest 55, e70051. 
+
 1. Sztachera, M., Wendlandt-Stanek, W., Serwa, R.A., Stanaszek, L., Smuszkiewicz, M., Wronka, D., Piwecka, M., 2025. [Interrogation of RNA-bound proteome with XRNAX illuminates molecular alterations in the mouse brain affected with dysmyelination](https://www.cell.com/cell-reports/fulltext/S2211-1247(24)01446-3). Cell Reports 44, 115095. https://doi.org/10.1016/j.celrep.2024.115095
 
 1. Passi, M., Stöckl, J.B., Fröhlich, T., Moser, S., Vollmar, A.M., Zahler, S., 2024. [CDK5 interacts with MST2 and modulates the Hippo signalling pathway](https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211-5463.13962). FEBS Open Bio 2211-5463.13962.
