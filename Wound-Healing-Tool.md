@@ -53,6 +53,7 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Other (third party) software for scratch assay analysis
 
+* [CSMA_WoundHealing](https://github.com/AminaSagymbayeva/CSMA_WoundHealing) - Uses opencv and skimage, but runs from ImageJ
 * [Wound healing](https://cellprofiler.org/examples#Wound) - a CellProfiler pipeline 
 * [Wound-healing-size-tool](https://github.com/AlejandraArnedo/Wound-healing-size-tool/wiki), another ImageJ macro-tool
 * [ScratchAssayAnalyzer](http://mitobo.informatik.uni-halle.de/index.php/Applications/ScratchAssayAnalyzer) in [MiToBo - A microscope image analysis toolbox](http://mitobo.informatik.uni-halle.de/index.php/Main_Page)
