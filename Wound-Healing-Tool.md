@@ -67,6 +67,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Pessa, J.C., Paavolainen, O., Hästbacka, H.S.E., Puustinen, M.C., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2025. [HSF2 drives breast cancer progression by acting as a stage-specific switch between proliferation and invasion](https://doi.org/10.1126/sciadv.ady1289). Sci. Adv. 11, eady1289. 
+
 1. Jones, L., Divakar, S., Collins, L., Hamarneh, W., Ameerally, P., Anthony, K., Machado, L., 2025. [Duchenne muscular dystrophy gene product expression is associated with survival in head and neck squamous cell carcinoma](https://doi.org/10.1038/s41598-025-94221-9). Sci Rep 15, 10754.
 
 1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
