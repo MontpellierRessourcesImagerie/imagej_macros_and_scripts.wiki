@@ -1,9 +1,11 @@
 Analyze the clustering behavior of nuclei in 3D images. The centers of the nuclei are detected. The nuclei are filtered by the presence of a signal in a different channel. The clustering is done with the density based algorithm DBSCAN. The nearest neighbor distances between all nuclei and those outside and inside of the clusters are calculated.
 
-<img src="http://dev.mri.cnrs.fr/attachments/download/2150/all-nuclei.png" width="32%">
-<img src="http://dev.mri.cnrs.fr/attachments/download/2149/nuclei-above-threshold.png" width="32%">
-<img src="http://dev.mri.cnrs.fr/attachments/download/2148/clusters.png" width="32%">
-<img src="http://dev.mri.cnrs.fr/attachments/download/2151/results.png" width="99%">
+
+<img alt="all-nuclei" src="https://github.com/user-attachments/assets/63015fc8-1771-4727-8e1f-9737276a2f56"  width="32%"/>
+<img alt="nuclei-above-threshold" src="https://github.com/user-attachments/assets/08a1af70-307b-48b4-aa78-52dcd4f6dc16" width="32%"/>
+<img alt="clusters" src="https://github.com/user-attachments/assets/f059e5d6-0eb1-43b8-84bf-eb449ae9de8f" width="32%"/>
+<img alt="results" src="https://github.com/user-attachments/assets/3b58cea8-3515-4374-b472-e63c3695458a" width="99%"/>
+
 
 You can download an example data-set: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3636087.svg)](https://doi.org/10.5281/zenodo.3636087)
 
@@ -17,7 +19,7 @@ To install the tool save the three files [3D_nuclei_clustering.ijm](https://raw.
 
 Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
 
-![3D_nuclei_clustering.png](http://dev.mri.cnrs.fr/attachments/download/2173/toolbar.png)
+<img alt="toolbar" src="https://github.com/user-attachments/assets/7369f45d-fbd3-44d9-ba6d-7e6a1393e118" />
 
 * the first button (the one with the image) opens this help page
 * the ``p``-button runs the complete analysis on the active image
@@ -91,7 +93,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Batch-analysis
 
-![batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2168/batch_options.png)
+<img width="344" height="165" alt="batch_options" src="https://github.com/user-attachments/assets/077d3bd2-910d-4050-974d-cf001d3dae98" />
 
 <dl>
 <dt>image file-extension </dt>
@@ -102,7 +104,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Nuclei-detection
 
-![detect-options.png](http://dev.mri.cnrs.fr/attachments/download/2170/detect-options.png)
+<img width="208" height="324" alt="detect-options" src="https://github.com/user-attachments/assets/1798338a-1276-486a-a908-e20c9a0b5f9f" />
 
 <dl>
 <dt>scale</dt>
@@ -123,7 +125,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Filtering by signal in another channel
 
-![filter-options.png](http://dev.mri.cnrs.fr/attachments/download/2171/filter-options.png)
+<img width="185" height="195" alt="filter-options" src="https://github.com/user-attachments/assets/507e307e-22f3-45ee-bae1-3d44c1bc6fe3" />
 
 <dl>
 <dt>signal channel </dt>
@@ -136,7 +138,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Clustering
 
-![clustering-options.png](http://dev.mri.cnrs.fr/attachments/download/2169/clustering-options.png)
+<img width="184" height="161" alt="clustering-options" src="https://github.com/user-attachments/assets/5cd6fa97-cfc2-4f6e-b884-459b8bedc0a9" />
 
 <dl>
 <dt>max. distance</dt>
@@ -147,7 +149,7 @@ Right-click one of the buttons ``b``, ``d``, ``f`` or ``c`` to open the options-
 
 ## Images Menu options
 
-![mri-bia-options.png](http://dev.mri.cnrs.fr/attachments/download/2172/mri-bia-options.png)
+<img width="485" height="160" alt="mri-bia-options" src="https://github.com/user-attachments/assets/2dd033ca-2b86-4092-b132-e17c500ddf62" />
 
 <dl>
 <dt>input dataset directory</dt>
