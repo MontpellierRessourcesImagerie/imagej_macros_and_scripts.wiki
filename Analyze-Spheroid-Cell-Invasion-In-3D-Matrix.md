@@ -73,6 +73,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
+
 1. Quinteira, R., Gimondi, S., Monteiro, N.O., Sobreiro-Almeida, R., Lasagni, L., Romagnani, P., Neves, N.M., 2024. [Decellularized kidney extracellular matrix-based hydrogels for renal tissue engineering](https://www.sciencedirect.com/science/article/pii/S1742706124002083). Acta Biomaterialia 180, 295–307. 10.1016/j.actbio.2024.04.026
 
 1. Menshikh, K., Reddy, A.K., Cochis, A., Fraulini, F., Zambon, A., Lusvardi, G., Rimondini, L., 2024. [Bifunctional mesoporous glasses for bone tissue engineering: Biological effects of doping with cerium and polyphenols in 2D and 3D in vitro models](https://www.sciencedirect.com/science/article/pii/S2666534424000084?via%3Dihub). Biomaterials and Biosystems 14, 100095. 10.1016/j.bbiosy.2024.100095
