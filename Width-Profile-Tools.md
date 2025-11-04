@@ -129,3 +129,7 @@ All tools and utilities available from the toolset are provided as separate comm
 [2] Hildebrand, T., and Rüegsegger, P. (1997). A new method for the model‐independent assessment of thickness in three‐dimensional images. Journal of Microscopy 185, 67–75. 10.1046/j.1365-2818.1997.1340694.x.
 
 [3] Bernal, Javier. (1993). Bibliographic Notes on Voronoi Diagrams. 
+
+# Publications using this tool
+
+1. Bacchetti, R., Stevens, S., Lemgruber, L., Gonzalez Oliva, M.A., Sands, E.M., Alexandrou, K., Tinti, M., Robinson, L., Hanna, J.C., Seizova, S., Goddard, P., Vassalli, M., Pawlowic, M.C., 2025. [Cryptosporidium oocyst wall proteins are true components of the oocyst wall and COWP8 is not required for parasite transmission](https://doi.org/10.1371/journal.ppat.1013561). PLoS Pathog 21, e1013561. 
