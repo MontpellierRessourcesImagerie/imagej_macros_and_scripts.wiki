@@ -10,7 +10,7 @@ The macro needs [MorphoLibJ](http://imagej.net/MorphoLibJ) to be installed. In F
 
 Select the ``Analyze_Spheroid_Cell_Invasion_In_3D_Matrix`` toolset from the >> button of the ImageJ launcher.
 
-![spheroid-toolset.png](http://dev.mri.cnrs.fr/attachments/download/2019/toolbar.png)
+<img width="224" height="28" alt="toolbar" src="https://github.com/user-attachments/assets/74ddc06d-3a6b-4e96-97b5-96cb0e3acc97" />
 
  * the first button opens this help page
  * the *m* button measures the area of the spheroid on the active image
@@ -21,7 +21,7 @@ Select the ``Analyze_Spheroid_Cell_Invasion_In_3D_Matrix`` toolset from the >> b
 
 By right-clicking on the m button you can open the options dialog.
 
-![options-dialog.png](http://dev.mri.cnrs.fr/attachments/download/1796/options-dialog.png)
+<img width="280" height="197" alt="options-dialog" src="https://github.com/user-attachments/assets/c6e7a89d-34c3-4339-a3e1-933f30174bae" />
 
  * *radius background subtraction*: the rolling ball radius for the [subtract background](https://imagej.nih.gov/ij/docs/guide/146-29.html#toc-Subsection-29.14) command
  * *remove small objects*: if selected small objects will be removed from the result
@@ -29,7 +29,7 @@ By right-clicking on the m button you can open the options dialog.
 
 By right-clicking on the m button you can open the options dialog for processing a stack.
 
-![stack-options.png](http://dev.mri.cnrs.fr/attachments/download/2020/stack-options.png)
+<img width="299" height="422" alt="stack-options" src="https://github.com/user-attachments/assets/b2528e6f-b2cd-4930-a057-24d1513edbc4" />
 
 * **min. nucleus size**: minimum size of objects that are considered to be nuclei
 * **subtract background radius**: the radius of the rolling ball for the subtract background operation
@@ -45,9 +45,10 @@ By right-clicking on the m button you can open the options dialog for processing
 
 ## Results
 
-![control-images.png](http://dev.mri.cnrs.fr/attachments/download/1797/control-images.png)
+<img width="768" height="512" alt="control-images" src="https://github.com/user-attachments/assets/bc92dc78-630b-488c-878b-6067087ef64f" />
 
-![results-table.png](http://dev.mri.cnrs.fr/attachments/download/1798/results-table.png)
+<img width="220" height="117" alt="results-table" src="https://github.com/user-attachments/assets/cdf12285-2297-4232-8d6a-2d3c91827a03" />
+
 
 ## Results with nuclei counting
 
@@ -62,8 +63,9 @@ The *s*-button allows to analyse a film with 2 channels. The first channel must 
 
 The image containing the rois as overlays and the results-table are saved into the results folder, the user specifies when running the tool. 
 
-![Results_count.png](http://dev.mri.cnrs.fr/attachments/download/2015/Plot%20of%20Results_count.png)
-![Results_area.png](http://dev.mri.cnrs.fr/attachments/download/2016/Plot%20of%20Results_area.png)
+<img width="460" height="266" alt="Plot of Results_count" src="https://github.com/user-attachments/assets/4be45b24-85e5-48bd-9ab1-690bec0323ec" />
+
+<img width="462" height="266" alt="Plot of Results_area" src="https://github.com/user-attachments/assets/2844a32d-1d92-497a-80ce-3ea87423e6f9" />
 
 # How to cite the tool
 
