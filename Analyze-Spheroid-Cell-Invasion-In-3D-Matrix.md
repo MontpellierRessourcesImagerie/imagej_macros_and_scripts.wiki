@@ -1,4 +1,4 @@
-![cell_invasion.gif](http://dev.mri.cnrs.fr/attachments/download/2021/cell_invasion.gif)
+![cell_invasion](https://github.com/user-attachments/assets/650dac4c-84c4-438b-a986-0446b2c68643)
 
 The tool allows to measure the area of the invading spheroïd in a 3D cell invasion assay. It can also count and measure the area of the nuclei within the spheroïd. You can find an example time-series of image here: [lzrs1.zip](http://dev.mri.cnrs.fr/attachments/download/1793/lzrs1.zip).
 
