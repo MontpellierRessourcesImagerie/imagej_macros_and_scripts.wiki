@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
+
 1. Thanh Pham, T., Sagymbayeva, A., Elebessov, T., Onzhanova, Z., Molnár, F., 2025. [CSMA: A Standalone and ImageJ-Compatible Tool for Enhanced Wound Healing Assay Analysis](https://doi.org/10.1109/ACCESS.2025.3561607). IEEE Access 13, 69341–69352. 
 
 1. Pessa, J.C., Paavolainen, O., Hästbacka, H.S.E., Puustinen, M.C., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2025. [HSF2 drives breast cancer progression by acting as a stage-specific switch between proliferation and invasion](https://doi.org/10.1126/sciadv.ady1289). Sci. Adv. 11, eady1289. 
