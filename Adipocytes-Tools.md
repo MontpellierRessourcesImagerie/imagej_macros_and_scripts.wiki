@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
+
 1. Aboy-Pardal, M.C.M., Guadamillas, M.C., Guerrero, C.R., Català-Montoro, M., Toledano-Donado, M., Terrés-Domínguez, S., Pavón, D.M., Jiménez-Jiménez, V., Jimenez-Carretero, D., Zamai, M., Folgueira, C., Cerezo, A., Lolo, F.-N., Nogueiras, R., Sabio, G., Sánchez-Álvarez, M., Echarri, A., Garcia, R., Del Pozo, M.A., 2024. [Plasma membrane remodeling determines adipocyte expansion and mechanical adaptability](https://www.nature.com/articles/s41467-024-54224-y). Nat Commun 15, 10102. 
 
 1. Widjaja, A.A., Lim, W.-W., Viswanathan, S., Chothani, S., Corden, B., Dasan, C.M., Goh, J.W.T., Lim, R., Singh, B.K., Tan, J., et al. (2024). [Inhibition of IL-11 signalling extends mammalian healthspan and lifespan.](https://www.nature.com/articles/s41586-024-07701-9) Nature. 10.1038/s41586-024-07701-9.
