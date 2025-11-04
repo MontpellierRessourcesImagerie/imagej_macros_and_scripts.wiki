@@ -2,6 +2,12 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Jones, L., Divakar, S., Collins, L., Hamarneh, W., Ameerally, P., Anthony, K., Machado, L., 2025. [Duchenne muscular dystrophy gene product expression is associated with survival in head and neck squamous cell carcinoma](https://doi.org/10.1038/s41598-025-94221-9). Sci Rep 15, 10754.
+
+1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
+
+1. Nacka-Aleksić, M., Pirković, A., Vilotić, A., Kosanović, M., Dekanski, D., Legner, J., Jovanović Krivokuća, M., 2025. [Trophoblast Extracellular Vesicles as Modulators of Keratinocyte Stress Response and Senescence](https://doi.org/10.3390/life15060918). Life (Basel) 15, 918. 
+
 1. Tran, S.K., Lichtenberg, J.Y., Leonard, C.E., Williamson, J.R., Sterling, H.R., Panek, G.K., Pearson, A.H., Lopez, S., Lemmon, C.A., Conway, D.E., Hwang, P.Y., 2025. [P-cadherin-dependent adhesions are required for single lumen formation and HGF-mediated cell protrusions during epithelial morphogenesis](https://doi.org/10.1016/j.isci.2025.111844). iScience 28, 111844. 
 
 1. Schuhknecht, L., Ortmayr, K., Jänes, J., Bläsi, M., Panoussis, E., Bors, S., Dorčáková, T., Fuhrer, T., Beltrao, P., Zampieri, M., 2025. [A human metabolic map of pharmacological perturbations reveals drug modes of action](https://doi.org/10.1038/s41587-024-02524-5). Nat Biotechnol. 
