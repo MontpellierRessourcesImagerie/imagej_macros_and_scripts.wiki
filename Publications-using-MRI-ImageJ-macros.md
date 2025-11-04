@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Bacchetti, R., Stevens, S., Lemgruber, L., Gonzalez Oliva, M.A., Sands, E.M., Alexandrou, K., Tinti, M., Robinson, L., Hanna, J.C., Seizova, S., Goddard, P., Vassalli, M., Pawlowic, M.C., 2025. [Cryptosporidium oocyst wall proteins are true components of the oocyst wall and COWP8 is not required for parasite transmission](https://doi.org/10.1371/journal.ppat.1013561). PLoS Pathog 21, e1013561. 
+
 1. Jones, L., Divakar, S., Collins, L., Hamarneh, W., Ameerally, P., Anthony, K., Machado, L., 2025. [Duchenne muscular dystrophy gene product expression is associated with survival in head and neck squamous cell carcinoma](https://doi.org/10.1038/s41598-025-94221-9). Sci Rep 15, 10754.
 
 1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
