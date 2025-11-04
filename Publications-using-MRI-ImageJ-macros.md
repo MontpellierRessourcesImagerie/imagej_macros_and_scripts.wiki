@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
+
 1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
 
 1. Thanh Pham, T., Sagymbayeva, A., Elebessov, T., Onzhanova, Z., Molnár, F., 2025. [CSMA: A Standalone and ImageJ-Compatible Tool for Enhanced Wound Healing Assay Analysis](https://doi.org/10.1109/ACCESS.2025.3561607). IEEE Access 13, 69341–69352. 
