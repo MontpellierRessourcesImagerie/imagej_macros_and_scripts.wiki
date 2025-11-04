@@ -8,7 +8,7 @@ To install the tools, drag the link [Adipocyte_Tools.ijm](https://raw.githubuser
 
 Select the "MRI Adipocytes Tools" toolset from the >> button of the ImageJ launcher.
 
-![toolset](http://dev.mri.cnrs.fr/attachments/download/1691/toolset.png)
+<img width="225" height="30" alt="toolset(1)" src="https://github.com/user-attachments/assets/79de4608-aa6d-48ad-9173-051777a8022f" />
 
 * the first button (the one with the image) opens this help page
 * the p button runs a preprocessing step that clears the background of the image
