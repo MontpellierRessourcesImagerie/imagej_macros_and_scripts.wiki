@@ -2,6 +2,14 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Tran, S.K., Lichtenberg, J.Y., Leonard, C.E., Williamson, J.R., Sterling, H.R., Panek, G.K., Pearson, A.H., Lopez, S., Lemmon, C.A., Conway, D.E., Hwang, P.Y., 2025. [P-cadherin-dependent adhesions are required for single lumen formation and HGF-mediated cell protrusions during epithelial morphogenesis](https://doi.org/10.1016/j.isci.2025.111844). iScience 28, 111844. 
+
+1. Schuhknecht, L., Ortmayr, K., Jänes, J., Bläsi, M., Panoussis, E., Bors, S., Dorčáková, T., Fuhrer, T., Beltrao, P., Zampieri, M., 2025. [A human metabolic map of pharmacological perturbations reveals drug modes of action](https://doi.org/10.1038/s41587-024-02524-5). Nat Biotechnol. 
+
+1. Friedman, R.M., Truong, H.D., Aronson, M.R., Brown, E.A., Angelozzi, M., Chen, J.F., Zur, K.B., Lefebvre, V., Gottardi, R., 2025. [Inhibition of the MRTF-A/SRF signaling axis alleviates vocal fold scarring](https://doi.org/10.1016/j.matbio.2025.02.004). Matrix Biol 137, 1–11. 
+
+1. Gerardo, H., Lourenço, T., Torres, J., Ferreira, M., Aveleira, C., Simões, S., Ferreira, L., Cavadas, C., Oliveira, P.J., Teixeira, J., Grãos, M., 2025. [Extracellular matrix mechanical cues (dys)regulate metabolic redox homeostasis due to impaired autophagic flux](https://doi.org/10.1111/eci.70051). Eur J Clin Invest 55, e70051. 
+
 1. Marquant, A., Berthelot, J., Bich, C., Elfekih, Z.I., Simon, L., Robin, B., Chopineau, J., Wang, D.T., Emerson, S.J., Wang, A., **Benedetti, C.**, Langlois, S., Guglielmi, L., Martineau, P., Aubert‐Pouëssel, A., Morille, M., 2025. [Control of Physical and Biochemical Parameters Influencing Exogeneous Cargo Protein Association to Extracellular Vesicles Using Lipid Anchors Enables High Loading and Effective Intracellular Delivery](https://doi.org/10.1002/jex2.70048). J of Extracellular Bio 4, e70048. 
 
 1. Simon, L., Constanzo, J., Terraza-Aguirre, C., Ibn Elfekih, Z., Berthelot, J., Benkhaled, B.T., Haute, T., Pednekar, K., Clark, K., Emerson, S.J., Atis, S., **Benedetti, C.**, Langlois, S., Marquant, A., Prakash, J., Wang, A., Devoisselle, J.M., Montier, T., Djouad, F., Pouget, J.P., Lapinte, V., Morille, M., 2025. [Surface modification of extracellular vesicles with polyoxazolines to enhance their plasma stability and tumor accumulation](https://doi.org/10.1016/j.biomaterials.2024.122748). Biomaterials 313, 122748. 
