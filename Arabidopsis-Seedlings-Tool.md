@@ -50,18 +50,19 @@ This will open a file-dialog. Browse to the input files and select them. Note th
 
 Once you have the files you want in the list, press the *close* button and then press the *ok* button of the Action-Required dialog. The processing will now be started and the progress will be indicated in the log-window. 
 
-![Log.png](http://dev.mri.cnrs.fr/attachments/download/452/Log.png)
+![Log.png](https://github.com/user-attachments/assets/27a3af5f-d1f6-40cc-aa6f-9a6b99fd027e)
 
 Once the processing finished a spreadsheet file results.xls is written into the folder that contains the first input image. results.xls contains the area measurements of the green pixels for each well. It is a text file containing tab-separated values.  
 
-![results.png](http://dev.mri.cnrs.fr/attachments/download/453/results.png)
+![results.png](https://github.com/user-attachments/assets/410fb71d-6e33-4c48-ab04-3c849bf16c5f)
 
 Note that the area-measurements will be in pixel unless you set the scale of the image. This can be done in ImageJ from the menu Anazlyze>Set Scale. If a scale is set the measurements will be in the unit of the scale (for example cm or mm).
 
 In each folder containing input images a subfolder control is created. It contains images of the green pixels for each well that have been taken into account for the measurement.
 
-![A008d05-0-0.jpg](http://dev.mri.cnrs.fr/attachments/download/457/A008d05-0-0.jpg) ![A008d05-1-0.jpg](http://dev.mri.cnrs.fr/attachments/download/459/A008d05-1-0.jpg) ![A008d05-2-0.jpg](http://dev.mri.cnrs.fr/attachments/download/461/A008d05-2-0.jpg)
-![A008d05-0-1.jpg](http://dev.mri.cnrs.fr/attachments/download/458/A008d05-0-1.jpg) ![A008d05-1-1.jpg](http://dev.mri.cnrs.fr/attachments/download/460/A008d05-1-1.jpg) ![A008d05-2-1.jpg](http://dev.mri.cnrs.fr/attachments/download/462/A008d05-2-1.jpg)
+
+![A008d05-0-0.jpg](https://github.com/user-attachments/assets/b2b2406d-69df-4720-98a5-c7abb38bf234) ![A008d05-1-0.jpg](https://github.com/user-attachments/assets/62621b37-a5f4-49bc-8f53-24d32f98a41c) ![A008d05-2-0.jpg](https://github.com/user-attachments/assets/1f5cdabe-7266-40a7-9942-0171b59d41dd)
+![A008d05-0-1.jpg](https://github.com/user-attachments/assets/301b3d14-bd97-41cb-b112-e293a727a82e) ![A008d05-1-1.jpg](https://github.com/user-attachments/assets/e591a83d-c87a-4442-a471-209728174bf6) ![A008d05-2-1.jpg](https://github.com/user-attachments/assets/023c306c-3e9c-4798-91c4-49c095bdde32)
 
 ## Publications using the tool
 
