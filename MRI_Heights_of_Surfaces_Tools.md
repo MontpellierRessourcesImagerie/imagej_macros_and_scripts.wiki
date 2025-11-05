@@ -8,7 +8,7 @@ To install the tools, drag the link [heights_of_surfaces_tools.ijm](https://raw.
 
 Select the "heights of surfaces tools" toolset from the >> button of the ImageJ launcher.
 
-![toolset](http://dev.mri.cnrs.fr/attachments/download/2167/toolbar.png)
+![toolset](https://github.com/user-attachments/assets/c4d36650-ec16-4731-aa23-5a5f2fe8f521)
 
 * the first button (the one with an image) open this help page
 * the _b_-button runs the background correction on the input image
@@ -21,9 +21,9 @@ Select the "heights of surfaces tools" toolset from the >> button of the ImageJ 
 
 Options are available for the the creation of the surface image the creation of plots of the heights and the batch-processing. The options dialogs can be opened by a right-click on the _c_, _p_ and gear-buttons.
 
-![options-create-surface.png](http://dev.mri.cnrs.fr/attachments/download/2155/options_create_surface.png)
-![options-plots.png](http://dev.mri.cnrs.fr/attachments/download/2156/options_plot.png)
-![options-batch.png](http://dev.mri.cnrs.fr/attachments/download/2000/options-batch.png)
+![options-create-surface.png](https://github.com/user-attachments/assets/1db30527-678a-4de5-a589-b640ec3e0a28)
+![options-plots.png](https://github.com/user-attachments/assets/ad447236-e4f7-4246-9de9-c7c9c91ece5a)
+![options-batch.png](https://github.com/user-attachments/assets/1b5db420-0614-4b7c-98a2-33f1fa5de6fa)
 
 * _Auto-threshold method_: The method used to automatically determine the threshold for each channel
 * _Reference channel_: The channel that defines the maximal height
@@ -37,25 +37,25 @@ The method tries to find background regions and calculates the mean-background i
 
 First regions that are clearly background for all z-positions are detected in the channel. The mean intensity  per z-position, in the background regions, is measured and a 3rd degree polynomial is fit to the data, in order to smooth it. The resulting mean background intensity is subtracted for each z-position. 
 
-![2_Airyscan%20Processing.czi-0-0_HiRes.png](http://dev.mri.cnrs.fr/attachments/download/2174/2_Airyscan%20Processing.czi-0-0_HiRes.png)
+![2_Airyscan%20Processing.czi-0-0_HiRes.png](https://github.com/user-attachments/assets/48a72128-ca6a-4af8-a9db-734a1ef24f7e)
 
 # 2D-Surface creation
 
 The image is thresholded and a new 2d-image is created, in which each pixel value represents the maximum z-position of the pixel for which the thresholded intensity is not zero.
 
-![sdata03.tif-surface.png](http://dev.mri.cnrs.fr/attachments/download/2160/sdata03.tif-surface.png)
-![Surface_Plot_of_sdata03.png](http://dev.mri.cnrs.fr/attachments/download/2158/Surface_Plot_of_sdata03.png)
+![sdata03.tif-surface.png](https://github.com/user-attachments/assets/50f12cf2-6dfe-4889-ad77-a89995668259)
+![Surface_Plot_of_sdata03.png](https://github.com/user-attachments/assets/b5bd4336-3f59-4e86-b8e1-ac96907a9606)
 
 # Plot heights
 
 A line is drawn on the image and a line plot is displayed. The the x-axis represents the distance from the start of the line and the y-axis the maximum height of the signal. The result for both channels is displayed in the same plot. If the image already has a line selection when the command is run, the already existing selection is used, otherwise a default selection from the upper-right corner to the lower left corner is used.
 
-![Height_of_channels_plot.png](http://dev.mri.cnrs.fr/attachments/download/2159/Height%20of%20channels_plot.png)
+![Height_of_channels_plot.png](https://github.com/user-attachments/assets/1fc0ff9f-0283-4f29-89e4-c02df68629ad)
 
 # Measure heights
 The heights of the surfaces are reported in the results table. The columns ``Mean`` to ``Median`` report the absolute values, while the remaining columns report the values relative to the maximal height in the reference channel.
 
-![results.png](http://dev.mri.cnrs.fr/attachments/download/2157/results-table.png)
+![results.png](https://github.com/user-attachments/assets/d0153041-b1da-4ebb-aa34-705160a29c46)
 
 # Batch processing
 
