@@ -16,7 +16,6 @@ The tool detects and and counts the spots (or blobs) in an image. It has been cr
 </td>
 <td>
 <img src='https://github.com/user-attachments/assets/5dce451a-0eef-478b-b063-ffed9e698be6'>
-'>
 </td>
 </tr>
 </table>
