@@ -1,7 +1,6 @@
 The tool creates images of 2D-spots for the evaluation and benchmarking of spot detection tools. Two populations of spots with different means and variations of the size can be created in the same image.
 
-| ![example image spot](https://github.com/user-attachments/assets/20af73e3-43a8-4016-b277-efb99a1eeea3) |
-![example image ground truth](https://github.com/user-attachments/assets/6bc880b7-47bb-44a8-b68e-1ebcb90576cf) |
+![example image spot](https://github.com/user-attachments/assets/20af73e3-43a8-4016-b277-efb99a1eeea3) ![example image ground truth](https://github.com/user-attachments/assets/6bc880b7-47bb-44a8-b68e-1ebcb90576cf)
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/create_synthetic_spots_tool).
 
