@@ -1,7 +1,7 @@
 The tool creates images of 2D-spots for the evaluation and benchmarking of spot detection tools. Two populations of spots with different means and variations of the size can be created in the same image.
 
-| ![example image spot](http://dev.mri.cnrs.fr/attachments/download/2055/spots.png) |
-![example image ground truth](http://dev.mri.cnrs.fr/attachments/download/2054/spots%20ground-truth.png) |
+| ![example image spot](https://github.com/user-attachments/assets/20af73e3-43a8-4016-b277-efb99a1eeea3) |
+![example image ground truth](https://github.com/user-attachments/assets/6bc880b7-47bb-44a8-b68e-1ebcb90576cf) |
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/create_synthetic_spots_tool).
 
@@ -11,7 +11,7 @@ To install the tool save the file [create_synthetic_spots_tool.ijm](https://raw.
 
 Select the ''Create synthetic spots tool'' toolset from the >> button of the ImageJ launcher.
 
-![the create-synthetic-spots-tool toolset](http://dev.mri.cnrs.fr/attachments/download/2056/toolset.png)
+![the create-synthetic-spots-tool toolset](https://github.com/user-attachments/assets/b1aafc5e-ed5a-4d15-aaf0-753301cec772)
 
 * A left-click on the first button runs the tool with the current parameters
 * A right-click on the first button allows to modify the current parameter-set.
@@ -20,7 +20,7 @@ Select the ''Create synthetic spots tool'' toolset from the >> button of the Ima
 
 # Options
 
-![parameter dialog](http://dev.mri.cnrs.fr/attachments/download/2053/spot-creation-dialog.png)
+![parameter dialog](https://github.com/user-attachments/assets/3937f574-1626-4885-9f3f-c8f899683836)
 
 * The name of the current parameter-set is displayed. When no other parameter-set has been opened the parameter-set ''default'' is used.
 * *type*: The type of the image, 8-bit, 16-bit or 32-bit.
@@ -58,7 +58,7 @@ This is a two-channel image. Channel 1 contains an indexed mask of the spots of 
 * *Radius*: the radius of the spot
 * *Area*: the area of the spot
 
-![ground-truth-table](http://dev.mri.cnrs.fr/attachments/download/2057/ground-truth-table.png)
+![ground-truth-table](https://github.com/user-attachments/assets/a9692f3b-35cd-45d0-a431-a81dcac0ca1e)
 
 # Limitations
 
