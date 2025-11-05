@@ -10,7 +10,7 @@ To install the tool, drag the link [Cochlea_Hair_Cell_Counting.ijm](https://raw.
 
 Select the "Cochlea_Hair_Cell_Counting" toolset from the >> button of the ImageJ launcher.
 
-![cochlea_hair_cells_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2466/cochlea_hair_cells_toolset.png)
+![cochlea_hair_cells_toolset.png](https://github.com/user-attachments/assets/f83952ac-df27-484d-8654-3370943324ff)
  * the button with the ? opens this help page
  * the second button with the image runs the hair cell counting macro
  * the third button allows to draw a grid for manual counting 
@@ -26,7 +26,7 @@ Select the "Cochlea_Hair_Cell_Counting" toolset from the >> button of the ImageJ
 
 Right click on the "count hair cells" tool button (the one with the image) to open the options-dialog:
 
-![cochlea_hair_cell_options.png](https://dev.mri.cnrs.fr/attachments/download/2467/cochlea_hair_cell_options.png)
+![cochlea_hair_cell_options.png](https://github.com/user-attachments/assets/7e8c5f02-d47a-4a3d-8a90-ef1cae61c36c)
 
 * *min cell area*: objects with a smaller area are not considered to be hair cells
 * *max cell area*: objects witg a larger area are not considered to be hair cells
@@ -42,10 +42,10 @@ Right click on the "count hair cells" tool button (the one with the image) to op
 1. Open a projection of a cell image and the corresponding projection of the spots image.
 1. Make sure the cells image is selected and press the "count hair cells" button. You need to do this before making the selection (see next step).
 1. Manually trace the hair cells of the cochlea using for example the segmented-line selection tool. Set the line width of the selection tool to a size that covers the 3 rows of hair cells on all points of the cochlea. Zoom into the image while you are making the selection and use space + left mouse button to drag the image when the structure is not visible anymore.
-![projection-of-cells-image-with-cochlea-selected.png](https://dev.mri.cnrs.fr/attachments/download/1712/projection-of-cells-image-with-cochlea-selected.png)
+![projection-of-cells-image-with-cochlea-selected.png](https://github.com/user-attachments/assets/f50a39ad-6d18-4a5d-96d5-9a225948e4eb")
 1. Now make sure the spots image is selected and press the ok button on the "Action Required" dialog.
 1. You now get an overlay of the straightened cells and spots images. To remove unwanted cells from the count (red) select the drawing tools toolset and the paint brush tool from it. Make sure your foreground color is black and that the brush width is reasonable (double click on the tool button). By painting over cells in the red channel you can remove them.
-![overlay-of-thestraigthened-cells-and-spots-iamges.png](https://dev.mri.cnrs.fr/attachments/download/1713/overlay-of-thestraigthened-cells-and-spots-iamges.png)
+![overlay-of-thestraigthened-cells-and-spots-iamges.png](https://github.com/user-attachments/assets/80d736cf-ffd1-4eb0-9898-0ce068ff78f8)
 1. When finished press the ok-button on the "Action Required" dialog. 
 1. A results table with the title "Counts per segment" will be displayed. The counted cells will be added to the roi-manager. The segments will be drawn on an overlay of the image.
 
@@ -57,7 +57,7 @@ The tool uses the [pairwise stitching plugin](https://imagej.net/Image_Stitching
 
 # Results
 
-|![results-table-with-counts-per-segment.png](https://dev.mri.cnrs.fr/attachments/download/1714/results-table-with-counts-per-segment.png) | ![visualization-of-results.png](https://dev.mri.cnrs.fr/attachments/download/1715/visualization-of-results.png) |
+|![results-table-with-counts-per-segment.png](https://github.com/user-attachments/assets/a337d769-f2ca-4e2c-9bd9-170537cf0500) | ![visualization-of-results.png](https://github.com/user-attachments/assets/1a2c266e-cb8f-4f7a-8886-e97cca3e71b5) |
 
 # Publications citing the tool
 
