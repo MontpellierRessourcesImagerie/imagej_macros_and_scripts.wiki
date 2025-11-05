@@ -9,7 +9,7 @@ To install the tool save the three files [cluster_analysis_of_nuclei_tool.ijm](h
 
 Select the "Cluster Analysis of Nuclei Tool" toolset from the >> button of the ImageJ launcher.
 
-![cluster_nuclei_toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1967/cluster_nuclei_toolbar.png)
+![cluster_nuclei_toolbar.png](https://github.com/user-attachments/assets/66c089b4-cdbc-4c4d-89e3-1edd9eb05671)
 
 * the first button (the one with the image) opens this help page
 * the **c** button runs the cluster analysis on the current image
@@ -31,7 +31,7 @@ After the clustering, the nearest neighbor relations of the clustered nuclei are
 
 ## Options of the cluster analysis
 
-![dialog-cluster-nuclei.png](https://dev.mri.cnrs.fr/attachments/download/2502/nuclei_clustering_options.png)
+![dialog-cluster-nuclei.png](https://github.com/user-attachments/assets/1cb8d63a-058d-4a0e-9e25-5b6360947dc1)
 
 * **sigma of gaussian filter** - Sigma of the Gaussian filter applied before the maxima are detected.
 * **noise** - Noise parameter of the "find maxima" tool.
@@ -40,7 +40,7 @@ After the clustering, the nearest neighbor relations of the clustered nuclei are
 * **max. dist.** - The maximum radius for the DBSCAN clustering algorithm, see [DBSCANClusterer.html](https://commons.apache.org/proper/commons-math/javadocs/api-3.6/org/apache/commons/math3/ml/clustering/DBSCANClusterer.html) 
 * **min. pts.** - The number of points up to which it is not yet a cluster, i.e. clusters must minimally have min. pts. + 1 nuclei.
 
-![options_cluster_analysis_batch.png](http://dev.mri.cnrs.fr/attachments/download/1969/options_cluster_analysis_batch.png)
+![options_cluster_analysis_batch.png](https://github.com/user-attachments/assets/bffdc965-abdb-4070-a5fe-eeef63e5e72c)
 
 * **output folder** - The base of the name of the output folder. It will be created in the input folder. A timestamp will be added to the name.
 * **channel** - The name of the channel to be processed. It must be a part of the filenames of all input-images.
@@ -49,9 +49,10 @@ After the clustering, the nearest neighbor relations of the clustered nuclei are
 
 ## Results
 
-|![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](http://dev.mri.cnrs.fr/attachments/download/1971/2018-06-20-lines-echL7-03_w2DAPI-1.jpg) | ![2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg](http://dev.mri.cnrs.fr/attachments/download/1970/2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg)  |
 
-![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1973/measurements.png)
+|![2018-06-20-lines-echL7-03_w2DAPI-1.jpg)](https://github.com/user-attachments/assets/b77f0de5-13a7-4bf1-9fb1-a878b9eee147) | ![2018-06-20-contr%C3%B4le-ech8-01_w2DAPI-1.jpg](https://github.com/user-attachments/assets/7fb14cee-91e7-47a5-a44a-b06915518960)  |
+
+![measurements.png](https://github.com/user-attachments/assets/1841b061-305b-4743-8c7e-5ba5244fc808)
 
 # Publications using the tool
 
