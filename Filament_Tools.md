@@ -1,6 +1,6 @@
 Calculate the area-fraction of the image filled with (septin) filaments.
 
-![Image%2059_Out-3.png](http://dev.mri.cnrs.fr/attachments/download/2332/Image%2059_Out-3.png)
+![Image%2059_Out-3.png](https://github.com/user-attachments/assets/035f5d28-7ea2-4b80-8e6a-dd938a12f4bf)
 ![results](https://github.com/user-attachments/assets/6bd785c0-b084-45e1-b5ba-aa1e04f89215)
 
 ## Getting started
