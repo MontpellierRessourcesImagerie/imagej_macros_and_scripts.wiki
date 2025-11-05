@@ -1,7 +1,7 @@
 Find and segment zones in which the intensity changes over time. Classify the zones into zones with increasing, decreasing, constant, u-shaped and n-shapes intensity profiles. Count the number of times a zone is touched by the signal in a different channel. Calculate the correlation between the intensity in a zone over time and the intensity in the same zone in a different channel.
 
-![active_zones.gif](https://dev.mri.cnrs.fr/attachments/download/2640/active_zones.gif)
-![TotalIntDynamicZonesLabel=46.png](https://dev.mri.cnrs.fr/attachments/download/2641/TotalIntDynamicZonesLabel=46.png)
+![active_zones.gif](https://github.com/user-attachments/assets/1f29545f-0ba7-463c-be28-8fcbbfdf21e6)
+![TotalIntDynamicZonesLabel=46.png](https://github.com/user-attachments/assets/4a604e35-0a72-425a-8f4d-2845cc3328f8)
 
 # Getting Started 
 
@@ -17,7 +17,7 @@ To install the tool save the file [analyze_dynamic_zones.ijm](https://raw.github
 
 Select the "analyze_dynamic_zones" toolset from the >> button of the ImageJ launcher.
 
-![toolbar.png](https://dev.mri.cnrs.fr/attachments/download/2835/toolbar.png)
+![toolbar.png](https://github.com/user-attachments/assets/5b078568-4cd3-46af-8cb8-9c98eaed5ee9)
 
  * the first button opens this help-page
  * the ``r``-button runs the registration or alignment of the frames with the multichannel version of either stackreg or SIFT
@@ -33,11 +33,11 @@ Open a 2D-time-lapse image with 2 channels. If the frames need to be aligned, pr
 
 # Options
 
-![reg_options.png](https://dev.mri.cnrs.fr/attachments/download/2836/reg_options.png)
+![reg_options.png](https://github.com/user-attachments/assets/956f54d7-bdf6-4035-888f-ee575f397ab6)
 
 <dl> <dt>Registration method</dt><dd>Choose between stack-reg and sift. Stack-reg will use correlation to match positions while sift will extract stable landmarks for this.
 
-![options.png](https://dev.mri.cnrs.fr/attachments/download/2837/options.png) 
+![options.png](https://github.com/user-attachments/assets/72cb0337-95ea-4c9b-9464-88ba5f8e7b98) 
 
  <dl> <dt> Focal adhesions channel</dt><dd>The number of the channel containing the focal adhesions.</dd>
       <dt> Tensin channel</dt><dd>The number of the channel containing the tensin signal.</dd>
@@ -68,11 +68,11 @@ The cross-correlation by lag for a range of lags is calculated as the Pearson's 
 
 # Results
 
-![contactClassCorrelationtable.png](https://dev.mri.cnrs.fr/attachments/download/2839/contactClassCorrelationtable.png)
+![contactClassCorrelationtable.png](https://github.com/user-attachments/assets/7e3f3996-0883-457c-ac63-b69fcbe1ce0e)
 
-![touchedTable.png](https://dev.mri.cnrs.fr/attachments/download/2844/touchedTable.png)
+![touchedTable.png](https://github.com/user-attachments/assets/8550a866-470f-477e-938d-e27ca723a9f2)
 
-![cross-correlation.png](https://dev.mri.cnrs.fr/attachments/download/2842/cross-correlation.png)
+![cross-correlation.png](https://github.com/user-attachments/assets/966d308d-e70d-4e6f-94b8-4ad380a24b42)
 
 # Literature
 
