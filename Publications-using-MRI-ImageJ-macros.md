@@ -126,6 +126,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Osorio-Conles, Ó., Jiménez, A., Ibarzabal, A., Balibrea, J.M., De Hollanda, A., and Vidal, J. (2023). [Limited Bariatric Surgery-induced Weight Loss in Subjects With Type 2 Diabetes: Predictor Variables in Adipose Tissue](https://academic.oup.com/jcem/article-abstract/108/11/e1205/7186048?redirectedFrom=fulltext). The Journal of Clinical Endocrinology & Metabolism 108, e1205–e1213. 10.1210/clinem/dgad271.
 
+1. Daniel Barreira Rodrigues, 2023. [Bioengineering strategies for cancer therapy and modelling](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://repositorium.uminho.pt/bitstreams/16ad8888-d9fe-4d03-92b4-2b14b8873e13/download&ved=2ahUKEwiRpv6KjduQAxUfUKQEHSZ7FEk4FBAWegQIFRAB&usg=AOvVaw0BJvVIAZ_nRWWihvSAuXOm). University of Minho, Minho, Portugal.
+
 1. Kukulage, D.S.K., Yapa Abeywardana, M., Matarage Don, N.N.J., Hu, R.-M., Shishikura, K., Matthews, M.L., Ahn, Y.-H., 2023. [Chemoproteomic strategy identified p120-catenin glutathionylation regulates E-cadherin degradation and cell migration](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840712/#R74). Cell Chemical Biology 30, 1542-1556.e9.
 
 1. Rizzo, S., Sikorski, E., Park, S., Im, W., Vasquez‐Montes, V., Ladokhin, A.S., Thévenin, D., 2023. [Promoting the activity of a receptor tyrosine phosphatase with a novel pH ‐responsive transmembrane agonist inhibits cancer‐associated phenotypes](https://preserve.lehigh.edu/_flysystem/fedora/2024-03/31166650f607d46b10c307de4ba2634b.pdf). Protein Science 32, e4742. 10.1002/pro.4742
