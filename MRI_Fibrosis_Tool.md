@@ -10,7 +10,7 @@ To install the tool, drag the link [MRI_Fibrosis_Tool.ijm](https://raw.githubuse
 
 Select the "MRI_Fibrosis_Tool" toolset from the >> button of the ImageJ launcher.
 
-![fibrosis-toolset.png](http://dev.mri.cnrs.fr/attachments/download/1520/fibrosis-toolset.png)
+![fibrosis-toolset.png](https://github.com/user-attachments/assets/48b9baa3-d7d6-4216-b42f-716527a1b01b)
 
 * the first button (the one with the image) opens this help page.
 * the *m*-button runs the analysis on the active window. Note that you should crop the image and that there should be a selection (roi) on the cropped image.
@@ -20,7 +20,7 @@ Select the "MRI_Fibrosis_Tool" toolset from the >> button of the ImageJ launcher
 
 Right-click on the *m*-button to open the general options dialog:
 
-![general-options.png](http://dev.mri.cnrs.fr/attachments/download/1521/general-options.png)
+![general-options.png](https://github.com/user-attachments/assets/a69bdf39-762b-423e-acab-0270e85109bb)
 
 * r1, g1, b1 - the RGB-components (between 0 and 1) of the colour we want to segment.
 * r2, g2, b2 - the RGB-components (between 0 and 1) of the first background colour.  
@@ -29,7 +29,7 @@ Right-click on the *m*-button to open the general options dialog:
 
 Right-click on the *b*-button to open the batch-options dialog:
 
-![Batch-options.png](http://dev.mri.cnrs.fr/attachments/download/1522/Batch-options.png)
+![Batch-options.png](https://github.com/user-attachments/assets/bae699ea-a131-4c38-a1f1-c85038639807)
 
 * control folder - the name of the sub-folder into which the control images will be saved
 * results table - the name of the results table and the results spreadsheet file (csv text saved as .xls)
@@ -44,8 +44,8 @@ Note that you can use the colour deconvolution plugin if you need to find differ
 
 ## Results
 
- ![input01.png](http://dev.mri.cnrs.fr/attachments/download/1523/input01.png)  ![result01.png](http://dev.mri.cnrs.fr/attachments/download/1524/result01.png)  ![input02.png](http://dev.mri.cnrs.fr/attachments/download/1525/input02.png)  ![result02.png](http://dev.mri.cnrs.fr/attachments/download/1526/result02.png) 
-       ![result-measurements.png](http://dev.mri.cnrs.fr/attachments/download/1528/result-measurements.png) |                        
+ ![input01.png](https://github.com/user-attachments/assets/81f209f7-4359-41f9-bd62-fd2c7b6dd26c)  ![result01.png](https://github.com/user-attachments/assets/1a6d8d7e-4008-40d1-a20b-b7c7ae8dd582")  ![input02.png](https://github.com/user-attachments/assets/708a72e5-db4a-440a-a35b-687337d918a2)  ![result02.png](https://github.com/user-attachments/assets/dc111adb-f2fd-4711-9f7a-600298279870) 
+       ![result-measurements.png](https://github.com/user-attachments/assets/4628e17e-b800-4197-92e8-f14acc44df2d) |                        
 
 ## Publications using the tool
 
