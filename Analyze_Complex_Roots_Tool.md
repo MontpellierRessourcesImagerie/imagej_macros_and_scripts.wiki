@@ -11,7 +11,7 @@ The following features are currently implemented:
 
 <table style="border:1px solid black;margin-left:auto;margin-right:auto;">
 <tr><td style="text-align:center">
-<img src="http://dev.mri.cnrs.fr/attachments/download/2080/Plot%20of%20area_per-distance.jpg"> 
+<img src="https://github.com/user-attachments/assets/221ff35d-059a-4b5c-8d01-d7fd8c03bb3c"> 
 </td></tr>
 <tr><td style="text-align:center">
 <em>Plot of the area [cm^2] per distance [cm] for different roots of the same condition.</em>
