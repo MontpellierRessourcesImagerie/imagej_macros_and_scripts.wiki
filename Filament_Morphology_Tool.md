@@ -15,7 +15,7 @@ You need to have [MorpholibJ](https://imagej.net/MorphoLibJ.html#Installation) [
 
 Select the "filament_morphology_tool" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2378/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/8b6b05e6-2cb9-4c15-810e-4fcab72a7b40)
 
 - the first button (the one with the image) opens this help page
 - the a-button runs the analysis on the active image
@@ -23,7 +23,7 @@ Select the "filament_morphology_tool" toolset from the >> button of the ImageJ l
 
 ## Options
 
-![filament_morpho_options.png](http://dev.mri.cnrs.fr/attachments/download/2380/filament_morpho_options.png)
+![filament_morpho_options.png](https://github.com/user-attachments/assets/8bd8d9d4-2aee-445e-b33c-775e59789bae)
 
 - ``filament channel``: the channel containing the filaments
 - ``filament auto-thresholding method``: the auto-thresholding method used to segment the filaments
