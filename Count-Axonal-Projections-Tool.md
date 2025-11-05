@@ -3,15 +3,15 @@ Count the number of axonal projections that cross a given line. The tool detects
 <table>
 <tr>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2219/projections.png'>
+<img src='https://github.com/user-attachments/assets/136d151d-dfdb-44ce-8b03-dad83e8463d0'>
 </td>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2218/synthetic02.png'>
+<img src='https://github.com/user-attachments/assets/14af98c5-7736-424e-ac29-02247340135f'>
 </td>
 </tr>
 <tr>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2221/results_table.png'>
+<img src='https://github.com/user-attachments/assets/14b0df29-44f7-495e-a611-94609a69d5fa'>
 </td>
 </tr>
 </table>
@@ -22,7 +22,7 @@ To install the tool save the file [count_axonal_projections.ijm](https://raw.git
 
 Select the "Count_Axonal_Projections_Tool" toolset from the >> button of the ImageJ launcher.
 
-![toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2216/prj-toolbar.png)
+![toolbar.png](https://github.com/user-attachments/assets/4b284377-e01d-4432-aa9c-bbd29966ff12)
 
  * the first button opens this help page
  * the *c*-button runs the tool on the active image, which must have a line-selection
@@ -33,7 +33,7 @@ Draw a line-selection (for example a segmented line) on the image and press the 
 
 # Options
 
-![prj-options.png](http://dev.mri.cnrs.fr/attachments/download/2217/prj-options.png)
+![prj-options.png](https://github.com/user-attachments/assets/e78a365a-fbee-4e41-a0f3-e7c716c8c843)
 
 <dl>
 <dt>auto detect threshold</dt>
