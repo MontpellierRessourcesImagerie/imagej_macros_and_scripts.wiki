@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
+
 1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
 
 1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
