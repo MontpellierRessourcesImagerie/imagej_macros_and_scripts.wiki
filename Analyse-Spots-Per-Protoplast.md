@@ -15,7 +15,7 @@ In order to be able to detect the spots, you need to download the [gdsc plugins]
 
 Select the `Analyse_Spots_Per_Protoplast` toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1717/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/a9732def-7553-4c7e-95e3-0f914aa69d63)
 
  * the first button (the one with the image) opens this help page
  * the *a*-button analyses the current image
@@ -24,7 +24,7 @@ Select the `Analyse_Spots_Per_Protoplast` toolset from the >> button of the Imag
 
 Open the options-dialog by right-clicking on the a-button.
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/1718/options.png)
+![options.png](https://github.com/user-attachments/assets/1fc568a3-8224-43d2-9b8e-5669a323c8ed)
 
  * *Protoplasts thresholding method*: the thresholding method used to segment the protoplasts (MinError or Huang should be good choices)
  * *Protoplasts min. size*: the minimum size for the segementation of the protoplasts, note that when remove-scale is selected the size is in pixel.
@@ -38,7 +38,7 @@ Open an image which contains the two or three channels needed and press the *a*-
 
 ## Results
 
-|![result-iamge.png](http://dev.mri.cnrs.fr/attachments/download/1721/result-iamge.png)|![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1722/measurements.png)|
+|![result-iamge.png](https://github.com/user-attachments/assets/9fff4c9f-cb88-4ce6-aba5-843db25d26e3)|![measurements.png](https://github.com/user-attachments/assets/3168dec0-3410-4e40-ad0b-10268deab25d)|
 
 ## Publications using this tool
 
