@@ -1,7 +1,7 @@
 Analyze calcium signals in dendritic spines. The images consist of time-series of calcium signals. Each image contains a selection that marks the point of stimulation. The tool finds the region to analyze close to the point of stimulation. It measures the intensity of the calcium signal in the whole region of interest and in the segmented spots.
 
-![time-series.gif](http://dev.mri.cnrs.fr/attachments/download/2063/time-series.gif)
-![plot.png](http://dev.mri.cnrs.fr/attachments/download/2064/plot.png)
+![time-series.gif](https://github.com/user-attachments/assets/61db2f0c-4f1c-42c0-a0b0-7969029ad79c)
+![plot.png](https://github.com/user-attachments/assets/fb63a98b-9caa-408d-a27e-fd2a716ee6f5)
 
 The source code in git-hub can be found [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_calcium_signals_in_dendritic_spine).
 
@@ -11,7 +11,7 @@ To install the tool save the file [analyze_calcium_signals_in_dendritic_spines.i
 
 Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2060/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/66b3cead-fa92-4fe7-be48-b055075906f8)
 
 * The first button (the one with the image) opens this help page
 * The **f**-button finds the region to analyze near the stimulation point on the current image. The first roi in the roi-manager must be the one marking the stimulation point.
@@ -21,12 +21,12 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 
 # Options
 
-![options-find-region.png](http://dev.mri.cnrs.fr/attachments/download/2062/options-find-region.png)
+![options-find-region.png](https://github.com/user-attachments/assets/776050c8-297f-49f8-a1fc-cb3cdac0b096)
 
 * **width of region** - The width of the region in which the signal will be measured.
 * **height of region** - The height of the region in which the signal will be measured.
 
-![options-analyze-calcium.png](http://dev.mri.cnrs.fr/attachments/download/2061/options-analyze-calcium.png)
+![options-analyze-calcium.png](https://github.com/user-attachments/assets/280d3c1c-383b-499c-baab-2da45d99a7e0)
 
 * **first timepoint** - The timepoint (frame) of the stimulation. All measurements are divided by the mean intensity of the signal in the frame before the first timepoint.
 
@@ -50,6 +50,6 @@ Select the "analyze_calcium_signals_in_dendritic_spines" toolset from the >> but
 
 A results table with the measurements is written into the input folder. The first column contains the time starting at 0. The other columns contain the mean intensity in the region and in the spots for each image.
 
-![measurements.png](http://dev.mri.cnrs.fr/attachments/download/2065/measurements.png)
+![measurements.png](https://github.com/user-attachments/assets/1297addc-6cb3-4be8-999d-0b5ce7a264cd)
 
 An image indicating the measured zones is written into the subfolder ``control-images`` of the input folder. When running the ``batch find regions`` tool, the result images containing the detected ROIs are written into the subfolder ``regions`` of the input folder.
