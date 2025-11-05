@@ -1,8 +1,8 @@
 The tool detects, counts and measures the foci per nucleus. It reports the number of small, medium sized and big fosci per nucleus. It also measures the area and mean intensity of the nuclei.
 
-![foci_input_image.png](http://dev.mri.cnrs.fr/attachments/download/2118/foci_input_image.png)
-![foci_measurements.png](http://dev.mri.cnrs.fr/attachments/download/2116/foci_measurements.png)
-![foci_resuls_table.png](http://dev.mri.cnrs.fr/attachments/download/2117/foci_resuls_table.png)
+![foci_input_image.png](https://github.com/user-attachments/assets/de85ed8b-6c4f-4424-816b-76c5dc7a9d8f)
+![foci_measurements.png](https://github.com/user-attachments/assets/ea4e1a20-35f5-4d30-a64d-6aa840409415)
+![foci_resuls_table.png](https://github.com/user-attachments/assets/4070ca8b-4f17-4aa9-8d7d-f31ea04b69b0)
 
 You can find the source code in git-hub here: [foci_per_nucleus](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/foci_per_nucleus)
 
@@ -12,7 +12,7 @@ To install the tool save the file [foci_per_nucleus_tool.ijm](https://raw.github
 
 Select the ``foci_per_nucleus_tool`` toolset from the >> button of the ImageJ launcher.
 
-![foci_toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2115/foci_toolbar.png)
+![foci_toolbar.png](https://github.com/user-attachments/assets/0c5793c1-ab19-4b40-a613-2ad252071671)
 
 * The first button on the toolset opens this help page.
 * The ``m``-button runs the foci-analysis on the current image.
@@ -26,7 +26,7 @@ You can find example input images here:
 
 Open the options-dialog by right-clicking on the ``m``-button.
 
-![foci_options.png](http://dev.mri.cnrs.fr/attachments/download/2120/foci_options.png)
+![foci_options.png](https://github.com/user-attachments/assets/4baef03a-2589-4eca-9939-c0f59774229c)
 
 <dl>
 
@@ -56,7 +56,7 @@ Open the options-dialog by right-clicking on the ``m``-button.
 
 Open the options-dialog by right-clicking on the ``b``-button.
 
-![foci_batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2114/foci_batch_options.png)
+![foci_batch_options.png](https://github.com/user-attachments/assets/28902da3-bbc9-4d9d-9dd0-31ac0de2d5f2)
 
 <dl>
 <dt>file extension</dt>
