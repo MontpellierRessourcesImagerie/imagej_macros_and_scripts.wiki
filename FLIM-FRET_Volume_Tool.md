@@ -1,8 +1,8 @@
 The tool measures in FLIM-FRET images, for each cell, the total volume of the cell and the volume occupied by values in a given range. It displays the positions of the values in the range in a result image.
 
-<img src='http://dev.mri.cnrs.fr/attachments/download/2200/Movie.gif' width='290' height='290'/>
+<img src='https://github.com/user-attachments/assets/47796aab-d049-4606-a9d1-285282cb26bf' width='290' height='290'/>
 
-![ff-measurements.png](http://dev.mri.cnrs.fr/attachments/download/2197/ff-measurements.png)
+![ff-measurements.png](https://github.com/user-attachments/assets/f636d063-0b61-4d1d-8094-e252382723f4)
 
 The tool uses the [3D Objects Counter plugin](https://imagej.net/3D_Objects_Counter) [1].
 
@@ -12,7 +12,7 @@ To install the tool save the file FLIM-FRET_Volume_Tool.ijm into the folder macr
 
 Select the "FLIM-FRET_Volume_Tool" toolset from the >> button of the ImageJ launcher.
 
-![flim-fret-toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2199/flim-fret-toolbar.png)
+![flim-fret-toolbar.png](https://github.com/user-attachments/assets/4af3a2a7-51a6-414c-be4b-a559a304d431)
 
 * the first button opens the help page
 * the ``m``-button measures the volumes in the current image
@@ -26,7 +26,7 @@ The tool determines a background value by looking for maxima around minima in th
 
 Right-click on the ``m``-button to open the options-diaog.
 
-![flim-fret-options.png](http://dev.mri.cnrs.fr/attachments/download/2198/flim-fret-options.png)
+![flim-fret-options.png](https://github.com/user-attachments/assets/9636ae5c-b2f3-4bea-a68e-2694b723532e)
 
  * ``lower threshold`` - the lower threshold of the range of values that will be measured
  * ``upper threshold`` - the upper threshold of the range of values that will be measured
