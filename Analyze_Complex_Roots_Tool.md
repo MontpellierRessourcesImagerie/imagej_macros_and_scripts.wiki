@@ -7,7 +7,7 @@ The following features are currently implemented:
 * The number of crossings of roots with the circles or lines.
 * The maximum distance to the left and the right from the vertical axis at crossing points with the circles or lines.
 
-![root.jpg](http://dev.mri.cnrs.fr/attachments/download/2079/root.jpg) ![mask.jpg](http://dev.mri.cnrs.fr/attachments/download/2078/mask.jpg) 
+![root.jpg](https://github.com/user-attachments/assets/2a570399-ba5c-4db9-8bd1-66f817f0abfe) ![mask.jpg](https://github.com/user-attachments/assets/34f06d32-5aea-4236-adb4-44f58e11bb01) 
 
 <table style="border:1px solid black;margin-left:auto;margin-right:auto;">
 <tr><td style="text-align:center">
@@ -26,7 +26,7 @@ To install the tool, save the file [analyze_complex_roots_tools.ijm](https://raw
 
 Select the "analyze_complex_roots_tools" toolset from the >> button of the ImageJ launcher.
 
-![complex_roots_tool.png](http://dev.mri.cnrs.fr/attachments/download/2081/complex_roots_tool.png)
+![complex_roots_tool.png](https://github.com/user-attachments/assets/971a24ac-36f3-493f-94f9-ff02545eafc4)
 
 * The first button (the one with the image) opens this help page
 * The m-button creates the binary mask and the distance transform of the image. 
@@ -47,7 +47,7 @@ The root must not touch the borders to the right, left or at the bottom of the i
 
 ## Create Mask Options
 
-![create-mask-options.png](http://dev.mri.cnrs.fr/attachments/download/2085/create-mask-options.png)
+![create-mask-options.png](https://github.com/user-attachments/assets/72993cd0-eb08-4e1b-b9af-3f2d75ca7de1)
 
 > **height of the image in cm**
 
@@ -75,7 +75,7 @@ Select the tool and click at the base-point in the image to create the circles. 
 
 ## Make Circles Options
 
-![make_circles_option.png](http://dev.mri.cnrs.fr/attachments/download/2084/make_circles_option.png)
+![make_circles_option.png](https://github.com/user-attachments/assets/e32a7d48-f817-4f2b-ace5-4dc4658ab782)
 
 > **initial radius**
 
@@ -89,15 +89,14 @@ Select the tool and click at the base-point in the image to create the circles. 
 
 >> factor by which the difference of radius between two circles grows
 
-![growing_delta.png](http://dev.mri.cnrs.fr/attachments/download/2087/growing_delta.png)
-
+![growing_delta.png](https://github.com/user-attachments/assets/5ab7ea15-bc1a-447d-b083-63e8d487fc25)
 
 # Make Lines
 Select the tool and click at the depth of the base-line in the image. As for the circles, the distance between the lines can either be constant or growing with growing depth. Once you created the lines on one image you can transfer them to another image by selecting the new image and pressing F4. The parameters of the lines will be stored in the image information and will be used when you run the tool in batch-mode.
 
 ## Make Lines Options
 
-![make_lines_option.png](http://dev.mri.cnrs.fr/attachments/download/2083/make_lines_option.png)
+![make_lines_option.png](https://github.com/user-attachments/assets/881c8768-7fb0-4a08-b1f3-e0148e416af7)
 
 > **initial y**
 
