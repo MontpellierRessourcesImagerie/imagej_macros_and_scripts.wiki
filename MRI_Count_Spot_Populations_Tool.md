@@ -3,19 +3,20 @@ The tool detects and and counts the spots (or blobs) in an image. It has been cr
 <table>
 <tr>
 <td>
-<img src ='http://dev.mri.cnrs.fr/attachments/download/2211/input_image.png'> 
+<img src ='https://github.com/user-attachments/assets/bc597a99-4bbe-472c-b21b-e980f8ff1c56'> 
 </td>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2207/detected_spots.png'>
+<img src='https://github.com/user-attachments/assets/b855aea4-91ff-4505-9469-664beddad1c6'>
 </td>
 </tr>
 <tr>
 <tr>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2204/%20Area_Distributions.png'> 
+<img src='https://github.com/user-attachments/assets/79224978-c8fd-424c-a158-84bb55c96c9f'> 
 </td>
 <td>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2209/results_table.png'>
+<img src='https://github.com/user-attachments/assets/5dce451a-0eef-478b-b063-ffed9e698be6'>
+'>
 </td>
 </tr>
 </table>
@@ -26,7 +27,7 @@ To install the tool save the files [Count_Spot_Populations_Tool.ijm](https://raw
 
 Select the "3D_nuclei_clustering" toolset from the >> button of the ImageJ launcher.
 
-![toolbar.png](http://dev.mri.cnrs.fr/attachments/download/2215/toolbar.png)
+![toolbar.png](https://github.com/user-attachments/assets/1289106f-09a5-40dc-ae96-d3cc86331174)
 
  * the first button opens this help page
  * the *c*-button starts counting and clustering of the spots on the active image
@@ -51,7 +52,7 @@ The clustering can also be run on a results table, using the *r*-button. The res
 
 Right-click on the *c*-button to open the options dialog.
 
-![count_options.png](http://dev.mri.cnrs.fr/attachments/download/2205/count_options.png)
+![count_options.png](https://github.com/user-attachments/assets/8463be5a-7b2a-43a5-8345-58a6ec894a7d)
 
  <dl>
 <dt>Petri-dish margin</dt>
@@ -66,7 +67,7 @@ Right-click on the *c*-button to open the options dialog.
 
 ## DoG Filter
 
-![DoG_options.png](http://dev.mri.cnrs.fr/attachments/download/2206/DoG_options.png)
+![DoG_options.png](https://github.com/user-attachments/assets/b3995ccb-3ed3-44ee-b56c-3542f721d265)
 
  <dl>
 <dt>contrast</dt>
@@ -79,7 +80,7 @@ Right-click on the *c*-button to open the options dialog.
 
 ## Plot options
 
-![plot_options.png](http://dev.mri.cnrs.fr/attachments/download/2208/plot_options.png)
+![plot_options.png](https://github.com/user-attachments/assets/5eb18727-1e69-4798-ad5a-2a719ec45f5e)
 
 <dl>
 <dt>color cluster one</dt>
