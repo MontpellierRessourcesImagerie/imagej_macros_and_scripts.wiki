@@ -8,7 +8,7 @@ To install the tool, drag the two links [Analyze_Cardiomyocytes.ijm](https://raw
 
 Select the "Analyze_Cardiomyocytes" toolset from the >> button of the ImageJ launcher.
 
-![cardiomyocytes-toolset.png](http://dev.mri.cnrs.fr/attachments/download/1758/cardiomyocytes-toolset.png)
+![cardiomyocytes-toolset.png](https://github.com/user-attachments/assets/c88bfc8c-f357-4fbc-81bc-261727867459)
 
 * the first button (the one with the image) opens this help page
 * the *r*-button runs the analysis on the active image
@@ -18,7 +18,7 @@ Select the "Analyze_Cardiomyocytes" toolset from the >> button of the ImageJ lau
 
 Open the options-dialog by right-clicking on the *r*-button.
 
-![Cardiomyocytes-Options.png](http://dev.mri.cnrs.fr/attachments/download/1759/Cardiomyocytes-Options.png)
+![Cardiomyocytes-Options.png](https://github.com/user-attachments/assets/49b7bebb-cdcb-4bf8-ac95-0f1638356fac)
 
  * *file extension*: when in batch-mode the analysis will only be run on files with the given extension.
  * *number of width measurements*: this defines at how many places the width of the cardiomyocyte is measured
@@ -31,8 +31,8 @@ The tool uses the [Directionality](https://imagej.net/Directionality) command of
 
 For each input image a control image showing the segmented cell and the places at which the width measurements have been calculated is created.
 
-![result-image.png](http://dev.mri.cnrs.fr/attachments/download/1760/result-image.png)
+![result-image.png](https://github.com/user-attachments/assets/0a983b7b-11f2-46e5-aa69-9dd009229e19)
 
-![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1761/measurements.png)
+![measurements.png](https://github.com/user-attachments/assets/bb352a6a-bde5-41e9-8c7c-dc45881613e8)
 
 The results include the dispersion as a measure of how unstructured the sarcomeres are, the lengths of the sarcomeres (R1 and R2) and the width of the cell at multiple places.
