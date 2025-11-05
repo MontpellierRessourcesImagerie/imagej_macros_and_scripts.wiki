@@ -89,6 +89,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Daniel Barreira Rodrigues, 2023. [Bioengineering strategies for cancer therapy and modelling](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://repositorium.uminho.pt/bitstreams/16ad8888-d9fe-4d03-92b4-2b14b8873e13/download&ved=2ahUKEwiRpv6KjduQAxUfUKQEHSZ7FEk4FBAWegQIFRAB&usg=AOvVaw0BJvVIAZ_nRWWihvSAuXOm). University of Minho, Minho, Portugal.
 
+1. Rikki Ann Mary Brown, 2023. [Investigating the roles of microRNA-7-5p in head and neck squamous cell carcinoma and response to chemotherapy](https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/380712802/THESIS_-_DOCTOR_OF_PHILOSOPHY_-_BROWN_Rikki_Ann_Mary_-_2023_.pdf) (PhD). University of Western Australia, Perth, Australia.
+
 1. Anstee, J.E., Feehan, K.T., Opzoomer, J.W., Dean, I., Muller, H.P., Bahri, M., Cheung, T.S., Liakath-Ali, K., Liu, Z., Choy, D., et al. (2023). [LYVE-1+ macrophages form a collaborative CCR5-dependent perivascular niche that influences chemotherapy responses in murine breast cancer](https://www.sciencedirect.com/science/article/pii/S1534580723003040). Developmental Cell, S1534580723003040. 10.1016/j.devcel.2023.06.006.
 
 1. Mondaza-Hernandez, J.L., Moura, D.S., Lopez-Alvarez, M., Sanchez-Bustos, P., Blanco-Alcaina, E., Castilla-Ramirez, C., Collini, P., Merino-Garcia, J., Zamora, J., Carrillo-Garcia, J., et al. (2022). [ISG15 as a prognostic biomarker in solitary fibrous tumour](https://www.ejcancer.com/article/S0959-8049(22)01087-5/fulltext). Cell. Mol. Life Sci. 79, 434. 10.1007/s00018-022-04454-4.
