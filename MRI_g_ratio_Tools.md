@@ -5,7 +5,7 @@ You can find example input images [here](http://dev.mri.cnrs.fr/attachments/down
 
 You need to have MorphoLibJ installed, see [here](https://imagej.net/MorphoLibJ#Installation). To install the tools, drag the link [MRI_g-ratio_tools](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/mri_g-ratio_tools/MRI_g-ratio_tools.ijm) to the ImageJ launcher window, save it under macros/toolsets in the ImageJ installation and restart ImageJ. To accelerate the calculation install the plugin Grow_Regions by saving the file [grow_regions.jar](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/releases/download/v1.0/grow_regions.jar) into the plugins folder of FIJI. The source code of the plugin is available here: [Grow_Regions.java](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/plugins/grow_regions/Grow_Regions.java).
 
-![gRatio-toolbar.png](http://dev.mri.cnrs.fr/attachments/download/1824/gRatio-toolbar.png)
+![gRatio-toolbar.png](https://github.com/user-attachments/assets/149b727d-f8f4-4663-a48a-0ced34d9d485)
  
  * the first button (the one with the image) opens this help page
  * The *p* button runs a preprocessing step that creates a hyperstack of the original image and a thresholded version of it.
@@ -19,7 +19,7 @@ You need to have MorphoLibJ installed, see [here](https://imagej.net/MorphoLibJ#
 
 Open the options-dialog by right-clicking on the button with the image.
 
-![gRatio-Options.png](http://dev.mri.cnrs.fr/attachments/download/1825/gRatio-Options.png)
+![gRatio-Options.png](https://github.com/user-attachments/assets/13988922-0311-47ba-8270-7fdb6effe921)
 
  * *radius of median filter* - Before the image is thresholded to create a mask a median filter with the given radius is applied
  * *min. size of axons* - When detecting the axons, objects smaller than the min. size will not be taken into account
@@ -31,7 +31,7 @@ Open the options-dialog by right-clicking on the button with the image.
 
 By right-clicking on the *r*-button you can open the options dialog for the rename rois tool.
 
-![gRatio-Options2.png](http://dev.mri.cnrs.fr/attachments/download/1826/gRatio-Options2.png)
+![gRatio-Options2.png](https://github.com/user-attachments/assets/e30e97f5-5847-47b8-a019-5a2e094ea29c)
 
   * *object name* - The name of the objects selected, i.e. the base name of the rois.
 
@@ -51,7 +51,7 @@ Press the *m*-button to measure the pg and the ag-factor.
 
 Results before manual corrections:
 
-![result01.png](http://dev.mri.cnrs.fr/attachments/download/1817/result01.png) ![measurements.png](http://dev.mri.cnrs.fr/attachments/download/1818/measurements.png) ![area.png](http://dev.mri.cnrs.fr/attachments/download/1828/area.png)                          |
+![result01.png](https://github.com/user-attachments/assets/0f69e0a5-68d3-47bd-a98e-1cd6ee23aeca) ![measurements.png](https://github.com/user-attachments/assets/3d4d489e-c7b3-4a8f-bf6b-c6e2559a07aa) ![area.png](https://github.com/user-attachments/assets/ef6894a7-d699-491f-a8c7-dfb883854168)                      
 
 # Method
 
