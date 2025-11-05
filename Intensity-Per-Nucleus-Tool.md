@@ -1,7 +1,7 @@
 The tool segments the nuclei in the dapi or hoechst channel of the  image and measures the mean intensity per nuclei in the other channels of the image. The macro can be applied recursively to all images in a folder and its subfolders.
 
-![the control image of the mri intensity per nucleus tool](http://dev.mri.cnrs.fr/attachments/download/2111/intensity_per_nucleus.png) 
-![the measurements of the mri intensity per nucleus tool](http://dev.mri.cnrs.fr/attachments/download/2110/results_table.png)
+![the control image of the mri intensity per nucleus tool](https://github.com/user-attachments/assets/cf847f62-f52e-48ab-9e02-8af1a96b2c04) 
+![the measurements of the mri intensity per nucleus tool](https://github.com/user-attachments/assets/cbb24dd2-2fc9-437a-8cef-b4505e3f1c4d)
 
 You can find the source-code in github here: [intensity_per_nucleus_tool](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/intensity_per_nucleus_tool)
 
@@ -11,7 +11,7 @@ To install the tool save the file [intensity_per_nucleus_tool.ijm](https://raw.g
 
 Select the "intensity_per_nucleus_tool" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2109/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/8a875eec-950e-49bf-b341-9cabf4c68419)
 
  * The first button on the toolset opens this help page.
  * The m-button runs the analysis on the current image.
@@ -48,7 +48,7 @@ The method to detect the nuclei works in the following way:
 
 # Image analysis options
 
-![measure_intensity_options.png](http://dev.mri.cnrs.fr/attachments/download/2113/measure_intensity_options.png)
+![measure_intensity_options.png](https://github.com/user-attachments/assets/4ed613a2-1d20-46df-886a-281a6bd89f7f)
 
 * **nuclei channels** \
 : A comma separated list of channel-names. These are the possible names of the channel containing the nuclei.
@@ -64,7 +64,7 @@ The method to detect the nuclei works in the following way:
 
 # Batch processing options 
 
-![batch_processing_options.png](http://dev.mri.cnrs.fr/attachments/download/2112/batch_processing_options.png)
+![batch_processing_options.png](https://github.com/user-attachments/assets/8d335d02-02e7-496c-abac-4516e1c0ca49")
 
 * **file ext.** \
 : The file extension of the input-image-files.
