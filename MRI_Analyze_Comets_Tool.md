@@ -1,7 +1,8 @@
 The tool measures the areal number density of comets in cells.
 
-![comets](http://dev.mri.cnrs.fr/attachments/download/2255/comets.png)
-![comets_table](http://dev.mri.cnrs.fr/attachments/download/2253/results.png)
+![comets](https://github.com/user-attachments/assets/cfa0995f-602a-462f-a57e-8455e34c12a6)
+
+![comets_table](https://github.com/user-attachments/assets/2a9acbdb-eaa1-48ac-ad7b-f8e3690c0939)
 
 You can find the tool's source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/analyze_comets_tool).
 
@@ -11,7 +12,7 @@ To install the tool save the file [analyze_comets_tool.ijm](https://raw.githubus
 
 Select the analyze_comets_tool toolset from the >> button of the ImageJ launcher. You need to have [FeatureJ](https://imagescience.org/meijering/software/featurej/) installed.
 
-![comets_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2233/comets_toolset.png)
+![comets_toolset.png](https://github.com/user-attachments/assets/32af0914-f18d-4b2b-b09a-81660dd2e85e)
 
    * The first button on the toolset opens this help page.
    * The a-button runs the analysis on the current image.
@@ -25,7 +26,7 @@ The comets are segmented and the binary mask is skeletonized. The end-points of 
 
 Right-click on the *a*-button to open the options-dialog.
 
-![comets_options.png](http://dev.mri.cnrs.fr/attachments/download/2254/options.png)
+![comets_options.png](https://github.com/user-attachments/assets/462146a7-7ca9-4d54-91ef-ad8cef492e08)
 
 ## Stack layout
 
@@ -77,7 +78,7 @@ Right-click on the *a*-button to open the options-dialog.
 
 # Options (batch analysis)
 
-![batch_options.png](http://dev.mri.cnrs.fr/attachments/download/2252/batch_options.png)
+![batch_options.png](https://github.com/user-attachments/assets/56d179d9-850d-45b4-b721-87369e3c5137)
 
 <dl>
 <dt>file ext.</dt>
