@@ -1,10 +1,10 @@
 The tool detects and counts the neurons and the neurons with satellite cells. The first channel is supposed to contain a staining of the neurons and the second channel a staining of all nuclei (neurons and satellite cells).
 
-<img src='http://dev.mri.cnrs.fr/attachments/download/2305/TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-2.png' height=300/>
-<img src='http://dev.mri.cnrs.fr/attachments/download/2299/sel_TNE%20P60%20%20Medial%20A%20Cortex%20Frontal%2050x0.67%2020x%20NeuN%20Dapi-1_2020-11-17T17-29-30.474.png' height=396/>
+<img src='https://github.com/user-attachments/assets/fae831a0-b661-48f4-b0f8-79761cef9c0c' height=300/>
+<img src='https://github.com/user-attachments/assets/3b6e9f01-b6c6-4228-ad86-d469e4d5d6c6' height=396/>
 
-![results.png](http://dev.mri.cnrs.fr/attachments/download/2303/results.png)
-![measurements.png](http://dev.mri.cnrs.fr/attachments/download/2302/measurements.png)
+![results.png](https://github.com/user-attachments/assets/4d8a7408-0501-4772-8c5a-7a01bec5c5f0)
+![measurements.png](https://github.com/user-attachments/assets/cbd30ae2-9253-4671-a3c8-7520db0e1322)
 
 You can find the tool's source code [here](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/count_satellites_tool).
 
@@ -16,7 +16,7 @@ To install the tool save the file [count_satellites_tool.ijm](https://raw.github
 
 Select the "count_satellites_tool" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/2301/toolset.png)
+![toolset.png](https://github.com/user-attachments/assets/54bdb85d-23ce-4641-9f2e-a03f9a96cb87)
 
 * the first button (the one with the image) opens this help page
 * the ``c``-button counts the satellites on the current image
@@ -29,7 +29,7 @@ Both channels are pre-processed. A blurred version of the image is subtracted fr
 
 Right-click the *c*-button to open the options-dialog.
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/2300/options.png)
+![options.png](https://github.com/user-attachments/assets/3ac6473d-2ae6-41bb-97da-b68c6b38c6cd)
 
 <dl>
  <dt>nuclei thresholding method</dt><dd>The auto-thresholding method used to segment the nuclei in the DAPI-channel.</dd>
@@ -47,7 +47,7 @@ Rois indicate the detected neurons and possible satellite cells (nuclei not belo
 
 Two tables are created. One displays the number of neurons and satellite cells per image. The other lists the detected pairs of neurons and satellite cells and reports the ids (corresponding to the roi labels) of the cells, their coordinates, the distance between neuron and satellite cell and the volume of the satellite cell.
 
-![table2.png](http://dev.mri.cnrs.fr/attachments/download/2298/table2.png)
+![table2.png](https://github.com/user-attachments/assets/fa00f000-d5d5-4e16-908a-d6fef1c5e3df)
 
 # Usage Tips:
 
