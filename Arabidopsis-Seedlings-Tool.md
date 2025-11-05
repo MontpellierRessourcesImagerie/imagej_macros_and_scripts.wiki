@@ -12,7 +12,7 @@ Install the "Macro_IO_Settings plugin". Download the file [iosettings.zip](http:
  
 Select the "Arabidopsis Seedlings Tool" toolset from the >> button of the ImageJ launcher.
 
-![Arabidopsis_Seedlings_Toolset.png](http://dev.mri.cnrs.fr/attachments/download/441/Arabidopsis_Seedlings_Toolset.png)
+![Arabidopsis_Seedlings_Toolset.png](https://github.com/user-attachments/assets/414843b3-fee8-472e-890e-541c14355377)
 
 * the first button (the one with the image) opens this help page
 * the *r* button allows to select a number of images and runs the macro on each of them 
@@ -21,7 +21,7 @@ Select the "Arabidopsis Seedlings Tool" toolset from the >> button of the ImageJ
 
 The options allow to adapt the macro to the distribution and position of the wells and to modify the threshold values used to detect the green pixels. You can open the options-dialog by right-clicking on the *r*-button.
 
-![Arabidopsis_Seedlings_Tool_Option.png](http://dev.mri.cnrs.fr/attachments/download/445/Arabidopsis_Seedlings_Tool_Option.png)
+![Arabidopsis_Seedlings_Tool_Option.png](https://github.com/user-attachments/assets/5e941446-d6de-4f5c-b807-78ff99b50608)
 
 * *rows*: the number of rows in which the wells are disposed in the images
 * *columns*: the number of columns in which the wells are disposed in the images
@@ -42,11 +42,11 @@ Pixels with smaller values then the min. values in one of the channels will be e
 
 Press the *r* button of the toolset. Two dialog-windows will be opened. Press the *add...* button on the IO-Settings dialog.
 
-![IO_Settings.png](http://dev.mri.cnrs.fr/attachments/download/446/IO_Settings.png)  ![Action_Required.png](http://dev.mri.cnrs.fr/attachments/download/447/Action_Required.png)
+![IO_Settings.png](https://github.com/user-attachments/assets/5d4f400f-e8a7-439c-9811-8b7f5a05a89f)  ![Action_Required.png](https://github.com/user-attachments/assets/299d37e7-fea1-4f2a-9a29-c883ea8179f4)
 
 This will open a file-dialog. Browse to the input files and select them. Note that you might have to change the file-type-filter to "all images" in order to see your files. You should now see the files in a list-editor window. You can use it to add further files from other places or to remove files from the list. 
 
-![list_editor.png](http://dev.mri.cnrs.fr/attachments/download/450/list_editor.png)
+![list_editor.png](https://github.com/user-attachments/assets/1881f40e-3de6-4e74-bb1b-1ed51380f758)
 
 Once you have the files you want in the list, press the *close* button and then press the *ok* button of the Action-Required dialog. The processing will now be started and the progress will be indicated in the log-window. 
 
