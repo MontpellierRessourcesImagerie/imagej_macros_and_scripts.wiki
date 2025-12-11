@@ -1,4 +1,6 @@
-<img align='right' src="http://dev.mri.cnrs.fr/attachments/download/2278/t1-head.tif-%20reconstructed-1.png" height='400'/> 
+<img height="400" alt="t1-head tif- reconstructed-1" src="https://github.com/user-attachments/assets/fe13293f-a404-45b3-9df1-8be895dabd65" />
+
+
 The tool copies the images in a stack into a new image and places them in a spiral order, i.e. the first image is in the middle, the second right of the first, the third above the second, the fourth left of the third, and so on. The spiral can be clockwise or anticlockwise. It can start to the east (right) or to the west (left) side of the first image.
 <br><br>
 You can find the source code of the tool <a href='https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/tree/master/volker/toolsets/spiral_mosaic_tools'>here</a>.
@@ -9,7 +11,7 @@ Copy the file [Create_Spiral_Image.bsh](https://raw.githubusercontent.com/Montpe
 
 Run the tool from the Plugins-menu:
 
-![spiral_mosaic_dialog.png](http://dev.mri.cnrs.fr/attachments/download/2277/spiral_mosaic_dialog.png)
+<img width="204" height="197" alt="spiral_mosaic_dialog" src="https://github.com/user-attachments/assets/78ad1164-49c4-4fff-9603-9796354f1bfa" />
 
 * clockwise - if selected the spiral is created in a clockwise order, otherwise in anticlockwise order.
 * start to the east - if selected the second image will be on the right of the first one, otherwise on the left.
