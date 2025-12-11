@@ -15,6 +15,6 @@ A right click on the button opens the options dialog. A left click runs the tool
 
 ## Options
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/2324/options.png)
+<img width="296" height="97" alt="options" src="https://github.com/user-attachments/assets/7b679682-3ec4-416f-9c55-569a1f995a44" />
 
 The options dialog allows to change the portion (in percent) of the lines that will be copied. Pressing the help button will open this help-page.
