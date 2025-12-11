@@ -1,7 +1,8 @@
 The tool measures the mean distance between the minima in the profile plot.
 
- ![image.png](http://dev.mri.cnrs.fr/attachments/download/2223/image.png)  ![plot.png](http://dev.mri.cnrs.fr/attachments/download/2224/plot.png) 
-![results.png](http://dev.mri.cnrs.fr/attachments/download/2226/results.png)
+<img width="209" height="181" alt="image" src="https://github.com/user-attachments/assets/1a230e25-835c-47a0-acda-2f5e23cfa81a" />
+<img width="710" height="61" alt="results" src="https://github.com/user-attachments/assets/8e2077d8-65ae-488b-a714-110a9ff3dbd8" />
+
 
 # Getting Started
 
@@ -9,7 +10,7 @@ To install the tool save the file [Distance_Between_Minima_Tool.ijm](https://raw
 
 Select the Distance_Between_Minima_Tool from the >> button of the ImageJ launcher.
 
-![toolset](http://dev.mri.cnrs.fr/attachments/download/2225/toolset.png)
+<img width="144" height="28" alt="toolset" src="https://github.com/user-attachments/assets/860da921-26d8-4321-8fbc-63c06917beda" />
 
 # Usage
 
@@ -17,7 +18,7 @@ Make a line-selection on the image covering a repetitive structure. Set the line
 
 # Options
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/2222/options.png)
+<img width="212" height="213" alt="options(5)" src="https://github.com/user-attachments/assets/d0ac8711-c9db-43fe-bfd3-27c7a838d278" />
 
  * **tolerance** - the minimum difference needed to separate two minima
  * **remove edge minima** - if checked minima at the beginning and the end of the selection are excluded
