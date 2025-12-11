@@ -1,7 +1,7 @@
 The tool allows to create a sub-population of your data by randomly copying a configurable portion of lines from the active table to a new table. 
 
-![table_in](http://dev.mri.cnrs.fr/attachments/download/2325/table_in.png)
-![table2.png](http://dev.mri.cnrs.fr/attachments/download/2326/table2.png)
+<img width="316" height="267" alt="table_in" src="https://github.com/user-attachments/assets/003425e6-c214-4b74-94a9-86f52d25274f" />
+<img width="514" height="139" alt="table2" src="https://github.com/user-attachments/assets/c066691e-601c-4146-97e7-e41e11fc7f84" />
 
 ## Getting started
 
@@ -9,7 +9,7 @@ To install the tool save the file [random_selection_from_table_tool.ijm](https:/
 
 Select the "random_selection_from_table_tool.ijm" tool from the >> button of the ImageJ launcher.
 
-![tool.png](http://dev.mri.cnrs.fr/attachments/download/2327/tool.png)
+<img width="59" height="30" alt="tool" src="https://github.com/user-attachments/assets/0bd77706-a693-4c28-96d0-9c554d84c27a" />
 
 A right click on the button opens the options dialog. A left click runs the tool on the active table.
 
