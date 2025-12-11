@@ -6,6 +6,6 @@ To install the tool save the file [time_reverse_hyperstack.ijm](https://raw.gith
 
 Select the "time_reverse_hyperstack" tool from the >> button of the ImageJ launcher.
 
-![time-reverse_toolset.png](http://dev.mri.cnrs.fr/attachments/download/2336/time-reverse_toolset.png)
+<img width="89" height="30" alt="time-reverse_toolset" src="https://github.com/user-attachments/assets/8659bb35-d1e7-42e6-ad44-7dcb4d2ad1fe" />
 
 Left-click the button to run the tool on the current stack. Right-click the button to open the options dialog.
