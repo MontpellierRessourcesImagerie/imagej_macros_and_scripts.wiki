@@ -8,7 +8,7 @@ Please find the source code in github [here](https://github.com/MontpellierResso
 
 ## Getting started
 
-To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
+To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
 restart FIJI.
 
 Select the "Convert Opera to Hyperstack" toolset from the >> button of the ImageJ launcher.
