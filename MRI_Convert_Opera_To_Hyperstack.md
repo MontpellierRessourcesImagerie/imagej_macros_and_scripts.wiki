@@ -8,18 +8,18 @@ Please find the source code in github [here](https://github.com/MontpellierResso
 
 ## Getting started
 
-To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
+To install the tool, download the files [Convert_Opera_To_Hyperstack.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.ijm) and [Convert_Opera_To_Hyperstack.py](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/master/volker/toolsets/convert_opera_to_hyperstack/Convert_Opera_To_Hyperstack.py), save them into the folder macros/toolsets of your FIJI installation and
 restart FIJI.
 
 Select the "Convert Opera to Hyperstack" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1938/toolset.png)
+<img width="57" height="30" alt="toolset(9)" src="https://github.com/user-attachments/assets/250b4cf4-a089-44ac-a8f6-3581c1c8a0d6" />
 
 ## Options
 
 Right-click the **co**-button to open the options dialog:
 
-![options.png](http://dev.mri.cnrs.fr/attachments/download/1939/options.png)
+<img width="381" height="199" alt="options(6)" src="https://github.com/user-attachments/assets/70e0fdd9-a671-40e7-927e-11fe48737dbd" />
 
 * **saturated** - value used to adjust the display via the ImageJ command "Enhance Contrast".
 * **output folder** - the name of the subfolder of the input folder into which the result images will be written
