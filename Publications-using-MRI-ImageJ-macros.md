@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. Deciphering stiffness-driven changes in colorectal cancer by proteomics. Molecular & Cellular Proteomics 101515. https://doi.org/10.1016/j.mcpro.2026.101515
+
 1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
 
 1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
@@ -73,8 +75,6 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 1. Rossini, S., Ambrosino, S., Volpi, C., Belladonna, M.L., Pallotta, M.T., Panfili, E., Suvieri, C., Macchiarulo, A., Mondanelli, G., Orabona, C., 2024. [Epacadostat stabilizes the apo-form of IDO1 and signals a pro-tumorigenic pathway in human ovarian cancer cells](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1346686/full). Front. Immunol. 15, 1346686. 10.3389/fimmu.2024.1346686
 
 1. Cano, I., Wild, M., Gupta, U., Chaudhary, S., Ng, Y.S.E., Saint-Geniez, M., D’Amore, P.A., Hu, Z., 2024. [Endomucin selectively regulates vascular endothelial growth factor receptor-2 endocytosis through its interaction with AP2](https://biosignaling.biomedcentral.com/articles/10.1186/s12964-024-01606-w). Cell Commun Signal 22, 225. 
-
-1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2024. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://www.biorxiv.org/content/10.1101/2024.10.16.618701v1.full). 
 
 1. Crnkovic, S., Puthenparampil, H.T., Mulch, S., Biasin, V., Wilhelm, J., Bartkuhn, M., Rad, E.B., Wawrzen, A., Matzer, I., Mitra, A., Leib, R., Nagy, B.M., Sahu-Osen, A., Valzano, F., Bordag, N., Evermann, M., Hoetzenecker, K., Olschewski, A., Ljubojevic-Holzer, S., Wygrecka, M., Stenmark, K., Marsh, L.M., De Jesus Perez, V., Kwapiszewska, G., 2024. [Adventitial fibroblasts direct smooth muscle cell-state transition in pulmonary vascular disease](https://elifesciences.org/reviewed-preprints/98558).
 
