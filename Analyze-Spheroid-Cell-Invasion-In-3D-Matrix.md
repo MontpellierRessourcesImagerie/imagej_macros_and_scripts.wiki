@@ -75,6 +75,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
+
 1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
 
 1. Quinteira, R., Gimondi, S., Monteiro, N.O., Sobreiro-Almeida, R., Lasagni, L., Romagnani, P., Neves, N.M., 2024. [Decellularized kidney extracellular matrix-based hydrogels for renal tissue engineering](https://www.sciencedirect.com/science/article/pii/S1742706124002083). Acta Biomaterialia 180, 295–307. 10.1016/j.actbio.2024.04.026
