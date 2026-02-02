@@ -4,6 +4,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515. 
 
+1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
+
 1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
 
 1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
