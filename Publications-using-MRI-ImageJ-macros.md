@@ -1,6 +1,8 @@
-## Publications using MRI-ImageJ-macros-and-scripts
+## Publications using MRI-Tools
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
+
+1. Vernus, B., Goustard, B., Chabi, B., Bertrand-Gaday, C., Maillet, H., Cash, M.K., Delobel, P., Cerda, S., Macart, M., Bonnieu, A., Darvesh, S., Chatonnet, A., 2026. [Sex-specific aggressive and emotional behavior in myostatin-deficient mice: Ratio of acylated versus unacylated ghrelin is reduced, but not correlated with butyrylcholinesterase activity level, however parvalbumin expression is lost in the habenular complex](https://doi.org/10.1016/j.cbi.2025.111813). Chemico-Biological Interactions 423, 111813. 
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515. 
 
