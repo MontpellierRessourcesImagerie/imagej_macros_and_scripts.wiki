@@ -68,6 +68,10 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics]( https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515.
+
+1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
+
 1. Thanh Pham, T., Sagymbayeva, A., Elebessov, T., Onzhanova, Z., Molnár, F., 2025. [CSMA: A Standalone and ImageJ-Compatible Tool for Enhanced Wound Healing Assay Analysis](https://doi.org/10.1109/ACCESS.2025.3561607). IEEE Access 13, 69341–69352. 
 
 1. Pessa, J.C., Paavolainen, O., Hästbacka, H.S.E., Puustinen, M.C., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2025. [HSF2 drives breast cancer progression by acting as a stage-specific switch between proliferation and invasion](https://doi.org/10.1126/sciadv.ady1289). Sci. Adv. 11, eady1289. 
