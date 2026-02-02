@@ -4,6 +4,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Vernus, B., Goustard, B., Chabi, B., Bertrand-Gaday, C., Maillet, H., Cash, M.K., Delobel, P., Cerda, S., Macart, M., Bonnieu, A., Darvesh, S., Chatonnet, A., 2026. [Sex-specific aggressive and emotional behavior in myostatin-deficient mice: Ratio of acylated versus unacylated ghrelin is reduced, but not correlated with butyrylcholinesterase activity level, however parvalbumin expression is lost in the habenular complex](https://doi.org/10.1016/j.cbi.2025.111813). Chemico-Biological Interactions 423, 111813. 
 
+1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2026. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
+
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515. 
 
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
