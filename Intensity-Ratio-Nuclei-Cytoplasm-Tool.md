@@ -6,7 +6,7 @@ To install the tools, save the file [Intensity_Ratio_Nuclei_Cytoplasm.ijm](http:
 
 Select the "Intensity_Ratio_Nuclei_Cytoplasm" toolset from the >> button of the ImageJ launcher.
 
-![toolset.png](http://dev.mri.cnrs.fr/attachments/download/1213/toolset.png)
+<img width="224" height="29" alt="toolset(11)" src="https://github.com/user-attachments/assets/27042ea4-0cfc-4d0e-812b-69a47f72697c" />
 
 * the first button (the one with the image) opens this help page
 * the *c*-button runs the *correct background* method on the current image
@@ -21,7 +21,7 @@ The operation will search the minimum value in the image and than take into acco
 
 Right click on the *c*-button to modify the options of the operation:
 
-![correct-background-options.png](http://dev.mri.cnrs.fr/attachments/download/1214/correct-background-options.png)
+<img width="146" height="221" alt="correct-background-options" src="https://github.com/user-attachments/assets/e6fcaf05-a896-4479-80cf-37159cdae38e" />
 
 * *radius* - the radius of the neighbourhood in which the max. value near a minimum is searched.
 * *offset* - the maximum is searches around pixels with an intensity smaller than the global minimum plus the offset
@@ -34,7 +34,7 @@ Open an image and press the *s*-button. The corresponding second channel will be
 
 A right click on the *s*-button (or the *b*-button) opens the options-dialog:
 
-![intensity-ratio-options.png](https://dev.mri.cnrs.fr/attachments/download/2630/intensity-ratio-options2.png)
+<img width="330" height="389" alt="intensity-ratio-options2" src="https://github.com/user-attachments/assets/24237a95-467d-4437-bb46-ff5b93da3eca" />
 
 * *nuclei channel* - name of the staining for the nuclei channel (must be part of the filename)
 * *cytoplasm channel* - name of the staining of the cytoplasm channel (must be part of the filename and the rest of the filename must be the same as for the nuclei image).
@@ -51,7 +51,7 @@ Click on the *b*-button. A file-dialog will be opened. Browse to the folder cont
 
 # Results
 
-![results-table.png](http://dev.mri.cnrs.fr/attachments/download/1217/results-table.png)
+<img width="1173" height="71" alt="results-table(2)" src="https://github.com/user-attachments/assets/063b4e04-eaa3-4662-8d13-3657dd610b52" />
 
 The measured result values are:
 
@@ -69,7 +69,7 @@ The measured result values are:
 
 The control image shows the segmented nuclei and the cytoplasm area taken into account:
 
-![control-image.png](http://dev.mri.cnrs.fr/attachments/download/1216/control-image.png)
+<img width="174" height="260" alt="control-image" src="https://github.com/user-attachments/assets/93ca2359-250e-4c2f-9495-c78aeab55593" />
 
 # How to cite the tool
 
