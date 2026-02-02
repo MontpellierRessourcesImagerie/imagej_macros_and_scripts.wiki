@@ -7,7 +7,7 @@ To install the tools, save the file [MRI_Wound_Healing_Tool.ijm](https://raw.git
 
 Select the MRI Wound Healing Tool toolset from the >> button of the ImageJ launcher.
 
-![Wound_Healing-Tool.png](http://dev.mri.cnrs.fr/attachments/download/2335/toolset.png)
+<img width="387" height="32" alt="toolset(10)" src="https://github.com/user-attachments/assets/3002cd6d-340c-4ddd-8704-61f049346304" />
 
 * the first button opens this help-page. 
 * the *m* button starts the measurement on the active stack
@@ -17,7 +17,7 @@ Select the MRI Wound Healing Tool toolset from the >> button of the ImageJ launc
 
 By right-clicking on the *m* button you can open the options dialog.
 
-![wound_healing_options.png](http://dev.mri.cnrs.fr/attachments/download/1820/wound_healing_options.png)
+<img width="248" height="296" alt="wound_healing_options" src="https://github.com/user-attachments/assets/7121eaca-4386-4172-b08d-c8cdf3a9baa9" />
 
 * *method:* You can choose between a *variance* based method and a method based on *find edges*. Note that for *find edges* the parameters variance-filter-radius and threshold are not taken into account. Use for example the parameters 20, 1, 4 and 999999 on the example image for the variance case.
 * *variance filter radius:* The radius of the variance filter that is applied to separate the zone occupied by tissue from the empty zone. The radius must be big enough so that the variance due to the tissue plays a role compared to the variance of the noise in the image. Note that the calculation time becomes longer with a bigger radius.
@@ -34,8 +34,11 @@ By right-clicking on the *m* button you can open the options dialog.
 
 ## Results
 
-![wound-healing-res01.png](http://dev.mri.cnrs.fr/attachments/download/324/wound-healing-res01.png) ![wound-healing-res02.png](http://dev.mri.cnrs.fr/attachments/download/325/wound-healing-res02.png) 
-![wound-healing-res03.png](http://dev.mri.cnrs.fr/attachments/download/326/wound-healing-res03.png)
+<img width="441" height="349" alt="wound-healing-res01" src="https://github.com/user-attachments/assets/a41e02f5-b5ff-4d24-a157-15151110a960" />
+
+<img width="441" height="349" alt="wound-healing-res02" src="https://github.com/user-attachments/assets/53e724c4-db96-4710-af36-eeef44ff8215" />
+
+<img width="489" height="82" alt="wound-healing-res03" src="https://github.com/user-attachments/assets/2cba7a48-2c96-4719-89f7-41ace80e14c4" />
 
 ## How to cite the tool
 
