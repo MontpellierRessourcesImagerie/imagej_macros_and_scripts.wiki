@@ -7,7 +7,7 @@ To install the tool save the files [opera_export_tools.ijm](https://raw.githubus
 
 Select the "opera_export_tools" toolset from the >> button of the ImageJ launcher.
 
-![opera_toolset.png](https://dev.mri.cnrs.fr/attachments/download/2558/opera_toolset.png)
+<img width="239" height="29" alt="opera_toolset" src="https://github.com/user-attachments/assets/e360682a-dc9c-433b-b120-e25612dc6739" />
 
 * the first button opens this help page
 * second button allows to select the index-file 
@@ -31,19 +31,20 @@ Press the ``Set index-file``-button and select the folder containing the images 
 ## Step 2 - Select the wells
 Press the ``Select wells``-button and select the wells you want to export. If ``export all`` is selected, all wells will be exported.
 
-![wells_dialog.png](http://dev.mri.cnrs.fr/attachments/download/2425/wells_dialog.png) 
+<img width="825" height="280" alt="wells_dialog" src="https://github.com/user-attachments/assets/152ab013-1aca-4070-aeb1-e477b2e36b26" />
+
 
 ## Step 3 - Rename the wells
 Press the ``Rename wells``-button and change the names of the wells. Well names will be saved and can be loaded from a ``wellNames.txt`` file
 
-![opera_rename.png](http://dev.mri.cnrs.fr/attachments/download/2486/opera_rename.png) 
+<img width="1153" height="272" alt="opera_rename" src="https://github.com/user-attachments/assets/22284dc4-2b8b-41d2-81e4-2e1bd6527e36" />
 
 You can set the names of the wells automatically from a spreadsheet using [Opera_Wellnames_from_CSV](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/wiki/Opera_Wellnames_from_CSV)
 
 ## Step 4.1 - Modify the export-options
 Press ``Set options``-button.
 
-![opera_options.png](http://dev.mri.cnrs.fr/attachments/download/2557/opera_options.png)
+<img width="558" height="927" alt="opera_options" src="https://github.com/user-attachments/assets/a898d191-80cc-464f-a274-f8df79e38f67" />
 
 <dl>
 <dt>Base for stitching</dt>
@@ -74,7 +75,7 @@ Press ``Set options``-button.
 ## Step 4.2 - Modify the correction-options
 Press ``Set correction options``-button.
 
-![opera__corrections_options.png](https://dev.mri.cnrs.fr/attachments/download/2556/opera_corrections_options.png)
+<img width="644" height="291" alt="opera_corrections_options" src="https://github.com/user-attachments/assets/765476f3-173b-4d96-b7a5-4f1ba7c570b8" />
 
 <dl>
 <dt>Image correction/normalization</dt>
