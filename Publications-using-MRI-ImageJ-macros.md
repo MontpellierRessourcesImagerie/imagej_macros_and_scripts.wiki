@@ -468,7 +468,7 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Hahn, I., Voelzmann, A., Parkin, J., Fülle, J.B., Slater, P.G., Lowery, L.A., Sanchez-Soriano, N., and Prokop, A. (2021). [Tau, XMAP215/Msps and Eb1 co-operate interdependently to regulate microtubule polymerisation and bundle formation in axons](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009647). PLoS Genet 17, e1009647.
 
-1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://www.mdpi.com/1422-0067/22/2/662/htm). IJMS 22, 662.
+1. Souidi, M., Sleiman, Y., Acimovic, I., Pribyl, J., Charrabi, A., **Baecker, V.**, Scheuermann, V., Pesl, M., Jelinkova, S., Skladal, P., et al. (2021). [Oxygen Is an Ambivalent Factor for the Differentiation of Human Pluripotent Stem Cells in Cardiac 2D Monolayer and 3D Cardiac Spheroids](https://doi.org/10.3390/ijms22020662). IJMS 22, 662.
 
 1. Lee, J., and Lee, W.R. (2021). [RNAi-based Gene Therapy Targeting ZGPAT Promotes EGF-dependent Wound Healing(https://emerginginvestigators.org/articles/21-095). J Emerg Invest. 10.59720/21-095.
 
