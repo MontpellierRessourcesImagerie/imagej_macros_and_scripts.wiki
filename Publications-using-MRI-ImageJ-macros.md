@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
+1. Forrest, I., Conway, L.P., Gathmann, C., Jadhav, A.M., Chiu, T.-Y., Chaheine, C.M., Estrada, M., Shrestha, A., Sarris, K., Reitsma, J.M., Warder, S.E., Vasudevan, A., McLoughlin, S.M., Parker, C.G., 2025. [Proteome-Wide Discovery of Degradable Proteins Using Bifunctional Molecules](https://doi.org/10.1021/acscentsci.5c01594). ACS Cent. Sci. 11, 2240–2256. 
+
 1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
 
 1. Jiang, J., Cai, C., Li, S., Xiong, Y., Liu, C., Shu, Z., Yang, J., Zheng, M., Tang, T., Liu, W., Zhu, H., Shahbazi, M.-A., Xiao, J., 2025. [Triple-effect strategy with taxifolin-whitlockite nanoparticles embedded hydrogel for osteoporotic bone defect repair and bone homeostasis modulation](https://doi.org/10.1016/j.cej.2025.163133). Chemical Engineering Journal 515, 163133. 
