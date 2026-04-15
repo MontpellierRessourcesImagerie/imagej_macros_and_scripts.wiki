@@ -16,6 +16,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Kamat, K., Inamdar, M.S., 2025. [TGFβ-dependent upregulation of OCIAD2 is essential for epithelial-to-mesenchymal transition during mesendoderm differentiation](https://doi.org/10.1101/2025.11.10.687537). 
 
+1. Rutter, S.F., Kang, T., Ryan, G.F., Shi, B., Vella, C.L., Rajasekhar, P., Cutter, S.W., Hodge, A.L., Ozkocak, D.C., Ang, C.-S., Ratcliffe, J., Binger, K.J., Foneska, P., Mathivanan, S., Geoghegan, N.D., Rogers, K.L., Olson, M.F., Atkin-Smith, G.K., Poon, I.K.H., 2025. [The formation of the ‘footprint of death’ as a mechanism for generating large substrate-bound extracellular vesicles that mark the site of cell death](https://doi.org/10.1038/s41467-025-64206-3). Nat Commun 16, 9160.
+
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
 1. Sari, C., Sumer, C., Koc Ada, S., Yucel, B., 2025. [Evaluation of the Combined Effects of Rosmarinic Acid and Cisplatin in Gastric Cancer Cells](https://doi.org/10.4274/MMJ.galenos.2025.47041). MMJ. 
