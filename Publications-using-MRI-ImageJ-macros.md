@@ -10,6 +10,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics](https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515. 
 
+1. Wu, J., Wang, Y., Li, X., Ouyang, P., Cai, Y., He, Y., Zhang, M., Luan, X., Jin, Y., Wang, J., Xiao, Y., Liang, Y., Xie, F., Shu, Y., Hu, J., Chang, C., Jiang, J., Wu, D., Zhao, Y., Liu, T., Li, Yuxin, Huang, X., Li, Yao, Zhang, J., Cao, Y., Cheng, X., Mao, Y., Rao, Y., Cao, L., Peng, B., 2025. [Microglia replacement halts the progression of microgliopathy in mice and humans](https://doi.org/10.1126/science.adr1015). Science 389, eadr1015. 
+
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2025. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
 
 1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
