@@ -16,6 +16,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Lee, W.R., Ha, K.S., 2025. [Mitochondrial Ribosomal Protein S17 Silencing Inhibits Proliferation and Invasiveness of Lung Cancer Cells](https://doi.org/10.15430/JCP.24.023). J Cancer Prev 30, 47–55. 
 
+1. Koch, M.S., Deo, M., Schmitt, L.-M., Hoetker, M.S., Turcan, Ş., 2025. [GSK3 acts as a switch for transcriptional programs in a model of low-grade gliomagenesis](https://doi.org/10.1186/s40478-025-02006-y). acta neuropathol commun 13, 87. 
+
 1. AlMohanna, F., Shahbazi, S., Reiisi, S., 2025. [Enhancing the Anti-Breast Cancer Activity of Eugenol Using a Magnesium Oxide Nanoparticle-Based Delivery System](https://doi.org/10.22034/nmrj.2025.01.009). Nanomed Res J 10. 
 
 1. Marwah, M.K., Hindalekar, Y.S., Rana, K., Shokr, H., Al Tahan, M.A., Sanchez-Aranguren, L., Sarr, M., Kainth, R., Babaei, P., Asif, H., Ahmad, S., Mahomed, A., 2026. [Naringenin Loaded Hydrogel Supports Wound Repair in a Cell Model of Diabetic Skin](https://doi.org/10.1007/s11095-026-04029-z). Pharm Res 43, 833–847. 
