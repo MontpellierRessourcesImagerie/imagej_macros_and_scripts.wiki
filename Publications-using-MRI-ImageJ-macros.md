@@ -12,6 +12,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Wu, J., Wang, Y., Li, X., Ouyang, P., Cai, Y., He, Y., Zhang, M., Luan, X., Jin, Y., Wang, J., Xiao, Y., Liang, Y., Xie, F., Shu, Y., Hu, J., Chang, C., Jiang, J., Wu, D., Zhao, Y., Liu, T., Li, Yuxin, Huang, X., Li, Yao, Zhang, J., Cao, Y., Cheng, X., Mao, Y., Rao, Y., Cao, L., Peng, B., 2025. [Microglia replacement halts the progression of microgliopathy in mice and humans](https://doi.org/10.1126/science.adr1015). Science 389, eadr1015. 
 
+1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
+
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2025. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
 
 1. Xiaoxia, F., Rui, L., Meiru, C., Lu, Y., Ying, J., 2025. [CD147 regulates the Rap1 signaling pathway to promote proliferation, migration, and invasion, and inhibit apoptosis in colorectal cancer cells](https://doi.org/10.1038/s41598-025-98266-8). Sci Rep 15, 13647. 
