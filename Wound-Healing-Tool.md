@@ -85,6 +85,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Jones, L., Divakar, S., Collins, L., Hamarneh, W., Ameerally, P., Anthony, K., Machado, L., 2025. [Duchenne muscular dystrophy gene product expression is associated with survival in head and neck squamous cell carcinoma](https://doi.org/10.1038/s41598-025-94221-9). Sci Rep 15, 10754.
 
+1. Forrest, I., Conway, L.P., Gathmann, C., Jadhav, A.M., Chiu, T.-Y., Chaheine, C.M., Estrada, M., Shrestha, A., Sarris, K., Reitsma, J.M., Warder, S.E., Vasudevan, A., McLoughlin, S.M., Parker, C.G., 2025. [Proteome-Wide Discovery of Degradable Proteins Using Bifunctional Molecules](https://doi.org/10.1021/acscentsci.5c01594). ACS Cent. Sci. 11, 2240–2256. 
+
 1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
 
 1. Nacka-Aleksić, M., Pirković, A., Vilotić, A., Kosanović, M., Dekanski, D., Legner, J., Jovanović Krivokuća, M., 2025. [Trophoblast Extracellular Vesicles as Modulators of Keratinocyte Stress Response and Senescence](https://doi.org/10.3390/life15060918). Life (Basel) 15, 918. 
