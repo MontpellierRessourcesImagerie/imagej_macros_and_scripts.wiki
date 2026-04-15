@@ -93,6 +93,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Pinheiro, I., Bolca, S., Van Den Bossche, L., Vanhove, W., Van Ryckeghem, S., Gottardi, D., Laukens, D., Possemiers, S., 2025. [MH002, a Novel Butyrate-Producing Consortium of Six Commensal Bacterial Strains Has Immune-Modulatory and Mucosal-Healing Properties](https://doi.org/10.3390/ijms26136167). IJMS 26, 6167. 
 
+1. Serra, M., Botelho, C., Sousa, D., Almeida, H., Casas, A., Teixeira, J.A., Barros, A.N., 2025. [Bioactive Potential of a Grape Stem Blend: A Sustainable Approach to Skin Regeneration](https://doi.org/10.3390/antiox14030338). Antioxidants 14, 338. 
+
 1. Koch, M.S., Deo, M., Schmitt, L.-M., Hoetker, M.S., Turcan, Ş., 2025. [GSK3 acts as a switch for transcriptional programs in a model of low-grade gliomagenesis](https://doi.org/10.1186/s40478-025-02006-y). acta neuropathol commun 13, 87. 
 
 1. Mehanna, L.E., Boyd, J.D., Walker, C.G., Osborne, A.R., Grady, M.E., Berron, B.J., 2025. [Functional assessment of migration and adhesion to quantify cancer cell aggression](https://doi.org/10.1039/D4SM01351D). Soft Matter 21, 2946–2957. 
