@@ -103,6 +103,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Xiaoxia, F., Rui, L., Meiru, C., Lu, Y., Ying, J., 2025. [CD147 regulates the Rap1 signaling pathway to promote proliferation, migration, and invasion, and inhibit apoptosis in colorectal cancer cells](https://doi.org/10.1038/s41598-025-98266-8). Sci Rep 15, 13647. 
 
+1. Nitschkowski, D., Vierbuchen, T., Heine, H., Behrends, J., Reiling, N., Reck, M., Rabe, K.F., Kugler, C., Ammerpohl, O., Drömann, D., Muley, T., Kriegsmann, M., Stathopoulos, G.T., Arendt, K.A.M., Goldmann, T., Marwitz, S., 2025. [SMAD2 linker phosphorylation impacts overall survival, proliferation, TGFβ1-dependent gene expression and pluripotency-related proteins in NSCLC]( https://doi.org/10.1038/s41416-025-02970-1). Br J Cancer 133, 52–65.
+
 1. Gonçalves, A., Machado, R., Gomes, A.C., 2025. [Self-assembled nanoparticles of hybrid elastin-like and Oncostatin M polymers for improved wound healing](https://doi.org/10.1016/j.bioadv.2024.214150). Biomaterials Advances 169, 214150. 
 
 1. Joshi, A.S., 2025. [Advancing in vitro cell migration studies: a review of open-source analytical platforms for cancer and wound healing research](https://doi.org/10.1080/19336918.2025.2488116). Cell Adhesion & Migration 19, 2488116.
