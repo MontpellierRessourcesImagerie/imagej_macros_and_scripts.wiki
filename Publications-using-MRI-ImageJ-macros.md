@@ -40,6 +40,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
 
+1. Nitschkowski, D., Vierbuchen, T., Heine, H., Behrends, J., Reiling, N., Reck, M., Rabe, K.F., Kugler, C., Ammerpohl, O., Drömann, D., Muley, T., Kriegsmann, M., Stathopoulos, G.T., Arendt, K.A.M., Goldmann, T., Marwitz, S., 2025. [SMAD2 linker phosphorylation impacts overall survival, proliferation, TGFβ1-dependent gene expression and pluripotency-related proteins in NSCLC]( https://doi.org/10.1038/s41416-025-02970-1). Br J Cancer 133, 52–65.
+
 1. Mehanna, L.E., Boyd, J.D., Walker, C.G., Osborne, A.R., Grady, M.E., Berron, B.J., 2025. [Functional assessment of migration and adhesion to quantify cancer cell aggression](https://doi.org/10.1039/D4SM01351D). Soft Matter 21, 2946–2957. 
 
 1. Almuraikhi, N., Alkhamees, L., Tareen, S., Alshammari, H., Muthurangan, M., 2025. [Dose-Dependent Effects of TGF-β Inhibition on Osteoblast Differentiation and Wound Healing](https://doi.org/10.3390/cimb47050360). CIMB 47, 360. 
