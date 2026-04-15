@@ -40,6 +40,8 @@ By right-clicking on the m button you can open the options dialog.
 
 # Publications using the tool
 
+1. Jiang, J., Cai, C., Li, S., Xiong, Y., Liu, C., Shu, Z., Yang, J., Zheng, M., Tang, T., Liu, W., Zhu, H., Shahbazi, M.-A., Xiao, J., 2025. [Triple-effect strategy with taxifolin-whitlockite nanoparticles embedded hydrogel for osteoporotic bone defect repair and bone homeostasis modulation](https://doi.org/10.1016/j.cej.2025.163133). Chemical Engineering Journal 515, 163133. 
+
 1. Zhu, M., Deng, X., Zhang, N., Zhang, P., Lai, C., Cai, S., Huang, J., Chen, X., Liu, Y., Zeng, W., Ke, M., 2024. [Dexamethasone induces trabecular meshwork cell myofibroblast transdifferentiation through ARHGEF26](https://faseb.onlinelibrary.wiley.com/doi/abs/10.1096/fj.202400400RR). The FASEB Journal 38, e23848. 10.1096/fj.202400400RR
 
 1. Zhou, H., Sun, W. & Zou, J. [Analysis of expression profiles and prognostic value of COP9 signalosome subunits for patients with head and neck squamous cell carcinoma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8477071/). Oncol Lett 22, 803 (2021).
