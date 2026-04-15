@@ -2,6 +2,8 @@
 
 If you published a work in which you used a tool written at Montpellier Ressources Imagerie and your publication is not in the list below, please contact me (volker.baecker at mri.cnrs.fr). Look [here](http://dev.mri.cnrs.fr/projects/cell-image-analyzer/wiki/Publications_using_MRI_Cell_Image_Analyzer) for publications using MRI Cell Image Analyzer.
 
+1. Phan, N.V., Thomas, J.L., Pasinsky, A., Meadows, Z., Li, T.T., Adams, A., Zhu, Y., Edgcomb, A., Shi, Y., Lyu, S., Dunn, T.W., Segura, T., 2026. [Co-delivery of synaptogenic and angiogenic nanoparticles in MAP scaffolds enhances post-stroke synapse formation](https://doi.org/10.1039/D5TB02179K). J. Mater. Chem. B 14, 2461–2477.
+
 1.  Krzeski, J.C., Mientjes, E.J., Judson, M.C., Dong, G., Hipp, R.I., Lien, K.H., Gu, B., Philpot, B.D., Elgersma, Y., 2026. [UBE3A isoform-selective and non-selective contributions to Angelman syndrome phenotypes](https://doi.org/10.1038/s41380-026-03468-9). Mol Psychiatry. 
 
 1. Vernus, B., Goustard, B., Chabi, B., Bertrand-Gaday, C., Maillet, H., Cash, M.K., Delobel, P., Cerda, S., Macart, M., Bonnieu, A., Darvesh, S., Chatonnet, A., 2026. [Sex-specific aggressive and emotional behavior in myostatin-deficient mice: Ratio of acylated versus unacylated ghrelin is reduced, but not correlated with butyrylcholinesterase activity level, however parvalbumin expression is lost in the habenular complex](https://doi.org/10.1016/j.cbi.2025.111813). Chemico-Biological Interactions 423, 111813. 
