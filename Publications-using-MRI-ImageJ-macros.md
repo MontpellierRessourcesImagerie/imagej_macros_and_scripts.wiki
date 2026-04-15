@@ -14,6 +14,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2025. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
 
+1. Xiaoxia, F., Rui, L., Meiru, C., Lu, Y., Ying, J., 2025. [CD147 regulates the Rap1 signaling pathway to promote proliferation, migration, and invasion, and inhibit apoptosis in colorectal cancer cells](https://doi.org/10.1038/s41598-025-98266-8). Sci Rep 15, 13647. 
+
 1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
 
 1. DeFoe, A., Toth, J., Dhand, A.P., Deloney, L., Obenreder, M., Shenoy, V.B., Burdick, J.A., 2025. [Digital light processing of hydrogel molds to guide cell mechanosensing and the fabrication of meniscal tissue constructs](https://doi.org/10.1063/5.0289256). APL Bioengineering 9, 046111. 
