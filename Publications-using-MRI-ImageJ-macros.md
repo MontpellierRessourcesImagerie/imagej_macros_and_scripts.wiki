@@ -22,6 +22,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Marwah, M.K., Hindalekar, Y.S., Rana, K., Shokr, H., Al Tahan, M.A., Sanchez-Aranguren, L., Sarr, M., Kainth, R., Babaei, P., Asif, H., Ahmad, S., Mahomed, A., 2026. [Naringenin Loaded Hydrogel Supports Wound Repair in a Cell Model of Diabetic Skin](https://doi.org/10.1007/s11095-026-04029-z). Pharm Res 43, 833–847. 
 
+1. Mai, W., Bao, R., Liu, X., Li, M., Zhao, J., Zhang, H., Yao, Y., Wang, H., Wang, W., Zeng, C., Chen, X., 2026. [Metabolic Enzyme MeHNL11 Regulates  MeCAS1b  Transcription for Cyanide Reutilization in Response to Nitrate Deficiency in Cassava](https://doi.org/10.1111/pbi.70633). Plant Biotechnology Journal pbi.70633. 
+
 1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
 
 1. Lara, P., Aguilar-González, A., Martín, F., Mesas, C., Moreno, J., Rama, A.R., 2025. [Exploring miR-21 Knock-Out Using CRISPR/Cas as a Treatment for Lung Cancer](https://doi.org/10.3390/genes16020133). Genes 16, 133. 
