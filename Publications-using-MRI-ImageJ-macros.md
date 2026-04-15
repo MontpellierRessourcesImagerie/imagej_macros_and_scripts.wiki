@@ -24,6 +24,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
 
+1. Lara, P., Aguilar-González, A., Martín, F., Mesas, C., Moreno, J., Rama, A.R., 2025. [Exploring miR-21 Knock-Out Using CRISPR/Cas as a Treatment for Lung Cancer](https://doi.org/10.3390/genes16020133). Genes 16, 133. 
+
 1. Pinheiro, I., Bolca, S., Van Den Bossche, L., Vanhove, W., Van Ryckeghem, S., Gottardi, D., Laukens, D., Possemiers, S., 2025. [MH002, a Novel Butyrate-Producing Consortium of Six Commensal Bacterial Strains Has Immune-Modulatory and Mucosal-Healing Properties](https://doi.org/10.3390/ijms26136167). IJMS 26, 6167. 
 
 1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
