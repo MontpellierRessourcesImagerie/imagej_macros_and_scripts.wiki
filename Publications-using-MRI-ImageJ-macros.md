@@ -12,6 +12,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Wu, J., Wang, Y., Li, X., Ouyang, P., Cai, Y., He, Y., Zhang, M., Luan, X., Jin, Y., Wang, J., Xiao, Y., Liang, Y., Xie, F., Shu, Y., Hu, J., Chang, C., Jiang, J., Wu, D., Zhao, Y., Liu, T., Li, Yuxin, Huang, X., Li, Yao, Zhang, J., Cao, Y., Cheng, X., Mao, Y., Rao, Y., Cao, L., Peng, B., 2025. [Microglia replacement halts the progression of microgliopathy in mice and humans](https://doi.org/10.1126/science.adr1015). Science 389, eadr1015. 
 
+1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
+
 1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
 
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2025. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
