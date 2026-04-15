@@ -77,6 +77,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics]( https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515.
 
+1. Subramaniam, K.V., Lim, H.J., Wang, B., Mihaylova, V.T., Thompson, E.N., Krause, D.S., Foxman, E.F., 2026. [Dose-dependent activation of the Hippo pathway by Type I and Type III interferons suppresses tissue repair by human bronchial epithelial cells](https://doi.org/10.1371/journal.pbio.3003615). PLoS Biol 24, e3003615. 
+
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
 1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
