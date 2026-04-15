@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
 
+1. Jiang, J., Cai, C., Li, S., Xiong, Y., Liu, C., Shu, Z., Yang, J., Zheng, M., Tang, T., Liu, W., Zhu, H., Shahbazi, M.-A., Xiao, J., 2025. [Triple-effect strategy with taxifolin-whitlockite nanoparticles embedded hydrogel for osteoporotic bone defect repair and bone homeostasis modulation](https://doi.org/10.1016/j.cej.2025.163133). Chemical Engineering Journal 515, 163133. 
+
 1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
 
 1. Kayley Jaworska, 2025. [Developement of 3D in vitro models of glioblastoma](https://pure.hud.ac.uk/ws/portalfiles/portal/112534009/25_Final_thesis.pdf) (PhD). University of Huddersfield, Huddersfield, UK.
