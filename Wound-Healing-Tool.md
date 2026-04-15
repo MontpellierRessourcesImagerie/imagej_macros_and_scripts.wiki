@@ -89,6 +89,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Richardson, E.L., Knebel, A., Straatman, K.R., Gourlay, R., Lamont, D., Hardy, T., Turnbull, R.E., Robinson, S.W., O’Regan, L., Bayliss, R., Fry, A.M., 2025. [NEK7 phosphorylation of cortactin modulates the migratory capacity of cells expressing EML4-ALK V3](https://doi.org/10.1101/2025.08.30.672807). 
 
+1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
+
 1. Almuraikhi, N., Alkhamees, L., Tareen, S., Alshammari, H., Muthurangan, M., 2025. [Dose-Dependent Effects of TGF-β Inhibition on Osteoblast Differentiation and Wound Healing](https://doi.org/10.3390/cimb47050360). CIMB 47, 360. 
 
 1. Pessa, J.C., Paavolainen, O., Hästbacka, H.S.E., Puustinen, M.C., Da Silva, A.J., Pihlström, S., Gramolelli, S., Boström, P., Hartiala, P., Peuhu, E., Joutsen, J., Sistonen, L., 2025. [HSF2 drives breast cancer progression by acting as a stage-specific switch between proliferation and invasion](https://doi.org/10.1126/sciadv.ady1289). Sci. Adv. 11, eady1289. 
