@@ -87,6 +87,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Schuhknecht, L., Ortmayr, K., Jänes, J., Bläsi, M., Panoussis, E., Bors, S., Dorčáková, T., Fuhrer, T., Beltrao, P., Zampieri, M., 2025. [A human metabolic map of pharmacological perturbations reveals drug modes of action](https://doi.org/10.1038/s41587-024-02524-5). Nat Biotechnol. 
 
+1. Mai, W., Bao, R., Liu, X., Li, M., Zhao, J., Zhang, H., Yao, Y., Wang, H., Wang, W., Zeng, C., Chen, X., 2026. [Metabolic Enzyme MeHNL11 Regulates  MeCAS1b  Transcription for Cyanide Reutilization in Response to Nitrate Deficiency in Cassava](https://doi.org/10.1111/pbi.70633). Plant Biotechnology Journal pbi.70633. 
+
 1. Friedman, R.M., Truong, H.D., Aronson, M.R., Brown, E.A., Angelozzi, M., Chen, J.F., Zur, K.B., Lefebvre, V., Gottardi, R., 2025. [Inhibition of the MRTF-A/SRF signaling axis alleviates vocal fold scarring](https://doi.org/10.1016/j.matbio.2025.02.004). Matrix Biol 137, 1–11. 
 
 1. Gerardo, H., Lourenço, T., Torres, J., Ferreira, M., Aveleira, C., Simões, S., Ferreira, L., Cavadas, C., Oliveira, P.J., Teixeira, J., Grãos, M., 2025. [Extracellular matrix mechanical cues (dys)regulate metabolic redox homeostasis due to impaired autophagic flux](https://doi.org/10.1111/eci.70051). Eur J Clin Invest 55, e70051. 
