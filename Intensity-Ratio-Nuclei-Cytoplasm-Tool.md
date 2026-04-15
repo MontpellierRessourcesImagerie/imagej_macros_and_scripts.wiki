@@ -81,6 +81,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1.  Krzeski, J.C., Mientjes, E.J., Judson, M.C., Dong, G., Hipp, R.I., Lien, K.H., Gu, B., Philpot, B.D., Elgersma, Y., 2026. [UBE3A isoform-selective and non-selective contributions to Angelman syndrome phenotypes](https://doi.org/10.1038/s41380-026-03468-9). Mol Psychiatry. 
 
+1. Kretschmer, M., Vollmar, A.M., Zahler, S., 2025. [Endothelial Sprout Formation Is Regulated by Substrate Stiffness and Notch Signaling](https://doi.org/10.3390/ijms26073155). IJMS 26, 3155. 
+
 1. Tran, S.K., Lichtenberg, J.Y., Leonard, C.E., Williamson, J.R., Sterling, H.R., Panek, G.K., Pearson, A.H., Lopez, S., Lemmon, C.A., Conway, D.E., Hwang, P.Y., 2025. [P-cadherin-dependent adhesions are required for single lumen formation and HGF-mediated cell protrusions during epithelial morphogenesis](https://doi.org/10.1016/j.isci.2025.111844). iScience 28, 111844. 
 
 1. Schuhknecht, L., Ortmayr, K., Jänes, J., Bläsi, M., Panoussis, E., Bors, S., Dorčáková, T., Fuhrer, T., Beltrao, P., Zampieri, M., 2025. [A human metabolic map of pharmacological perturbations reveals drug modes of action](https://doi.org/10.1038/s41587-024-02524-5). Nat Biotechnol. 
