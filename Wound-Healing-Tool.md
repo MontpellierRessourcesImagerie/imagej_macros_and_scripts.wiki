@@ -89,6 +89,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Nacka-Aleksić, M., Pirković, A., Vilotić, A., Kosanović, M., Dekanski, D., Legner, J., Jovanović Krivokuća, M., 2025. [Trophoblast Extracellular Vesicles as Modulators of Keratinocyte Stress Response and Senescence](https://doi.org/10.3390/life15060918). Life (Basel) 15, 918. 
 
+1. Kamat, K., Inamdar, M.S., 2025. [TGFβ-dependent upregulation of OCIAD2 is essential for epithelial-to-mesenchymal transition during mesendoderm differentiation](https://doi.org/10.1101/2025.11.10.687537). 
+
 1. Pandey, P., Arya, D.K., Kumar, A., Kaushik, A., Mishra, Y.K., Rajinikanth, P.S., 2025. [Dual ligand functionalized pH-sensitive liposomes for metastatic breast cancer treatment: in vitro and in vivo assessment](https://pubs.rsc.org/en/content/articlelanding/2025/tb/d4tb02570a). J. Mater. Chem. B 13, 2682–2694.
 
 1. Syama, H.P., Unnikrishnan, B.S., Sreekutty, J., Archana, M.G., Preethi, G.U., Reshma, P.L., Sreelekha, T.T., 2025. [Polysaccharide-capped silver nanoparticles impregnated cream for the efficient management of wound healing](https://pubs.rsc.org/en/content/articlepdf/2025/pm/d4pm00274a). RSC Pharm. 10.1039.D4PM00274A. 
