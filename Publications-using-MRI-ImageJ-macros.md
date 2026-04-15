@@ -20,6 +20,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Kamat, K., Inamdar, M.S., 2025. [TGFβ-dependent upregulation of OCIAD2 is essential for epithelial-to-mesenchymal transition during mesendoderm differentiation](https://doi.org/10.1101/2025.11.10.687537). 
 
+1. Hoppe, C., Hönes, G.S., Prinz, A.D., Siemes, D., Wenzek, C., Grund, S.C., Schörding, A.-K., Machlah, Y.M., Bruinstroop, E., Laehnemann, D., Philipp, M., Gauthier, K., Flamant, F., Engel, D.R., Baba, H.A., Köster, J., Führer, D., Zwanziger, D., Lange, C.M., Moeller, L.C., 2025. [Extrahepatic effects of thyroid hormone and resmetirom override their beneficial hepatic effects in alcohol-associated liver disease in mice](https://doi.org/10.1101/2025.10.10.681680).
+
 1. Rutter, S.F., Kang, T., Ryan, G.F., Shi, B., Vella, C.L., Rajasekhar, P., Cutter, S.W., Hodge, A.L., Ozkocak, D.C., Ang, C.-S., Ratcliffe, J., Binger, K.J., Foneska, P., Mathivanan, S., Geoghegan, N.D., Rogers, K.L., Olson, M.F., Atkin-Smith, G.K., Poon, I.K.H., 2025. [The formation of the ‘footprint of death’ as a mechanism for generating large substrate-bound extracellular vesicles that mark the site of cell death](https://doi.org/10.1038/s41467-025-64206-3). Nat Commun 16, 9160.
 
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
