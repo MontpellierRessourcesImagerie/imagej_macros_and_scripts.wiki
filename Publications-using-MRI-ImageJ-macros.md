@@ -32,6 +32,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Pinheiro, I., Bolca, S., Van Den Bossche, L., Vanhove, W., Van Ryckeghem, S., Gottardi, D., Laukens, D., Possemiers, S., 2025. [MH002, a Novel Butyrate-Producing Consortium of Six Commensal Bacterial Strains Has Immune-Modulatory and Mucosal-Healing Properties](https://doi.org/10.3390/ijms26136167). IJMS 26, 6167. 
 
+1. Mandala, A., Undi, R.B., Janssen, R.C., Sugino, K.Y., Zhao, W., Nelson, B.N., Teague, A.M., Patil, N.Y., Zemsky Berry, K., Varshney, R., Bergman, B.C., Rudolph, M.C., Joshi, A.D., Rajala, R.V.S., Jonscher, K.R., Friedman, J.E., 2026. [Reprogramming offspring liver health: maternal indole supplementation as a preventive strategy against MASLD](https://doi.org/10.1016/j.ebiom.2025.106098). eBioMedicine 123, 106098. 
+
 1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
 
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2025. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
