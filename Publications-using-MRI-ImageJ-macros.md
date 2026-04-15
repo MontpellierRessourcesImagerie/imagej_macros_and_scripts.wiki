@@ -34,6 +34,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Xiaoxia, F., Rui, L., Meiru, C., Lu, Y., Ying, J., 2025. [CD147 regulates the Rap1 signaling pathway to promote proliferation, migration, and invasion, and inhibit apoptosis in colorectal cancer cells](https://doi.org/10.1038/s41598-025-98266-8). Sci Rep 15, 13647. 
 
+1. Serra, M., Botelho, C., Sousa, D., Almeida, H., Casas, A., Teixeira, J.A., Barros, A.N., 2025. [Bioactive Potential of a Grape Stem Blend: A Sustainable Approach to Skin Regeneration](https://doi.org/10.3390/antiox14030338). Antioxidants 14, 338. 
+
 1. Gonçalves, A., Machado, R., Gomes, A.C., 2025. [Self-assembled nanoparticles of hybrid elastin-like and Oncostatin M polymers for improved wound healing](https://doi.org/10.1016/j.bioadv.2024.214150). Biomaterials Advances 169, 214150. 
 
 1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
