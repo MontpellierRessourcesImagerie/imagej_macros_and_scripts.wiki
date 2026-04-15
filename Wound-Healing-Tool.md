@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
+1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
+
 1. Thanh Pham, T., Sagymbayeva, A., Elebessov, T., Onzhanova, Z., Molnár, F., 2025. [CSMA: A Standalone and ImageJ-Compatible Tool for Enhanced Wound Healing Assay Analysis](https://doi.org/10.1109/ACCESS.2025.3561607). IEEE Access 13, 69341–69352. 
 
 1. Mehanna, L.E., Boyd, J.D., Walker, C.G., Osborne, A.R., Grady, M.E., Berron, B.J., 2025. [Functional assessment of migration and adhesion to quantify cancer cell aggression](https://doi.org/10.1039/D4SM01351D). Soft Matter 21, 2946–2957. 
