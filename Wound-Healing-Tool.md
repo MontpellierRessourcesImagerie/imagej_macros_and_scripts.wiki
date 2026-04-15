@@ -89,6 +89,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
 
+1. Sari, C., Sumer, C., Koc Ada, S., Yucel, B., 2025. [Evaluation of the Combined Effects of Rosmarinic Acid and Cisplatin in Gastric Cancer Cells](https://doi.org/10.4274/MMJ.galenos.2025.47041). MMJ. 
+
 1. Nacka-Aleksić, M., Pirković, A., Vilotić, A., Kosanović, M., Dekanski, D., Legner, J., Jovanović Krivokuća, M., 2025. [Trophoblast Extracellular Vesicles as Modulators of Keratinocyte Stress Response and Senescence](https://doi.org/10.3390/life15060918). Life (Basel) 15, 918. 
 
 1. Kamat, K., Inamdar, M.S., 2025. [TGFβ-dependent upregulation of OCIAD2 is essential for epithelial-to-mesenchymal transition during mesendoderm differentiation](https://doi.org/10.1101/2025.11.10.687537). 
