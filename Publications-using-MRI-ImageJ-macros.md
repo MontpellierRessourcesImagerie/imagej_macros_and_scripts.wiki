@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. AlMohanna, F., Shahbazi, S., Reiisi, S., 2025. [Enhancing the Anti-Breast Cancer Activity of Eugenol Using a Magnesium Oxide Nanoparticle-Based Delivery System](https://doi.org/10.22034/nmrj.2025.01.009). Nanomed Res J 10. 
 
+1. Marwah, M.K., Hindalekar, Y.S., Rana, K., Shokr, H., Al Tahan, M.A., Sanchez-Aranguren, L., Sarr, M., Kainth, R., Babaei, P., Asif, H., Ahmad, S., Mahomed, A., 2026. [Naringenin Loaded Hydrogel Supports Wound Repair in a Cell Model of Diabetic Skin](https://doi.org/10.1007/s11095-026-04029-z). Pharm Res 43, 833–847. 
+
 1. Hu, Q., Chen, J., Liu, Y., Chen, H., Lai, H., Jiang, L., Zhou, X., Zhang, S., Huang, J., Chi, H., Li, B., Zhong, X., 2025. [TSPAN4+ fibroblasts coordinate metastatic niche assembly through migrasome-driven metabolic reprogramming and stromal-immune crosstalk in pancreatic adenocarcinoma]( https://doi.org/10.3389/fimmu.2025.1594879). Front. Immunol. 16, 1594879.
 
 1. Ijaz, F., Imami, K., Ikegami, K., 2025. [Primary Cilium-dependent Humoral Bioactive Factors Acts in a Paracrine Manner to Control Fibroblast Cell Migration](https://doi.org/10.1101/2025.08.20.671189). 
