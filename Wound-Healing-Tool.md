@@ -89,6 +89,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Thanh Pham, T., Sagymbayeva, A., Elebessov, T., Onzhanova, Z., Molnár, F., 2025. [CSMA: A Standalone and ImageJ-Compatible Tool for Enhanced Wound Healing Assay Analysis](https://doi.org/10.1109/ACCESS.2025.3561607). IEEE Access 13, 69341–69352. 
 
+1. Marwah, M.K., Hindalekar, Y.S., Rana, K., Shokr, H., Al Tahan, M.A., Sanchez-Aranguren, L., Sarr, M., Kainth, R., Babaei, P., Asif, H., Ahmad, S., Mahomed, A., 2026. [Naringenin Loaded Hydrogel Supports Wound Repair in a Cell Model of Diabetic Skin](https://doi.org/10.1007/s11095-026-04029-z). Pharm Res 43, 833–847.
+
 1. Mehanna, L.E., Boyd, J.D., Walker, C.G., Osborne, A.R., Grady, M.E., Berron, B.J., 2025. [Functional assessment of migration and adhesion to quantify cancer cell aggression](https://doi.org/10.1039/D4SM01351D). Soft Matter 21, 2946–2957. 
 
 1. Xiaoxia, F., Rui, L., Meiru, C., Lu, Y., Ying, J., 2025. [CD147 regulates the Rap1 signaling pathway to promote proliferation, migration, and invasion, and inhibit apoptosis in colorectal cancer cells](https://doi.org/10.1038/s41598-025-98266-8). Sci Rep 15, 13647. 
