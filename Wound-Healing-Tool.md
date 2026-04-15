@@ -87,6 +87,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Forrest, I., Conway, L.P., Gathmann, C., Jadhav, A.M., Chiu, T.-Y., Chaheine, C.M., Estrada, M., Shrestha, A., Sarris, K., Reitsma, J.M., Warder, S.E., Vasudevan, A., McLoughlin, S.M., Parker, C.G., 2025. [Proteome-Wide Discovery of Degradable Proteins Using Bifunctional Molecules](https://doi.org/10.1021/acscentsci.5c01594). ACS Cent. Sci. 11, 2240–2256. 
 
+1. Rutter, S.F., Kang, T., Ryan, G.F., Shi, B., Vella, C.L., Rajasekhar, P., Cutter, S.W., Hodge, A.L., Ozkocak, D.C., Ang, C.-S., Ratcliffe, J., Binger, K.J., Foneska, P., Mathivanan, S., Geoghegan, N.D., Rogers, K.L., Olson, M.F., Atkin-Smith, G.K., Poon, I.K.H., 2025. [The formation of the ‘footprint of death’ as a mechanism for generating large substrate-bound extracellular vesicles that mark the site of cell death](https://doi.org/10.1038/s41467-025-64206-3). Nat Commun 16, 9160.
+
 1. Yamaguchi, H., González-Duarte, R.J., Qin, X.-Y., Abe, Y., Takada, I., Charroy, B., Cázares-Ordoñez, V., Uno, S., Makishima, M., Esumi, M., 2025. [Transglutaminase 2 Stimulates Cell Proliferation and Modulates Transforming Growth Factor-Beta Signaling Pathway Independently of Epithelial-Mesenchymal Transition in Hepatocellular Carcinoma Cells](https://doi.org/10.3390/ijms26125497). Int J Mol Sci 26, 5497. 
 
 1. Sari, C., Sumer, C., Koc Ada, S., Yucel, B., 2025. [Evaluation of the Combined Effects of Rosmarinic Acid and Cisplatin in Gastric Cancer Cells](https://doi.org/10.4274/MMJ.galenos.2025.47041). MMJ. 
