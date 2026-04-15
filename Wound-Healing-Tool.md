@@ -79,6 +79,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 1. Subramaniam, K.V., Lim, H.J., Wang, B., Mihaylova, V.T., Thompson, E.N., Krause, D.S., Foxman, E.F., 2026. [Dose-dependent activation of the Hippo pathway by Type I and Type III interferons suppresses tissue repair by human bronchial epithelial cells](https://doi.org/10.1371/journal.pbio.3003615). PLoS Biol 24, e3003615. 
 
+1. Lee, W.R., Ha, K.S., 2025. [Mitochondrial Ribosomal Protein S17 Silencing Inhibits Proliferation and Invasiveness of Lung Cancer Cells](https://doi.org/10.15430/JCP.24.023). J Cancer Prev 30, 47–55. 
+
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
 1. AlMohanna, F., Shahbazi, S., Reiisi, S., 2025. [Enhancing the Anti-Breast Cancer Activity of Eugenol Using a Magnesium Oxide Nanoparticle-Based Delivery System](https://doi.org/10.22034/nmrj.2025.01.009). Nanomed Res J 10. 
