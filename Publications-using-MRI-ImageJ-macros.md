@@ -14,6 +14,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Richardson, E.L., Knebel, A., Straatman, K.R., Gourlay, R., Lamont, D., Hardy, T., Turnbull, R.E., Robinson, S.W., O’Regan, L., Bayliss, R., Fry, A.M., 2025. [NEK7 phosphorylation of cortactin modulates the migratory capacity of cells expressing EML4-ALK V3](https://doi.org/10.1101/2025.08.30.672807). 
 
+1. Kamat, K., Inamdar, M.S., 2025. [TGFβ-dependent upregulation of OCIAD2 is essential for epithelial-to-mesenchymal transition during mesendoderm differentiation](https://doi.org/10.1101/2025.11.10.687537). 
+
 1. Jones, S.M.E., Coe, E.A., Shapiro, M., Gallacher, K.M., Sosa, K.C., Nikolaou, N., Ulitsky, I., Kelsh, R.N., Vance, K.W., 2025. [The syntenic long non-coding RNA DANCR is an essential regulator of zebrafish development and a human melanoma oncogene](https://doi.org/10.1371/journal.pgen.1011970). PLoS Genet 21, e1011970. 
 
 1. Soultoukis, G.A., Leer, M., Kehm, R., Villacorta, L., Benes, V., Grune, T., Höhn, A., Schulz, T.J., 2025. [Pancreatic stellate cells have adipogenic and fibrogenic potentials but only show increased pro-fibrogenic propensity upon aging](https://doi.org/10.1016/j.redox.2025.103791). Redox Biology 86, 103791. 
