@@ -37,3 +37,7 @@ The tool just runs Directionality and uses a script to assemble the results in a
 <img width="171" height="154" alt="batch_options" src="https://github.com/user-attachments/assets/1a20c10e-c949-4b0d-978f-c91e0bbead28" />
 
  * file ext.: the file extension of the input image files
+
+# Publications using the tool
+
+1. DeFoe, A., Toth, J., Dhand, A.P., Deloney, L., Obenreder, M., Shenoy, V.B., Burdick, J.A., 2025. [Digital light processing of hydrogel molds to guide cell mechanosensing and the fabrication of meniscal tissue constructs](https://doi.org/10.1063/5.0289256). APL Bioengineering 9, 046111. 
