@@ -71,6 +71,8 @@ You can use the tool's resource id (see [scicrunch.org](https://scicrunch.org/))
 
 ## Publications using this tool
 
+1. Phan, N.V., Thomas, J.L., Pasinsky, A., Meadows, Z., Li, T.T., Adams, A., Zhu, Y., Edgcomb, A., Shi, Y., Lyu, S., Dunn, T.W., Segura, T., 2026. [Co-delivery of synaptogenic and angiogenic nanoparticles in MAP scaffolds enhances post-stroke synapse formation](https://doi.org/10.1039/D5TB02179K). J. Mater. Chem. B 14, 2461–2477.
+
 1. Wu, P.-H., Phillip, J.M., Du, W., Forjaz, A., Nair, P.R., Wirtz, D., 2026. [Methods to analyze cell migration data: fundamentals and practical guidelines](https://doi.org/10.1038/s41592-025-02935-5). Nat Methods 23, 43–55. 
 
 1. Cresens, C., Montero-Calle, A., Solís-Fernández, G., Shaghaghi, B., Gerrits, L., Aytekin, S., Kouwer, P.H.J., Barderas, R., Rocha, S., 2026. [Deciphering stiffness-driven changes in colorectal cancer by proteomics]( https://doi.org/10.1016/j.mcpro.2026.101515). Molecular & Cellular Proteomics 101515.
