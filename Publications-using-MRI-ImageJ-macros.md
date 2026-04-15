@@ -18,6 +18,8 @@ If you published a work in which you used a tool written at Montpellier Ressourc
 
 1. Menshikh, K., Antonaci, M., Radini, V., Salati, S., Daou, F., Cochis, A., Rimondini, L., 2025. [Pulsed electromagnetic field stimulation subtly modulates doxorubicin sensitivity in a spheroid co-culture model of osteosarcoma](https://doi.org/10.1038/s41598-025-26524-w). Sci Rep 15, 42441. 
 
+1. Mehanna, L.E., Boyd, J.D., Walker, C.G., Osborne, A.R., Grady, M.E., Berron, B.J., 2025. [Functional assessment of migration and adhesion to quantify cancer cell aggression](https://doi.org/10.1039/D4SM01351D). Soft Matter 21, 2946–2957. 
+
 1. DeFoe, A., Toth, J., Dhand, A.P., Deloney, L., Obenreder, M., Shenoy, V.B., Burdick, J.A., 2025. [Digital light processing of hydrogel molds to guide cell mechanosensing and the fabrication of meniscal tissue constructs](https://doi.org/10.1063/5.0289256). APL Bioengineering 9, 046111. 
 
 1. Richardson, E.L., Knebel, A., Straatman, K.R., Gourlay, R., Lamont, D., Hardy, T., Turnbull, R.E., Robinson, S.W., O’Regan, L., Bayliss, R., Fry, A.M., 2025. [NEK7 phosphorylation of cortactin modulates the migratory capacity of cells expressing EML4-ALK V3](https://doi.org/10.1101/2025.08.30.672807). 
