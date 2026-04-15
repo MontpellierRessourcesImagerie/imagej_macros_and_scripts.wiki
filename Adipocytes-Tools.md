@@ -76,6 +76,8 @@ In this case the whole image should be filled with adipocytes. The background in
 
 # Publications using this tool
 
+1. Hoppe, C., Hönes, G.S., Prinz, A.D., Siemes, D., Wenzek, C., Grund, S.C., Schörding, A.-K., Machlah, Y.M., Bruinstroop, E., Laehnemann, D., Philipp, M., Gauthier, K., Flamant, F., Engel, D.R., Baba, H.A., Köster, J., Führer, D., Zwanziger, D., Lange, C.M., Moeller, L.C., 2025. [Extrahepatic effects of thyroid hormone and resmetirom override their beneficial hepatic effects in alcohol-associated liver disease in mice](https://doi.org/10.1101/2025.10.10.681680).
+
 1. Stewart, W., Hu, B., Li, F., Huang, J., Liu, Z., Zhang, C., Tang, M., Zhang, X.-Q., Xu, X., 2025. [A combinatorial siRNA and mRNA approach for obesity treatment using targeting lipid nanoparticles](https://doi.org/10.1016/j.jconrel.2025.113857). Journal of Controlled Release 383, 113857. 
 
 1. Aboy-Pardal, M.C.M., Guadamillas, M.C., Guerrero, C.R., Català-Montoro, M., Toledano-Donado, M., Terrés-Domínguez, S., Pavón, D.M., Jiménez-Jiménez, V., Jimenez-Carretero, D., Zamai, M., Folgueira, C., Cerezo, A., Lolo, F.-N., Nogueiras, R., Sabio, G., Sánchez-Álvarez, M., Echarri, A., Garcia, R., Del Pozo, M.A., 2024. [Plasma membrane remodeling determines adipocyte expansion and mechanical adaptability](https://www.nature.com/articles/s41467-024-54224-y). Nat Commun 15, 10102. 
