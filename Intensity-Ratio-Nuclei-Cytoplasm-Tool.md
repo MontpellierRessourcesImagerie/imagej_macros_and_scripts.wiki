@@ -2,7 +2,7 @@ The tool calculates the ratio of the intensity in the nuclei and the cytoplasm. 
 
 # Getting started
 
-To install the tools, save the file [Intensity_Ratio_Nuclei_Cytoplasm.ijm](http://dev.mri.cnrs.fr/attachments/download/1931/Intensity_Ratio_Nuclei_Cytoplasm.ijm) into the _macros/toolsets_ folder of your ImageJ installation.
+To install the tools, save the file [Intensity_Ratio_Nuclei_Cytoplasm.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/refs/heads/master/volker/toolsets/Intensity_Ratio_Nuclei_Cytoplasm/Intensity_Ratio_Nuclei_Cytoplasm.ijm) into the _macros/toolsets_ folder of your ImageJ installation.
 
 Select the "Intensity_Ratio_Nuclei_Cytoplasm" toolset from the >> button of the ImageJ launcher.
 
