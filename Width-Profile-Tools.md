@@ -118,6 +118,10 @@ All tools and utilities available from the toolset are provided as separate comm
 
  * [i2k2024-width-profile-tools.pdf](https://github.com/user-attachments/files/17482261/i2k2024-width-profile-tools.pdf)
 
+# Filament Toolbox (Python - Napari)
+
+The [filament toolbox](https://github.com/MontpellierRessourcesImagerie/filament-toolbox) also includes two methods that allow to measure the widths of 2D and 3D structures: [fast local thickness](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/wiki/Local-Thickness) and the [medial axis transform](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/wiki/Medial-Axis-Transform) with [kimimaro](https://github.com/seung-lab/kimimaro).
+
 # Other (third party) width-profile software 
 
  * [InteredgeDistance macro](https://sourceforge.net/projects/interedgedistance/)
