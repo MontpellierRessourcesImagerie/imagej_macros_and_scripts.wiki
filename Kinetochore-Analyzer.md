@@ -1,0 +1,1 @@
+Segment kinetochores in yeast cells and measure the co-occurence with a molecule in a different fluorescent channel.
