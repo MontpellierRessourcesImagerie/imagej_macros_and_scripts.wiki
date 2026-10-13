@@ -36,6 +36,12 @@ A right-click on a tool-button opens its options-dialog.
 <dt>use gpu</dt><dd>If selected the cellpose model is run using the gpu. You need to have an appropriate gpu and corresponding cuda version installed. If not selected, the model is run on the cpu.</dd>
 </dl>
 
+<img width="279" height="180" alt="image" src="https://github.com/user-attachments/assets/6d4b505c-83aa-4331-ae1f-a00c7690a8d3" />
+
+<dl>
+<dt>image file extension</dt><dd>The file extension of the files you want to analyze</dd>
+</dl>
+
 # Literature
 
 1. Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
