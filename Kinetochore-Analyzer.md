@@ -19,6 +19,23 @@ Press the install or update button and follow the instructions.
 
 # Options
 
+A right-click on a tool-button opens its options-dialog.
+
+<img width="500" alt="options" src="https://github.com/user-attachments/assets/462001be-f4ba-4f46-af51-d373da0b26a1" />
+
+<dl>
+<dt>signal channel</dt><dd>The channel containing the signal that will be measured.</dd>
+<dt>kinetochore channel</dt><dd>The channel containing the kinetochores.</dd>
+<dt>cell channel</dt><dd>The channel containing the cells (can be the same as the signal channel).</dd>
+<dt>cell diameter</dt><dd>The diameter of the cells in the image in pixel to match to the diameter of cells with which cellpose was trained.</dd>
+<dt>conda path</dt><dd>The path to the conda environment containing your cellpose installation</dd>
+<dt>model path</dt><dd>The path to the cellpose model</dd>
+<dt>labkit classifier path</dt><dd>The path to the labkit classifier used to segment the kinetochores and the signal</dd>
+<dt>spot label</dt><dd>The label representing the kinetochores or the signal in the results of the labkit classifier. If you are using the provided classifier the value is 2.</dd>
+<dt>background subtraction</dt><dd>The intensity in each cell is subtracted from the signal before the signal is measured. The option defines which value is used for the subtraction</dd>
+<dt>use gpu</dt><dd>If selected the cellpose model is run using the gpu. You need to have an appropriate gpu and corresponding cuda version installed. If not selected, the model is run on the cpu.</dd>
+</dl>
+
 # Literature
 
 1. Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
