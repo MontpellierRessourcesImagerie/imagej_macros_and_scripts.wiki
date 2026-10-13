@@ -6,4 +6,14 @@ Segment kinetochores in yeast cells and measure the co-occurence with a molecule
 
 # Installation
 
-Download the file [kinetochore_analyzer.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/refs/heads/master/volker/toolsets/kinetochores/kinetochore_analyzer.ijm) and put it into the ``macros/toolsets``-folder of your FIJI installation. 
+- You must have [cellpose 3](https://github.com/msmsadegh/cellpose3#installation) installed.
+- You must have the [MorphoLibJ-plugin](https://imagej.net/plugins/morpholibj#installation) [1] installed.
+- You must have the [PTBIOP-plugin](https://wiki-biop.epfl.ch/en/ipa/fiji/update-site) installed.
+
+Download the file [kinetochore_analyzer.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/refs/heads/master/volker/toolsets/kinetochores/kinetochore_analyzer.ijm) and put it into the ``macros/toolsets``-folder of your FIJI installation. Restart FIJI and select the ``kinetochore_analyzer``-toolset from the switch toolsets-button (``>>``). 
+
+
+
+# Literature
+
+1. Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
