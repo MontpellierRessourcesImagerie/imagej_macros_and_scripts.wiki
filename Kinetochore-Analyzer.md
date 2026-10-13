@@ -12,7 +12,11 @@ Segment kinetochores in yeast cells and measure the co-occurence with a molecule
 
 Download the file [kinetochore_analyzer.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/refs/heads/master/volker/toolsets/kinetochores/kinetochore_analyzer.ijm) and put it into the ``macros/toolsets``-folder of your FIJI installation. Restart FIJI and select the ``kinetochore_analyzer``-toolset from the switch toolsets-button (``>>``). 
 
+<img width="317" height="31" alt="image" src="https://github.com/user-attachments/assets/a24b4f86-a942-482a-b10e-bc99487fe7c7" />
 
+Press the install or update button and follow the instructions.
+
+# Options
 
 # Literature
 
