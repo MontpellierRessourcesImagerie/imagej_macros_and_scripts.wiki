@@ -42,6 +42,10 @@ A right-click on a tool-button opens its options-dialog.
 <dt>image file extension</dt><dd>The file extension of the files you want to analyze</dd>
 </dl>
 
+# Methods
+
+The cells are segmented with cellpose 3. The kinetochores and the spots in the signal image are segmented with a labkit classifier. Kinetochores and signal outside of cells are removed as false detections. The kinetochores are labelled with the labels of the corresponding cells. For each cell the mean background in the signal channel in the cell is removed. For each cell that has kinetochores and signal, the signal is measured. For cells that have kinetochores, but no signal, zero is reported. The area, mean intensity, integrated density and the raw integrated density are reported. As in FIJI/ImageJ, the integrated density is the mean intensity multiplied by the area of the object in physical units. The raw integrated density is the sum of all pixel values or the mean intensity multiplied by the number of pixels of the object. 
+
 # Literature
 
 1. Legland, D., Arganda-Carreras, I., & Andrey, P. (2016). MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics, btw413.[ doi:10.1093/bioinformatics/btw413](https://doi.org/10.1093/bioinformatics/btw413)
