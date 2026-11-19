@@ -56,7 +56,7 @@ For each cell, a background value is computed from the signal intensities in the
 
 <br>
 
-**Overlap approach (``Kinetochore Measurements``):** The signal is measured in the region of overlap of the kinetochores and the signal segmentation, restricted to the cells. No dilation and no signal threshold are applied. For each cell that has kinetochores and signal, the signal is measured in the overlap region. For cells that have kinetochores, but no signal, zero is reported.
+**Overlap approach (``Kinetochore Measurements``):** The kinetochores and the signal are segmented independently, both restricted to the cells. For each cell with kinetochores, the background-corrected signal is measured over the complete segmented signal regions of that cell, i.e. not only over the part of the signal that overlaps the kinetochores. This was chosen because the signal spots sometimes lie next to the kinetochores rather than inside them. No dilation and no signal threshold are applied. Cells with kinetochores but without any signal are reported with zeros.
 
 <br>
 
