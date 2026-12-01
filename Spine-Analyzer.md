@@ -142,7 +142,7 @@ Measuring the spine geometry is the most time-consuming step of the measurement.
 
 ## Options
 
-![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/951bff22-d9a1-4287-b109-0b570c2ae4f6)
+![image](https://github.com/user-attachments/assets/7b0d5c45-5f36-46dc-b7af-ca46c8a4eec0)
 
 <dl>
  <dt>
