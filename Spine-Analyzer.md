@@ -132,7 +132,9 @@ By selecting the background, i.e. the label zero, as the new label, you can dele
 
 # Results
 
-Before pressing the ``Measure`` button, make sure that you attached the spines to the dendrites by pressing the ``Attach Spines`` button. Two results tables will be shown. One containing the length of each dendrite in each frame, its number of spines and the spine density. The other one showing the measurements (volume and intensity in each channel) for each spine per frame.
+Before pressing the ``Measure`` button, make sure that you attached the spines to the dendrites by pressing the ``Attach Spines`` button. Two results tables will be shown. One containing the length of each dendrite in each frame, its number of spines and the spine density. The other one showing the measurements for each spine per frame: the number of voxels, the volume, the intensity in each channel and, when the option ``Measure Spine Geometry`` is selected, also the geodesic diameter and the spine length, both in the calibrated units of the image.
+
+Measuring the spine geometry is the most time-consuming step of the measurement. Its progress is reported to the ``Log`` window (under ``File › Log``): one line is added before each frame and one line before each spine label of the frame. When the option ``Show Skeleton Overlay`` is selected, the skeleton of each spine, i.e. the path that is used for the spine length measurement, is also drawn on the image as a yellow polyline overlay, so that you can visually check that it follows the spine.
 
 ![image](https://github.com/MontpellierRessourcesImagerie/imagej_macros_and_scripts/assets/7602420/3ef43bcf-d1be-45b5-90c1-42f3496b2dd8)
 
@@ -160,6 +162,24 @@ Before pressing the ``Measure`` button, make sure that you attached the spines t
 </dt>
 <dd>
   If selected all spines are measured, independent of their attachment to a dendrite. It is enough to have the spines tracked or created with consistent labels across the frames for this to work. 
+</dd>
+<dt>
+  Measure Spine Geometry
+</dt>
+<dd>
+   If selected, the geodesic diameter and the spine length of each spine are measured in the calibrated units of the image. The geodesic diameter is measured on the 3D segmentation of the spine with the ``GeodesicDiameter3D`` method of MorphoLibJ. The spine length is the length of the longest path through the skeleton of the spine segmentation, after removal of terminal spur branches shorter than 0.4 µm. This measurement is time-consuming; its progress is reported to the Log window.
+</dd>
+<dt>
+  Show Skeleton Overlay
+</dt>
+<dd>
+   If selected, the skeleton path that is used for the spine length measurement is shown on the image as an overlay. The path of each spine is drawn as a 2-pixel wide yellow polyline named ``Spine <label> skeleton`` on the slice that contains the largest part of the path. Skeleton overlays from a previous run are removed before the measurement is run again. This option makes sense only together with ``Measure Spine Geometry``.
+</dd>
+<dt>
+  Save Options
+</dt>
+<dd>
+   If selected, the current options are saved to the file ``Spine-Analyzer/sams-options.txt`` in the plugins folder of the FIJI installation and restored the next time the dialog is opened.
 </dd>
 </dl>
 
