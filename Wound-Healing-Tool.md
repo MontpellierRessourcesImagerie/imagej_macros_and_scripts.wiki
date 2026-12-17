@@ -4,6 +4,10 @@ tags: [scratch assay, wound healing, tissue]
 subjects: [Scratch Assay] 
 ---
 
+<div align='center'>
+<img width="241" alt="wound-healing-res01" src="https://github.com/user-attachments/assets/a41e02f5-b5ff-4d24-a157-15151110a960" />
+</div>
+
 The *MRI Wound Healing Tool* can be used to analyze scratch assays. It measures the area of a wound in a cellular tissue on a stack of images representing a time-series. An example image can be found [here](https://dev.mri.cnrs.fr/attachments/download/3456/wound_healing.tif). An example image for the find-edges method (see below) can be found [here](https://dev.mri.cnrs.fr/attachments/download/3455/t_003.tif). 
 
 
