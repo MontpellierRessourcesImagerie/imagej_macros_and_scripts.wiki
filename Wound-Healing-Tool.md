@@ -1,3 +1,9 @@
+<!--- 
+include: true
+tags: [yeast, drug delivery, napari, nuclei, spots]
+subjects: [Yeast, Segmentation, Tracking, Intensity & Quantification] 
+--->
+
 The *MRI Wound Healing Tool* can be used to analyze scratch assays. It measures the area of a wound in a cellular tissue on a stack of images representing a time-series. An example image can be found [here](https://dev.mri.cnrs.fr/attachments/download/3456/wound_healing.tif). An example image for the find-edges method (see below) can be found [here](https://dev.mri.cnrs.fr/attachments/download/3455/t_003.tif). 
 
 
