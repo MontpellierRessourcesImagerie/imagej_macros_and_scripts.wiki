@@ -1,8 +1,10 @@
+<!--
 --- 
 include: true
 tags: [scratch assay, wound healing, tissue]
 subjects: [Scratch Assay] 
 ---
+-->
 
 <div align='center'>
 <img width="241" alt="wound-healing-res01" src="https://github.com/user-attachments/assets/a41e02f5-b5ff-4d24-a157-15151110a960" />
